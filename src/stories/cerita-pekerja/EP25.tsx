@@ -354,7 +354,7 @@ const Shot03: React.FC<{ dur: number }> = ({ dur }) => {
         <g transform="translate(620,1150) scale(0.7)">
           <PaySlip />
         </g>
-        <g transform="translate(480,1280)">
+        <g transform="translate(430,1330)">
           <NameCard name="FAJAR" role="OPERATOR PRODUKSI" />
         </g>
         <rect x={0} y={1400} width={1080} height={520} fill="#7a7568" />
