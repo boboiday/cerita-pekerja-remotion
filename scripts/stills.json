@@ -313,5 +313,50 @@
    }
   ],
   "title": "EP25 — Perusahaan Bangkrut"
+ },
+ "EP26": {
+  "cover": {
+   "frame": 100,
+   "hook": [
+    "KERJA KAYAK KARYAWAN,",
+    "GAJI MAGANG?"
+   ],
+   "pill": "TANPA PERJANJIAN = PEKERJA"
+  },
+  "shots": [
+   {
+    "frame": 100,
+    "label": "S01 · Tutup gudang jam 9 malam"
+   },
+   {
+    "frame": 300,
+    "label": "S02 · Jalan ke distributor Solo"
+   },
+   {
+    "frame": 600,
+    "label": "S03 · Kerja seperti karyawan tetap"
+   },
+   {
+    "frame": 780,
+    "label": "S04 · Amplop Rp800 ribu vs Rp3,5 juta"
+   },
+   {
+    "frame": 920,
+    "label": "S05 · Laras juga sama"
+   },
+   {
+    "frame": 1090,
+    "label": "S06 · Surat penerimaan satu lembar"
+   },
+   {
+    "frame": 1250,
+    "label": "S07 · Kartu hukum Pasal 10"
+   },
+   {
+    "frame": 1600,
+    "label": "S08 · End card"
+   }
+  ],
+  "title": "EP26 — Magang Seperti Karyawan Tetap"
  }
 }
