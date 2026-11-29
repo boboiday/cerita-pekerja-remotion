@@ -358,5 +358,50 @@
    }
   ],
   "title": "EP26 — Magang Seperti Karyawan Tetap"
+ },
+ "EP27": {
+  "cover": {
+   "frame": 100,
+   "hook": [
+    "MENIKAH =",
+    "HARUS RESIGN?"
+   ],
+   "pill": "PASAL 153 AYAT 1"
+  },
+  "shots": [
+   {
+    "frame": 100,
+    "label": "S01 · Surat HRD di meja kasir"
+   },
+   {
+    "frame": 300,
+    "label": "S02 · Jalan pagi ke minimarket Yogyakarta"
+   },
+   {
+    "frame": 620,
+    "label": "S03 · HRD: pilih menikah atau kerja"
+   },
+   {
+    "frame": 780,
+    "label": "S04 · Amplop gaji Rp3,2 jt"
+   },
+   {
+    "frame": 950,
+    "label": "S05 · Sari juga disuruh resign"
+   },
+   {
+    "frame": 1150,
+    "label": "S06 · Map Pasal 153"
+   },
+   {
+    "frame": 1330,
+    "label": "S07 · Kartu hukum Pasal 153"
+   },
+   {
+    "frame": 1600,
+    "label": "S08 · End card"
+   }
+  ],
+  "title": "EP27 — Dilarang Menikah"
  }
 }
