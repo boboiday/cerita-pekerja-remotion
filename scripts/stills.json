@@ -268,5 +268,50 @@
    }
   ],
   "title": "EP24 — Seragam Bayar Sendiri"
+ },
+ "EP25": {
+  "cover": {
+   "frame": 150,
+   "hook": [
+    "PABRIK PAILIT,",
+    "GAJI TAK DIBAYAR?"
+   ],
+   "pill": "UPAH DIDAHULUKAN"
+  },
+  "shots": [
+   {
+    "frame": 150,
+    "label": "S01 · Surat pengadilan pailit"
+   },
+   {
+    "frame": 330,
+    "label": "S02 · Jalan ke pabrik sepatu"
+   },
+   {
+    "frame": 509,
+    "label": "S03 · Mesin disita, gaji 2 bulan"
+   },
+   {
+    "frame": 702,
+    "label": "S04 · Hitungan hampir Rp50 juta"
+   },
+   {
+    "frame": 969,
+    "label": "S05 · Sari juga sama"
+   },
+   {
+    "frame": 1183,
+    "label": "S06 · Surat tagihan kurator"
+   },
+   {
+    "frame": 1331,
+    "label": "S07 · Kartu hukum Pasal 151"
+   },
+   {
+    "frame": 1600,
+    "label": "S08 · End card"
+   }
+  ],
+  "title": "EP25 — Perusahaan Bangkrut"
  }
 }
