@@ -280,12 +280,12 @@ const Shot01: React.FC<{ dur: number }> = ({ dur }) => {
         <rect x={120} y={760} width={840} height={180} fill="#23282e" stroke={C.ink} strokeWidth={6} />
         <text x={540} y={850} fontFamily={FONT.mono} fontWeight={800} fontSize={40} fill="#fdf8ea" textAnchor="middle">PABRIK SEPATU</text>
         <text x={540} y={900} fontFamily={FONT.mono} fontWeight={800} fontSize={28} fill="#c9c4b4" textAnchor="middle">TANGERANG</text>
-        <g transform="translate(540,1030)">
+        <g transform="translate(540,720)">
           <rect x={-220} y={-30} width={440} height={60} rx={8} fill="#c0241c" stroke={C.ink} strokeWidth={5} transform="rotate(-2 0 0)" />
           <text x={0} y={12} fontFamily={FONT.mono} fontWeight={800} fontSize={34} fill="#fdf8ea" textAnchor="middle" transform="rotate(-2 0 0)">DITUTUP — DISITA</text>
         </g>
-        {/* surat pengadilan besar di tangan Fajar */}
-        <g transform="translate(540,1010)">
+        {/* surat pengadilan besar di kanan bawah (papan gerbang tetap terlihat) */}
+        <g transform="translate(720,1180) scale(0.8)">
           <CourtLetter />
         </g>
         <rect x={0} y={1400} width={1080} height={520} fill="#7a7568" />
@@ -299,7 +299,7 @@ const Shot01: React.FC<{ dur: number }> = ({ dur }) => {
         </div>
         <div style={{ fontFamily: FONT.mono, fontWeight: 700, fontSize: 24, color: "#6b675f", marginTop: 8 }}>semua mesin disita • 5 tahun kerja</div>
       </div>
-      <KineticText words={["PABRIK", "PAILIT"]} at={100} stagger={3} top={520} fontSize={80} accent={["PAILIT"]} />
+      <KineticText words={["PABRIK", "PAILIT"]} at={100} stagger={3} top={520} fontSize={80} accent={["PABRIK", "PAILIT"]} />
     </Camera>
   );
 };
@@ -334,7 +334,7 @@ const Shot02: React.FC<{ dur: number }> = ({ dur }) => {
         </g>
         <Stick x={x} floor={FLOOR} scale={0.95} look={FAJAR} pose={pose} mood="hopeful" lookAt={lookRight ? 1 : 0.5} />
       </Canvas>
-      <KineticText words={["OPERATOR,", "5 TAHUN"]} at={60} stagger={3} top={680} fontSize={64} accent={["5 TAHUN"]} />
+      <KineticText words={["OPERATOR,", "5 TAHUN"]} at={60} stagger={3} top={680} fontSize={64} accent={["OPERATOR,", "5 TAHUN"]} />
     </Camera>
   );
 };
@@ -351,7 +351,7 @@ const Shot03: React.FC<{ dur: number }> = ({ dur }) => {
         {/* meja + slip gaji di atasnya */}
         <rect x={300} y={1180} width={420} height={26} fill="#6b4a38" stroke={C.ink} strokeWidth={5} />
         <rect x={320} y={1206} width={380} height={194} fill="#4a3428" />
-        <g transform="translate(540,1120)">
+        <g transform="translate(620,1150) scale(0.7)">
           <PaySlip />
         </g>
         <g transform="translate(480,1280)">
@@ -371,7 +371,7 @@ const Shot03: React.FC<{ dur: number }> = ({ dur }) => {
         />
         <Stick x={820} floor={FLOOR} scale={0.95} look={SARI} pose={{ ...STAND, armF: [0.2, 0.1], armB: [0.2, 0.1], lean: -0.03, headTilt: -0.08 }} mood="worried" lookAt={-0.8} />
       </Canvas>
-      <KineticText words={["GAJI", "2 BULAN", "BELUM DIBAYAR"]} at={60} stagger={3} top={420} fontSize={64} accent={["2 BULAN", "BELUM DIBAYAR"]} />
+      <KineticText words={["GAJI", "2 BULAN", "BELUM DIBAYAR"]} at={60} stagger={3} top={420} fontSize={64} accent={["GAJI", "2 BULAN", "BELUM DIBAYAR"]} />
     </Camera>
   );
 };
@@ -418,7 +418,7 @@ const Shot05: React.FC<{ dur: number }> = ({ dur }) => {
     <Camera dur={dur} move="push-in" amount={0.04} origin="50% 50%">
       <Canvas bg="#f7f1e3">
         <FactoryBg />
-        <g transform="translate(290,1280)">
+        <g transform="translate(480,1280)">
           <NameCard name="SARI" role="REKAN OPERATOR" />
         </g>
         <rect x={0} y={1400} width={1080} height={520} fill="#7a7568" />
