@@ -317,7 +317,7 @@ const Shot03: React.FC<{ dur: number }> = ({ dur }) => {
         {/* meja + surat HRD di atasnya */}
         <rect x={300} y={1180} width={420} height={26} fill="#6b4a38" stroke={C.ink} strokeWidth={5} />
         <rect x={320} y={1206} width={380} height={194} fill="#4a3428" />
-        <g transform="translate(510,1120) scale(0.5)">
+        <g transform="translate(600,1120) scale(0.5)">
           <HrdLetter />
         </g>
         <g transform="translate(430,1330)">
@@ -339,7 +339,7 @@ const Shot03: React.FC<{ dur: number }> = ({ dur }) => {
         />
         <Stick x={820} floor={FLOOR} scale={0.95} look={HRD} pose={{ ...STAND, armF: [1.2, 0.15], armB: [0.2, 0.1], lean: -0.03, headTilt: -0.08 }} mood="angry" lookAt={-0.8} />
       </Canvas>
-      <KineticText words={["PILIH MENIKAH", "ATAU KERJA"]} at={60} stagger={3} top={420} fontSize={64} accent={["PILIH MENIKAH", "ATAU KERJA"]} />
+      <KineticText words={["PILIH MENIKAH", "ATAU KERJA"]} at={60} stagger={3} top={420} fontSize={54} accent={["PILIH MENIKAH", "ATAU KERJA"]} />
     </Camera>
   );
 };
@@ -440,7 +440,7 @@ const Shot06: React.FC<{ dur: number }> = ({ dur }) => {
           holdF={frame >= 50 ? <PasalFolder /> : undefined}
         />
       </Canvas>
-      <KineticText words={["PHK KARENA", "MENIKAH = BATAL"]} at={50} stagger={3} top={420} fontSize={76} accent={["BATAL"]} />
+      <KineticText words={["PHK KARENA", "MENIKAH = BATAL"]} at={50} stagger={3} top={420} fontSize={60} accent={["PHK KARENA", "MENIKAH = BATAL"]} />
     </Camera>
   );
 };
