@@ -403,5 +403,50 @@
    }
   ],
   "title": "EP27 — Dilarang Menikah"
+ },
+ "EP28": {
+  "cover": {
+   "frame": 100,
+   "hook": [
+    "THR =",
+    "NOL RUPIAH?"
+   ],
+   "pill": "PERMENAKER 6/2016"
+  },
+  "shots": [
+   {
+    "frame": 100,
+    "label": "S01 · Amplop gaji kosong"
+   },
+   {
+    "frame": 250,
+    "label": "S02 · Jalan pagi ke proyek Jakarta"
+   },
+   {
+    "frame": 460,
+    "label": "S03 · Mandor: kuli harian tidak dapat THR"
+   },
+   {
+    "frame": 610,
+    "label": "S04 · Rp3,6 jt — THR Rp0"
+   },
+   {
+    "frame": 770,
+    "label": "S05 · Slamet juga tidak dapat THR"
+   },
+   {
+    "frame": 1000,
+    "label": "S06 · Map Permenaker 6/2016"
+   },
+   {
+    "frame": 1330,
+    "label": "S07 · Kartu hukum Permenaker 6/2016"
+   },
+   {
+    "frame": 1600,
+    "label": "S08 · End card"
+   }
+  ],
+  "title": "EP28 — THR Tidak Dibayar"
  }
 }
