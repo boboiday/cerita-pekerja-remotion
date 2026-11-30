@@ -448,5 +448,50 @@
    }
   ],
   "title": "EP28 — THR Tidak Dibayar"
+ },
+ "EP29": {
+  "cover": {
+   "frame": 100,
+   "hook": [
+    "LAPORAN PALSU",
+    "= 6 TAHUN?"
+   ],
+   "pill": "KUHP PASAL 263"
+  },
+  "shots": [
+   {
+    "frame": 100,
+    "label": "S01 · Putri menatap laptop"
+   },
+   {
+    "frame": 250,
+    "label": "S02 · Jalan pagi ke kantor Bandung"
+   },
+   {
+    "frame": 390,
+    "label": "S03 · Pak Bram: tulis 1,2 miliar"
+   },
+   {
+    "frame": 550,
+    "label": "S04 · Rp850 jt — Rp1,2 M"
+   },
+   {
+    "frame": 730,
+    "label": "S05 · Rina dulu menurut"
+   },
+   {
+    "frame": 1000,
+    "label": "S06 · Map KUHP Pasal 263"
+   },
+   {
+    "frame": 1330,
+    "label": "S07 · Kartu hukum KUHP Pasal 263"
+   },
+   {
+    "frame": 1600,
+    "label": "S08 · End card"
+   }
+  ],
+  "title": "EP29 — Dipaksa Memalsukan Laporan"
  }
 }
