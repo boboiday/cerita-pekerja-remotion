@@ -24,7 +24,9 @@ import { EP31, EP31_TOTAL } from "./stories/cerita-pekerja/EP31";
 import { EP32, EP32_TOTAL } from "./stories/cerita-pekerja/EP32";
 import { EP33, EP33_TOTAL } from "./stories/cerita-pekerja/EP33";
 import { EP34, EP34_TOTAL } from "./stories/cerita-pekerja/EP34";
+import { EP35, EP35_TOTAL } from "./stories/cerita-pekerja/EP35";
 import { EP36, EP36_TOTAL } from "./stories/cerita-pekerja/EP36";
+import { EP37, EP37_TOTAL } from "./stories/cerita-pekerja/EP37";
 import { KitDemo, KIT_TOTAL } from "./stories/cerita-pekerja/KitDemo";
 
 /** Every episode is a 1080x1920 (9:16) composition. Samples are 30 fps; full episodes are 24 fps (EP15 is 12 fps). */
@@ -58,7 +60,9 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="EP32" component={EP32} durationInFrames={EP32_TOTAL} fps={24} width={1080} height={1920} />
     <Composition id="EP33" component={EP33} durationInFrames={EP33_TOTAL} fps={24} width={1080} height={1920} />
     <Composition id="EP34" component={EP34} durationInFrames={EP34_TOTAL} fps={24} width={1080} height={1920} />
+    <Composition id="EP35" component={EP35} durationInFrames={EP35_TOTAL} fps={24} width={1080} height={1920} />
     <Composition id="EP36" component={EP36} durationInFrames={EP36_TOTAL} fps={24} width={1080} height={1920} />
+    <Composition id="EP37" component={EP37} durationInFrames={EP37_TOTAL} fps={24} width={1080} height={1920} />
     <Composition id="KitDemo" component={KitDemo} durationInFrames={KIT_TOTAL} {...SHORT} />
   </>
 );
