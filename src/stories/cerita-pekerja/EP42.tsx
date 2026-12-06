@@ -645,9 +645,9 @@ const Shot08b: React.FC = () => {
       <div style={{ position: "absolute", top: 780, width: "100%", textAlign: "center", transform: `scale(${line})`, opacity: line, padding: "0 60px" }}>
         <div style={{ fontFamily: FONT.title, fontSize: 64, lineHeight: 1.25, color: C.capYellow, textShadow: "0 4px 12px rgba(0,0,0,0.6)" }}>Kerja malam bukan berarti hakmu ikut gelap.</div>
       </div>
-      <div style={{ position: "absolute", top: 1060, width: "100%", textAlign: "center", transform: `scale(${q})`, opacity: q, padding: "0 70px" }}>
-        <div style={{ fontFamily: FONT.title, fontSize: 56, lineHeight: 1.2, color: "white", textShadow: "0 4px 12px rgba(0,0,0,0.6)" }}>
-          Di tempat kerjamu, shift malammu dikasih makan dan antar-jemput nggak? Ceritain di komen.
+      <div style={{ position: "absolute", top: 1060, width: "100%", textAlign: "center", transform: `scale(${q})`, opacity: q, padding: "0 70px", boxSizing: "border-box" }}>
+        <div style={{ fontFamily: FONT.title, fontSize: 46, lineHeight: 1.25, color: "white", textShadow: "0 4px 12px rgba(0,0,0,0.6)" }}>
+          Di tempat kerjamu, shift malammu<br />dikasih makan dan antar-jemput nggak?<br />Ceritain di komen.
         </div>
         <div style={{ fontFamily: FONT.mono, fontWeight: 800, fontSize: 44, color: C.capYellow, marginTop: 34 }}>@ceritapekerja_id</div>
       </div>
