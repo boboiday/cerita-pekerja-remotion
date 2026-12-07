@@ -321,9 +321,9 @@ const Shot01: React.FC<{ dur: number }> = ({ dur }) => {
             lookAt={0.9}
           />
         </Idle>
-        <Idle x={780} phase={24}>
+        <Idle x={700} phase={24}>
           <Stick
-            x={780}
+            x={700}
             floor={FLOOR}
             scale={1.05}
             look={SIGIT}
@@ -361,7 +361,7 @@ const Shot02: React.FC<{ dur: number }> = ({ dur }) => {
           lookAt={0.9}
           holdF={<g transform="translate(30,10) scale(0.55)"><CardboardBox label="BARANG" /></g>}
         />
-        <g transform="translate(60,250)">
+        <g transform="translate(180,250)">
           <NameCard />
         </g>
       </Canvas>
@@ -625,9 +625,9 @@ const Shot08a: React.FC = () => {
 const Shot08b: React.FC = () => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
-  const title = frame < 2 ? 0 : spring({ frame: frame - 2, fps, config: { stiffness: 260, damping: 13 } });
-  const line = frame < 18 ? 0 : spring({ frame: frame - 18, fps, config: { stiffness: 260, damping: 13 } });
-  const q = frame < 36 ? 0 : spring({ frame: frame - 36, fps, config: { stiffness: 260, damping: 13 } });
+  const title = frame < 1 ? 0 : spring({ frame: frame - 1, fps, config: { stiffness: 260, damping: 13 } });
+  const line = frame < 8 ? 0 : spring({ frame: frame - 8, fps, config: { stiffness: 260, damping: 13 } });
+  const q = frame < 16 ? 0 : spring({ frame: frame - 16, fps, config: { stiffness: 260, damping: 13 } });
   return (
     <AbsoluteFill style={{ background: "#1e2436", alignItems: "center" }}>
       <div style={{ position: "absolute", top: 480, width: "100%", textAlign: "center", transform: `scale(${title})`, opacity: title }}>
