@@ -342,7 +342,7 @@ const Shot03: React.FC<{ dur: number }> = ({ dur }) => {
     <Camera dur={dur} move="push-in" amount={0.05} origin="50% 50%">
       <Canvas bg="#e8ddc8">
         <BgDrift phase={12}><AutoFactoryBg /></BgDrift>
-        <g transform="translate(540,760) scale(1.35)"><SalaryBoard /></g>
+        <g transform="translate(540,650) scale(1.2)"><SalaryBoard /></g>
         <Idle x={540} phase={24}>
           <Stick x={540} floor={FLOOR} scale={1.0} look={RIAN} pose={pose} mood="determined" lookAt={0.7} />
         </Idle>
@@ -371,9 +371,9 @@ const Shot04: React.FC<{ dur: number }> = ({ dur }) => {
         <g transform="translate(140,300)">
           <WallClock />
         </g>
-        <g transform="translate(540,690) scale(1.05)"><SalaryBoard /></g>
-        <g transform="translate(540,585)"><CrossLabel /></g>
-        <line x1={330} y1={650} x2={750} y2={720} stroke="#c0241c" strokeWidth={10} strokeLinecap="round" />
+        <g transform="translate(540,760) scale(0.95)"><SalaryBoard /></g>
+        <g transform="translate(540,615)"><CrossLabel /></g>
+        <line x1={360} y1={720} x2={720} y2={790} stroke="#c0241c" strokeWidth={10} strokeLinecap="round" />
         <rect x={0} y={1400} width={1080} height={520} fill="#7a7568" />
         <rect x={0} y={1400} width={1080} height={14} fill="#5c564a" />
         <Idle x={300}>
@@ -528,7 +528,7 @@ const Shot07: React.FC<{ dur: number }> = ({ dur }) => {
     <Camera dur={dur} move="push-in" amount={0.05} origin="50% 50%">
       <Canvas bg="#e8ddc8">
         <BgDrift phase={12}><AutoFactoryBg /></BgDrift>
-        <g transform="translate(540,760) scale(1.35)"><SalaryBoard /></g>
+        <g transform="translate(540,650) scale(1.2)"><SalaryBoard /></g>
         <Idle x={540} phase={24}>
           <Stick x={540} floor={FLOOR} scale={1.0} look={RIAN} pose={pose} mood="determined" lookAt={0.7} />
         </Idle>
