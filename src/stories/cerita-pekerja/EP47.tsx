@@ -389,7 +389,7 @@ const Shot04: React.FC<{ dur: number }> = ({ dur }) => {
           />
         </Idle>
       </Canvas>
-      <KineticText words={["TANPA KESEPAKATAN", "TIDAK DIHITUNG"]} at={60} stagger={3} top={420} fontSize={56} accent={["TANPA KESEPAKATAN", "TIDAK DIHITUNG"]} />
+      <KineticText words={["TANPA TANDA TANGAN", "DISURUH MENUNGGU"]} at={60} stagger={3} top={420} fontSize={56} accent={["TANPA TANDA TANGAN", "DISURUH MENUNGGU"]} />
     </Camera>
   );
 };
@@ -530,7 +530,7 @@ const Shot07: React.FC<{ dur: number }> = ({ dur }) => {
           <Stick x={540} floor={FLOOR} scale={1.0} look={WATI} pose={pose} mood="determined" lookAt={0.7} />
         </Idle>
       </Canvas>
-      <KineticText words={["DASAR BENAR", "RpDICICIL"]} at={35} stagger={3} top={420} fontSize={56} accent={["DASAR BENAR", "RpDICICIL"]} />
+      <KineticText words={["DISEPAKATI BERSAMA", "BUKAN SEPIHAK"]} at={35} stagger={3} top={420} fontSize={56} accent={["DISEPAKATI BERSAMA", "BUKAN SEPIHAK"]} />
     </Camera>
   );
 };
