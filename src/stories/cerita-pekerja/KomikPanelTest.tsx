@@ -216,14 +216,16 @@ const P4: React.FC = () => {
         <text x={688} y={386} fontFamily={FONT.caption} fontWeight={900} fontSize={42} fill="#fff" textAnchor="middle">Atasan</text>
         <text x={688} y={466} fontFamily={FONT.mono} fontWeight={800} fontSize={26} fill="#5c6a5e" textAnchor="middle">DRAMATISASI</text>
         <g opacity={b1} transform={`translate(0 ${((1 - b1) * 30).toFixed(1)})`}>
-          <rect x={520} y={510} width={392} height={190} rx={30} fill="#b9e3ae" stroke={INK} strokeWidth={4} />
-          <text x={716} y={578} fontFamily={FONT.caption} fontWeight={900} fontSize={40} fill={INK} textAnchor="middle">Pak, lembur 20 jam</text>
-          <text x={716} y={632} fontFamily={FONT.caption} fontWeight={900} fontSize={40} fill={INK} textAnchor="middle">saya kok Rp0 ya?</text>
+          <rect x={512} y={500} width={400} height={206} rx={30} fill="#b9e3ae" stroke={INK} strokeWidth={4} />
+          <text x={712} y={566} fontFamily={FONT.caption} fontWeight={900} fontSize={41} fill={INK} textAnchor="middle">Pak, lembur</text>
+          <text x={712} y={620} fontFamily={FONT.caption} fontWeight={900} fontSize={41} fill={INK} textAnchor="middle">20 jam saya</text>
+          <text x={712} y={674} fontFamily={FONT.caption} fontWeight={900} fontSize={41} fill={INK} textAnchor="middle">kok Rp0 ya?</text>
         </g>
         <g opacity={b2} transform={`translate(0 ${((1 - b2) * 30).toFixed(1)})`}>
-          <rect x={464} y={744} width={402} height={196} rx={30} fill="#ffffff" stroke={INK} strokeWidth={4} />
-          <text x={665} y={816} fontFamily={FONT.caption} fontWeight={900} fontSize={42} fill={INK} textAnchor="middle">Lembur itu loyalitas.</text>
-          <text x={665} y={876} fontFamily={FONT.caption} fontWeight={900} fontSize={42} fill={INK} textAnchor="middle">Jangan dihitung.</text>
+          <rect x={462} y={738} width={408} height={216} rx={30} fill="#ffffff" stroke={INK} strokeWidth={4} />
+          <text x={666} y={806} fontFamily={FONT.caption} fontWeight={900} fontSize={43} fill={INK} textAnchor="middle">Lembur itu</text>
+          <text x={666} y={862} fontFamily={FONT.caption} fontWeight={900} fontSize={43} fill={INK} textAnchor="middle">loyalitas.</text>
+          <text x={666} y={918} fontFamily={FONT.caption} fontWeight={900} fontSize={43} fill={INK} textAnchor="middle">Jangan dihitung.</text>
         </g>
         <g opacity={b3}>
           <rect x={716} y={986} width={196} height={92} rx={30} fill="#b9e3ae" stroke={INK} strokeWidth={4} />
@@ -238,7 +240,7 @@ const P4: React.FC = () => {
 const P5: React.FC = () => {
   const f = useCurrentFrame();
   const step = cl(f, 8, 34);
-  const rx = 250 + step * 90;
+  const rx = 230 + step * 60;
   const jab = f > 38 ? Math.sin(Math.min(f - 38, 20) * 0.9) * 0.1 : 0;
   return (
     <Panel n="5" bg="#e8dcc0" narasi={["Telatku dihitung menit.", "Lemburku dianggap angin."]} caption={["5 MENIT DIHITUNG.", "20 JAM ENGGAK?"]}>
@@ -248,9 +250,9 @@ const P5: React.FC = () => {
           pose={f < 34 ? walk(f / 13, 0.9) : { ...STAND, armF: [1.5 + jab, 0.05], armB: [-0.25, 0.3], legF: [0.18, 0.05], legB: [-0.16, 0], lean: 0.12, headTilt: -0.05 }}
           mood="indignant" lookAt={1} holdF={f >= 34 ? <g transform="translate(10,-40) scale(0.72)"><SlipMini /></g> : undefined} />
       </Idle>
-      <Idle x={800} floor={1390} phase={20} amp={0.55}>
-        <Stick x={800} floor={1390} scale={1.26} facing={-1} look={BOS}
-          pose={lerpPose({ ...STAND, armF: [0.55, 1.15], armB: [0.5, 1.1], lean: -0.04, headTilt: -0.08 }, { ...STAND, armF: [1.25, 0.25], armB: [0.2, 0.4], lean: 0.08, headTilt: 0.04 }, cl(f, 48, 62))}
+      <Idle x={845} floor={1390} phase={20} amp={0.55}>
+        <Stick x={845} floor={1390} scale={1.26} facing={-1} look={BOS}
+          pose={lerpPose({ ...STAND, armF: [0.55, 1.15], armB: [0.5, 1.1], lean: -0.04, headTilt: -0.08 }, { ...STAND, armF: [0.7, 0.9], armB: [0.2, 0.4], lean: 0.08, headTilt: 0.04 }, cl(f, 48, 62))}
           mood={f < 48 ? "determined" : "angry"} lookAt={0.8} />
       </Idle>
       <g opacity={cl(f, 40, 48)}>
@@ -271,7 +273,7 @@ const P6: React.FC = () => {
       <Burst cx={540} cy={800} r={460} color="#fff0c2" rot={-f * 0.2} />
       <Idle x={540} floor={1390} amp={1.2}>
         <Stick x={540} floor={1390} scale={1.28} look={RINA}
-          pose={{ ...STAND, armF: [1.35, 0.2], armB: [1.2, 0.25], lean: 0.02, headTilt: Math.sin(f * 0.3) * 0.07 }}
+          pose={{ ...STAND, armF: [2.25, -0.15], armB: [-2.25, 0.15], lean: 0.02, headTilt: Math.sin(f * 0.3) * 0.07 }}
           mood="determined" lookAt={0.2} />
       </Idle>
       <g transform={`translate(540 330) scale(${pulse.toFixed(3)}) translate(-540 -330)`}>
