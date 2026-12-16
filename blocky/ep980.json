@@ -1,0 +1,550 @@
+{
+ "ep": 980,
+ "set": "office",
+ "sign": "KANTOR",
+ "signCol": "#173f67",
+ "sky": "#8fd8f2",
+ "wall": "#ffe3b3",
+ "accent": "#ff7a59",
+ "floor": "#c3e2ee",
+ "cast": [
+  {
+   "name": "Rudi",
+   "skin": "#c68642",
+   "shirt": "#2a9d8f",
+   "pants": "#374151",
+   "shoes": "#263238",
+   "hair": "#17120e",
+   "hairStyle": "cap",
+   "capCol": "#ff7a1a",
+   "boss": false
+  },
+  {
+   "name": "Dina",
+   "skin": "#f2b183",
+   "shirt": "#9b5de5",
+   "pants": "#2b2d42",
+   "shoes": "#ffffff",
+   "hair": "#24151d",
+   "hairStyle": "long",
+   "boss": false
+  }
+ ],
+ "story_prop": "ring",
+ "cards": [],
+ "shots": [
+  {
+   "type": "prop_cu",
+   "prop": "ring",
+   "setting": "drawer",
+   "w": 1,
+   "narration": true,
+   "moods": [
+    "shock",
+    "calm"
+   ]
+  },
+  {
+   "type": "prop_cu",
+   "prop": "ring",
+   "w": 1,
+   "narration": true,
+   "moods": [
+    "shock",
+    "calm"
+   ]
+  },
+  {
+   "type": "prop_cu",
+   "prop": "envelope",
+   "w": 1,
+   "narration": true,
+   "moods": [
+    "shock",
+    "calm"
+   ]
+  },
+  {
+   "type": "prop_cu",
+   "prop": "bicycle",
+   "w": 1,
+   "narration": true,
+   "moods": [
+    "shock",
+    "calm"
+   ]
+  },
+  {
+   "type": "prop_cu",
+   "prop": "machine",
+   "w": 1,
+   "narration": true,
+   "moods": [
+    "shock",
+    "calm"
+   ]
+  },
+  {
+   "type": "prop_cu",
+   "prop": "box",
+   "w": 1,
+   "narration": true,
+   "moods": [
+    "shock",
+    "calm"
+   ]
+  },
+  {
+   "type": "prop_cu",
+   "prop": "wallet",
+   "w": 1,
+   "narration": true,
+   "moods": [
+    "shock",
+    "calm"
+   ]
+  },
+  {
+   "type": "prop_cu",
+   "prop": "key",
+   "w": 1,
+   "narration": true,
+   "moods": [
+    "shock",
+    "calm"
+   ]
+  },
+  {
+   "type": "prop_cu",
+   "prop": "mug",
+   "w": 1,
+   "narration": true,
+   "moods": [
+    "shock",
+    "calm"
+   ]
+  },
+  {
+   "type": "prop_cu",
+   "prop": "bag",
+   "w": 1,
+   "narration": true,
+   "moods": [
+    "shock",
+    "calm"
+   ]
+  },
+  {
+   "type": "prop_cu",
+   "prop": "helmet",
+   "w": 1,
+   "narration": true,
+   "moods": [
+    "shock",
+    "calm"
+   ]
+  },
+  {
+   "type": "prop_cu",
+   "prop": "clock",
+   "w": 1,
+   "narration": true,
+   "moods": [
+    "shock",
+    "calm"
+   ]
+  },
+  {
+   "type": "prop_cu",
+   "prop": "laptop",
+   "w": 1,
+   "narration": true,
+   "moods": [
+    "shock",
+    "calm"
+   ]
+  },
+  {
+   "type": "prop_wide",
+   "prop": "ring",
+   "w": 1,
+   "narration": true,
+   "moods": [
+    "shock",
+    "worried"
+   ]
+  },
+  {
+   "type": "prop_wide",
+   "prop": "bicycle",
+   "w": 1,
+   "narration": true,
+   "moods": [
+    "happy",
+    "shock"
+   ]
+  },
+  {
+   "type": "desk_talk",
+   "w": 1,
+   "narration": true,
+   "moods": [
+    "calm",
+    "calm"
+   ]
+  },
+  {
+   "type": "closing",
+   "w": 1,
+   "narration": true,
+   "moods": [
+    "happy",
+    "happy"
+   ]
+  }
+ ],
+ "fix": {},
+ "dur": 30.0,
+ "wordsData": [
+  {
+   "start": 0.1,
+   "end": 0.4,
+   "word": "Benda"
+  },
+  {
+   "start": 0.45,
+   "end": 0.75,
+   "word": "ini"
+  },
+  {
+   "start": 0.8,
+   "end": 1.1,
+   "word": "terlihat"
+  },
+  {
+   "start": 1.15,
+   "end": 1.45,
+   "word": "jelas."
+  },
+  {
+   "start": 1.86,
+   "end": 2.16,
+   "word": "Benda"
+  },
+  {
+   "start": 2.21,
+   "end": 2.51,
+   "word": "ini"
+  },
+  {
+   "start": 2.56,
+   "end": 2.86,
+   "word": "terlihat"
+  },
+  {
+   "start": 2.91,
+   "end": 3.21,
+   "word": "jelas."
+  },
+  {
+   "start": 3.63,
+   "end": 3.93,
+   "word": "Benda"
+  },
+  {
+   "start": 3.98,
+   "end": 4.28,
+   "word": "ini"
+  },
+  {
+   "start": 4.33,
+   "end": 4.63,
+   "word": "terlihat"
+  },
+  {
+   "start": 4.68,
+   "end": 4.98,
+   "word": "jelas."
+  },
+  {
+   "start": 5.39,
+   "end": 5.69,
+   "word": "Benda"
+  },
+  {
+   "start": 5.74,
+   "end": 6.04,
+   "word": "ini"
+  },
+  {
+   "start": 6.09,
+   "end": 6.39,
+   "word": "terlihat"
+  },
+  {
+   "start": 6.44,
+   "end": 6.74,
+   "word": "jelas."
+  },
+  {
+   "start": 7.16,
+   "end": 7.46,
+   "word": "Benda"
+  },
+  {
+   "start": 7.51,
+   "end": 7.81,
+   "word": "ini"
+  },
+  {
+   "start": 7.86,
+   "end": 8.16,
+   "word": "terlihat"
+  },
+  {
+   "start": 8.21,
+   "end": 8.51,
+   "word": "jelas."
+  },
+  {
+   "start": 8.92,
+   "end": 9.22,
+   "word": "Benda"
+  },
+  {
+   "start": 9.27,
+   "end": 9.57,
+   "word": "ini"
+  },
+  {
+   "start": 9.62,
+   "end": 9.92,
+   "word": "terlihat"
+  },
+  {
+   "start": 9.97,
+   "end": 10.27,
+   "word": "jelas."
+  },
+  {
+   "start": 10.69,
+   "end": 10.99,
+   "word": "Benda"
+  },
+  {
+   "start": 11.04,
+   "end": 11.34,
+   "word": "ini"
+  },
+  {
+   "start": 11.39,
+   "end": 11.69,
+   "word": "terlihat"
+  },
+  {
+   "start": 11.74,
+   "end": 12.04,
+   "word": "jelas."
+  },
+  {
+   "start": 12.45,
+   "end": 12.75,
+   "word": "Benda"
+  },
+  {
+   "start": 12.8,
+   "end": 13.1,
+   "word": "ini"
+  },
+  {
+   "start": 13.15,
+   "end": 13.45,
+   "word": "terlihat"
+  },
+  {
+   "start": 13.5,
+   "end": 13.8,
+   "word": "jelas."
+  },
+  {
+   "start": 14.22,
+   "end": 14.52,
+   "word": "Benda"
+  },
+  {
+   "start": 14.57,
+   "end": 14.87,
+   "word": "ini"
+  },
+  {
+   "start": 14.92,
+   "end": 15.22,
+   "word": "terlihat"
+  },
+  {
+   "start": 15.27,
+   "end": 15.57,
+   "word": "jelas."
+  },
+  {
+   "start": 15.98,
+   "end": 16.28,
+   "word": "Benda"
+  },
+  {
+   "start": 16.33,
+   "end": 16.63,
+   "word": "ini"
+  },
+  {
+   "start": 16.68,
+   "end": 16.98,
+   "word": "terlihat"
+  },
+  {
+   "start": 17.03,
+   "end": 17.33,
+   "word": "jelas."
+  },
+  {
+   "start": 17.75,
+   "end": 18.05,
+   "word": "Benda"
+  },
+  {
+   "start": 18.1,
+   "end": 18.4,
+   "word": "ini"
+  },
+  {
+   "start": 18.45,
+   "end": 18.75,
+   "word": "terlihat"
+  },
+  {
+   "start": 18.8,
+   "end": 19.1,
+   "word": "jelas."
+  },
+  {
+   "start": 19.51,
+   "end": 19.81,
+   "word": "Benda"
+  },
+  {
+   "start": 19.86,
+   "end": 20.16,
+   "word": "ini"
+  },
+  {
+   "start": 20.21,
+   "end": 20.51,
+   "word": "terlihat"
+  },
+  {
+   "start": 20.56,
+   "end": 20.86,
+   "word": "jelas."
+  },
+  {
+   "start": 21.28,
+   "end": 21.58,
+   "word": "Benda"
+  },
+  {
+   "start": 21.63,
+   "end": 21.93,
+   "word": "ini"
+  },
+  {
+   "start": 21.98,
+   "end": 22.28,
+   "word": "terlihat"
+  },
+  {
+   "start": 22.33,
+   "end": 22.63,
+   "word": "jelas."
+  },
+  {
+   "start": 23.04,
+   "end": 23.34,
+   "word": "Benda"
+  },
+  {
+   "start": 23.39,
+   "end": 23.69,
+   "word": "ini"
+  },
+  {
+   "start": 23.74,
+   "end": 24.04,
+   "word": "terlihat"
+  },
+  {
+   "start": 24.09,
+   "end": 24.39,
+   "word": "jelas."
+  },
+  {
+   "start": 24.81,
+   "end": 25.11,
+   "word": "Benda"
+  },
+  {
+   "start": 25.16,
+   "end": 25.46,
+   "word": "ini"
+  },
+  {
+   "start": 25.51,
+   "end": 25.81,
+   "word": "terlihat"
+  },
+  {
+   "start": 25.86,
+   "end": 26.16,
+   "word": "jelas."
+  },
+  {
+   "start": 26.57,
+   "end": 26.87,
+   "word": "Benda"
+  },
+  {
+   "start": 26.92,
+   "end": 27.22,
+   "word": "ini"
+  },
+  {
+   "start": 27.27,
+   "end": 27.57,
+   "word": "terlihat"
+  },
+  {
+   "start": 27.62,
+   "end": 27.92,
+   "word": "jelas."
+  },
+  {
+   "start": 28.34,
+   "end": 28.64,
+   "word": "Benda"
+  },
+  {
+   "start": 28.69,
+   "end": 28.99,
+   "word": "ini"
+  },
+  {
+   "start": 29.04,
+   "end": 29.34,
+   "word": "terlihat"
+  },
+  {
+   "start": 29.39,
+   "end": 29.69,
+   "word": "jelas."
+  }
+ ]
+}
