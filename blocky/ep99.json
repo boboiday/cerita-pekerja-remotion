@@ -1,0 +1,814 @@
+{
+ "ep": 99,
+ "set": "office",
+ "sign": "RUANG PERSONALIA",
+ "signCol": "#0b3954",
+ "sky": "#caf0f8",
+ "wall": "#e0fbfc",
+ "accent": "#0077b6",
+ "floor": "#fff3b0",
+ "cast": [
+  {
+   "name": "Raka",
+   "skin": "#e8a06f",
+   "shirt": "#4361ee",
+   "pants": "#263238",
+   "shoes": "#151923",
+   "hair": "#181818",
+   "hairStyle": "short",
+   "boss": false
+  },
+  {
+   "name": "Bu Sinta",
+   "skin": "#f2b183",
+   "shirt": "#9b5de5",
+   "pants": "#173f67",
+   "shoes": "#ffffff",
+   "hair": "#24151d",
+   "hairStyle": "bun",
+   "boss": false
+  },
+  {
+   "name": "Dodi",
+   "skin": "#c98a5e",
+   "shirt": "#2a9d8f",
+   "pants": "#37474f",
+   "shoes": "#263238",
+   "hair": "#3a2418",
+   "hairStyle": "cap",
+   "boss": false
+  }
+ ],
+ "story_prop": "laptop",
+ "phone": {
+  "title": "SIAPkerja",
+  "lines": [
+   "Lencana JKP",
+   "Lapor PHK",
+   "Komitmen kerja lagi"
+  ]
+ },
+ "cards": [
+  [
+   "UANG TUNAI 60 PERSEN",
+   0.34,
+   0.5,
+   "#9fd8ff"
+  ],
+  [
+   "KLAIM MAKS 6 BULAN",
+   0.62,
+   0.78,
+   "#ffd166"
+  ]
+ ],
+ "shots": [
+  {
+   "type": "shock_cu",
+   "w": 1.0,
+   "moods": [
+    "shock",
+    "calm",
+    "calm"
+   ],
+   "narration": true
+  },
+  {
+   "type": "prop_cu",
+   "w": 1.0,
+   "moods": [
+    "worried",
+    "firm",
+    "calm"
+   ],
+   "narration": true,
+   "prop": "laptop"
+  },
+  {
+   "type": "present",
+   "w": 1.0,
+   "moods": [
+    "think",
+    "firm",
+    "calm"
+   ],
+   "narration": true,
+   "prop": "laptop"
+  },
+  {
+   "type": "phone_cu",
+   "w": 1.0,
+   "moods": [
+    "think",
+    "calm",
+    "calm"
+   ],
+   "narration": true
+  },
+  {
+   "type": "desk_talk",
+   "w": 1.0,
+   "moods": [
+    "worried",
+    "firm",
+    "calm"
+   ],
+   "narration": true,
+   "prop": "laptop"
+  },
+  {
+   "type": "reaction_cu",
+   "w": 1.0,
+   "moods": [
+    "calm",
+    "happy",
+    "shock"
+   ],
+   "narration": true
+  },
+  {
+   "type": "two_shot",
+   "w": 1.0,
+   "moods": [
+    "firm",
+    "happy",
+    "calm"
+   ],
+   "narration": true
+  },
+  {
+   "type": "group",
+   "w": 1.0,
+   "moods": [
+    "happy",
+    "happy",
+    "happy"
+   ],
+   "narration": true
+  },
+  {
+   "type": "closing",
+   "w": 1.0,
+   "moods": [
+    "happy",
+    "happy",
+    "happy"
+   ],
+   "narration": true
+  }
+ ],
+ "fix": {},
+ "dur": 54.005,
+ "wordsData": [
+  {
+   "start": 0.0,
+   "end": 0.501,
+   "word": "Baru"
+  },
+  {
+   "start": 0.501,
+   "end": 0.718,
+   "word": "saja"
+  },
+  {
+   "start": 0.718,
+   "end": 0.885,
+   "word": "di"
+  },
+  {
+   "start": 0.885,
+   "end": 1.402,
+   "word": "PHK,"
+  },
+  {
+   "start": 1.686,
+   "end": 2.137,
+   "word": "tapi"
+  },
+  {
+   "start": 2.137,
+   "end": 2.354,
+   "word": "ada"
+  },
+  {
+   "start": 2.354,
+   "end": 2.838,
+   "word": "jaminan"
+  },
+  {
+   "start": 2.838,
+   "end": 2.988,
+   "word": "yang"
+  },
+  {
+   "start": 2.988,
+   "end": 3.172,
+   "word": "bisa"
+  },
+  {
+   "start": 3.172,
+   "end": 3.623,
+   "word": "membantumu"
+  },
+  {
+   "start": 3.623,
+   "end": 4.107,
+   "word": "bertahan"
+  },
+  {
+   "start": 4.107,
+   "end": 4.474,
+   "word": "sambil"
+  },
+  {
+   "start": 4.474,
+   "end": 4.741,
+   "word": "mencari"
+  },
+  {
+   "start": 4.741,
+   "end": 5.042,
+   "word": "kerja"
+  },
+  {
+   "start": 5.042,
+   "end": 5.376,
+   "word": "lagi."
+  },
+  {
+   "start": 5.793,
+   "end": 6.411,
+   "word": "Namanya"
+  },
+  {
+   "start": 6.411,
+   "end": 7.262,
+   "word": "Jaminan"
+  },
+  {
+   "start": 7.262,
+   "end": 7.73,
+   "word": "Kehilangan"
+  },
+  {
+   "start": 7.73,
+   "end": 8.481,
+   "word": "Pekerjaan"
+  },
+  {
+   "start": 8.481,
+   "end": 8.798,
+   "word": "atau"
+  },
+  {
+   "start": 8.798,
+   "end": 9.449,
+   "word": "JKP."
+  },
+  {
+   "start": 9.9,
+   "end": 10.25,
+   "word": "Program"
+  },
+  {
+   "start": 10.25,
+   "end": 10.584,
+   "word": "ini"
+  },
+  {
+   "start": 10.584,
+   "end": 10.935,
+   "word": "untuk"
+  },
+  {
+   "start": 10.935,
+   "end": 11.319,
+   "word": "peserta"
+  },
+  {
+   "start": 11.319,
+   "end": 11.803,
+   "word": "BPJS"
+  },
+  {
+   "start": 11.803,
+   "end": 12.755,
+   "word": "Ketenagakerjaan"
+  },
+  {
+   "start": 12.755,
+   "end": 13.155,
+   "word": "yang"
+  },
+  {
+   "start": 13.155,
+   "end": 13.589,
+   "word": "mengalami"
+  },
+  {
+   "start": 13.589,
+   "end": 14.09,
+   "word": "pemutusan"
+  },
+  {
+   "start": 14.09,
+   "end": 14.541,
+   "word": "hubungan"
+  },
+  {
+   "start": 14.541,
+   "end": 14.908,
+   "word": "kerja."
+  },
+  {
+   "start": 15.492,
+   "end": 16.11,
+   "word": "Manfaatnya"
+  },
+  {
+   "start": 16.11,
+   "end": 16.277,
+   "word": "bukan"
+  },
+  {
+   "start": 16.277,
+   "end": 16.544,
+   "word": "hanya"
+  },
+  {
+   "start": 16.544,
+   "end": 16.728,
+   "word": "uang"
+  },
+  {
+   "start": 16.728,
+   "end": 17.112,
+   "word": "tunai,"
+  },
+  {
+   "start": 17.513,
+   "end": 17.73,
+   "word": "ada"
+  },
+  {
+   "start": 17.73,
+   "end": 18.03,
+   "word": "juga"
+  },
+  {
+   "start": 18.03,
+   "end": 18.381,
+   "word": "akses"
+  },
+  {
+   "start": 18.381,
+   "end": 18.865,
+   "word": "informasi"
+  },
+  {
+   "start": 18.865,
+   "end": 19.048,
+   "word": "pasar"
+  },
+  {
+   "start": 19.048,
+   "end": 19.566,
+   "word": "kerja"
+  },
+  {
+   "start": 19.566,
+   "end": 20.0,
+   "word": "dan"
+  },
+  {
+   "start": 20.0,
+   "end": 20.417,
+   "word": "pelatihan"
+  },
+  {
+   "start": 20.417,
+   "end": 20.768,
+   "word": "kerja."
+  },
+  {
+   "start": 21.352,
+   "end": 21.703,
+   "word": "Uang"
+  },
+  {
+   "start": 21.703,
+   "end": 22.187,
+   "word": "tunainya"
+  },
+  {
+   "start": 22.187,
+   "end": 22.588,
+   "word": "sebesar"
+  },
+  {
+   "start": 22.588,
+   "end": 22.988,
+   "word": "60"
+  },
+  {
+   "start": 22.988,
+   "end": 23.406,
+   "word": "persen"
+  },
+  {
+   "start": 23.406,
+   "end": 23.606,
+   "word": "dari"
+  },
+  {
+   "start": 23.606,
+   "end": 23.94,
+   "word": "upah,"
+  },
+  {
+   "start": 24.257,
+   "end": 24.491,
+   "word": "dengan"
+  },
+  {
+   "start": 24.491,
+   "end": 24.825,
+   "word": "batas"
+  },
+  {
+   "start": 24.825,
+   "end": 25.092,
+   "word": "upah"
+  },
+  {
+   "start": 25.092,
+   "end": 25.259,
+   "word": "yang"
+  },
+  {
+   "start": 25.259,
+   "end": 25.659,
+   "word": "diatur,"
+  },
+  {
+   "start": 26.127,
+   "end": 26.477,
+   "word": "diberikan"
+  },
+  {
+   "start": 26.477,
+   "end": 26.861,
+   "word": "setiap"
+  },
+  {
+   "start": 26.861,
+   "end": 27.162,
+   "word": "bulan"
+  },
+  {
+   "start": 27.162,
+   "end": 27.429,
+   "word": "paling"
+  },
+  {
+   "start": 27.429,
+   "end": 27.679,
+   "word": "lama"
+  },
+  {
+   "start": 27.679,
+   "end": 27.947,
+   "word": "6"
+  },
+  {
+   "start": 27.947,
+   "end": 28.297,
+   "word": "bulan."
+  },
+  {
+   "start": 28.798,
+   "end": 29.432,
+   "word": "Syaratnya,"
+  },
+  {
+   "start": 29.833,
+   "end": 29.983,
+   "word": "masa"
+  },
+  {
+   "start": 29.983,
+   "end": 30.317,
+   "word": "iur"
+  },
+  {
+   "start": 30.317,
+   "end": 30.551,
+   "word": "minimal"
+  },
+  {
+   "start": 30.551,
+   "end": 31.068,
+   "word": "12"
+  },
+  {
+   "start": 31.068,
+   "end": 31.436,
+   "word": "bulan"
+  },
+  {
+   "start": 31.436,
+   "end": 31.636,
+   "word": "dalam"
+  },
+  {
+   "start": 31.636,
+   "end": 31.987,
+   "word": "24"
+  },
+  {
+   "start": 31.987,
+   "end": 32.571,
+   "word": "bulan"
+  },
+  {
+   "start": 32.571,
+   "end": 32.905,
+   "word": "sebelum"
+  },
+  {
+   "start": 32.905,
+   "end": 33.306,
+   "word": "PHK."
+  },
+  {
+   "start": 33.957,
+   "end": 34.324,
+   "word": "Klaim"
+  },
+  {
+   "start": 34.324,
+   "end": 34.758,
+   "word": "diajukan"
+  },
+  {
+   "start": 34.758,
+   "end": 35.008,
+   "word": "paling"
+  },
+  {
+   "start": 35.008,
+   "end": 35.326,
+   "word": "lambat"
+  },
+  {
+   "start": 35.326,
+   "end": 35.543,
+   "word": "6"
+  },
+  {
+   "start": 35.543,
+   "end": 35.776,
+   "word": "bulan"
+  },
+  {
+   "start": 35.776,
+   "end": 36.027,
+   "word": "sejak"
+  },
+  {
+   "start": 36.027,
+   "end": 36.494,
+   "word": "PHK"
+  },
+  {
+   "start": 36.494,
+   "end": 37.012,
+   "word": "dengan"
+  },
+  {
+   "start": 37.012,
+   "end": 37.312,
+   "word": "bukti"
+  },
+  {
+   "start": 37.312,
+   "end": 37.713,
+   "word": "PHK"
+  },
+  {
+   "start": 37.713,
+   "end": 37.913,
+   "word": "dan"
+  },
+  {
+   "start": 37.913,
+   "end": 38.331,
+   "word": "komitmen"
+  },
+  {
+   "start": 38.331,
+   "end": 38.664,
+   "word": "bekerja"
+  },
+  {
+   "start": 38.664,
+   "end": 38.965,
+   "word": "kembali."
+  },
+  {
+   "start": 39.699,
+   "end": 40.2,
+   "word": "JKP"
+  },
+  {
+   "start": 40.2,
+   "end": 40.351,
+   "word": "tidak"
+  },
+  {
+   "start": 40.351,
+   "end": 40.735,
+   "word": "berlaku"
+  },
+  {
+   "start": 40.735,
+   "end": 40.968,
+   "word": "untuk"
+  },
+  {
+   "start": 40.968,
+   "end": 41.135,
+   "word": "yang"
+  },
+  {
+   "start": 41.135,
+   "end": 41.603,
+   "word": "mengundurkan"
+  },
+  {
+   "start": 41.603,
+   "end": 41.953,
+   "word": "diri,"
+  },
+  {
+   "start": 42.304,
+   "end": 42.721,
+   "word": "pensiun,"
+  },
+  {
+   "start": 43.105,
+   "end": 43.322,
+   "word": "cacat"
+  },
+  {
+   "start": 43.322,
+   "end": 43.606,
+   "word": "total"
+  },
+  {
+   "start": 43.606,
+   "end": 44.107,
+   "word": "tetap,"
+  },
+  {
+   "start": 44.257,
+   "end": 44.457,
+   "word": "atau"
+  },
+  {
+   "start": 44.457,
+   "end": 44.825,
+   "word": "meninggal"
+  },
+  {
+   "start": 44.825,
+   "end": 45.159,
+   "word": "dunia."
+  },
+  {
+   "start": 45.793,
+   "end": 46.16,
+   "word": "Jadi"
+  },
+  {
+   "start": 46.16,
+   "end": 46.427,
+   "word": "jangan"
+  },
+  {
+   "start": 46.427,
+   "end": 46.644,
+   "word": "hanya"
+  },
+  {
+   "start": 46.644,
+   "end": 46.928,
+   "word": "menunggu"
+  },
+  {
+   "start": 46.928,
+   "end": 47.379,
+   "word": "pesangon,"
+  },
+  {
+   "start": 47.813,
+   "end": 48.097,
+   "word": "cek"
+  },
+  {
+   "start": 48.097,
+   "end": 48.748,
+   "word": "kepesertaanmu"
+  },
+  {
+   "start": 48.748,
+   "end": 48.898,
+   "word": "di"
+  },
+  {
+   "start": 48.898,
+   "end": 49.566,
+   "word": "SIAPkerja"
+  },
+  {
+   "start": 49.566,
+   "end": 49.733,
+   "word": "atau"
+  },
+  {
+   "start": 49.733,
+   "end": 50.25,
+   "word": "aplikasi"
+  },
+  {
+   "start": 50.25,
+   "end": 50.684,
+   "word": "JMO."
+  },
+  {
+   "start": 51.352,
+   "end": 51.653,
+   "word": "Kamu"
+  },
+  {
+   "start": 51.653,
+   "end": 51.786,
+   "word": "sudah"
+  },
+  {
+   "start": 51.786,
+   "end": 52.02,
+   "word": "tahu"
+  },
+  {
+   "start": 52.02,
+   "end": 52.504,
+   "word": "JKP"
+  },
+  {
+   "start": 52.504,
+   "end": 52.871,
+   "word": "atau"
+  },
+  {
+   "start": 52.871,
+   "end": 53.139,
+   "word": "baru"
+  },
+  {
+   "start": 53.139,
+   "end": 53.389,
+   "word": "dengar"
+  },
+  {
+   "start": 53.389,
+   "end": 53.656,
+   "word": "sekarang?"
+  }
+ ],
+ "laptop": {
+  "title": "SIAPKERJA JKP",
+  "headers": [
+   "Manfaat",
+   "Status"
+  ],
+  "rows": [
+   [
+    "Uang tunai",
+    "60 persen"
+   ],
+   [
+    "Info kerja",
+    "Terbuka"
+   ],
+   [
+    "Pelatihan",
+    "Terbuka"
+   ]
+  ],
+  "highlight": [
+   0,
+   1
+  ]
+ }
+}
