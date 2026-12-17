@@ -1,0 +1,800 @@
+{
+ "ep": 96,
+ "set": "shop",
+ "sign": "TOKO MAKASSAR",
+ "signCol": "#7f1d1d",
+ "sky": "#fde68a",
+ "wall": "#fee2e2",
+ "accent": "#dc2626",
+ "floor": "#fef3c7",
+ "cast": [
+  {
+   "name": "Nadia",
+   "skin": "#f2b183",
+   "shirt": "#0e7490",
+   "pants": "#173f67",
+   "shoes": "#ffffff",
+   "hair": "#24151d",
+   "hairStyle": "long",
+   "boss": false
+  },
+  {
+   "name": "Pak Bimo",
+   "skin": "#c98a5e",
+   "shirt": "#374151",
+   "pants": "#20263a",
+   "shoes": "#151923",
+   "hair": "#c9ced6",
+   "hairStyle": "short",
+   "boss": true
+  },
+  {
+   "name": "Rian",
+   "skin": "#e8a06f",
+   "shirt": "#f59e0b",
+   "pants": "#37474f",
+   "shoes": "#263238",
+   "hair": "#181818",
+   "hairStyle": "cap",
+   "boss": false
+  }
+ ],
+ "story_prop": "wallet",
+ "phone": {
+  "title": "Info Gaji",
+  "lines": [
+   "Gaji belum masuk",
+   "Target belum tercapai",
+   "Tunggu minggu depan"
+  ]
+ },
+ "cards": [
+  [
+   "PASAL 135 AYAT 3",
+   0.52,
+   0.68,
+   "#9fd8ff"
+  ],
+  [
+   "GAJI BUKAN HADIAH",
+   0.8,
+   0.95,
+   "#ffd166"
+  ]
+ ],
+ "shots": [
+  {
+   "type": "conflict",
+   "w": 3.538,
+   "moods": [
+    "shock",
+    "firm",
+    "calm"
+   ],
+   "talk": 1
+  },
+  {
+   "type": "two_shot",
+   "w": 2.286,
+   "moods": [
+    "firm",
+    "stern",
+    "calm"
+   ],
+   "talk": 0
+  },
+  {
+   "type": "prop_cu",
+   "w": 4.873,
+   "moods": [
+    "worried",
+    "calm",
+    "calm"
+   ],
+   "prop": "wallet",
+   "narration": true
+  },
+  {
+   "type": "desk_talk",
+   "w": 2.958,
+   "moods": [
+    "worried",
+    "firm",
+    "calm"
+   ],
+   "prop": "wallet",
+   "talk": 1
+  },
+  {
+   "type": "conflict",
+   "w": 3.631,
+   "moods": [
+    "firm",
+    "angry",
+    "shock"
+   ],
+   "talk": 0
+  },
+  {
+   "type": "present",
+   "w": 9.554,
+   "moods": [
+    "firm",
+    "calm",
+    "calm"
+   ],
+   "prop": "wallet",
+   "narration": true
+  },
+  {
+   "type": "think_cu",
+   "w": 6.664,
+   "moods": [
+    "think",
+    "calm",
+    "calm"
+   ],
+   "narration": true
+  },
+  {
+   "type": "two_shot",
+   "w": 1.53,
+   "moods": [
+    "worried",
+    "angry",
+    "calm"
+   ],
+   "talk": 1
+  },
+  {
+   "type": "hero_low",
+   "w": 3.891,
+   "moods": [
+    "firm",
+    "worried",
+    "happy"
+   ],
+   "talk": 0
+  },
+  {
+   "type": "closing",
+   "w": 13.388,
+   "moods": [
+    "happy",
+    "calm",
+    "happy"
+   ],
+   "narration": true
+  }
+ ],
+ "fix": {},
+ "dur": 52.313,
+ "wordsData": [
+  {
+   "start": 0.0,
+   "end": 0.437,
+   "word": "Target",
+   "speaker": "Pak Bimo"
+  },
+  {
+   "start": 0.437,
+   "end": 0.756,
+   "word": "bulan",
+   "speaker": "Pak Bimo"
+  },
+  {
+   "start": 0.756,
+   "end": 0.941,
+   "word": "ini",
+   "speaker": "Pak Bimo"
+  },
+  {
+   "start": 0.941,
+   "end": 1.092,
+   "word": "belum",
+   "speaker": "Pak Bimo"
+  },
+  {
+   "start": 1.092,
+   "end": 1.597,
+   "word": "tercapai,",
+   "speaker": "Pak Bimo"
+  },
+  {
+   "start": 1.647,
+   "end": 1.899,
+   "word": "Nadia.",
+   "speaker": "Pak Bimo"
+  },
+  {
+   "start": 2.387,
+   "end": 2.79,
+   "word": "Gajimu",
+   "speaker": "Pak Bimo"
+  },
+  {
+   "start": 2.79,
+   "end": 2.924,
+   "word": "kami",
+   "speaker": "Pak Bimo"
+  },
+  {
+   "start": 2.924,
+   "end": 3.109,
+   "word": "tahan",
+   "speaker": "Pak Bimo"
+  },
+  {
+   "start": 3.109,
+   "end": 3.345,
+   "word": "dulu.",
+   "speaker": "Pak Bimo"
+  },
+  {
+   "start": 3.731,
+   "end": 4.05,
+   "word": "Tapi",
+   "speaker": "Nadia"
+  },
+  {
+   "start": 4.05,
+   "end": 4.218,
+   "word": "saya",
+   "speaker": "Nadia"
+  },
+  {
+   "start": 4.218,
+   "end": 4.387,
+   "word": "sudah",
+   "speaker": "Nadia"
+  },
+  {
+   "start": 4.387,
+   "end": 4.739,
+   "word": "bekerja",
+   "speaker": "Nadia"
+  },
+  {
+   "start": 4.739,
+   "end": 5.059,
+   "word": "sebulan",
+   "speaker": "Nadia"
+  },
+  {
+   "start": 5.059,
+   "end": 5.345,
+   "word": "penuh,",
+   "speaker": "Nadia"
+  },
+  {
+   "start": 5.378,
+   "end": 5.496,
+   "word": "Pak.",
+   "speaker": "Nadia"
+  },
+  {
+   "start": 5.824,
+   "end": 6.193,
+   "word": "Di"
+  },
+  {
+   "start": 6.193,
+   "end": 6.496,
+   "word": "toko"
+  },
+  {
+   "start": 6.496,
+   "end": 7.118,
+   "word": "elektronik"
+  },
+  {
+   "start": 7.118,
+   "end": 7.252,
+   "word": "di"
+  },
+  {
+   "start": 7.252,
+   "end": 7.824,
+   "word": "Makassar,"
+  },
+  {
+   "start": 8.16,
+   "end": 8.445,
+   "word": "Nadia"
+  },
+  {
+   "start": 8.445,
+   "end": 8.916,
+   "word": "menunggu"
+  },
+  {
+   "start": 8.916,
+   "end": 9.218,
+   "word": "gaji"
+  },
+  {
+   "start": 9.218,
+   "end": 9.487,
+   "word": "yang"
+  },
+  {
+   "start": 9.487,
+   "end": 9.639,
+   "word": "tak"
+  },
+  {
+   "start": 9.639,
+   "end": 9.941,
+   "word": "kunjung"
+  },
+  {
+   "start": 9.941,
+   "end": 10.227,
+   "word": "masuk."
+  },
+  {
+   "start": 10.899,
+   "end": 11.101,
+   "word": "Kalau",
+   "speaker": "Pak Bimo"
+  },
+  {
+   "start": 11.101,
+   "end": 11.353,
+   "word": "target",
+   "speaker": "Pak Bimo"
+  },
+  {
+   "start": 11.353,
+   "end": 11.739,
+   "word": "tercapai",
+   "speaker": "Pak Bimo"
+  },
+  {
+   "start": 11.739,
+   "end": 11.924,
+   "word": "minggu",
+   "speaker": "Pak Bimo"
+  },
+  {
+   "start": 11.924,
+   "end": 12.328,
+   "word": "depan,",
+   "speaker": "Pak Bimo"
+  },
+  {
+   "start": 12.513,
+   "end": 12.899,
+   "word": "baru",
+   "speaker": "Pak Bimo"
+  },
+  {
+   "start": 12.899,
+   "end": 13.101,
+   "word": "kami",
+   "speaker": "Pak Bimo"
+  },
+  {
+   "start": 13.101,
+   "end": 13.437,
+   "word": "bayarkan.",
+   "speaker": "Pak Bimo"
+  },
+  {
+   "start": 13.874,
+   "end": 14.16,
+   "word": "Target",
+   "speaker": "Nadia"
+  },
+  {
+   "start": 14.16,
+   "end": 14.412,
+   "word": "itu",
+   "speaker": "Nadia"
+  },
+  {
+   "start": 14.412,
+   "end": 14.546,
+   "word": "untuk",
+   "speaker": "Nadia"
+  },
+  {
+   "start": 14.546,
+   "end": 14.882,
+   "word": "bonus,",
+   "speaker": "Nadia"
+  },
+  {
+   "start": 15.0,
+   "end": 15.118,
+   "word": "Pak.",
+   "speaker": "Nadia"
+  },
+  {
+   "start": 15.807,
+   "end": 16.227,
+   "word": "Gaji pokok",
+   "speaker": "Nadia"
+  },
+  {
+   "start": 16.227,
+   "end": 16.395,
+   "word": "saya",
+   "speaker": "Nadia"
+  },
+  {
+   "start": 16.395,
+   "end": 16.563,
+   "word": "bukan",
+   "speaker": "Nadia"
+  },
+  {
+   "start": 16.563,
+   "end": 16.983,
+   "word": "hadiah.",
+   "speaker": "Nadia"
+  },
+  {
+   "start": 17.63,
+   "end": 18.118,
+   "word": "Pasal"
+  },
+  {
+   "start": 18.118,
+   "end": 18.739,
+   "word": "135"
+  },
+  {
+   "start": 18.739,
+   "end": 19.714,
+   "word": "ayat"
+  },
+  {
+   "start": 19.714,
+   "end": 20.034,
+   "word": "3"
+  },
+  {
+   "start": 20.034,
+   "end": 20.84,
+   "word": "Undang-Undang"
+  },
+  {
+   "start": 20.84,
+   "end": 21.294,
+   "word": "27"
+  },
+  {
+   "start": 21.294,
+   "end": 21.916,
+   "word": "tahun"
+  },
+  {
+   "start": 21.916,
+   "end": 22.924,
+   "word": "2026"
+  },
+  {
+   "start": 22.924,
+   "end": 23.933,
+   "word": "mewajibkan"
+  },
+  {
+   "start": 23.933,
+   "end": 24.286,
+   "word": "pemberi"
+  },
+  {
+   "start": 24.286,
+   "end": 24.588,
+   "word": "kerja"
+  },
+  {
+   "start": 24.588,
+   "end": 25.008,
+   "word": "membayar"
+  },
+  {
+   "start": 25.008,
+   "end": 25.361,
+   "word": "upah"
+  },
+  {
+   "start": 25.361,
+   "end": 25.866,
+   "word": "sesuai"
+  },
+  {
+   "start": 25.866,
+   "end": 26.42,
+   "word": "kesepakatan."
+  },
+  {
+   "start": 27.261,
+   "end": 28.118,
+   "word": "Keterlambatan"
+  },
+  {
+   "start": 28.118,
+   "end": 28.437,
+   "word": "karena"
+  },
+  {
+   "start": 28.437,
+   "end": 29.21,
+   "word": "kesengajaan"
+  },
+  {
+   "start": 29.21,
+   "end": 29.445,
+   "word": "atau"
+  },
+  {
+   "start": 29.445,
+   "end": 29.916,
+   "word": "kelalaian"
+  },
+  {
+   "start": 29.916,
+   "end": 30.739,
+   "word": "dikenai"
+  },
+  {
+   "start": 30.739,
+   "end": 31.059,
+   "word": "denda"
+  },
+  {
+   "start": 31.059,
+   "end": 31.496,
+   "word": "sesuai"
+  },
+  {
+   "start": 31.496,
+   "end": 31.966,
+   "word": "persentase"
+  },
+  {
+   "start": 31.966,
+   "end": 32.487,
+   "word": "tertentu"
+  },
+  {
+   "start": 32.487,
+   "end": 32.723,
+   "word": "dari"
+  },
+  {
+   "start": 32.723,
+   "end": 33.059,
+   "word": "upah."
+  },
+  {
+   "start": 33.681,
+   "end": 33.933,
+   "word": "Kamu",
+   "speaker": "Pak Bimo"
+  },
+  {
+   "start": 33.933,
+   "end": 34.218,
+   "word": "berani",
+   "speaker": "Pak Bimo"
+  },
+  {
+   "start": 34.218,
+   "end": 34.504,
+   "word": "menagih",
+   "speaker": "Pak Bimo"
+  },
+  {
+   "start": 34.504,
+   "end": 34.857,
+   "word": "atasan.",
+   "speaker": "Pak Bimo"
+  },
+  {
+   "start": 35.21,
+   "end": 35.496,
+   "word": "Saya",
+   "speaker": "Nadia"
+  },
+  {
+   "start": 35.496,
+   "end": 35.782,
+   "word": "menagih",
+   "speaker": "Nadia"
+  },
+  {
+   "start": 35.782,
+   "end": 36.0,
+   "word": "hak",
+   "speaker": "Nadia"
+  },
+  {
+   "start": 36.0,
+   "end": 36.252,
+   "word": "saya,",
+   "speaker": "Nadia"
+  },
+  {
+   "start": 36.353,
+   "end": 36.42,
+   "word": "Pak.",
+   "speaker": "Nadia"
+  },
+  {
+   "start": 37.361,
+   "end": 37.546,
+   "word": "Tolong",
+   "speaker": "Nadia"
+  },
+  {
+   "start": 37.546,
+   "end": 37.849,
+   "word": "bayarkan",
+   "speaker": "Nadia"
+  },
+  {
+   "start": 37.849,
+   "end": 38.168,
+   "word": "sesuai",
+   "speaker": "Nadia"
+  },
+  {
+   "start": 38.168,
+   "end": 38.571,
+   "word": "tanggalnya.",
+   "speaker": "Nadia"
+  },
+  {
+   "start": 39.245,
+   "end": 39.934,
+   "word": "Bonus"
+  },
+  {
+   "start": 39.934,
+   "end": 40.186,
+   "word": "boleh"
+  },
+  {
+   "start": 40.186,
+   "end": 40.639,
+   "word": "bergantung"
+  },
+  {
+   "start": 40.639,
+   "end": 40.824,
+   "word": "pada"
+  },
+  {
+   "start": 40.824,
+   "end": 41.161,
+   "word": "target,"
+  },
+  {
+   "start": 41.161,
+   "end": 41.9,
+   "word": "tetapi"
+  },
+  {
+   "start": 41.9,
+   "end": 42.27,
+   "word": "upah"
+  },
+  {
+   "start": 42.27,
+   "end": 42.438,
+   "word": "yang"
+  },
+  {
+   "start": 42.438,
+   "end": 42.623,
+   "word": "sudah"
+  },
+  {
+   "start": 42.623,
+   "end": 43.211,
+   "word": "disepakati"
+  },
+  {
+   "start": 43.211,
+   "end": 43.698,
+   "word": "jangan"
+  },
+  {
+   "start": 43.698,
+   "end": 44.186,
+   "word": "dijadikan"
+  },
+  {
+   "start": 44.186,
+   "end": 44.438,
+   "word": "alat"
+  },
+  {
+   "start": 44.438,
+   "end": 44.858,
+   "word": "tekanan."
+  },
+  {
+   "start": 45.564,
+   "end": 46.303,
+   "word": "Simpan"
+  },
+  {
+   "start": 46.303,
+   "end": 46.858,
+   "word": "perjanjian"
+  },
+  {
+   "start": 46.858,
+   "end": 47.043,
+   "word": "dan"
+  },
+  {
+   "start": 47.043,
+   "end": 47.396,
+   "word": "bukti"
+  },
+  {
+   "start": 47.396,
+   "end": 47.665,
+   "word": "tanggal"
+  },
+  {
+   "start": 47.665,
+   "end": 48.152,
+   "word": "gajianmu."
+  },
+  {
+   "start": 49.009,
+   "end": 49.581,
+   "word": "Gajimu"
+  },
+  {
+   "start": 49.581,
+   "end": 49.766,
+   "word": "pernah"
+  },
+  {
+   "start": 49.766,
+   "end": 50.102,
+   "word": "ditahan"
+  },
+  {
+   "start": 50.102,
+   "end": 50.32,
+   "word": "karena"
+  },
+  {
+   "start": 50.32,
+   "end": 50.69,
+   "word": "target"
+  },
+  {
+   "start": 50.69,
+   "end": 51.295,
+   "word": "atau"
+  },
+  {
+   "start": 51.295,
+   "end": 51.631,
+   "word": "selalu"
+  },
+  {
+   "start": 51.631,
+   "end": 51.816,
+   "word": "tepat"
+  },
+  {
+   "start": 51.816,
+   "end": 52.034,
+   "word": "waktu?"
+  }
+ ],
+ "speakerColors": {
+  "Nadia": "#0e7490",
+  "Pak Bimo": "#374151"
+ }
+}
