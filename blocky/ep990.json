@@ -1,0 +1,626 @@
+{
+ "ep": 990,
+ "set": "office",
+ "sign": "KANTOR SURABAYA",
+ "signCol": "#075985",
+ "sky": "#e0f2fe",
+ "wall": "#f0f9ff",
+ "accent": "#0ea5e9",
+ "floor": "#bae6fd",
+ "cast": [
+  {
+   "name": "Dimas",
+   "skin": "#e8a06f",
+   "shirt": "#2563eb",
+   "pants": "#263238",
+   "shoes": "#ffffff",
+   "hair": "#181818",
+   "hairStyle": "short",
+   "boss": false
+  },
+  {
+   "name": "Rani",
+   "skin": "#f2b183",
+   "shirt": "#db2777",
+   "pants": "#20263a",
+   "shoes": "#151923",
+   "hair": "#24151d",
+   "hairStyle": "bun",
+   "boss": false
+  },
+  {
+   "name": "Bimo",
+   "skin": "#c98a5e",
+   "shirt": "#16a34a",
+   "pants": "#37474f",
+   "shoes": "#263238",
+   "hair": "#3a2418",
+   "hairStyle": "cap",
+   "boss": false
+  }
+ ],
+ "story_prop": "tumbler",
+ "cards": [
+  [
+   "900 ML HANDLE",
+   0.38,
+   0.58,
+   "#9fd8ff"
+  ],
+  [
+   "CEK KERANJANG KUNING",
+   0.78,
+   0.94,
+   "#ffd166"
+  ]
+ ],
+ "shots": [
+  {
+   "type": "shock_cu",
+   "w": 1,
+   "moods": [
+    "shock",
+    "calm",
+    "worried"
+   ],
+   "narration": true
+  },
+  {
+   "type": "conflict",
+   "w": 1,
+   "moods": [
+    "worried",
+    "firm",
+    "shock"
+   ],
+   "narration": true
+  },
+  {
+   "type": "prop_cu",
+   "w": 1,
+   "moods": [
+    "calm",
+    "happy",
+    "calm"
+   ],
+   "narration": true,
+   "prop": "tumbler"
+  },
+  {
+   "type": "desk_talk",
+   "w": 1.15,
+   "moods": [
+    "calm",
+    "happy",
+    "calm"
+   ],
+   "narration": true,
+   "prop": "tumbler"
+  },
+  {
+   "type": "prop_wide",
+   "w": 1,
+   "moods": [
+    "happy",
+    "happy",
+    "calm"
+   ],
+   "narration": true,
+   "prop": "tumbler"
+  },
+  {
+   "type": "reaction_cu",
+   "w": 1,
+   "moods": [
+    "happy",
+    "calm",
+    "happy"
+   ],
+   "narration": true
+  },
+  {
+   "type": "two_shot",
+   "w": 1,
+   "moods": [
+    "think",
+    "happy",
+    "calm"
+   ],
+   "narration": true
+  },
+  {
+   "type": "group",
+   "w": 1.15,
+   "moods": [
+    "happy",
+    "happy",
+    "happy"
+   ],
+   "narration": true
+  },
+  {
+   "type": "closing",
+   "w": 0.8,
+   "moods": [
+    "happy",
+    "happy",
+    "happy"
+   ],
+   "narration": true
+  }
+ ],
+ "fix": {},
+ "dur": 30.07,
+ "wordsData": [
+  {
+   "word": "Jam",
+   "start": 0.15,
+   "end": 0.37
+  },
+  {
+   "word": "sepuluh",
+   "start": 0.405,
+   "end": 0.72
+  },
+  {
+   "word": "pagi,",
+   "start": 0.755,
+   "end": 0.98
+  },
+  {
+   "word": "es",
+   "start": 1.015,
+   "end": 1.235
+  },
+  {
+   "word": "teh",
+   "start": 1.27,
+   "end": 1.49
+  },
+  {
+   "word": "Dimas",
+   "start": 1.525,
+   "end": 1.75
+  },
+  {
+   "word": "sudah",
+   "start": 1.785,
+   "end": 2.01
+  },
+  {
+   "word": "hangat.",
+   "start": 2.045,
+   "end": 2.36
+  },
+  {
+   "word": "Padahal",
+   "start": 2.395,
+   "end": 2.71
+  },
+  {
+   "word": "rapat",
+   "start": 2.745,
+   "end": 2.97
+  },
+  {
+   "word": "belum",
+   "start": 3.005,
+   "end": 3.23
+  },
+  {
+   "word": "selesai,",
+   "start": 3.265,
+   "end": 3.625
+  },
+  {
+   "word": "antrean",
+   "start": 3.66,
+   "end": 3.975
+  },
+  {
+   "word": "dispenser",
+   "start": 4.01,
+   "end": 4.415
+  },
+  {
+   "word": "masih",
+   "start": 4.45,
+   "end": 4.675
+  },
+  {
+   "word": "panjang.",
+   "start": 4.71,
+   "end": 5.07
+  },
+  {
+   "word": "Rani",
+   "start": 5.105,
+   "end": 5.325
+  },
+  {
+   "word": "menunjuk",
+   "start": 5.36,
+   "end": 5.72
+  },
+  {
+   "word": "tumbler",
+   "start": 5.755,
+   "end": 6.07
+  },
+  {
+   "word": "di",
+   "start": 6.105,
+   "end": 6.325
+  },
+  {
+   "word": "mejanya.",
+   "start": 6.36,
+   "end": 6.72
+  },
+  {
+   "word": "Isinya",
+   "start": 6.755,
+   "end": 7.025
+  },
+  {
+   "word": "sembilan",
+   "start": 7.06,
+   "end": 7.42
+  },
+  {
+   "word": "ratus",
+   "start": 7.455,
+   "end": 7.68
+  },
+  {
+   "word": "mili,",
+   "start": 7.715,
+   "end": 7.94
+  },
+  {
+   "word": "ada",
+   "start": 7.975,
+   "end": 8.195
+  },
+  {
+   "word": "handle",
+   "start": 8.23,
+   "end": 8.5
+  },
+  {
+   "word": "dan",
+   "start": 8.535,
+   "end": 8.755
+  },
+  {
+   "word": "sedotan,",
+   "start": 8.79,
+   "end": 9.15
+  },
+  {
+   "word": "jadi",
+   "start": 9.185,
+   "end": 9.405
+  },
+  {
+   "word": "gampang",
+   "start": 9.44,
+   "end": 9.755
+  },
+  {
+   "word": "dibawa",
+   "start": 9.79,
+   "end": 10.06
+  },
+  {
+   "word": "pindah",
+   "start": 10.095,
+   "end": 10.365
+  },
+  {
+   "word": "ruangan.",
+   "start": 10.4,
+   "end": 10.76
+  },
+  {
+   "word": "Badan",
+   "start": 10.795,
+   "end": 11.02
+  },
+  {
+   "word": "stainless",
+   "start": 11.055,
+   "end": 11.46
+  },
+  {
+   "word": "vacuum",
+   "start": 11.495,
+   "end": 11.765
+  },
+  {
+   "word": "insulated",
+   "start": 11.8,
+   "end": 12.205
+  },
+  {
+   "word": "membantu",
+   "start": 12.24,
+   "end": 12.6
+  },
+  {
+   "word": "minuman",
+   "start": 12.635,
+   "end": 12.95
+  },
+  {
+   "word": "tetap",
+   "start": 12.985,
+   "end": 13.21
+  },
+  {
+   "word": "dingin,",
+   "start": 13.245,
+   "end": 13.56
+  },
+  {
+   "word": "dan",
+   "start": 13.595,
+   "end": 13.815
+  },
+  {
+   "word": "seal-nya",
+   "start": 13.85,
+   "end": 14.21
+  },
+  {
+   "word": "dibuat",
+   "start": 14.245,
+   "end": 14.515
+  },
+  {
+   "word": "anti",
+   "start": 14.55,
+   "end": 14.77
+  },
+  {
+   "word": "bocor.",
+   "start": 14.805,
+   "end": 15.075
+  },
+  {
+   "word": "Buat",
+   "start": 15.11,
+   "end": 15.33
+  },
+  {
+   "word": "pekerja",
+   "start": 15.365,
+   "end": 15.68
+  },
+  {
+   "word": "yang",
+   "start": 15.715,
+   "end": 15.935
+  },
+  {
+   "word": "sering",
+   "start": 15.97,
+   "end": 16.24
+  },
+  {
+   "word": "berpindah",
+   "start": 16.275,
+   "end": 16.68
+  },
+  {
+   "word": "tempat,",
+   "start": 16.715,
+   "end": 17.03
+  },
+  {
+   "word": "kapasitas",
+   "start": 17.065,
+   "end": 17.47
+  },
+  {
+   "word": "besar",
+   "start": 17.505,
+   "end": 17.73
+  },
+  {
+   "word": "berarti",
+   "start": 17.765,
+   "end": 18.08
+  },
+  {
+   "word": "tidak",
+   "start": 18.115,
+   "end": 18.34
+  },
+  {
+   "word": "bolak-balik",
+   "start": 18.375,
+   "end": 18.855
+  },
+  {
+   "word": "isi",
+   "start": 18.89,
+   "end": 19.11
+  },
+  {
+   "word": "ulang.",
+   "start": 19.145,
+   "end": 19.415
+  },
+  {
+   "word": "Harga",
+   "start": 19.45,
+   "end": 19.675
+  },
+  {
+   "word": "tampil",
+   "start": 19.71,
+   "end": 19.98
+  },
+  {
+   "word": "saat",
+   "start": 20.015,
+   "end": 20.235
+  },
+  {
+   "word": "dicek",
+   "start": 20.27,
+   "end": 20.495
+  },
+  {
+   "word": "tiga",
+   "start": 20.53,
+   "end": 20.75
+  },
+  {
+   "word": "puluh",
+   "start": 20.785,
+   "end": 21.01
+  },
+  {
+   "word": "sembilan",
+   "start": 21.045,
+   "end": 21.405
+  },
+  {
+   "word": "ribu",
+   "start": 21.44,
+   "end": 21.66
+  },
+  {
+   "word": "sembilan",
+   "start": 21.695,
+   "end": 22.055
+  },
+  {
+   "word": "ratus",
+   "start": 22.09,
+   "end": 22.315
+  },
+  {
+   "word": "rupiah.",
+   "start": 22.35,
+   "end": 22.665
+  },
+  {
+   "word": "Cek",
+   "start": 22.7,
+   "end": 22.92
+  },
+  {
+   "word": "keranjang",
+   "start": 22.955,
+   "end": 23.36
+  },
+  {
+   "word": "kuning,",
+   "start": 23.395,
+   "end": 23.71
+  },
+  {
+   "word": "pastikan",
+   "start": 23.745,
+   "end": 24.105
+  },
+  {
+   "word": "pilih",
+   "start": 24.14,
+   "end": 24.365
+  },
+  {
+   "word": "varian",
+   "start": 24.4,
+   "end": 24.67
+  },
+  {
+   "word": "enam",
+   "start": 24.705,
+   "end": 24.925
+  },
+  {
+   "word": "ratus",
+   "start": 24.96,
+   "end": 25.185
+  },
+  {
+   "word": "atau",
+   "start": 25.22,
+   "end": 25.44
+  },
+  {
+   "word": "sembilan",
+   "start": 25.475,
+   "end": 25.835
+  },
+  {
+   "word": "ratus",
+   "start": 25.87,
+   "end": 26.095
+  },
+  {
+   "word": "mili.",
+   "start": 26.13,
+   "end": 26.355
+  },
+  {
+   "word": "Ini",
+   "start": 26.39,
+   "end": 26.61
+  },
+  {
+   "word": "link",
+   "start": 26.645,
+   "end": 26.865
+  },
+  {
+   "word": "affiliate,",
+   "start": 26.9,
+   "end": 27.35
+  },
+  {
+   "word": "aku",
+   "start": 27.385,
+   "end": 27.605
+  },
+  {
+   "word": "bisa",
+   "start": 27.64,
+   "end": 27.86
+  },
+  {
+   "word": "dapat",
+   "start": 27.895,
+   "end": 28.12
+  },
+  {
+   "word": "komisi.",
+   "start": 28.155,
+   "end": 28.47
+  },
+  {
+   "word": "Setiap",
+   "start": 28.505,
+   "end": 28.775
+  },
+  {
+   "word": "pekerja",
+   "start": 28.81,
+   "end": 29.125
+  },
+  {
+   "word": "punya",
+   "start": 29.16,
+   "end": 29.385
+  },
+  {
+   "word": "cerita.",
+   "start": 29.42,
+   "end": 29.735
+  }
+ ]
+}
