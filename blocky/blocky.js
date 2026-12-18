@@ -538,6 +538,51 @@ const machineProp = mkProp(g => { // mesin pabrik: badan, panel, tombol, gir, tu
   const pipe = cyl(g, .7, 2.45, -.2, .13, .6, '#c7d2dc');
   ball(g, .7, 2.82, -.2, .17, '#ffffff'); ball(g, .86, 3.0, -.2, .13, '#ffffff'); // uap
 });
+
+const microwaveProp = mkProp(g => { // microwave kantin: pintu kaca, piring putar,
+  // panel kontrol + dial. BUKAN mesin pabrik (defect stills EP105 18 Des 2026:
+  // story_prop machine tampil gir/pipa, tidak dikenali sebagai microwave).
+  rbox(g, 0, .72, 0, 2.35, 1.38, 1.18, '#e8edf2', .09, .3); // badan
+  rbox(g, 0, 1.44, 0, 2.35, .08, 1.18, '#c7d2dc', .04, .3); // tutup atas
+  for (const sx of [-1, 1]) for (const sz of [-1, 1])
+    rbox(g, sx * .95, .04, sz * .42, .22, .09, .22, '#20263a', .03); // kaki
+  // pintu kaca kiri: bingkai gelap, kaca tembus pandang ke piring + mangkuk
+  const glass = canvasTex(520, 420, (c, w, h) => {
+    c.fillStyle = '#1b2733'; c.fillRect(0, 0, w, h);
+    const gr = c.createRadialGradient(w/2, h*.58, 30, w/2, h*.58, w*.55);
+    gr.addColorStop(0, '#5b4632'); gr.addColorStop(1, '#1b2733');
+    c.fillStyle = gr; c.fillRect(0, 0, w, h);
+    c.fillStyle = '#f4f6f8'; c.beginPath(); c.ellipse(w/2, h*.82, w*.36, h*.09, 0, 0, 7); c.fill(); // piring putar
+    c.fillStyle = '#d90429'; c.beginPath(); c.ellipse(w/2, h*.68, w*.24, h*.17, 0, 0, Math.PI); c.fill(); // mangkuk
+    c.fillStyle = '#ffd23f'; c.beginPath(); c.ellipse(w/2, h*.68, w*.24, h*.07, 0, 0, 7); c.fill(); // isi bekal
+    c.fillStyle = 'rgba(255,255,255,.16)';
+    c.beginPath(); c.moveTo(w*.12, h); c.lineTo(w*.42, 0); c.lineTo(w*.62, 0); c.lineTo(w*.32, h); c.fill(); // pantulan kaca
+    c.strokeStyle = 'rgba(255,255,255,.25)'; c.lineWidth = 3;
+    for (let i = 1; i < 8; i++) { c.beginPath(); c.moveTo(i*w/8, 0); c.lineTo(i*w/8, h); c.stroke(); }
+  });
+  rbox(g, -.34, .74, .6, 1.52, 1.18, .07, '#20263a', .05, .3); // bingkai pintu
+  panel(g, -.34, .74, .645, 1.34, 1.0, glass);
+  tube(g, [.52, .28, .72], [.52, 1.2, .72], .045, STEEL); // gagang pintu vertikal
+  tube(g, [.44, 1.2, .62], [.52, 1.2, .72], .04, STEEL);
+  tube(g, [.44, .28, .62], [.52, .28, .72], .04, STEEL);
+  // panel kontrol kanan: layar waktu, dial, tombol
+  const ctrl = canvasTex(240, 520, (c, w, h) => {
+    c.fillStyle = '#2b3440'; c.fillRect(0, 0, w, h);
+    c.fillStyle = '#0d2b33'; c.fillRect(22, 24, w - 44, 78);
+    c.fillStyle = '#37e08b'; c.font = '900 58px Arial, sans-serif'; c.textAlign = 'center';
+    c.fillText('2:00', w / 2, 84);
+    for (let r = 0; r < 3; r++) for (let i = 0; i < 3; i++) {
+      c.fillStyle = '#48545f'; c.beginPath();
+      c.roundRect(26 + i * 64, 132 + r * 58, 52, 44, 9); c.fill(); }
+    c.fillStyle = '#25c05e'; c.beginPath(); c.roundRect(26, 316, 84, 52, 10); c.fill();
+    c.fillStyle = '#d90429'; c.beginPath(); c.roundRect(130, 316, 84, 52, 10); c.fill();
+  });
+  rbox(g, .88, .74, .6, .58, 1.18, .07, '#20263a', .05, .3);
+  panel(g, .88, .74, .645, .5, 1.08, ctrl);
+  const dial = cyl(g, .88, .3, .66, .17, .1, '#c7d2dc', 28); dial.rotation.x = Math.PI / 2;
+  ball(g, .88, .42, .72, .035, '#d90429'); // penanda dial
+  for (let i = 0; i < 4; i++) rbox(g, -.7 + i * .42, 1.5, -.2, .3, .03, .5, '#9fb2c1', .01, .4); // ventilasi atas
+});
 const boxProp = mkProp(g => { // kardus terbuka
   rbox(g, 0, .55, 0, 1.7, 1.1, 1.2, '#c99a63', .05, .6);
   rbox(g, 0, 1.08, 0, 1.5, .08, 1.0, '#5b3a29', .03, .6); // rongga
@@ -730,6 +775,7 @@ const STORY_PROPS = {
   envelope: { g: envelopeProp, cam: 4.9, h: 1.35, wide: .72 },
   bicycle:  { g: bicycleProp,  cam: 7.0, h: 2.0, large: true, wide: 1.16 },
   machine:  { g: machineProp,  cam: 5.7, h: 3.1, large: true, wide: 1.05 },
+  microwave:{ g: microwaveProp,cam: 5.3, h: 1.55, wide: .82 },
   box:      { g: boxProp,      cam: 5.8, h: 1.6, wide: .9 },
   wallet:   { g: walletProp,   cam: 4.7, h: 1.65, wide: .68 },
   key:      { g: keyProp,      cam: 4.4, h: .35, wide: .5, camY: 2.3, flat: true },

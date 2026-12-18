@@ -39,7 +39,7 @@
    "boss": false
   }
  ],
- "story_prop": "machine",
+ "story_prop": "microwave",
  "phone": {
   "title": "Grup Kantin",
   "lines": [
@@ -72,7 +72,7 @@
     "calm"
    ],
    "narration": true,
-   "prop": "machine"
+   "prop": "microwave"
   },
   {
    "type": "conflict",
@@ -103,7 +103,7 @@
     "happy"
    ],
    "narration": true,
-   "prop": "machine"
+   "prop": "microwave"
   },
   {
    "type": "reaction_cu",
