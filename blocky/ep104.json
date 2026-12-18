@@ -1,0 +1,749 @@
+{
+ "ep": 104,
+ "set": "office",
+ "sign": "RUANG PERSONALIA",
+ "signCol": "#0b3954",
+ "sky": "#caf0f8",
+ "wall": "#e0fbfc",
+ "accent": "#0077b6",
+ "floor": "#fff3b0",
+ "cast": [
+  {
+   "name": "Bima",
+   "skin": "#e8a06f",
+   "shirt": "#4361ee",
+   "pants": "#263238",
+   "shoes": "#151923",
+   "hair": "#181818",
+   "hairStyle": "short",
+   "boss": false
+  },
+  {
+   "name": "Bu Maya",
+   "skin": "#f2b183",
+   "shirt": "#9b5de5",
+   "pants": "#173f67",
+   "shoes": "#ffffff",
+   "hair": "#24151d",
+   "hairStyle": "bun",
+   "boss": true
+  },
+  {
+   "name": "Rudi",
+   "skin": "#c98a5e",
+   "shirt": "#2a9d8f",
+   "pants": "#37474f",
+   "shoes": "#263238",
+   "hair": "#3a2418",
+   "hairStyle": "cap",
+   "boss": false
+  }
+ ],
+ "story_prop": "document",
+ "phone": {
+  "title": "Info Kontrak",
+  "lines": [
+   "Baca dulu",
+   "Cek jenis kontrak",
+   "Simpan salinannya"
+  ]
+ },
+ "cards": [
+  [
+   "PASAL 92 UU 27",
+   0.38,
+   0.55,
+   "#9fd8ff"
+  ],
+  [
+   "HARUS TERTULIS",
+   0.72,
+   0.88,
+   "#ffd166"
+  ]
+ ],
+ "shots": [
+  {
+   "type": "hook_doc",
+   "w": 1.0,
+   "moods": [
+    "shock",
+    "calm",
+    "calm"
+   ],
+   "narration": true
+  },
+  {
+   "type": "paper_cu",
+   "w": 1.0,
+   "moods": [
+    "worried",
+    "firm",
+    "calm"
+   ],
+   "narration": true
+  },
+  {
+   "type": "shock_cu",
+   "w": 1.0,
+   "moods": [
+    "shock",
+    "calm",
+    "shock"
+   ],
+   "narration": true
+  },
+  {
+   "type": "desk_talk",
+   "w": 1.0,
+   "moods": [
+    "worried",
+    "firm",
+    "calm"
+   ],
+   "narration": true
+  },
+  {
+   "type": "present",
+   "w": 1.0,
+   "moods": [
+    "think",
+    "firm",
+    "calm"
+   ],
+   "narration": true
+  },
+  {
+   "type": "phone_cu",
+   "w": 1.0,
+   "moods": [
+    "think",
+    "calm",
+    "calm"
+   ],
+   "narration": true
+  },
+  {
+   "type": "two_shot",
+   "w": 1.0,
+   "moods": [
+    "firm",
+    "happy",
+    "calm"
+   ],
+   "narration": true
+  },
+  {
+   "type": "group",
+   "w": 1.0,
+   "moods": [
+    "happy",
+    "happy",
+    "happy"
+   ],
+   "narration": true
+  },
+  {
+   "type": "closing",
+   "w": 1.0,
+   "moods": [
+    "happy",
+    "happy",
+    "happy"
+   ],
+   "narration": true
+  }
+ ],
+ "fix": {},
+ "dur": 54.991,
+ "wordsData": [
+  {
+   "start": 0.0,
+   "end": 0.664,
+   "word": "Baru"
+  },
+  {
+   "start": 0.664,
+   "end": 0.903,
+   "word": "masuk"
+  },
+  {
+   "start": 0.903,
+   "end": 1.438,
+   "word": "kerja"
+  },
+  {
+   "start": 1.438,
+   "end": 1.806,
+   "word": "lalu"
+  },
+  {
+   "start": 1.806,
+   "end": 2.212,
+   "word": "diminta"
+  },
+  {
+   "start": 2.212,
+   "end": 2.47,
+   "word": "masa"
+  },
+  {
+   "start": 2.47,
+   "end": 3.097,
+   "word": "percobaan"
+  },
+  {
+   "start": 3.097,
+   "end": 3.263,
+   "word": "enam"
+  },
+  {
+   "start": 3.263,
+   "end": 3.742,
+   "word": "bulan."
+  },
+  {
+   "start": 4.147,
+   "end": 4.627,
+   "word": "Tunggu,"
+  },
+  {
+   "start": 5.051,
+   "end": 5.327,
+   "word": "cek"
+  },
+  {
+   "start": 5.327,
+   "end": 5.604,
+   "word": "dulu"
+  },
+  {
+   "start": 5.604,
+   "end": 5.954,
+   "word": "aturan"
+  },
+  {
+   "start": 5.954,
+   "end": 6.525,
+   "word": "mainnya."
+  },
+  {
+   "start": 7.281,
+   "end": 7.816,
+   "word": "Menurut"
+  },
+  {
+   "start": 7.816,
+   "end": 8.221,
+   "word": "Pasal"
+  },
+  {
+   "start": 8.221,
+   "end": 8.811,
+   "word": "sembilan puluh dua,"
+  },
+  {
+   "start": 9.493,
+   "end": 10.009,
+   "word": "Undang-Undang"
+  },
+  {
+   "start": 10.009,
+   "end": 10.415,
+   "word": "dua puluh tujuh"
+  },
+  {
+   "start": 10.415,
+   "end": 11.134,
+   "word": "Tahun"
+  },
+  {
+   "start": 11.134,
+   "end": 12.203,
+   "word": "dua ribu dua puluh enam,"
+  },
+  {
+   "start": 12.774,
+   "end": 12.959,
+   "word": "masa"
+  },
+  {
+   "start": 12.959,
+   "end": 13.677,
+   "word": "percobaan"
+  },
+  {
+   "start": 13.677,
+   "end": 13.954,
+   "word": "hanya"
+  },
+  {
+   "start": 13.954,
+   "end": 14.212,
+   "word": "untuk"
+  },
+  {
+   "start": 14.212,
+   "end": 14.857,
+   "word": "perjanjian"
+  },
+  {
+   "start": 14.857,
+   "end": 15.189,
+   "word": "kerja"
+  },
+  {
+   "start": 15.189,
+   "end": 15.447,
+   "word": "waktu"
+  },
+  {
+   "start": 15.447,
+   "end": 15.797,
+   "word": "tidak"
+  },
+  {
+   "start": 15.797,
+   "end": 16.424,
+   "word": "tertentu,"
+  },
+  {
+   "start": 16.737,
+   "end": 16.977,
+   "word": "paling"
+  },
+  {
+   "start": 16.977,
+   "end": 17.253,
+   "word": "lama"
+  },
+  {
+   "start": 17.253,
+   "end": 17.548,
+   "word": "tiga"
+  },
+  {
+   "start": 17.548,
+   "end": 17.954,
+   "word": "bulan."
+  },
+  {
+   "start": 18.654,
+   "end": 19.041,
+   "word": "Selama"
+  },
+  {
+   "start": 19.041,
+   "end": 19.263,
+   "word": "masa"
+  },
+  {
+   "start": 19.263,
+   "end": 19.668,
+   "word": "itu,"
+  },
+  {
+   "start": 20.129,
+   "end": 20.498,
+   "word": "upahmu"
+  },
+  {
+   "start": 20.498,
+   "end": 20.756,
+   "word": "paling"
+  },
+  {
+   "start": 20.756,
+   "end": 21.198,
+   "word": "sedikit"
+  },
+  {
+   "start": 21.198,
+   "end": 21.585,
+   "word": "tujuh puluh lima"
+  },
+  {
+   "start": 21.585,
+   "end": 22.267,
+   "word": "persen"
+  },
+  {
+   "start": 22.267,
+   "end": 22.507,
+   "word": "dari"
+  },
+  {
+   "start": 22.507,
+   "end": 22.857,
+   "word": "upah"
+  },
+  {
+   "start": 22.857,
+   "end": 23.244,
+   "word": "jabatan"
+  },
+  {
+   "start": 23.244,
+   "end": 23.779,
+   "word": "tersebut."
+  },
+  {
+   "start": 23.779,
+   "end": 24.479,
+   "word": "Tidak"
+  },
+  {
+   "start": 24.479,
+   "end": 24.7,
+   "word": "boleh"
+  },
+  {
+   "start": 24.7,
+   "end": 25.032,
+   "word": "di bawah"
+  },
+  {
+   "start": 25.032,
+   "end": 25.327,
+   "word": "upah"
+  },
+  {
+   "start": 25.327,
+   "end": 25.677,
+   "word": "minimum"
+  },
+  {
+   "start": 25.677,
+   "end": 26.286,
+   "word": "dan"
+  },
+  {
+   "start": 26.286,
+   "end": 26.636,
+   "word": "kamu"
+  },
+  {
+   "start": 26.636,
+   "end": 26.968,
+   "word": "wajib"
+  },
+  {
+   "start": 26.968,
+   "end": 27.3,
+   "word": "mendapat"
+  },
+  {
+   "start": 27.3,
+   "end": 27.742,
+   "word": "jaminan"
+  },
+  {
+   "start": 27.742,
+   "end": 28.203,
+   "word": "sosial."
+  },
+  {
+   "start": 29.014,
+   "end": 29.585,
+   "word": "Syaratnya"
+  },
+  {
+   "start": 29.585,
+   "end": 29.825,
+   "word": "juga"
+  },
+  {
+   "start": 29.825,
+   "end": 30.138,
+   "word": "harus"
+  },
+  {
+   "start": 30.138,
+   "end": 30.599,
+   "word": "tertulis"
+  },
+  {
+   "start": 30.599,
+   "end": 30.71,
+   "word": "di"
+  },
+  {
+   "start": 30.71,
+   "end": 31.3,
+   "word": "perjanjian"
+  },
+  {
+   "start": 31.3,
+   "end": 31.631,
+   "word": "atau"
+  },
+  {
+   "start": 31.631,
+   "end": 31.982,
+   "word": "surat"
+  },
+  {
+   "start": 31.982,
+   "end": 32.627,
+   "word": "pengangkatan."
+  },
+  {
+   "start": 33.217,
+   "end": 33.419,
+   "word": "Kalau"
+  },
+  {
+   "start": 33.419,
+   "end": 33.659,
+   "word": "tidak"
+  },
+  {
+   "start": 33.659,
+   "end": 34.23,
+   "word": "tertulis,"
+  },
+  {
+   "start": 34.581,
+   "end": 34.728,
+   "word": "masa"
+  },
+  {
+   "start": 34.728,
+   "end": 35.318,
+   "word": "percobaan"
+  },
+  {
+   "start": 35.318,
+   "end": 35.705,
+   "word": "dianggap"
+  },
+  {
+   "start": 35.705,
+   "end": 35.926,
+   "word": "tidak"
+  },
+  {
+   "start": 35.926,
+   "end": 36.221,
+   "word": "ada,"
+  },
+  {
+   "start": 36.645,
+   "end": 36.848,
+   "word": "dan"
+  },
+  {
+   "start": 36.848,
+   "end": 37.051,
+   "word": "masa"
+  },
+  {
+   "start": 37.051,
+   "end": 37.364,
+   "word": "itu"
+  },
+  {
+   "start": 37.364,
+   "end": 37.733,
+   "word": "tetap"
+  },
+  {
+   "start": 37.733,
+   "end": 38.028,
+   "word": "dihitung"
+  },
+  {
+   "start": 38.028,
+   "end": 38.341,
+   "word": "sebagai"
+  },
+  {
+   "start": 38.341,
+   "end": 38.728,
+   "word": "masa"
+  },
+  {
+   "start": 38.728,
+   "end": 39.171,
+   "word": "kerja."
+  },
+  {
+   "start": 40.0,
+   "end": 40.313,
+   "word": "Untuk"
+  },
+  {
+   "start": 40.313,
+   "end": 40.608,
+   "word": "kontrak"
+  },
+  {
+   "start": 40.608,
+   "end": 40.885,
+   "word": "waktu"
+  },
+  {
+   "start": 40.885,
+   "end": 41.419,
+   "word": "tertentu,"
+  },
+  {
+   "start": 41.751,
+   "end": 42.083,
+   "word": "Pasal"
+  },
+  {
+   "start": 42.083,
+   "end": 42.599,
+   "word": "delapan puluh enam"
+  },
+  {
+   "start": 42.599,
+   "end": 43.336,
+   "word": "melarang"
+  },
+  {
+   "start": 43.336,
+   "end": 43.539,
+   "word": "masa"
+  },
+  {
+   "start": 43.539,
+   "end": 44.24,
+   "word": "percobaan."
+  },
+  {
+   "start": 44.903,
+   "end": 45.364,
+   "word": "Simpan"
+  },
+  {
+   "start": 45.364,
+   "end": 45.77,
+   "word": "salinan"
+  },
+  {
+   "start": 45.77,
+   "end": 46.452,
+   "word": "perjanjianmu"
+  },
+  {
+   "start": 46.452,
+   "end": 46.728,
+   "word": "sejak"
+  },
+  {
+   "start": 46.728,
+   "end": 46.894,
+   "word": "hari"
+  },
+  {
+   "start": 46.894,
+   "end": 47.189,
+   "word": "pertama."
+  },
+  {
+   "start": 47.724,
+   "end": 48.037,
+   "word": "Jangan"
+  },
+  {
+   "start": 48.037,
+   "end": 48.461,
+   "word": "menunggu"
+  },
+  {
+   "start": 48.461,
+   "end": 48.7,
+   "word": "sampai"
+  },
+  {
+   "start": 48.7,
+   "end": 48.922,
+   "word": "ada"
+  },
+  {
+   "start": 48.922,
+   "end": 49.327,
+   "word": "masalah."
+  },
+  {
+   "start": 49.327,
+   "end": 50.507,
+   "word": "Kontrak"
+  },
+  {
+   "start": 50.507,
+   "end": 50.857,
+   "word": "barumu"
+  },
+  {
+   "start": 50.857,
+   "end": 51.465,
+   "word": "mencantumkan"
+  },
+  {
+   "start": 51.465,
+   "end": 51.668,
+   "word": "masa"
+  },
+  {
+   "start": 51.668,
+   "end": 52.258,
+   "word": "percobaan"
+  },
+  {
+   "start": 52.258,
+   "end": 52.571,
+   "word": "secara"
+  },
+  {
+   "start": 52.571,
+   "end": 53.346,
+   "word": "tertulis"
+  },
+  {
+   "start": 53.346,
+   "end": 53.548,
+   "word": "atau"
+  },
+  {
+   "start": 53.548,
+   "end": 53.825,
+   "word": "hanya"
+  },
+  {
+   "start": 53.825,
+   "end": 54.304,
+   "word": "disampaikan"
+  },
+  {
+   "start": 54.304,
+   "end": 54.71,
+   "word": "lisan?"
+  }
+ ],
+ "doc": {
+  "title": "MASA PERCOBAAN",
+  "lines": [
+   [
+    "Jenis",
+    "PKWTT"
+   ],
+   [
+    "Maksimal",
+    "3 bulan"
+   ],
+   [
+    "Upah",
+    "min 75%"
+   ],
+   [
+    "Syarat",
+    "tertulis"
+   ]
+  ],
+  "highlight": 1,
+  "stamp": "CEK DULU"
+ }
+}
