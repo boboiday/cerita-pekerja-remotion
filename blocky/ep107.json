@@ -1,0 +1,787 @@
+{
+ "ep": 107,
+ "set": "shop",
+ "sign": "WARUNG SOLO",
+ "signCol": "#7f1d1d",
+ "sky": "#fee2e2",
+ "wall": "#fff7ed",
+ "accent": "#dc2626",
+ "floor": "#fef3c7",
+ "cast": [
+  {
+   "name": "Dewi",
+   "skin": "#f2b183",
+   "shirt": "#dc2626",
+   "pants": "#173f67",
+   "shoes": "#ffffff",
+   "hair": "#24151d",
+   "hairStyle": "long",
+   "boss": false
+  },
+  {
+   "name": "Pak Anton",
+   "skin": "#c98a5e",
+   "shirt": "#374151",
+   "pants": "#20263a",
+   "shoes": "#151923",
+   "hair": "#c9ced6",
+   "hairStyle": "short",
+   "boss": false
+  },
+  {
+   "name": "Rina",
+   "skin": "#e8a06f",
+   "shirt": "#f59e0b",
+   "pants": "#37474f",
+   "shoes": "#263238",
+   "hair": "#181818",
+   "hairStyle": "bun",
+   "boss": false
+  }
+ ],
+ "story_prop": "wallet",
+ "phone": {
+  "title": "Pesan Teman",
+  "lines": [
+   "Warungnya buka",
+   "Mampir yuk",
+   "Rasanya enak"
+  ]
+ },
+ "cards": [
+  [
+   "MODAL TERAKHIR",
+   0.48,
+   0.65,
+   "#ffd166"
+  ],
+  [
+   "TIDAK MENYERAH",
+   0.82,
+   0.96,
+   "#9fd8ff"
+  ]
+ ],
+ "shots": [
+  {
+   "type": "conflict",
+   "w": 4.44,
+   "moods": [
+    "shock",
+    "happy",
+    "calm"
+   ],
+   "talk": 1
+  },
+  {
+   "type": "two_shot",
+   "w": 4.86,
+   "moods": [
+    "firm",
+    "shock",
+    "calm"
+   ],
+   "talk": 0
+  },
+  {
+   "type": "prop_cu",
+   "w": 5.51,
+   "moods": [
+    "firm",
+    "calm",
+    "calm"
+   ],
+   "prop": "wallet",
+   "narration": true
+  },
+  {
+   "type": "desk_talk",
+   "w": 2.67,
+   "moods": [
+    "worried",
+    "happy",
+    "calm"
+   ],
+   "prop": "wallet",
+   "talk": 1
+  },
+  {
+   "type": "conflict",
+   "w": 4.13,
+   "moods": [
+    "happy",
+    "happy",
+    "shock"
+   ],
+   "talk": 0
+  },
+  {
+   "type": "present",
+   "w": 7.73,
+   "moods": [
+    "happy",
+    "happy",
+    "calm"
+   ],
+   "prop": "wallet",
+   "narration": true
+  },
+  {
+   "type": "think_cu",
+   "w": 4.81,
+   "moods": [
+    "think",
+    "calm",
+    "calm"
+   ],
+   "narration": true
+  },
+  {
+   "type": "two_shot",
+   "w": 3.5,
+   "moods": [
+    "shock",
+    "happy",
+    "happy"
+   ],
+   "talk": 1
+  },
+  {
+   "type": "hero_low",
+   "w": 3.901,
+   "moods": [
+    "happy",
+    "happy",
+    "happy"
+   ],
+   "talk": 0
+  },
+  {
+   "type": "closing",
+   "w": 11.981,
+   "moods": [
+    "happy",
+    "happy",
+    "happy"
+   ],
+   "narration": true
+  }
+ ],
+ "fix": {},
+ "dur": 53.532,
+ "wordsData": [
+  {
+   "start": 0.0,
+   "end": 0.78,
+   "word": "Dewi,",
+   "speaker": "Pak Anton"
+  },
+  {
+   "start": 1.28,
+   "end": 1.5,
+   "word": "ini",
+   "speaker": "Pak Anton"
+  },
+  {
+   "start": 1.5,
+   "end": 2.04,
+   "word": "warungmu.",
+   "speaker": "Pak Anton"
+  },
+  {
+   "start": 2.64,
+   "end": 2.98,
+   "word": "Dulu",
+   "speaker": "Pak Anton"
+  },
+  {
+   "start": 2.98,
+   "end": 3.2,
+   "word": "kita",
+   "speaker": "Pak Anton"
+  },
+  {
+   "start": 3.2,
+   "end": 3.52,
+   "word": "satu",
+   "speaker": "Pak Anton"
+  },
+  {
+   "start": 3.52,
+   "end": 3.78,
+   "word": "tim",
+   "speaker": "Pak Anton"
+  },
+  {
+   "start": 3.78,
+   "end": 3.92,
+   "word": "di",
+   "speaker": "Pak Anton"
+  },
+  {
+   "start": 3.92,
+   "end": 4.3,
+   "word": "pabrik.",
+   "speaker": "Pak Anton"
+  },
+  {
+   "start": 4.58,
+   "end": 4.82,
+   "word": "Iya,",
+   "speaker": "Dewi"
+  },
+  {
+   "start": 4.96,
+   "end": 5.04,
+   "word": "Pak.",
+   "speaker": "Dewi"
+  },
+  {
+   "start": 5.54,
+   "end": 5.94,
+   "word": "Sesudah",
+   "speaker": "Dewi"
+  },
+  {
+   "start": 5.94,
+   "end": 6.26,
+   "word": "kehilangan",
+   "speaker": "Dewi"
+  },
+  {
+   "start": 6.26,
+   "end": 6.84,
+   "word": "kerja,",
+   "speaker": "Dewi"
+  },
+  {
+   "start": 7.3,
+   "end": 7.58,
+   "word": "modal",
+   "speaker": "Dewi"
+  },
+  {
+   "start": 7.58,
+   "end": 7.98,
+   "word": "terakhir",
+   "speaker": "Dewi"
+  },
+  {
+   "start": 7.98,
+   "end": 8.22,
+   "word": "saya",
+   "speaker": "Dewi"
+  },
+  {
+   "start": 8.22,
+   "end": 8.48,
+   "word": "jadi",
+   "speaker": "Dewi"
+  },
+  {
+   "start": 8.48,
+   "end": 8.78,
+   "word": "warung",
+   "speaker": "Dewi"
+  },
+  {
+   "start": 8.78,
+   "end": 9.0,
+   "word": "ini.",
+   "speaker": "Dewi"
+  },
+  {
+   "start": 9.3,
+   "end": 9.78,
+   "word": "Di"
+  },
+  {
+   "start": 9.78,
+   "end": 10.24,
+   "word": "Solo,"
+  },
+  {
+   "start": 10.76,
+   "end": 11.1,
+   "word": "warung"
+  },
+  {
+   "start": 11.1,
+   "end": 11.48,
+   "word": "kecil"
+  },
+  {
+   "start": 11.48,
+   "end": 11.9,
+   "word": "Dewi"
+  },
+  {
+   "start": 11.9,
+   "end": 12.28,
+   "word": "buka"
+  },
+  {
+   "start": 12.28,
+   "end": 12.62,
+   "word": "dari"
+  },
+  {
+   "start": 12.62,
+   "end": 13.04,
+   "word": "sisa"
+  },
+  {
+   "start": 13.04,
+   "end": 13.6,
+   "word": "tabungan"
+  },
+  {
+   "start": 13.6,
+   "end": 14.34,
+   "word": "terakhirnya."
+  },
+  {
+   "start": 14.96,
+   "end": 15.28,
+   "word": "Saya",
+   "speaker": "Pak Anton"
+  },
+  {
+   "start": 15.28,
+   "end": 15.78,
+   "word": "kira",
+   "speaker": "Pak Anton"
+  },
+  {
+   "start": 15.78,
+   "end": 16.14,
+   "word": "kamu",
+   "speaker": "Pak Anton"
+  },
+  {
+   "start": 16.14,
+   "end": 16.38,
+   "word": "sudah",
+   "speaker": "Pak Anton"
+  },
+  {
+   "start": 16.38,
+   "end": 16.8,
+   "word": "menyerah",
+   "speaker": "Pak Anton"
+  },
+  {
+   "start": 16.8,
+   "end": 17.02,
+   "word": "waktu",
+   "speaker": "Pak Anton"
+  },
+  {
+   "start": 17.02,
+   "end": 17.32,
+   "word": "itu.",
+   "speaker": "Pak Anton"
+  },
+  {
+   "start": 17.64,
+   "end": 18.08,
+   "word": "Hampir,",
+   "speaker": "Dewi"
+  },
+  {
+   "start": 18.22,
+   "end": 18.28,
+   "word": "Pak.",
+   "speaker": "Dewi"
+  },
+  {
+   "start": 18.9,
+   "end": 19.14,
+   "word": "Tapi",
+   "speaker": "Dewi"
+  },
+  {
+   "start": 19.14,
+   "end": 19.5,
+   "word": "pelanggan",
+   "speaker": "Dewi"
+  },
+  {
+   "start": 19.5,
+   "end": 19.74,
+   "word": "pertama",
+   "speaker": "Dewi"
+  },
+  {
+   "start": 19.74,
+   "end": 20.14,
+   "word": "saya",
+   "speaker": "Dewi"
+  },
+  {
+   "start": 20.14,
+   "end": 20.56,
+   "word": "justru",
+   "speaker": "Dewi"
+  },
+  {
+   "start": 20.56,
+   "end": 21.0,
+   "word": "teman-teman",
+   "speaker": "Dewi"
+  },
+  {
+   "start": 21.0,
+   "end": 21.28,
+   "word": "lama.",
+   "speaker": "Dewi"
+  },
+  {
+   "start": 21.93,
+   "end": 22.47,
+   "word": "Awalnya"
+  },
+  {
+   "start": 22.47,
+   "end": 22.93,
+   "word": "hanya"
+  },
+  {
+   "start": 22.93,
+   "end": 23.25,
+   "word": "tiga"
+  },
+  {
+   "start": 23.25,
+   "end": 23.77,
+   "word": "meja"
+  },
+  {
+   "start": 23.77,
+   "end": 24.21,
+   "word": "dan"
+  },
+  {
+   "start": 24.21,
+   "end": 24.45,
+   "word": "menu"
+  },
+  {
+   "start": 24.45,
+   "end": 24.99,
+   "word": "sederhana,"
+  },
+  {
+   "start": 25.63,
+   "end": 26.17,
+   "word": "tetapi"
+  },
+  {
+   "start": 26.17,
+   "end": 26.39,
+   "word": "ia"
+  },
+  {
+   "start": 26.39,
+   "end": 26.85,
+   "word": "menjaga"
+  },
+  {
+   "start": 26.85,
+   "end": 27.27,
+   "word": "rasa"
+  },
+  {
+   "start": 27.27,
+   "end": 27.61,
+   "word": "dan"
+  },
+  {
+   "start": 27.61,
+   "end": 28.07,
+   "word": "harga"
+  },
+  {
+   "start": 28.07,
+   "end": 28.51,
+   "word": "tetap"
+  },
+  {
+   "start": 28.51,
+   "end": 29.01,
+   "word": "jujur."
+  },
+  {
+   "start": 29.67,
+   "end": 30.21,
+   "word": "Pelanggan"
+  },
+  {
+   "start": 30.21,
+   "end": 30.77,
+   "word": "datang"
+  },
+  {
+   "start": 30.77,
+   "end": 31.07,
+   "word": "karena"
+  },
+  {
+   "start": 31.07,
+   "end": 31.49,
+   "word": "cerita"
+  },
+  {
+   "start": 31.49,
+   "end": 31.81,
+   "word": "baik"
+  },
+  {
+   "start": 31.81,
+   "end": 32.33,
+   "word": "menyebar"
+  },
+  {
+   "start": 32.33,
+   "end": 32.65,
+   "word": "dari"
+  },
+  {
+   "start": 32.65,
+   "end": 33.01,
+   "word": "mulut"
+  },
+  {
+   "start": 33.01,
+   "end": 33.13,
+   "word": "ke"
+  },
+  {
+   "start": 33.13,
+   "end": 33.55,
+   "word": "mulut."
+  },
+  {
+   "start": 34.33,
+   "end": 34.55,
+   "word": "Kalau",
+   "speaker": "Pak Anton"
+  },
+  {
+   "start": 34.55,
+   "end": 34.95,
+   "word": "begitu,",
+   "speaker": "Pak Anton"
+  },
+  {
+   "start": 35.39,
+   "end": 35.67,
+   "word": "hari",
+   "speaker": "Pak Anton"
+  },
+  {
+   "start": 35.67,
+   "end": 35.93,
+   "word": "ini",
+   "speaker": "Pak Anton"
+  },
+  {
+   "start": 35.93,
+   "end": 36.17,
+   "word": "saya",
+   "speaker": "Pak Anton"
+  },
+  {
+   "start": 36.17,
+   "end": 36.67,
+   "word": "traktir",
+   "speaker": "Pak Anton"
+  },
+  {
+   "start": 36.67,
+   "end": 36.93,
+   "word": "semua",
+   "speaker": "Pak Anton"
+  },
+  {
+   "start": 36.93,
+   "end": 37.19,
+   "word": "yang",
+   "speaker": "Pak Anton"
+  },
+  {
+   "start": 37.19,
+   "end": 37.53,
+   "word": "antre.",
+   "speaker": "Pak Anton"
+  },
+  {
+   "start": 37.77,
+   "end": 38.11,
+   "word": "Jangan,",
+   "speaker": "Dewi"
+  },
+  {
+   "start": 38.25,
+   "end": 38.33,
+   "word": "Pak.",
+   "speaker": "Dewi"
+  },
+  {
+   "start": 38.89,
+   "end": 39.13,
+   "word": "Cukup",
+   "speaker": "Dewi"
+  },
+  {
+   "start": 39.13,
+   "end": 39.41,
+   "word": "datang",
+   "speaker": "Dewi"
+  },
+  {
+   "start": 39.41,
+   "end": 39.59,
+   "word": "lagi",
+   "speaker": "Dewi"
+  },
+  {
+   "start": 39.59,
+   "end": 40.09,
+   "word": "besok,",
+   "speaker": "Dewi"
+  },
+  {
+   "start": 40.37,
+   "end": 40.57,
+   "word": "itu",
+   "speaker": "Dewi"
+  },
+  {
+   "start": 40.57,
+   "end": 40.79,
+   "word": "sudah",
+   "speaker": "Dewi"
+  },
+  {
+   "start": 40.79,
+   "end": 41.19,
+   "word": "berarti.",
+   "speaker": "Dewi"
+  },
+  {
+   "start": 42.001,
+   "end": 42.501,
+   "word": "Kehilangan"
+  },
+  {
+   "start": 42.501,
+   "end": 43.241,
+   "word": "pekerjaan"
+  },
+  {
+   "start": 43.241,
+   "end": 43.461,
+   "word": "memang"
+  },
+  {
+   "start": 43.461,
+   "end": 44.181,
+   "word": "menyakitkan,"
+  },
+  {
+   "start": 44.601,
+   "end": 45.121,
+   "word": "tetapi"
+  },
+  {
+   "start": 45.121,
+   "end": 45.781,
+   "word": "keterampilan"
+  },
+  {
+   "start": 45.781,
+   "end": 46.061,
+   "word": "dan"
+  },
+  {
+   "start": 46.061,
+   "end": 46.661,
+   "word": "keberanian"
+  },
+  {
+   "start": 46.661,
+   "end": 46.981,
+   "word": "tidak"
+  },
+  {
+   "start": 46.981,
+   "end": 47.281,
+   "word": "ikut"
+  },
+  {
+   "start": 47.281,
+   "end": 47.681,
+   "word": "hilang."
+  },
+  {
+   "start": 47.681,
+   "end": 48.701,
+   "word": "Kalau"
+  },
+  {
+   "start": 48.701,
+   "end": 49.261,
+   "word": "kehilangan"
+  },
+  {
+   "start": 49.261,
+   "end": 49.981,
+   "word": "kerja,"
+  },
+  {
+   "start": 50.081,
+   "end": 50.401,
+   "word": "kamu"
+  },
+  {
+   "start": 50.401,
+   "end": 50.921,
+   "word": "memilih"
+  },
+  {
+   "start": 50.921,
+   "end": 51.181,
+   "word": "buka"
+  },
+  {
+   "start": 51.181,
+   "end": 51.561,
+   "word": "usaha"
+  },
+  {
+   "start": 51.561,
+   "end": 52.021,
+   "word": "kecil"
+  },
+  {
+   "start": 52.021,
+   "end": 52.401,
+   "word": "atau"
+  },
+  {
+   "start": 52.401,
+   "end": 52.821,
+   "word": "melamar"
+  },
+  {
+   "start": 52.821,
+   "end": 53.161,
+   "word": "lagi?"
+  }
+ ],
+ "speakerColors": {
+  "Dewi": "#dc2626",
+  "Pak Anton": "#374151"
+ }
+}
