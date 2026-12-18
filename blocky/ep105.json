@@ -1,0 +1,533 @@
+{
+ "ep": 105,
+ "set": "shop",
+ "sign": "KANTIN DENPASAR",
+ "signCol": "#9d174d",
+ "sky": "#fce7f3",
+ "wall": "#fdf2f8",
+ "accent": "#db2777",
+ "floor": "#fbcfe8",
+ "cast": [
+  {
+   "name": "Sari",
+   "skin": "#f2b183",
+   "shirt": "#db2777",
+   "pants": "#173f67",
+   "shoes": "#ffffff",
+   "hair": "#24151d",
+   "hairStyle": "long",
+   "boss": false
+  },
+  {
+   "name": "Joko",
+   "skin": "#e8a06f",
+   "shirt": "#f59e0b",
+   "pants": "#263238",
+   "shoes": "#151923",
+   "hair": "#181818",
+   "hairStyle": "cap",
+   "boss": false
+  },
+  {
+   "name": "Tuti",
+   "skin": "#c98a5e",
+   "shirt": "#06d6a0",
+   "pants": "#37474f",
+   "shoes": "#263238",
+   "hair": "#3a2418",
+   "hairStyle": "bun",
+   "boss": false
+  }
+ ],
+ "story_prop": "machine",
+ "phone": {
+  "title": "Grup Kantin",
+  "lines": [
+   "Giliran siapa?",
+   "Bekalku dingin",
+   "Dua menit saja"
+  ]
+ },
+ "cards": [
+  [
+   "SATU MICROWAVE",
+   0.32,
+   0.52,
+   "#ffd6ff"
+  ],
+  [
+   "GILIRAN ADIL",
+   0.75,
+   0.94,
+   "#ffd166"
+  ]
+ ],
+ "shots": [
+  {
+   "type": "prop_cu",
+   "w": 1.0,
+   "moods": [
+    "shock",
+    "worried",
+    "calm"
+   ],
+   "narration": true,
+   "prop": "machine"
+  },
+  {
+   "type": "conflict",
+   "w": 1.0,
+   "moods": [
+    "firm",
+    "worried",
+    "shock"
+   ],
+   "narration": true
+  },
+  {
+   "type": "phone_cu",
+   "w": 1.0,
+   "moods": [
+    "think",
+    "calm",
+    "calm"
+   ],
+   "narration": true
+  },
+  {
+   "type": "prop_wide",
+   "w": 1.0,
+   "moods": [
+    "firm",
+    "happy",
+    "happy"
+   ],
+   "narration": true,
+   "prop": "machine"
+  },
+  {
+   "type": "reaction_cu",
+   "w": 1.0,
+   "moods": [
+    "happy",
+    "shock",
+    "happy"
+   ],
+   "narration": true
+  },
+  {
+   "type": "group",
+   "w": 1.0,
+   "moods": [
+    "happy",
+    "happy",
+    "happy"
+   ],
+   "narration": true
+  },
+  {
+   "type": "closing",
+   "w": 1.0,
+   "moods": [
+    "happy",
+    "happy",
+    "happy"
+   ],
+   "narration": true
+  }
+ ],
+ "fix": {},
+ "dur": 42.011,
+ "wordsData": [
+  {
+   "start": 0.0,
+   "end": 0.818,
+   "word": "Satu"
+  },
+  {
+   "start": 0.818,
+   "end": 1.422,
+   "word": "microwave,"
+  },
+  {
+   "start": 1.947,
+   "end": 2.434,
+   "word": "dua puluh"
+  },
+  {
+   "start": 2.434,
+   "end": 3.252,
+   "word": "bekal,"
+  },
+  {
+   "start": 3.642,
+   "end": 4.051,
+   "word": "dan"
+  },
+  {
+   "start": 4.051,
+   "end": 4.343,
+   "word": "jam"
+  },
+  {
+   "start": 4.343,
+   "end": 4.596,
+   "word": "makan"
+  },
+  {
+   "start": 4.596,
+   "end": 5.102,
+   "word": "siang"
+  },
+  {
+   "start": 5.102,
+   "end": 5.511,
+   "word": "hanya"
+  },
+  {
+   "start": 5.511,
+   "end": 6.056,
+   "word": "tersisa"
+  },
+  {
+   "start": 6.056,
+   "end": 6.641,
+   "word": "tiga puluh"
+  },
+  {
+   "start": 6.641,
+   "end": 7.575,
+   "word": "menit."
+  },
+  {
+   "start": 7.965,
+   "end": 8.647,
+   "word": "Di kantin"
+  },
+  {
+   "start": 8.647,
+   "end": 9.075,
+   "word": "kantor"
+  },
+  {
+   "start": 9.075,
+   "end": 9.27,
+   "word": "di"
+  },
+  {
+   "start": 9.27,
+   "end": 9.757,
+   "word": "Denpasar,"
+  },
+  {
+   "start": 10.458,
+   "end": 10.906,
+   "word": "antrean"
+  },
+  {
+   "start": 10.906,
+   "end": 11.217,
+   "word": "mulai"
+  },
+  {
+   "start": 11.217,
+   "end": 11.782,
+   "word": "memanjang"
+  },
+  {
+   "start": 11.782,
+   "end": 12.483,
+   "word": "dan"
+  },
+  {
+   "start": 12.483,
+   "end": 12.853,
+   "word": "semua"
+  },
+  {
+   "start": 12.853,
+   "end": 13.301,
+   "word": "orang"
+  },
+  {
+   "start": 13.301,
+   "end": 13.924,
+   "word": "menatap"
+  },
+  {
+   "start": 13.924,
+   "end": 14.294,
+   "word": "bekalnya"
+  },
+  {
+   "start": 14.294,
+   "end": 14.567,
+   "word": "yang"
+  },
+  {
+   "start": 14.567,
+   "end": 15.015,
+   "word": "dingin."
+  },
+  {
+   "start": 15.794,
+   "end": 16.28,
+   "word": "Sari"
+  },
+  {
+   "start": 16.28,
+   "end": 17.001,
+   "word": "mengusulkan"
+  },
+  {
+   "start": 17.001,
+   "end": 17.488,
+   "word": "giliran"
+  },
+  {
+   "start": 17.488,
+   "end": 17.819,
+   "word": "dua"
+  },
+  {
+   "start": 17.819,
+   "end": 18.247,
+   "word": "menit"
+  },
+  {
+   "start": 18.247,
+   "end": 18.364,
+   "word": "per"
+  },
+  {
+   "start": 18.364,
+   "end": 18.754,
+   "word": "orang,"
+  },
+  {
+   "start": 19.241,
+   "end": 19.533,
+   "word": "yang"
+  },
+  {
+   "start": 19.533,
+   "end": 19.942,
+   "word": "bekalnya"
+  },
+  {
+   "start": 19.942,
+   "end": 20.292,
+   "word": "sudah"
+  },
+  {
+   "start": 20.292,
+   "end": 20.818,
+   "word": "hangat"
+  },
+  {
+   "start": 20.818,
+   "end": 21.383,
+   "word": "langsung"
+  },
+  {
+   "start": 21.383,
+   "end": 21.87,
+   "word": "minggir."
+  },
+  {
+   "start": 22.707,
+   "end": 23.174,
+   "word": "Awalnya"
+  },
+  {
+   "start": 23.174,
+   "end": 23.447,
+   "word": "ada"
+  },
+  {
+   "start": 23.447,
+   "end": 23.622,
+   "word": "yang"
+  },
+  {
+   "start": 23.622,
+   "end": 23.973,
+   "word": "protes,"
+  },
+  {
+   "start": 24.518,
+   "end": 25.063,
+   "word": "tetapi"
+  },
+  {
+   "start": 25.063,
+   "end": 25.648,
+   "word": "antrean"
+  },
+  {
+   "start": 25.648,
+   "end": 26.095,
+   "word": "justru"
+  },
+  {
+   "start": 26.095,
+   "end": 26.543,
+   "word": "bergerak"
+  },
+  {
+   "start": 26.543,
+   "end": 26.719,
+   "word": "lebih"
+  },
+  {
+   "start": 26.719,
+   "end": 27.186,
+   "word": "cepat."
+  },
+  {
+   "start": 27.186,
+   "end": 28.471,
+   "word": "Besoknya,"
+  },
+  {
+   "start": 28.9,
+   "end": 29.231,
+   "word": "aturan"
+  },
+  {
+   "start": 29.231,
+   "end": 29.484,
+   "word": "dua"
+  },
+  {
+   "start": 29.484,
+   "end": 29.815,
+   "word": "menit"
+  },
+  {
+   "start": 29.815,
+   "end": 30.029,
+   "word": "itu"
+  },
+  {
+   "start": 30.029,
+   "end": 30.652,
+   "word": "ditempel"
+  },
+  {
+   "start": 30.652,
+   "end": 30.808,
+   "word": "di"
+  },
+  {
+   "start": 30.808,
+   "end": 31.139,
+   "word": "dinding"
+  },
+  {
+   "start": 31.139,
+   "end": 31.704,
+   "word": "kantin."
+  },
+  {
+   "start": 32.366,
+   "end": 33.087,
+   "word": "Kadang"
+  },
+  {
+   "start": 33.087,
+   "end": 33.612,
+   "word": "solusi"
+  },
+  {
+   "start": 33.612,
+   "end": 33.982,
+   "word": "kantor"
+  },
+  {
+   "start": 33.982,
+   "end": 34.45,
+   "word": "terbaik"
+  },
+  {
+   "start": 34.45,
+   "end": 34.976,
+   "word": "lahir"
+  },
+  {
+   "start": 34.976,
+   "end": 35.209,
+   "word": "dari"
+  },
+  {
+   "start": 35.209,
+   "end": 35.54,
+   "word": "perut"
+  },
+  {
+   "start": 35.54,
+   "end": 35.657,
+   "word": "yang"
+  },
+  {
+   "start": 35.657,
+   "end": 36.125,
+   "word": "lapar."
+  },
+  {
+   "start": 36.67,
+   "end": 36.904,
+   "word": "Di"
+  },
+  {
+   "start": 36.904,
+   "end": 37.507,
+   "word": "kantormu,"
+  },
+  {
+   "start": 37.916,
+   "end": 38.247,
+   "word": "antre"
+  },
+  {
+   "start": 38.247,
+   "end": 38.773,
+   "word": "microwave"
+  },
+  {
+   "start": 38.773,
+   "end": 39.299,
+   "word": "diatur"
+  },
+  {
+   "start": 39.299,
+   "end": 39.942,
+   "word": "bergiliran"
+  },
+  {
+   "start": 39.942,
+   "end": 40.409,
+   "word": "atau"
+  },
+  {
+   "start": 40.409,
+   "end": 40.837,
+   "word": "siapa"
+  },
+  {
+   "start": 40.837,
+   "end": 41.207,
+   "word": "cepat"
+  },
+  {
+   "start": 41.207,
+   "end": 41.363,
+   "word": "dia"
+  },
+  {
+   "start": 41.363,
+   "end": 41.675,
+   "word": "dapat?"
+  }
+ ]
+}
