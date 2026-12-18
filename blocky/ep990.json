@@ -42,7 +42,7 @@
  "story_prop": "tumbler",
  "cards": [
   [
-   "900 ML HANDLE",
+   "GALON TIAP DIVISI",
    0.38,
    0.58,
    "#9fd8ff"
@@ -69,7 +69,7 @@
    "type": "conflict",
    "w": 1,
    "moods": [
-    "worried",
+    "angry",
     "firm",
     "shock"
    ],
@@ -150,477 +150,522 @@
   }
  ],
  "fix": {},
- "dur": 30.07,
+ "dur": 32.315,
  "wordsData": [
   {
-   "word": "Jam",
+   "word": "Senin",
    "start": 0.15,
-   "end": 0.37
-  },
-  {
-   "word": "sepuluh",
-   "start": 0.405,
-   "end": 0.72
+   "end": 0.375
   },
   {
    "word": "pagi,",
-   "start": 0.755,
-   "end": 0.98
+   "start": 0.41,
+   "end": 0.635
   },
   {
-   "word": "es",
-   "start": 1.015,
-   "end": 1.235
+   "word": "air",
+   "start": 0.67,
+   "end": 0.89
   },
   {
-   "word": "teh",
-   "start": 1.27,
-   "end": 1.49
+   "word": "minum",
+   "start": 0.925,
+   "end": 1.15
   },
   {
-   "word": "Dimas",
-   "start": 1.525,
-   "end": 1.75
-  },
-  {
-   "word": "sudah",
-   "start": 1.785,
-   "end": 2.01
-  },
-  {
-   "word": "hangat.",
-   "start": 2.045,
-   "end": 2.36
-  },
-  {
-   "word": "Padahal",
-   "start": 2.395,
-   "end": 2.71
-  },
-  {
-   "word": "rapat",
-   "start": 2.745,
-   "end": 2.97
-  },
-  {
-   "word": "belum",
-   "start": 3.005,
-   "end": 3.23
-  },
-  {
-   "word": "selesai,",
-   "start": 3.265,
-   "end": 3.625
-  },
-  {
-   "word": "antrean",
-   "start": 3.66,
-   "end": 3.975
-  },
-  {
-   "word": "dispenser",
-   "start": 4.01,
-   "end": 4.415
-  },
-  {
-   "word": "masih",
-   "start": 4.45,
-   "end": 4.675
-  },
-  {
-   "word": "panjang.",
-   "start": 4.71,
-   "end": 5.07
-  },
-  {
-   "word": "Rani",
-   "start": 5.105,
-   "end": 5.325
-  },
-  {
-   "word": "menunjuk",
-   "start": 5.36,
-   "end": 5.72
-  },
-  {
-   "word": "tumbler",
-   "start": 5.755,
-   "end": 6.07
+   "word": "kemasan",
+   "start": 1.185,
+   "end": 1.5
   },
   {
    "word": "di",
-   "start": 6.105,
-   "end": 6.325
+   "start": 1.535,
+   "end": 1.755
   },
   {
-   "word": "mejanya.",
-   "start": 6.36,
-   "end": 6.72
+   "word": "kantor",
+   "start": 1.79,
+   "end": 2.06
   },
   {
-   "word": "Isinya",
-   "start": 6.755,
-   "end": 7.025
+   "word": "Dimas",
+   "start": 2.095,
+   "end": 2.32
   },
   {
-   "word": "sembilan",
-   "start": 7.06,
-   "end": 7.42
+   "word": "hilang.",
+   "start": 2.355,
+   "end": 2.67
   },
   {
-   "word": "ratus",
-   "start": 7.455,
-   "end": 7.68
+   "word": "Perusahaan",
+   "start": 2.705,
+   "end": 3.155
   },
   {
-   "word": "mili,",
-   "start": 7.715,
-   "end": 7.94
+   "word": "sedang",
+   "start": 3.19,
+   "end": 3.46
   },
   {
-   "word": "ada",
-   "start": 7.975,
-   "end": 8.195
+   "word": "menghemat",
+   "start": 3.495,
+   "end": 3.9
+  },
+  {
+   "word": "budget,",
+   "start": 3.935,
+   "end": 4.25
+  },
+  {
+   "word": "semua",
+   "start": 4.285,
+   "end": 4.51
+  },
+  {
+   "word": "karyawan",
+   "start": 4.545,
+   "end": 4.905
+  },
+  {
+   "word": "diminta",
+   "start": 4.94,
+   "end": 5.255
+  },
+  {
+   "word": "membawa",
+   "start": 5.29,
+   "end": 5.605
+  },
+  {
+   "word": "tumbler,",
+   "start": 5.64,
+   "end": 6.0
+  },
+  {
+   "word": "lalu",
+   "start": 6.035,
+   "end": 6.255
+  },
+  {
+   "word": "galon",
+   "start": 6.29,
+   "end": 6.515
+  },
+  {
+   "word": "dan",
+   "start": 6.55,
+   "end": 6.77
+  },
+  {
+   "word": "dispenser",
+   "start": 6.805,
+   "end": 7.21
+  },
+  {
+   "word": "dipasang",
+   "start": 7.245,
+   "end": 7.605
+  },
+  {
+   "word": "di",
+   "start": 7.64,
+   "end": 7.86
+  },
+  {
+   "word": "setiap",
+   "start": 7.895,
+   "end": 8.165
+  },
+  {
+   "word": "divisi.",
+   "start": 8.2,
+   "end": 8.515
+  },
+  {
+   "word": "Awalnya",
+   "start": 8.55,
+   "end": 8.865
+  },
+  {
+   "word": "Dimas",
+   "start": 8.9,
+   "end": 9.125
+  },
+  {
+   "word": "mengeluh,",
+   "start": 9.16,
+   "end": 9.565
+  },
+  {
+   "word": "tetapi",
+   "start": 9.6,
+   "end": 9.87
+  },
+  {
+   "word": "tumbler",
+   "start": 9.905,
+   "end": 10.22
   },
   {
    "word": "handle",
-   "start": 8.23,
-   "end": 8.5
+   "start": 10.255,
+   "end": 10.525
   },
   {
-   "word": "dan",
-   "start": 8.535,
-   "end": 8.755
+   "word": "sembilan",
+   "start": 10.56,
+   "end": 10.92
   },
   {
-   "word": "sedotan,",
-   "start": 8.79,
-   "end": 9.15
+   "word": "ratus",
+   "start": 10.955,
+   "end": 11.18
   },
   {
-   "word": "jadi",
-   "start": 9.185,
-   "end": 9.405
+   "word": "mili",
+   "start": 11.215,
+   "end": 11.435
+  },
+  {
+   "word": "ini",
+   "start": 11.47,
+   "end": 11.69
   },
   {
    "word": "gampang",
-   "start": 9.44,
-   "end": 9.755
+   "start": 11.725,
+   "end": 12.04
   },
   {
    "word": "dibawa",
-   "start": 9.79,
-   "end": 10.06
+   "start": 12.075,
+   "end": 12.345
   },
   {
-   "word": "pindah",
-   "start": 10.095,
-   "end": 10.365
-  },
-  {
-   "word": "ruangan.",
-   "start": 10.4,
-   "end": 10.76
-  },
-  {
-   "word": "Badan",
-   "start": 10.795,
-   "end": 11.02
-  },
-  {
-   "word": "stainless",
-   "start": 11.055,
-   "end": 11.46
-  },
-  {
-   "word": "vacuum",
-   "start": 11.495,
-   "end": 11.765
-  },
-  {
-   "word": "insulated",
-   "start": 11.8,
-   "end": 12.205
-  },
-  {
-   "word": "membantu",
-   "start": 12.24,
+   "word": "dari",
+   "start": 12.38,
    "end": 12.6
   },
   {
-   "word": "minuman",
+   "word": "meja",
    "start": 12.635,
-   "end": 12.95
+   "end": 12.855
   },
   {
-   "word": "tetap",
-   "start": 12.985,
-   "end": 13.21
+   "word": "ke",
+   "start": 12.89,
+   "end": 13.11
   },
   {
-   "word": "dingin,",
-   "start": 13.245,
-   "end": 13.56
+   "word": "ruang",
+   "start": 13.145,
+   "end": 13.37
   },
   {
-   "word": "dan",
-   "start": 13.595,
-   "end": 13.815
+   "word": "rapat.",
+   "start": 13.405,
+   "end": 13.675
   },
   {
-   "word": "seal-nya",
-   "start": 13.85,
-   "end": 14.21
+   "word": "Ada",
+   "start": 13.71,
+   "end": 13.93
   },
   {
-   "word": "dibuat",
-   "start": 14.245,
-   "end": 14.515
+   "word": "sedotan,",
+   "start": 13.965,
+   "end": 14.325
   },
   {
-   "word": "anti",
-   "start": 14.55,
-   "end": 14.77
+   "word": "badan",
+   "start": 14.36,
+   "end": 14.585
   },
   {
-   "word": "bocor.",
-   "start": 14.805,
-   "end": 15.075
+   "word": "stainless",
+   "start": 14.62,
+   "end": 15.025
   },
   {
-   "word": "Buat",
-   "start": 15.11,
+   "word": "vacuum",
+   "start": 15.06,
    "end": 15.33
   },
   {
-   "word": "pekerja",
+   "word": "insulated",
    "start": 15.365,
-   "end": 15.68
+   "end": 15.77
   },
   {
-   "word": "yang",
-   "start": 15.715,
-   "end": 15.935
+   "word": "membantu",
+   "start": 15.805,
+   "end": 16.165
   },
   {
-   "word": "sering",
-   "start": 15.97,
-   "end": 16.24
+   "word": "minuman",
+   "start": 16.2,
+   "end": 16.515
   },
   {
-   "word": "berpindah",
-   "start": 16.275,
-   "end": 16.68
+   "word": "tetap",
+   "start": 16.55,
+   "end": 16.775
   },
   {
-   "word": "tempat,",
-   "start": 16.715,
-   "end": 17.03
+   "word": "dingin,",
+   "start": 16.81,
+   "end": 17.125
   },
   {
-   "word": "kapasitas",
-   "start": 17.065,
-   "end": 17.47
+   "word": "dan",
+   "start": 17.16,
+   "end": 17.38
   },
   {
-   "word": "besar",
-   "start": 17.505,
-   "end": 17.73
+   "word": "seal-nya",
+   "start": 17.415,
+   "end": 17.775
   },
   {
-   "word": "berarti",
-   "start": 17.765,
+   "word": "dibuat",
+   "start": 17.81,
    "end": 18.08
   },
   {
-   "word": "tidak",
+   "word": "anti",
    "start": 18.115,
-   "end": 18.34
+   "end": 18.335
   },
   {
-   "word": "bolak-balik",
-   "start": 18.375,
-   "end": 18.855
+   "word": "bocor.",
+   "start": 18.37,
+   "end": 18.64
   },
   {
-   "word": "isi",
-   "start": 18.89,
-   "end": 19.11
+   "word": "Isi",
+   "start": 18.675,
+   "end": 18.895
   },
   {
-   "word": "ulang.",
-   "start": 19.145,
-   "end": 19.415
+   "word": "ulang",
+   "start": 18.93,
+   "end": 19.155
+  },
+  {
+   "word": "tinggal",
+   "start": 19.19,
+   "end": 19.505
+  },
+  {
+   "word": "jalan",
+   "start": 19.54,
+   "end": 19.765
+  },
+  {
+   "word": "ke",
+   "start": 19.8,
+   "end": 20.02
+  },
+  {
+   "word": "dispenser",
+   "start": 20.055,
+   "end": 20.46
+  },
+  {
+   "word": "divisi,",
+   "start": 20.495,
+   "end": 20.81
+  },
+  {
+   "word": "tidak",
+   "start": 20.845,
+   "end": 21.07
+  },
+  {
+   "word": "perlu",
+   "start": 21.105,
+   "end": 21.33
+  },
+  {
+   "word": "beli",
+   "start": 21.365,
+   "end": 21.585
+  },
+  {
+   "word": "botol",
+   "start": 21.62,
+   "end": 21.845
+  },
+  {
+   "word": "tiap",
+   "start": 21.88,
+   "end": 22.1
+  },
+  {
+   "word": "hari.",
+   "start": 22.135,
+   "end": 22.36
   },
   {
    "word": "Harga",
-   "start": 19.45,
-   "end": 19.675
+   "start": 22.395,
+   "end": 22.62
   },
   {
    "word": "tampil",
-   "start": 19.71,
-   "end": 19.98
+   "start": 22.655,
+   "end": 22.925
   },
   {
    "word": "saat",
-   "start": 20.015,
-   "end": 20.235
+   "start": 22.96,
+   "end": 23.18
   },
   {
    "word": "dicek",
-   "start": 20.27,
-   "end": 20.495
+   "start": 23.215,
+   "end": 23.44
   },
   {
    "word": "tiga",
-   "start": 20.53,
-   "end": 20.75
+   "start": 23.475,
+   "end": 23.695
   },
   {
    "word": "puluh",
-   "start": 20.785,
-   "end": 21.01
+   "start": 23.73,
+   "end": 23.955
   },
   {
    "word": "sembilan",
-   "start": 21.045,
-   "end": 21.405
+   "start": 23.99,
+   "end": 24.35
   },
   {
    "word": "ribu",
-   "start": 21.44,
-   "end": 21.66
+   "start": 24.385,
+   "end": 24.605
   },
   {
    "word": "sembilan",
-   "start": 21.695,
-   "end": 22.055
+   "start": 24.64,
+   "end": 25.0
   },
   {
    "word": "ratus",
-   "start": 22.09,
-   "end": 22.315
+   "start": 25.035,
+   "end": 25.26
   },
   {
    "word": "rupiah.",
-   "start": 22.35,
-   "end": 22.665
+   "start": 25.295,
+   "end": 25.61
   },
   {
    "word": "Cek",
-   "start": 22.7,
-   "end": 22.92
+   "start": 25.645,
+   "end": 25.865
   },
   {
    "word": "keranjang",
-   "start": 22.955,
-   "end": 23.36
+   "start": 25.9,
+   "end": 26.305
   },
   {
    "word": "kuning,",
-   "start": 23.395,
-   "end": 23.71
-  },
-  {
-   "word": "pastikan",
-   "start": 23.745,
-   "end": 24.105
+   "start": 26.34,
+   "end": 26.655
   },
   {
    "word": "pilih",
-   "start": 24.14,
-   "end": 24.365
-  },
-  {
-   "word": "varian",
-   "start": 24.4,
-   "end": 24.67
+   "start": 26.69,
+   "end": 26.915
   },
   {
    "word": "enam",
-   "start": 24.705,
-   "end": 24.925
+   "start": 26.95,
+   "end": 27.17
   },
   {
    "word": "ratus",
-   "start": 24.96,
-   "end": 25.185
+   "start": 27.205,
+   "end": 27.43
   },
   {
    "word": "atau",
-   "start": 25.22,
-   "end": 25.44
+   "start": 27.465,
+   "end": 27.685
   },
   {
    "word": "sembilan",
-   "start": 25.475,
-   "end": 25.835
+   "start": 27.72,
+   "end": 28.08
   },
   {
    "word": "ratus",
-   "start": 25.87,
-   "end": 26.095
+   "start": 28.115,
+   "end": 28.34
   },
   {
    "word": "mili.",
-   "start": 26.13,
-   "end": 26.355
+   "start": 28.375,
+   "end": 28.6
   },
   {
    "word": "Ini",
-   "start": 26.39,
-   "end": 26.61
+   "start": 28.635,
+   "end": 28.855
   },
   {
    "word": "link",
-   "start": 26.645,
-   "end": 26.865
+   "start": 28.89,
+   "end": 29.11
   },
   {
    "word": "affiliate,",
-   "start": 26.9,
-   "end": 27.35
+   "start": 29.145,
+   "end": 29.595
   },
   {
    "word": "aku",
-   "start": 27.385,
-   "end": 27.605
+   "start": 29.63,
+   "end": 29.85
   },
   {
    "word": "bisa",
-   "start": 27.64,
-   "end": 27.86
+   "start": 29.885,
+   "end": 30.105
   },
   {
    "word": "dapat",
-   "start": 27.895,
-   "end": 28.12
+   "start": 30.14,
+   "end": 30.365
   },
   {
    "word": "komisi.",
-   "start": 28.155,
-   "end": 28.47
+   "start": 30.4,
+   "end": 30.715
   },
   {
    "word": "Setiap",
-   "start": 28.505,
-   "end": 28.775
+   "start": 30.75,
+   "end": 31.02
   },
   {
    "word": "pekerja",
-   "start": 28.81,
-   "end": 29.125
+   "start": 31.055,
+   "end": 31.37
   },
   {
    "word": "punya",
-   "start": 29.16,
-   "end": 29.385
+   "start": 31.405,
+   "end": 31.63
   },
   {
    "word": "cerita.",
-   "start": 29.42,
-   "end": 29.735
+   "start": 31.665,
+   "end": 31.98
   }
  ]
 }
