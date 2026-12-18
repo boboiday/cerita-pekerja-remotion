@@ -1,0 +1,789 @@
+{
+ "ep": 103,
+ "set": "office",
+ "sign": "KANTOR YOGYAKARTA",
+ "signCol": "#14532d",
+ "sky": "#dcfce7",
+ "wall": "#f0fdf4",
+ "accent": "#16a34a",
+ "floor": "#bbf7d0",
+ "cast": [
+  {
+   "name": "Laras",
+   "skin": "#f2b183",
+   "shirt": "#16a34a",
+   "pants": "#173f67",
+   "shoes": "#ffffff",
+   "hair": "#24151d",
+   "hairStyle": "long",
+   "boss": false
+  },
+  {
+   "name": "Pak Hendra",
+   "skin": "#c98a5e",
+   "shirt": "#374151",
+   "pants": "#20263a",
+   "shoes": "#151923",
+   "hair": "#c9ced6",
+   "hairStyle": "short",
+   "boss": true
+  },
+  {
+   "name": "Sinta",
+   "skin": "#e8a06f",
+   "shirt": "#f59e0b",
+   "pants": "#37474f",
+   "shoes": "#263238",
+   "hair": "#181818",
+   "hairStyle": "bun",
+   "boss": false
+  }
+ ],
+ "story_prop": "laptop",
+ "phone": {
+  "title": "Kelas Malam",
+  "lines": [
+   "Belajar data",
+   "Tugas selesai",
+   "Berani coba?"
+  ]
+ },
+ "cards": [
+  [
+   "MULAI LAGI 35",
+   0.35,
+   0.52,
+   "#9fd8ff"
+  ],
+  [
+   "PENGALAMAN IKUT",
+   0.78,
+   0.94,
+   "#ffd166"
+  ]
+ ],
+ "shots": [
+  {
+   "type": "walk_in",
+   "w": 1.0,
+   "moods": [
+    "worried",
+    "calm",
+    "calm"
+   ],
+   "narration": true
+  },
+  {
+   "type": "think_cu",
+   "w": 1.0,
+   "moods": [
+    "think",
+    "calm",
+    "calm"
+   ],
+   "narration": true
+  },
+  {
+   "type": "prop_cu",
+   "w": 1.0,
+   "moods": [
+    "firm",
+    "calm",
+    "shock"
+   ],
+   "narration": true,
+   "prop": "laptop"
+  },
+  {
+   "type": "phone_cu",
+   "w": 1.0,
+   "moods": [
+    "think",
+    "calm",
+    "calm"
+   ],
+   "narration": true
+  },
+  {
+   "type": "desk_talk",
+   "w": 1.0,
+   "moods": [
+    "firm",
+    "firm",
+    "calm"
+   ],
+   "narration": true,
+   "prop": "laptop"
+  },
+  {
+   "type": "present",
+   "w": 1.0,
+   "moods": [
+    "happy",
+    "happy",
+    "shock"
+   ],
+   "narration": true,
+   "prop": "laptop"
+  },
+  {
+   "type": "reaction_cu",
+   "w": 1.0,
+   "moods": [
+    "happy",
+    "shock",
+    "happy"
+   ],
+   "narration": true
+  },
+  {
+   "type": "two_shot",
+   "w": 1.0,
+   "moods": [
+    "happy",
+    "happy",
+    "happy"
+   ],
+   "narration": true
+  },
+  {
+   "type": "closing",
+   "w": 1.0,
+   "moods": [
+    "happy",
+    "happy",
+    "happy"
+   ],
+   "narration": true
+  }
+ ],
+ "fix": {},
+ "dur": 55.029,
+ "wordsData": [
+  {
+   "start": 0.0,
+   "end": 0.39,
+   "word": "Di"
+  },
+  {
+   "start": 0.39,
+   "end": 0.852,
+   "word": "usia"
+  },
+  {
+   "start": 0.852,
+   "end": 1.491,
+   "word": "tiga puluh lima,"
+  },
+  {
+   "start": 2.218,
+   "end": 2.626,
+   "word": "Laras"
+  },
+  {
+   "start": 2.626,
+   "end": 3.336,
+   "word": "meninggalkan"
+  },
+  {
+   "start": 3.336,
+   "end": 3.673,
+   "word": "meja"
+  },
+  {
+   "start": 3.673,
+   "end": 4.011,
+   "word": "admin"
+  },
+  {
+   "start": 4.011,
+   "end": 4.277,
+   "word": "yang"
+  },
+  {
+   "start": 4.277,
+   "end": 4.596,
+   "word": "sudah"
+  },
+  {
+   "start": 4.596,
+   "end": 4.933,
+   "word": "sepuluh"
+  },
+  {
+   "start": 4.933,
+   "end": 5.359,
+   "word": "tahun"
+  },
+  {
+   "start": 5.359,
+   "end": 5.626,
+   "word": "ia"
+  },
+  {
+   "start": 5.626,
+   "end": 6.087,
+   "word": "duduki."
+  },
+  {
+   "start": 6.619,
+   "end": 7.063,
+   "word": "Bukan"
+  },
+  {
+   "start": 7.063,
+   "end": 7.294,
+   "word": "karena"
+  },
+  {
+   "start": 7.294,
+   "end": 7.879,
+   "word": "bosan,"
+  },
+  {
+   "start": 8.252,
+   "end": 8.607,
+   "word": "tetapi"
+  },
+  {
+   "start": 8.607,
+   "end": 8.838,
+   "word": "karena"
+  },
+  {
+   "start": 8.838,
+   "end": 9.157,
+   "word": "ia"
+  },
+  {
+   "start": 9.157,
+   "end": 9.512,
+   "word": "ingin"
+  },
+  {
+   "start": 9.512,
+   "end": 9.973,
+   "word": "belajar"
+  },
+  {
+   "start": 9.973,
+   "end": 10.488,
+   "word": "membaca"
+  },
+  {
+   "start": 10.488,
+   "end": 10.79,
+   "word": "data"
+  },
+  {
+   "start": 10.79,
+   "end": 11.5,
+   "word": "penjualan."
+  },
+  {
+   "start": 12.032,
+   "end": 12.511,
+   "word": "Setiap"
+  },
+  {
+   "start": 12.511,
+   "end": 12.937,
+   "word": "malam,"
+  },
+  {
+   "start": 13.256,
+   "end": 13.594,
+   "word": "sesudah"
+  },
+  {
+   "start": 13.594,
+   "end": 13.949,
+   "word": "pulang"
+  },
+  {
+   "start": 13.949,
+   "end": 14.126,
+   "word": "dari"
+  },
+  {
+   "start": 14.126,
+   "end": 14.587,
+   "word": "kantor"
+  },
+  {
+   "start": 14.587,
+   "end": 14.729,
+   "word": "di"
+  },
+  {
+   "start": 14.729,
+   "end": 15.386,
+   "word": "Yogyakarta,"
+  },
+  {
+   "start": 15.865,
+   "end": 16.06,
+   "word": "ia"
+  },
+  {
+   "start": 16.06,
+   "end": 16.451,
+   "word": "membuka"
+  },
+  {
+   "start": 16.451,
+   "end": 16.859,
+   "word": "laptop"
+  },
+  {
+   "start": 16.859,
+   "end": 17.125,
+   "word": "dan"
+  },
+  {
+   "start": 17.125,
+   "end": 17.64,
+   "word": "mengikuti"
+  },
+  {
+   "start": 17.64,
+   "end": 18.03,
+   "word": "kelas"
+  },
+  {
+   "start": 18.03,
+   "end": 18.421,
+   "word": "daring."
+  },
+  {
+   "start": 18.988,
+   "end": 19.485,
+   "word": "Awalnya"
+  },
+  {
+   "start": 19.485,
+   "end": 19.823,
+   "word": "ia"
+  },
+  {
+   "start": 19.823,
+   "end": 20.373,
+   "word": "tertinggal"
+  },
+  {
+   "start": 20.373,
+   "end": 20.621,
+   "word": "dari"
+  },
+  {
+   "start": 20.621,
+   "end": 21.012,
+   "word": "peserta"
+  },
+  {
+   "start": 21.012,
+   "end": 21.295,
+   "word": "yang"
+  },
+  {
+   "start": 21.295,
+   "end": 21.65,
+   "word": "jauh"
+  },
+  {
+   "start": 21.65,
+   "end": 21.846,
+   "word": "lebih"
+  },
+  {
+   "start": 21.846,
+   "end": 22.218,
+   "word": "muda."
+  },
+  {
+   "start": 22.218,
+   "end": 23.177,
+   "word": "Namun,"
+  },
+  {
+   "start": 23.283,
+   "end": 23.673,
+   "word": "pengalaman"
+  },
+  {
+   "start": 23.673,
+   "end": 24.099,
+   "word": "admin"
+  },
+  {
+   "start": 24.099,
+   "end": 24.685,
+   "word": "membuatnya"
+  },
+  {
+   "start": 24.685,
+   "end": 25.129,
+   "word": "teliti,"
+  },
+  {
+   "start": 25.626,
+   "end": 26.016,
+   "word": "rapi,"
+  },
+  {
+   "start": 26.406,
+   "end": 26.477,
+   "word": "dan"
+  },
+  {
+   "start": 26.477,
+   "end": 26.886,
+   "word": "paham"
+  },
+  {
+   "start": 26.886,
+   "end": 27.418,
+   "word": "masalah"
+  },
+  {
+   "start": 27.418,
+   "end": 27.773,
+   "word": "nyata di"
+  },
+  {
+   "start": 27.773,
+   "end": 28.217,
+   "word": "lapangan."
+  },
+  {
+   "start": 28.731,
+   "end": 29.033,
+   "word": "Tiga"
+  },
+  {
+   "start": 29.033,
+   "end": 29.335,
+   "word": "bulan"
+  },
+  {
+   "start": 29.335,
+   "end": 29.867,
+   "word": "kemudian,"
+  },
+  {
+   "start": 30.151,
+   "end": 30.311,
+   "word": "ia"
+  },
+  {
+   "start": 30.311,
+   "end": 30.967,
+   "word": "menunjukkan"
+  },
+  {
+   "start": 30.967,
+   "end": 31.251,
+   "word": "pola"
+  },
+  {
+   "start": 31.251,
+   "end": 31.819,
+   "word": "penjualan"
+  },
+  {
+   "start": 31.819,
+   "end": 31.996,
+   "word": "yang"
+  },
+  {
+   "start": 31.996,
+   "end": 32.351,
+   "word": "selama"
+  },
+  {
+   "start": 32.351,
+   "end": 32.671,
+   "word": "ini"
+  },
+  {
+   "start": 32.671,
+   "end": 32.955,
+   "word": "tidak"
+  },
+  {
+   "start": 32.955,
+   "end": 33.452,
+   "word": "disadari"
+  },
+  {
+   "start": 33.452,
+   "end": 33.878,
+   "word": "timnya."
+  },
+  {
+   "start": 34.374,
+   "end": 34.907,
+   "word": "Atasannya"
+  },
+  {
+   "start": 34.907,
+   "end": 35.404,
+   "word": "terkejut,"
+  },
+  {
+   "start": 35.723,
+   "end": 36.043,
+   "word": "lalu"
+  },
+  {
+   "start": 36.043,
+   "end": 36.486,
+   "word": "memberinya"
+  },
+  {
+   "start": 36.486,
+   "end": 37.178,
+   "word": "kesempatan"
+  },
+  {
+   "start": 37.178,
+   "end": 37.533,
+   "word": "pindah"
+  },
+  {
+   "start": 37.533,
+   "end": 37.888,
+   "word": "bidang."
+  },
+  {
+   "start": 38.314,
+   "end": 38.687,
+   "word": "Mulai"
+  },
+  {
+   "start": 38.687,
+   "end": 39.006,
+   "word": "lagi"
+  },
+  {
+   "start": 39.006,
+   "end": 39.272,
+   "word": "memang"
+  },
+  {
+   "start": 39.272,
+   "end": 39.929,
+   "word": "menakutkan,"
+  },
+  {
+   "start": 40.302,
+   "end": 40.603,
+   "word": "tetapi"
+  },
+  {
+   "start": 40.603,
+   "end": 41.047,
+   "word": "pengalaman"
+  },
+  {
+   "start": 41.047,
+   "end": 41.331,
+   "word": "lama"
+  },
+  {
+   "start": 41.331,
+   "end": 41.615,
+   "word": "tidak"
+  },
+  {
+   "start": 41.615,
+   "end": 42.076,
+   "word": "hilang,"
+  },
+  {
+   "start": 42.396,
+   "end": 42.555,
+   "word": "ia"
+  },
+  {
+   "start": 42.555,
+   "end": 42.857,
+   "word": "ikut"
+  },
+  {
+   "start": 42.857,
+   "end": 43.372,
+   "word": "berpindah"
+  },
+  {
+   "start": 43.372,
+   "end": 44.082,
+   "word": "bersamamu."
+  },
+  {
+   "start": 44.082,
+   "end": 45.004,
+   "word": "Usia"
+  },
+  {
+   "start": 45.004,
+   "end": 45.235,
+   "word": "bukan"
+  },
+  {
+   "start": 45.235,
+   "end": 45.714,
+   "word": "alasan"
+  },
+  {
+   "start": 45.714,
+   "end": 46.087,
+   "word": "berhenti"
+  },
+  {
+   "start": 46.087,
+   "end": 46.566,
+   "word": "belajar,"
+  },
+  {
+   "start": 46.886,
+   "end": 47.134,
+   "word": "selama"
+  },
+  {
+   "start": 47.134,
+   "end": 47.436,
+   "word": "kamu"
+  },
+  {
+   "start": 47.436,
+   "end": 47.631,
+   "word": "mau"
+  },
+  {
+   "start": 47.631,
+   "end": 48.021,
+   "word": "mulai"
+  },
+  {
+   "start": 48.021,
+   "end": 48.217,
+   "word": "dengan"
+  },
+  {
+   "start": 48.217,
+   "end": 48.625,
+   "word": "langkah"
+  },
+  {
+   "start": 48.625,
+   "end": 49.033,
+   "word": "kecil."
+  },
+  {
+   "start": 49.565,
+   "end": 49.831,
+   "word": "Kalau"
+  },
+  {
+   "start": 49.831,
+   "end": 50.169,
+   "word": "harus"
+  },
+  {
+   "start": 50.169,
+   "end": 50.488,
+   "word": "mulai"
+  },
+  {
+   "start": 50.488,
+   "end": 50.79,
+   "word": "lagi"
+  },
+  {
+   "start": 50.79,
+   "end": 50.967,
+   "word": "di"
+  },
+  {
+   "start": 50.967,
+   "end": 51.287,
+   "word": "usia"
+  },
+  {
+   "start": 51.287,
+   "end": 51.713,
+   "word": "tiga puluh lima,"
+  },
+  {
+   "start": 52.351,
+   "end": 52.582,
+   "word": "kamu"
+  },
+  {
+   "start": 52.582,
+   "end": 52.902,
+   "word": "berani"
+  },
+  {
+   "start": 52.902,
+   "end": 53.239,
+   "word": "pindah"
+  },
+  {
+   "start": 53.239,
+   "end": 53.629,
+   "word": "bidang"
+  },
+  {
+   "start": 53.629,
+   "end": 53.86,
+   "word": "atau"
+  },
+  {
+   "start": 53.86,
+   "end": 54.232,
+   "word": "tetap"
+  },
+  {
+   "start": 54.232,
+   "end": 54.339,
+   "word": "di"
+  },
+  {
+   "start": 54.339,
+   "end": 54.516,
+   "word": "zona"
+  },
+  {
+   "start": 54.516,
+   "end": 54.783,
+   "word": "aman?"
+  }
+ ],
+ "laptop": {
+  "title": "DATA PENJUALAN",
+  "headers": [
+   "Bulan",
+   "Tren"
+  ],
+  "rows": [
+   [
+    "Januari",
+    "Naik"
+   ],
+   [
+    "Februari",
+    "Naik"
+   ],
+   [
+    "Maret",
+    "Stabil"
+   ]
+  ],
+  "highlight": [
+   0,
+   1
+  ]
+ }
+}
