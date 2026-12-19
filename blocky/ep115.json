@@ -1,0 +1,714 @@
+{
+ "ep": 115,
+ "set": "office",
+ "sign": "KANTOR JAKARTA",
+ "signCol": "#1e40af",
+ "sky": "#dbeafe",
+ "wall": "#eff6ff",
+ "accent": "#2563eb",
+ "floor": "#bfdbfe",
+ "cast": [
+  {
+   "name": "Bima",
+   "skin": "#e8a06f",
+   "shirt": "#2563eb",
+   "pants": "#263238",
+   "shoes": "#151923",
+   "hair": "#181818",
+   "hairStyle": "short",
+   "boss": false
+  },
+  {
+   "name": "Bu Sari",
+   "skin": "#f2b183",
+   "shirt": "#374151",
+   "pants": "#20263a",
+   "shoes": "#151923",
+   "hair": "#24151d",
+   "hairStyle": "bun",
+   "boss": true
+  },
+  {
+   "name": "Galih",
+   "skin": "#c98a5e",
+   "shirt": "#06d6a0",
+   "pants": "#37474f",
+   "shoes": "#ffffff",
+   "hair": "#3a2418",
+   "hairStyle": "cap",
+   "boss": false
+  }
+ ],
+ "story_prop": "laptop",
+ "phone": {
+  "title": "Grup Kantor",
+  "lines": [
+   "Email siapa itu?",
+   "Semua dapat",
+   "Bima, ke ruangan saya"
+  ]
+ },
+ "cards": [
+  [
+   "SALAH KIRIM EMAIL",
+   0.4,
+   0.58,
+   "#9fd8ff"
+  ],
+  [
+   "BERANI MENGAKUI",
+   0.8,
+   0.95,
+   "#ffd166"
+  ]
+ ],
+ "shots": [
+  {
+   "type": "phone_cu",
+   "w": 1.0,
+   "moods": [
+    "shock",
+    "calm",
+    "shock"
+   ],
+   "narration": true
+  },
+  {
+   "type": "shock_cu",
+   "w": 1.0,
+   "moods": [
+    "shock",
+    "firm",
+    "shock"
+   ],
+   "narration": true
+  },
+  {
+   "type": "prop_cu",
+   "w": 1.0,
+   "moods": [
+    "worried",
+    "calm",
+    "calm"
+   ],
+   "narration": true,
+   "prop": "laptop"
+  },
+  {
+   "type": "desk_talk",
+   "w": 1.0,
+   "moods": [
+    "worried",
+    "firm",
+    "calm"
+   ],
+   "narration": true,
+   "prop": "laptop"
+  },
+  {
+   "type": "conflict",
+   "w": 1.0,
+   "moods": [
+    "firm",
+    "firm",
+    "worried"
+   ],
+   "narration": true
+  },
+  {
+   "type": "present",
+   "w": 1.0,
+   "moods": [
+    "happy",
+    "happy",
+    "shock"
+   ],
+   "narration": true,
+   "prop": "laptop"
+  },
+  {
+   "type": "reaction_cu",
+   "w": 1.0,
+   "moods": [
+    "happy",
+    "happy",
+    "shock"
+   ],
+   "narration": true
+  },
+  {
+   "type": "group",
+   "w": 1.0,
+   "moods": [
+    "happy",
+    "happy",
+    "happy"
+   ],
+   "narration": true
+  },
+  {
+   "type": "closing",
+   "w": 1.0,
+   "moods": [
+    "happy",
+    "happy",
+    "happy"
+   ],
+   "narration": true
+  }
+ ],
+ "fix": {},
+ "dur": 55.022,
+ "wordsData": [
+  {
+   "start": 0.0,
+   "end": 0.666,
+   "word": "Email"
+  },
+  {
+   "start": 0.666,
+   "end": 1.104,
+   "word": "keluhan"
+  },
+  {
+   "start": 1.104,
+   "end": 1.579,
+   "word": "Bima"
+  },
+  {
+   "start": 1.579,
+   "end": 2.226,
+   "word": "terkirim"
+  },
+  {
+   "start": 2.226,
+   "end": 3.026,
+   "word": "ke seluruh"
+  },
+  {
+   "start": 3.026,
+   "end": 3.52,
+   "word": "kantor,"
+  },
+  {
+   "start": 3.863,
+   "end": 4.491,
+   "word": "termasuk"
+  },
+  {
+   "start": 4.491,
+   "end": 5.081,
+   "word": "atasannya"
+  },
+  {
+   "start": 5.081,
+   "end": 5.519,
+   "word": "sendiri."
+  },
+  {
+   "start": 6.375,
+   "end": 6.851,
+   "word": "Ia"
+  },
+  {
+   "start": 6.851,
+   "end": 7.307,
+   "word": "menulis"
+  },
+  {
+   "start": 7.307,
+   "end": 7.688,
+   "word": "keluhan"
+  },
+  {
+   "start": 7.688,
+   "end": 8.202,
+   "word": "soal"
+  },
+  {
+   "start": 8.202,
+   "end": 8.601,
+   "word": "rapat"
+  },
+  {
+   "start": 8.601,
+   "end": 8.773,
+   "word": "yang"
+  },
+  {
+   "start": 8.773,
+   "end": 9.248,
+   "word": "selalu"
+  },
+  {
+   "start": 9.248,
+   "end": 9.686,
+   "word": "molor,"
+  },
+  {
+   "start": 10.162,
+   "end": 10.733,
+   "word": "bermaksud"
+  },
+  {
+   "start": 10.733,
+   "end": 11.113,
+   "word": "mengirim"
+  },
+  {
+   "start": 11.113,
+   "end": 11.304,
+   "word": "ke"
+  },
+  {
+   "start": 11.304,
+   "end": 11.551,
+   "word": "satu"
+  },
+  {
+   "start": 11.551,
+   "end": 12.027,
+   "word": "teman"
+  },
+  {
+   "start": 12.027,
+   "end": 12.807,
+   "word": "tetapi"
+  },
+  {
+   "start": 12.807,
+   "end": 13.359,
+   "word": "jarinya"
+  },
+  {
+   "start": 13.359,
+   "end": 13.93,
+   "word": "memilih"
+  },
+  {
+   "start": 13.93,
+   "end": 14.253,
+   "word": "semua"
+  },
+  {
+   "start": 14.253,
+   "end": 14.71,
+   "word": "staf."
+  },
+  {
+   "start": 15.566,
+   "end": 16.023,
+   "word": "Dalam"
+  },
+  {
+   "start": 16.023,
+   "end": 16.308,
+   "word": "lima"
+  },
+  {
+   "start": 16.308,
+   "end": 16.689,
+   "word": "menit"
+  },
+  {
+   "start": 16.689,
+   "end": 17.583,
+   "word": "ponselnya"
+  },
+  {
+   "start": 17.583,
+   "end": 18.192,
+   "word": "bergetar"
+  },
+  {
+   "start": 18.192,
+   "end": 18.63,
+   "word": "tanpa"
+  },
+  {
+   "start": 18.63,
+   "end": 18.934,
+   "word": "henti."
+  },
+  {
+   "start": 19.81,
+   "end": 20.228,
+   "word": "Bima"
+  },
+  {
+   "start": 20.228,
+   "end": 20.438,
+   "word": "bisa"
+  },
+  {
+   "start": 20.438,
+   "end": 20.856,
+   "word": "saja"
+  },
+  {
+   "start": 20.856,
+   "end": 21.332,
+   "word": "pura-pura"
+  },
+  {
+   "start": 21.332,
+   "end": 21.579,
+   "word": "tidak"
+  },
+  {
+   "start": 21.579,
+   "end": 21.979,
+   "word": "tahu,"
+  },
+  {
+   "start": 22.417,
+   "end": 22.912,
+   "word": "tetapi"
+  },
+  {
+   "start": 22.912,
+   "end": 23.178,
+   "word": "ia"
+  },
+  {
+   "start": 23.178,
+   "end": 23.73,
+   "word": "memilih"
+  },
+  {
+   "start": 23.73,
+   "end": 24.129,
+   "word": "datang"
+  },
+  {
+   "start": 24.129,
+   "end": 24.282,
+   "word": "ke"
+  },
+  {
+   "start": 24.282,
+   "end": 24.548,
+   "word": "ruangan"
+  },
+  {
+   "start": 24.548,
+   "end": 25.1,
+   "word": "Bu Sari"
+  },
+  {
+   "start": 25.1,
+   "end": 25.69,
+   "word": "dan"
+  },
+  {
+   "start": 25.69,
+   "end": 26.185,
+   "word": "mengakui"
+  },
+  {
+   "start": 26.185,
+   "end": 26.908,
+   "word": "kesalahannya."
+  },
+  {
+   "start": 27.755,
+   "end": 28.164,
+   "word": "Ia"
+  },
+  {
+   "start": 28.164,
+   "end": 28.354,
+   "word": "juga"
+  },
+  {
+   "start": 28.354,
+   "end": 28.754,
+   "word": "mengirim"
+  },
+  {
+   "start": 28.754,
+   "end": 29.153,
+   "word": "email"
+  },
+  {
+   "start": 29.153,
+   "end": 29.743,
+   "word": "permintaan"
+  },
+  {
+   "start": 29.743,
+   "end": 30.067,
+   "word": "maaf"
+  },
+  {
+   "start": 30.067,
+   "end": 30.2,
+   "word": "ke"
+  },
+  {
+   "start": 30.2,
+   "end": 30.523,
+   "word": "semua"
+  },
+  {
+   "start": 30.523,
+   "end": 30.923,
+   "word": "orang,"
+  },
+  {
+   "start": 31.323,
+   "end": 31.76,
+   "word": "tanpa"
+  },
+  {
+   "start": 31.76,
+   "end": 32.331,
+   "word": "menyalahkan"
+  },
+  {
+   "start": 32.331,
+   "end": 32.959,
+   "word": "siapa pun."
+  },
+  {
+   "start": 33.625,
+   "end": 34.196,
+   "word": "Bu Sari"
+  },
+  {
+   "start": 34.196,
+   "end": 34.9,
+   "word": "menegurnya,"
+  },
+  {
+   "start": 35.281,
+   "end": 35.737,
+   "word": "tetapi"
+  },
+  {
+   "start": 35.737,
+   "end": 36.346,
+   "word": "diam-diam"
+  },
+  {
+   "start": 36.346,
+   "end": 36.651,
+   "word": "ia"
+  },
+  {
+   "start": 36.651,
+   "end": 36.917,
+   "word": "juga"
+  },
+  {
+   "start": 36.917,
+   "end": 37.564,
+   "word": "memperbaiki"
+  },
+  {
+   "start": 37.564,
+   "end": 38.04,
+   "word": "jadwal"
+  },
+  {
+   "start": 38.04,
+   "end": 38.44,
+   "word": "rapat"
+  },
+  {
+   "start": 38.44,
+   "end": 38.668,
+   "word": "yang"
+  },
+  {
+   "start": 38.668,
+   "end": 39.01,
+   "word": "memang"
+  },
+  {
+   "start": 39.01,
+   "end": 39.467,
+   "word": "selalu"
+  },
+  {
+   "start": 39.467,
+   "end": 39.867,
+   "word": "molor."
+  },
+  {
+   "start": 40.628,
+   "end": 41.294,
+   "word": "Kesalahan"
+  },
+  {
+   "start": 41.294,
+   "end": 41.675,
+   "word": "tetap"
+  },
+  {
+   "start": 41.675,
+   "end": 42.341,
+   "word": "kesalahan,"
+  },
+  {
+   "start": 42.74,
+   "end": 43.14,
+   "word": "tetapi"
+  },
+  {
+   "start": 43.14,
+   "end": 43.654,
+   "word": "keberanian"
+  },
+  {
+   "start": 43.654,
+   "end": 44.148,
+   "word": "mengaku"
+  },
+  {
+   "start": 44.148,
+   "end": 44.567,
+   "word": "membuat"
+  },
+  {
+   "start": 44.567,
+   "end": 44.833,
+   "word": "orang"
+  },
+  {
+   "start": 44.833,
+   "end": 45.29,
+   "word": "berhenti"
+  },
+  {
+   "start": 45.29,
+   "end": 45.956,
+   "word": "membicarakan"
+  },
+  {
+   "start": 45.956,
+   "end": 46.318,
+   "word": "email"
+  },
+  {
+   "start": 46.318,
+   "end": 46.698,
+   "word": "itu"
+  },
+  {
+   "start": 46.698,
+   "end": 47.288,
+   "word": "dan"
+  },
+  {
+   "start": 47.288,
+   "end": 47.612,
+   "word": "mulai"
+  },
+  {
+   "start": 47.612,
+   "end": 48.259,
+   "word": "membicarakan"
+  },
+  {
+   "start": 48.259,
+   "end": 48.811,
+   "word": "solusinya."
+  },
+  {
+   "start": 49.477,
+   "end": 50.086,
+   "word": "Kalau"
+  },
+  {
+   "start": 50.086,
+   "end": 50.352,
+   "word": "salah"
+  },
+  {
+   "start": 50.352,
+   "end": 50.771,
+   "word": "kirim"
+  },
+  {
+   "start": 50.771,
+   "end": 51.018,
+   "word": "email"
+  },
+  {
+   "start": 51.018,
+   "end": 51.189,
+   "word": "ke"
+  },
+  {
+   "start": 51.189,
+   "end": 51.437,
+   "word": "semua"
+  },
+  {
+   "start": 51.437,
+   "end": 51.798,
+   "word": "orang,"
+  },
+  {
+   "start": 52.179,
+   "end": 52.464,
+   "word": "kamu"
+  },
+  {
+   "start": 52.464,
+   "end": 52.788,
+   "word": "langsung"
+  },
+  {
+   "start": 52.788,
+   "end": 53.225,
+   "word": "mengaku"
+  },
+  {
+   "start": 53.225,
+   "end": 53.53,
+   "word": "atau"
+  },
+  {
+   "start": 53.53,
+   "end": 54.044,
+   "word": "pura-pura"
+  },
+  {
+   "start": 54.044,
+   "end": 54.253,
+   "word": "tidak"
+  },
+  {
+   "start": 54.253,
+   "end": 54.577,
+   "word": "tahu?"
+  }
+ ],
+ "laptop": {
+  "title": "EMAIL TERKIRIM",
+  "headers": [
+   "Kepada",
+   "Isi"
+  ],
+  "rows": [
+   [
+    "Semua staf",
+    "Keluhan rapat"
+   ],
+   [
+    "Atasan",
+    "Ikut membaca"
+   ],
+   [
+    "Status",
+    "Tidak bisa ditarik"
+   ]
+  ],
+  "highlight": [
+   0,
+   0
+  ]
+ }
+}
