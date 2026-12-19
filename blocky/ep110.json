@@ -1,0 +1,733 @@
+{
+ "ep": 110,
+ "set": "shop",
+ "sign": "KAFE MALANG",
+ "signCol": "#7c2d12",
+ "sky": "#ffedd5",
+ "wall": "#fff7ed",
+ "accent": "#ea580c",
+ "floor": "#fed7aa",
+ "cast": [
+  {
+   "name": "Raka",
+   "skin": "#e8a06f",
+   "shirt": "#ea580c",
+   "pants": "#263238",
+   "shoes": "#ffffff",
+   "hair": "#181818",
+   "hairStyle": "short",
+   "boss": false
+  },
+  {
+   "name": "Pak Wiryo",
+   "skin": "#c98a5e",
+   "shirt": "#374151",
+   "pants": "#20263a",
+   "shoes": "#151923",
+   "hair": "#c9ced6",
+   "hairStyle": "cap",
+   "boss": false
+  },
+  {
+   "name": "Sinta",
+   "skin": "#f2b183",
+   "shirt": "#db2777",
+   "pants": "#173f67",
+   "shoes": "#ffffff",
+   "hair": "#24151d",
+   "hairStyle": "long",
+   "boss": false
+  }
+ ],
+ "story_prop": "mug",
+ "phone": {
+  "title": "Catatan Kafe",
+  "lines": [
+   "Jumat, meja tujuh",
+   "Kopi tanpa gula",
+   "Selalu tepat waktu"
+  ]
+ },
+ "cards": [
+  [
+   "MEJA NOMOR TUJUH",
+   0.4,
+   0.58,
+   "#ffd166"
+  ],
+  [
+   "ALASAN TERAKHIR",
+   0.8,
+   0.95,
+   "#9fd8ff"
+  ]
+ ],
+ "shots": [
+  {
+   "type": "walk_in",
+   "w": 1.0,
+   "moods": [
+    "calm",
+    "calm",
+    "calm"
+   ],
+   "narration": true
+  },
+  {
+   "type": "prop_cu",
+   "w": 1.0,
+   "moods": [
+    "calm",
+    "happy",
+    "shock"
+   ],
+   "narration": true,
+   "prop": "mug"
+  },
+  {
+   "type": "think_cu",
+   "w": 1.0,
+   "moods": [
+    "think",
+    "calm",
+    "calm"
+   ],
+   "narration": true
+  },
+  {
+   "type": "phone_cu",
+   "w": 1.0,
+   "moods": [
+    "think",
+    "calm",
+    "calm"
+   ],
+   "narration": true
+  },
+  {
+   "type": "two_shot",
+   "w": 1.0,
+   "moods": [
+    "firm",
+    "sad",
+    "calm"
+   ],
+   "narration": true
+  },
+  {
+   "type": "prop_wide",
+   "w": 1.0,
+   "moods": [
+    "happy",
+    "happy",
+    "happy"
+   ],
+   "narration": true,
+   "prop": "mug"
+  },
+  {
+   "type": "reaction_cu",
+   "w": 1.0,
+   "moods": [
+    "happy",
+    "happy",
+    "shock"
+   ],
+   "narration": true
+  },
+  {
+   "type": "group",
+   "w": 1.0,
+   "moods": [
+    "happy",
+    "happy",
+    "happy"
+   ],
+   "narration": true
+  },
+  {
+   "type": "closing",
+   "w": 1.0,
+   "moods": [
+    "happy",
+    "happy",
+    "happy"
+   ],
+   "narration": true
+  }
+ ],
+ "fix": {},
+ "dur": 55.02,
+ "wordsData": [
+  {
+   "start": 0.0,
+   "end": 0.733,
+   "word": "Setiap"
+  },
+  {
+   "start": 0.733,
+   "end": 1.128,
+   "word": "Jumat,"
+  },
+  {
+   "start": 1.541,
+   "end": 1.992,
+   "word": "pria tua"
+  },
+  {
+   "start": 1.992,
+   "end": 2.331,
+   "word": "itu"
+  },
+  {
+   "start": 2.331,
+   "end": 2.932,
+   "word": "selalu"
+  },
+  {
+   "start": 2.932,
+   "end": 3.233,
+   "word": "duduk"
+  },
+  {
+   "start": 3.233,
+   "end": 3.421,
+   "word": "di"
+  },
+  {
+   "start": 3.421,
+   "end": 3.741,
+   "word": "meja"
+  },
+  {
+   "start": 3.741,
+   "end": 4.023,
+   "word": "nomor"
+  },
+  {
+   "start": 4.023,
+   "end": 4.286,
+   "word": "tujuh"
+  },
+  {
+   "start": 4.286,
+   "end": 4.831,
+   "word": "dan"
+  },
+  {
+   "start": 4.831,
+   "end": 5.301,
+   "word": "memesan"
+  },
+  {
+   "start": 5.301,
+   "end": 5.62,
+   "word": "kopi"
+  },
+  {
+   "start": 5.62,
+   "end": 5.846,
+   "word": "tanpa"
+  },
+  {
+   "start": 5.846,
+   "end": 6.147,
+   "word": "gula."
+  },
+  {
+   "start": 7.143,
+   "end": 7.707,
+   "word": "Raka,"
+  },
+  {
+   "start": 8.139,
+   "end": 8.571,
+   "word": "barista"
+  },
+  {
+   "start": 8.571,
+   "end": 8.91,
+   "word": "kafe"
+  },
+  {
+   "start": 8.91,
+   "end": 9.211,
+   "word": "kecil"
+  },
+  {
+   "start": 9.211,
+   "end": 9.361,
+   "word": "di"
+  },
+  {
+   "start": 9.361,
+   "end": 9.737,
+   "word": "Malang,"
+  },
+  {
+   "start": 10.019,
+   "end": 10.301,
+   "word": "hafal"
+  },
+  {
+   "start": 10.301,
+   "end": 10.883,
+   "word": "pesanannya,"
+  },
+  {
+   "start": 11.316,
+   "end": 11.786,
+   "word": "tetapi"
+  },
+  {
+   "start": 11.786,
+   "end": 12.03,
+   "word": "tidak"
+  },
+  {
+   "start": 12.03,
+   "end": 12.312,
+   "word": "pernah"
+  },
+  {
+   "start": 12.312,
+   "end": 12.594,
+   "word": "tahu"
+  },
+  {
+   "start": 12.594,
+   "end": 13.064,
+   "word": "namanya."
+  },
+  {
+   "start": 14.041,
+   "end": 14.474,
+   "word": "Suatu"
+  },
+  {
+   "start": 14.474,
+   "end": 14.925,
+   "word": "Jumat,"
+  },
+  {
+   "start": 15.357,
+   "end": 15.602,
+   "word": "meja"
+  },
+  {
+   "start": 15.602,
+   "end": 15.771,
+   "word": "itu"
+  },
+  {
+   "start": 15.771,
+   "end": 16.222,
+   "word": "kosong,"
+  },
+  {
+   "start": 16.541,
+   "end": 16.748,
+   "word": "dan"
+  },
+  {
+   "start": 16.748,
+   "end": 17.086,
+   "word": "Raka"
+  },
+  {
+   "start": 17.086,
+   "end": 17.5,
+   "word": "merasa"
+  },
+  {
+   "start": 17.5,
+   "end": 17.726,
+   "word": "ada"
+  },
+  {
+   "start": 17.726,
+   "end": 17.895,
+   "word": "yang"
+  },
+  {
+   "start": 17.895,
+   "end": 18.271,
+   "word": "hilang."
+  },
+  {
+   "start": 19.173,
+   "end": 19.756,
+   "word": "Minggu"
+  },
+  {
+   "start": 19.756,
+   "end": 20.376,
+   "word": "berikutnya,"
+  },
+  {
+   "start": 20.714,
+   "end": 20.883,
+   "word": "Pak"
+  },
+  {
+   "start": 20.883,
+   "end": 21.184,
+   "word": "Wiryo"
+  },
+  {
+   "start": 21.184,
+   "end": 21.579,
+   "word": "datang"
+  },
+  {
+   "start": 21.579,
+   "end": 21.955,
+   "word": "membawa"
+  },
+  {
+   "start": 21.955,
+   "end": 22.218,
+   "word": "kotak"
+  },
+  {
+   "start": 22.218,
+   "end": 22.65,
+   "word": "kecil."
+  },
+  {
+   "start": 23.383,
+   "end": 23.759,
+   "word": "Ia"
+  },
+  {
+   "start": 23.759,
+   "end": 24.305,
+   "word": "bercerita."
+  },
+  {
+   "start": 24.906,
+   "end": 25.338,
+   "word": "Meja"
+  },
+  {
+   "start": 25.338,
+   "end": 25.564,
+   "word": "tujuh"
+  },
+  {
+   "start": 25.564,
+   "end": 25.94,
+   "word": "adalah"
+  },
+  {
+   "start": 25.94,
+   "end": 26.466,
+   "word": "tempat"
+  },
+  {
+   "start": 26.466,
+   "end": 26.692,
+   "word": "ia"
+  },
+  {
+   "start": 26.692,
+   "end": 26.917,
+   "word": "dulu"
+  },
+  {
+   "start": 26.917,
+   "end": 27.274,
+   "word": "melamar"
+  },
+  {
+   "start": 27.274,
+   "end": 27.876,
+   "word": "istrinya"
+  },
+  {
+   "start": 27.876,
+   "end": 28.233,
+   "word": "empat puluh"
+  },
+  {
+   "start": 28.233,
+   "end": 28.665,
+   "word": "tahun"
+  },
+  {
+   "start": 28.665,
+   "end": 29.041,
+   "word": "lalu."
+  },
+  {
+   "start": 29.812,
+   "end": 30.432,
+   "word": "Istrinya"
+  },
+  {
+   "start": 30.432,
+   "end": 30.639,
+   "word": "sudah"
+  },
+  {
+   "start": 30.639,
+   "end": 31.034,
+   "word": "tiada,"
+  },
+  {
+   "start": 31.523,
+   "end": 31.974,
+   "word": "tetapi"
+  },
+  {
+   "start": 31.974,
+   "end": 32.35,
+   "word": "setiap"
+  },
+  {
+   "start": 32.35,
+   "end": 32.763,
+   "word": "Jumat"
+  },
+  {
+   "start": 32.763,
+   "end": 33.214,
+   "word": "ia"
+  },
+  {
+   "start": 33.214,
+   "end": 33.477,
+   "word": "tetap"
+  },
+  {
+   "start": 33.477,
+   "end": 33.872,
+   "word": "datang"
+  },
+  {
+   "start": 33.872,
+   "end": 34.211,
+   "word": "untuk"
+  },
+  {
+   "start": 34.211,
+   "end": 34.643,
+   "word": "mengingat"
+  },
+  {
+   "start": 34.643,
+   "end": 34.831,
+   "word": "hari"
+  },
+  {
+   "start": 34.831,
+   "end": 35.132,
+   "word": "itu."
+  },
+  {
+   "start": 36.015,
+   "end": 36.372,
+   "word": "Hari"
+  },
+  {
+   "start": 36.372,
+   "end": 36.692,
+   "word": "itu"
+  },
+  {
+   "start": 36.692,
+   "end": 36.974,
+   "word": "Raka"
+  },
+  {
+   "start": 36.974,
+   "end": 37.575,
+   "word": "menuliskan"
+  },
+  {
+   "start": 37.575,
+   "end": 37.801,
+   "word": "nama"
+  },
+  {
+   "start": 37.801,
+   "end": 38.026,
+   "word": "Pak"
+  },
+  {
+   "start": 38.026,
+   "end": 38.383,
+   "word": "Wiryo"
+  },
+  {
+   "start": 38.383,
+   "end": 38.571,
+   "word": "di"
+  },
+  {
+   "start": 38.571,
+   "end": 38.722,
+   "word": "mug"
+  },
+  {
+   "start": 38.722,
+   "end": 39.455,
+   "word": "kesayangannya,"
+  },
+  {
+   "start": 39.812,
+   "end": 40.301,
+   "word": "supaya"
+  },
+  {
+   "start": 40.301,
+   "end": 40.583,
+   "word": "meja"
+  },
+  {
+   "start": 40.583,
+   "end": 40.827,
+   "word": "tujuh"
+  },
+  {
+   "start": 40.827,
+   "end": 41.372,
+   "word": "selalu"
+  },
+  {
+   "start": 41.372,
+   "end": 41.635,
+   "word": "punya"
+  },
+  {
+   "start": 41.635,
+   "end": 41.992,
+   "word": "pemilik."
+  },
+  {
+   "start": 42.989,
+   "end": 43.684,
+   "word": "Kadang"
+  },
+  {
+   "start": 43.684,
+   "end": 44.248,
+   "word": "pelanggan"
+  },
+  {
+   "start": 44.248,
+   "end": 44.624,
+   "word": "tetap"
+  },
+  {
+   "start": 44.624,
+   "end": 44.906,
+   "word": "bukan"
+  },
+  {
+   "start": 44.906,
+   "end": 45.357,
+   "word": "sekadar"
+  },
+  {
+   "start": 45.357,
+   "end": 45.733,
+   "word": "pesanan,"
+  },
+  {
+   "start": 46.353,
+   "end": 46.673,
+   "word": "mereka"
+  },
+  {
+   "start": 46.673,
+   "end": 47.143,
+   "word": "membawa"
+  },
+  {
+   "start": 47.143,
+   "end": 47.556,
+   "word": "cerita"
+  },
+  {
+   "start": 47.556,
+   "end": 47.838,
+   "word": "yang"
+  },
+  {
+   "start": 47.838,
+   "end": 48.083,
+   "word": "tidak"
+  },
+  {
+   "start": 48.083,
+   "end": 48.346,
+   "word": "pernah"
+  },
+  {
+   "start": 48.346,
+   "end": 48.59,
+   "word": "kita"
+  },
+  {
+   "start": 48.59,
+   "end": 49.004,
+   "word": "tanyakan."
+  },
+  {
+   "start": 49.004,
+   "end": 50.301,
+   "word": "Di"
+  },
+  {
+   "start": 50.301,
+   "end": 50.583,
+   "word": "tempat"
+  },
+  {
+   "start": 50.583,
+   "end": 51.128,
+   "word": "kerjamu,"
+  },
+  {
+   "start": 51.466,
+   "end": 51.861,
+   "word": "pelanggan"
+  },
+  {
+   "start": 51.861,
+   "end": 52.143,
+   "word": "tetap"
+  },
+  {
+   "start": 52.143,
+   "end": 52.35,
+   "word": "kamu"
+  },
+  {
+   "start": 52.35,
+   "end": 52.65,
+   "word": "kenali"
+  },
+  {
+   "start": 52.65,
+   "end": 53.139,
+   "word": "namanya"
+  },
+  {
+   "start": 53.139,
+   "end": 53.872,
+   "word": "atau"
+  },
+  {
+   "start": 53.872,
+   "end": 54.192,
+   "word": "hanya"
+  },
+  {
+   "start": 54.192,
+   "end": 54.699,
+   "word": "pesanannya?"
+  }
+ ]
+}
