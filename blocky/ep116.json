@@ -1,0 +1,719 @@
+{
+ "ep": 116,
+ "set": "office",
+ "sign": "RUANG RAPAT",
+ "signCol": "#0b3954",
+ "sky": "#caf0f8",
+ "wall": "#e0fbfc",
+ "accent": "#0077b6",
+ "floor": "#fff3b0",
+ "cast": [
+  {
+   "name": "Ayu",
+   "skin": "#f2b183",
+   "shirt": "#0077b6",
+   "pants": "#173f67",
+   "shoes": "#ffffff",
+   "hair": "#24151d",
+   "hairStyle": "long",
+   "boss": false
+  },
+  {
+   "name": "Pak Hadi",
+   "skin": "#c98a5e",
+   "shirt": "#374151",
+   "pants": "#20263a",
+   "shoes": "#151923",
+   "hair": "#c9ced6",
+   "hairStyle": "short",
+   "boss": true
+  },
+  {
+   "name": "Reno",
+   "skin": "#e8a06f",
+   "shirt": "#f59e0b",
+   "pants": "#37474f",
+   "shoes": "#263238",
+   "hair": "#181818",
+   "hairStyle": "cap",
+   "boss": false
+  }
+ ],
+ "story_prop": "document",
+ "phone": {
+  "title": "Catatan Rapat",
+  "lines": [
+   "Ada yang janggal",
+   "Berani bertanya?",
+   "Catat dulu"
+  ]
+ },
+ "cards": [
+  [
+   "SATU PERTANYAAN",
+   0.4,
+   0.58,
+   "#9fd8ff"
+  ],
+  [
+   "MENYELAMATKAN TIM",
+   0.8,
+   0.95,
+   "#ffd166"
+  ]
+ ],
+ "shots": [
+  {
+   "type": "hook_doc",
+   "w": 1.0,
+   "moods": [
+    "worried",
+    "calm",
+    "calm"
+   ],
+   "narration": true
+  },
+  {
+   "type": "paper_cu",
+   "w": 1.0,
+   "moods": [
+    "think",
+    "firm",
+    "calm"
+   ],
+   "narration": true
+  },
+  {
+   "type": "shock_cu",
+   "w": 1.0,
+   "moods": [
+    "shock",
+    "shock",
+    "shock"
+   ],
+   "narration": true
+  },
+  {
+   "type": "desk_talk",
+   "w": 1.0,
+   "moods": [
+    "firm",
+    "firm",
+    "calm"
+   ],
+   "narration": true
+  },
+  {
+   "type": "present",
+   "w": 1.0,
+   "moods": [
+    "firm",
+    "happy",
+    "shock"
+   ],
+   "narration": true
+  },
+  {
+   "type": "phone_cu",
+   "w": 1.0,
+   "moods": [
+    "think",
+    "calm",
+    "calm"
+   ],
+   "narration": true
+  },
+  {
+   "type": "two_shot",
+   "w": 1.0,
+   "moods": [
+    "happy",
+    "happy",
+    "calm"
+   ],
+   "narration": true
+  },
+  {
+   "type": "group",
+   "w": 1.0,
+   "moods": [
+    "happy",
+    "happy",
+    "happy"
+   ],
+   "narration": true
+  },
+  {
+   "type": "closing",
+   "w": 1.0,
+   "moods": [
+    "happy",
+    "happy",
+    "happy"
+   ],
+   "narration": true
+  }
+ ],
+ "fix": {},
+ "dur": 53.611,
+ "wordsData": [
+  {
+   "start": 0.0,
+   "end": 0.76,
+   "word": "Semua"
+  },
+  {
+   "start": 0.76,
+   "end": 1.22,
+   "word": "senior"
+  },
+  {
+   "start": 1.22,
+   "end": 1.72,
+   "word": "diam,"
+  },
+  {
+   "start": 2.28,
+   "end": 2.76,
+   "word": "tetapi"
+  },
+  {
+   "start": 2.76,
+   "end": 3.2,
+   "word": "karyawan"
+  },
+  {
+   "start": 3.2,
+   "end": 3.52,
+   "word": "baru"
+  },
+  {
+   "start": 3.52,
+   "end": 3.88,
+   "word": "itu"
+  },
+  {
+   "start": 3.88,
+   "end": 4.44,
+   "word": "mengangkat"
+  },
+  {
+   "start": 4.44,
+   "end": 4.94,
+   "word": "tangan"
+  },
+  {
+   "start": 4.94,
+   "end": 5.2,
+   "word": "dan"
+  },
+  {
+   "start": 5.2,
+   "end": 5.66,
+   "word": "bertanya."
+  },
+  {
+   "start": 6.58,
+   "end": 6.82,
+   "word": "Di"
+  },
+  {
+   "start": 6.82,
+   "end": 7.08,
+   "word": "rapat"
+  },
+  {
+   "start": 7.08,
+   "end": 7.72,
+   "word": "pertamanya,"
+  },
+  {
+   "start": 8.12,
+   "end": 8.44,
+   "word": "Ayu"
+  },
+  {
+   "start": 8.44,
+   "end": 8.92,
+   "word": "membaca"
+  },
+  {
+   "start": 8.92,
+   "end": 9.28,
+   "word": "agenda"
+  },
+  {
+   "start": 9.28,
+   "end": 9.82,
+   "word": "proyek"
+  },
+  {
+   "start": 9.82,
+   "end": 10.16,
+   "word": "dan"
+  },
+  {
+   "start": 10.16,
+   "end": 10.6,
+   "word": "merasa"
+  },
+  {
+   "start": 10.6,
+   "end": 10.9,
+   "word": "ada"
+  },
+  {
+   "start": 10.9,
+   "end": 11.78,
+   "word": "angka anggaran"
+  },
+  {
+   "start": 11.78,
+   "end": 11.98,
+   "word": "yang"
+  },
+  {
+   "start": 11.98,
+   "end": 12.2,
+   "word": "tidak"
+  },
+  {
+   "start": 12.2,
+   "end": 12.52,
+   "word": "masuk"
+  },
+  {
+   "start": 12.52,
+   "end": 12.96,
+   "word": "akal."
+  },
+  {
+   "start": 13.62,
+   "end": 14.0,
+   "word": "Ia"
+  },
+  {
+   "start": 14.0,
+   "end": 14.48,
+   "word": "takut"
+  },
+  {
+   "start": 14.48,
+   "end": 14.9,
+   "word": "dianggap"
+  },
+  {
+   "start": 14.9,
+   "end": 15.08,
+   "word": "sok"
+  },
+  {
+   "start": 15.08,
+   "end": 15.34,
+   "word": "tahu,"
+  },
+  {
+   "start": 15.98,
+   "end": 16.5,
+   "word": "tetapi"
+  },
+  {
+   "start": 16.5,
+   "end": 16.76,
+   "word": "ia"
+  },
+  {
+   "start": 16.76,
+   "end": 17.22,
+   "word": "bertanya"
+  },
+  {
+   "start": 17.22,
+   "end": 17.5,
+   "word": "dengan"
+  },
+  {
+   "start": 17.5,
+   "end": 17.96,
+   "word": "sopan."
+  },
+  {
+   "start": 18.76,
+   "end": 19.16,
+   "word": "Apakah"
+  },
+  {
+   "start": 19.16,
+   "end": 19.52,
+   "word": "angka"
+  },
+  {
+   "start": 19.52,
+   "end": 19.76,
+   "word": "ini"
+  },
+  {
+   "start": 19.76,
+   "end": 20.04,
+   "word": "sudah"
+  },
+  {
+   "start": 20.04,
+   "end": 20.56,
+   "word": "termasuk"
+  },
+  {
+   "start": 20.56,
+   "end": 20.82,
+   "word": "biaya"
+  },
+  {
+   "start": 20.82,
+   "end": 21.38,
+   "word": "pengiriman?"
+  },
+  {
+   "start": 22.3,
+   "end": 22.88,
+   "word": "Ruangan"
+  },
+  {
+   "start": 22.88,
+   "end": 23.44,
+   "word": "hening."
+  },
+  {
+   "start": 24.14,
+   "end": 24.66,
+   "word": "Ternyata"
+  },
+  {
+   "start": 24.66,
+   "end": 24.98,
+   "word": "memang"
+  },
+  {
+   "start": 24.98,
+   "end": 25.36,
+   "word": "belum,"
+  },
+  {
+   "start": 25.96,
+   "end": 26.18,
+   "word": "dan"
+  },
+  {
+   "start": 26.18,
+   "end": 26.5,
+   "word": "kalau"
+  },
+  {
+   "start": 26.5,
+   "end": 26.9,
+   "word": "proyek"
+  },
+  {
+   "start": 26.9,
+   "end": 27.4,
+   "word": "berjalan,"
+  },
+  {
+   "start": 27.78,
+   "end": 27.94,
+   "word": "tim"
+  },
+  {
+   "start": 27.94,
+   "end": 28.22,
+   "word": "akan"
+  },
+  {
+   "start": 28.22,
+   "end": 28.62,
+   "word": "tekor"
+  },
+  {
+   "start": 28.62,
+   "end": 28.82,
+   "word": "di"
+  },
+  {
+   "start": 28.82,
+   "end": 29.08,
+   "word": "tengah"
+  },
+  {
+   "start": 29.08,
+   "end": 29.36,
+   "word": "jalan."
+  },
+  {
+   "start": 29.36,
+   "end": 30.52,
+   "word": "Pak"
+  },
+  {
+   "start": 30.52,
+   "end": 30.84,
+   "word": "Hadi"
+  },
+  {
+   "start": 30.84,
+   "end": 31.52,
+   "word": "tersenyum"
+  },
+  {
+   "start": 31.52,
+   "end": 31.74,
+   "word": "dan"
+  },
+  {
+   "start": 31.74,
+   "end": 32.26,
+   "word": "berkata,"
+  },
+  {
+   "start": 33.0,
+   "end": 33.58,
+   "word": "pertanyaan"
+  },
+  {
+   "start": 33.58,
+   "end": 33.98,
+   "word": "polos"
+  },
+  {
+   "start": 33.98,
+   "end": 34.32,
+   "word": "sering"
+  },
+  {
+   "start": 34.32,
+   "end": 34.96,
+   "word": "menyelamatkan"
+  },
+  {
+   "start": 34.96,
+   "end": 35.26,
+   "word": "orang"
+  },
+  {
+   "start": 35.26,
+   "end": 35.58,
+   "word": "yang"
+  },
+  {
+   "start": 35.58,
+   "end": 35.9,
+   "word": "sudah"
+  },
+  {
+   "start": 35.9,
+   "end": 36.4,
+   "word": "terlalu"
+  },
+  {
+   "start": 36.4,
+   "end": 37.06,
+   "word": "terbiasa."
+  },
+  {
+   "start": 37.5,
+   "end": 38.16,
+   "word": "Sejak"
+  },
+  {
+   "start": 38.16,
+   "end": 38.36,
+   "word": "hari"
+  },
+  {
+   "start": 38.36,
+   "end": 38.7,
+   "word": "itu,"
+  },
+  {
+   "start": 39.02,
+   "end": 39.32,
+   "word": "Ayu"
+  },
+  {
+   "start": 39.32,
+   "end": 39.76,
+   "word": "selalu"
+  },
+  {
+   "start": 39.76,
+   "end": 40.2,
+   "word": "diundang"
+  },
+  {
+   "start": 40.2,
+   "end": 40.32,
+   "word": "ke"
+  },
+  {
+   "start": 40.32,
+   "end": 40.56,
+   "word": "rapat"
+  },
+  {
+   "start": 40.56,
+   "end": 41.0,
+   "word": "penting."
+  },
+  {
+   "start": 41.76,
+   "end": 42.08,
+   "word": "Berani"
+  },
+  {
+   "start": 42.08,
+   "end": 42.52,
+   "word": "bertanya"
+  },
+  {
+   "start": 42.52,
+   "end": 42.86,
+   "word": "bukan"
+  },
+  {
+   "start": 42.86,
+   "end": 43.32,
+   "word": "berarti"
+  },
+  {
+   "start": 43.32,
+   "end": 43.54,
+   "word": "tidak"
+  },
+  {
+   "start": 43.54,
+   "end": 44.0,
+   "word": "sopan,"
+  },
+  {
+   "start": 44.52,
+   "end": 45.0,
+   "word": "asal"
+  },
+  {
+   "start": 45.0,
+   "end": 45.44,
+   "word": "caranya"
+  },
+  {
+   "start": 45.44,
+   "end": 45.86,
+   "word": "benar"
+  },
+  {
+   "start": 45.86,
+   "end": 46.06,
+   "word": "dan"
+  },
+  {
+   "start": 46.06,
+   "end": 46.48,
+   "word": "niatnya"
+  },
+  {
+   "start": 46.48,
+   "end": 47.02,
+   "word": "membantu."
+  },
+  {
+   "start": 47.8,
+   "end": 48.02,
+   "word": "Di"
+  },
+  {
+   "start": 48.02,
+   "end": 48.52,
+   "word": "rapat,"
+  },
+  {
+   "start": 48.86,
+   "end": 49.08,
+   "word": "kamu"
+  },
+  {
+   "start": 49.08,
+   "end": 49.38,
+   "word": "berani"
+  },
+  {
+   "start": 49.38,
+   "end": 49.88,
+   "word": "bertanya"
+  },
+  {
+   "start": 49.88,
+   "end": 50.18,
+   "word": "saat"
+  },
+  {
+   "start": 50.18,
+   "end": 50.42,
+   "word": "ada"
+  },
+  {
+   "start": 50.42,
+   "end": 50.56,
+   "word": "yang"
+  },
+  {
+   "start": 50.56,
+   "end": 51.04,
+   "word": "janggal,"
+  },
+  {
+   "start": 51.52,
+   "end": 51.92,
+   "word": "atau"
+  },
+  {
+   "start": 51.92,
+   "end": 52.24,
+   "word": "diam"
+  },
+  {
+   "start": 52.24,
+   "end": 52.58,
+   "word": "saja"
+  },
+  {
+   "start": 52.58,
+   "end": 52.96,
+   "word": "takut"
+  },
+  {
+   "start": 52.96,
+   "end": 53.16,
+   "word": "salah?"
+  }
+ ],
+ "doc": {
+  "title": "AGENDA RAPAT",
+  "lines": [
+   [
+    "Proyek",
+    "Baru"
+   ],
+   [
+    "Anggaran",
+    "Dicek"
+   ],
+   [
+    "Jadwal",
+    "Minggu ini"
+   ],
+   [
+    "Risiko",
+    "Belum dibahas"
+   ]
+  ],
+  "highlight": 3,
+  "stamp": "BERTANYA"
+ }
+}
