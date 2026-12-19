@@ -1,0 +1,518 @@
+{
+ "ep": 113,
+ "set": "office",
+ "sign": "KANTOR BANDUNG",
+ "signCol": "#9d174d",
+ "sky": "#fce7f3",
+ "wall": "#fdf2f8",
+ "accent": "#db2777",
+ "floor": "#fbcfe8",
+ "cast": [
+  {
+   "name": "Nadia",
+   "skin": "#f2b183",
+   "shirt": "#db2777",
+   "pants": "#173f67",
+   "shoes": "#ffffff",
+   "hair": "#24151d",
+   "hairStyle": "long",
+   "boss": false
+  },
+  {
+   "name": "Fajar",
+   "skin": "#e8a06f",
+   "shirt": "#f59e0b",
+   "pants": "#263238",
+   "shoes": "#151923",
+   "hair": "#181818",
+   "hairStyle": "cap",
+   "boss": false
+  },
+  {
+   "name": "Lala",
+   "skin": "#c98a5e",
+   "shirt": "#06d6a0",
+   "pants": "#37474f",
+   "shoes": "#263238",
+   "hair": "#3a2418",
+   "hairStyle": "bun",
+   "boss": false
+  }
+ ],
+ "story_prop": "machine",
+ "phone": {
+  "title": "Grup Kantor",
+  "lines": [
+   "Mesin kopi mati",
+   "Senin tanpa kopi",
+   "Siapa bawa termos?"
+  ]
+ },
+ "cards": [
+  [
+   "SENIN TANPA KOPI",
+   0.35,
+   0.55,
+   "#ffd6ff"
+  ],
+  [
+   "TRADISI BARU",
+   0.75,
+   0.94,
+   "#ffd166"
+  ]
+ ],
+ "shots": [
+  {
+   "type": "shock_cu",
+   "w": 1.0,
+   "moods": [
+    "shock",
+    "shock",
+    "worried"
+   ],
+   "narration": true
+  },
+  {
+   "type": "prop_cu",
+   "w": 1.0,
+   "moods": [
+    "worried",
+    "shock",
+    "calm"
+   ],
+   "narration": true,
+   "prop": "machine"
+  },
+  {
+   "type": "phone_cu",
+   "w": 1.0,
+   "moods": [
+    "think",
+    "calm",
+    "calm"
+   ],
+   "narration": true
+  },
+  {
+   "type": "conflict",
+   "w": 1.0,
+   "moods": [
+    "firm",
+    "worried",
+    "shock"
+   ],
+   "narration": true
+  },
+  {
+   "type": "prop_wide",
+   "w": 1.0,
+   "moods": [
+    "happy",
+    "happy",
+    "happy"
+   ],
+   "narration": true,
+   "prop": "machine"
+  },
+  {
+   "type": "reaction_cu",
+   "w": 1.0,
+   "moods": [
+    "happy",
+    "happy",
+    "shock"
+   ],
+   "narration": true
+  },
+  {
+   "type": "group",
+   "w": 1.0,
+   "moods": [
+    "happy",
+    "happy",
+    "happy"
+   ],
+   "narration": true
+  },
+  {
+   "type": "closing",
+   "w": 1.0,
+   "moods": [
+    "happy",
+    "happy",
+    "happy"
+   ],
+   "narration": true
+  }
+ ],
+ "fix": {},
+ "dur": 36.011,
+ "wordsData": [
+  {
+   "start": 0.0,
+   "end": 0.64,
+   "word": "Senin"
+  },
+  {
+   "start": 0.64,
+   "end": 1.24,
+   "word": "pagi,"
+  },
+  {
+   "start": 1.62,
+   "end": 1.94,
+   "word": "mesin"
+  },
+  {
+   "start": 1.94,
+   "end": 2.28,
+   "word": "kopi"
+  },
+  {
+   "start": 2.28,
+   "end": 2.68,
+   "word": "kantor"
+  },
+  {
+   "start": 2.68,
+   "end": 3.02,
+   "word": "mati"
+  },
+  {
+   "start": 3.02,
+   "end": 3.46,
+   "word": "total,"
+  },
+  {
+   "start": 3.8,
+   "end": 4.14,
+   "word": "dan"
+  },
+  {
+   "start": 4.14,
+   "end": 4.7,
+   "word": "separuh"
+  },
+  {
+   "start": 4.7,
+   "end": 4.96,
+   "word": "tim"
+  },
+  {
+   "start": 4.96,
+   "end": 5.62,
+   "word": "langsung"
+  },
+  {
+   "start": 5.62,
+   "end": 6.12,
+   "word": "kehilangan"
+  },
+  {
+   "start": 6.12,
+   "end": 6.74,
+   "word": "semangat."
+  },
+  {
+   "start": 7.34,
+   "end": 7.86,
+   "word": "Nadia"
+  },
+  {
+   "start": 7.86,
+   "end": 8.48,
+   "word": "mengusulkan"
+  },
+  {
+   "start": 8.48,
+   "end": 9.1,
+   "word": "patungan,"
+  },
+  {
+   "start": 9.58,
+   "end": 10.08,
+   "word": "Fajar"
+  },
+  {
+   "start": 10.08,
+   "end": 10.44,
+   "word": "membawa"
+  },
+  {
+   "start": 10.44,
+   "end": 10.88,
+   "word": "termos"
+  },
+  {
+   "start": 10.88,
+   "end": 11.12,
+   "word": "dari"
+  },
+  {
+   "start": 11.12,
+   "end": 11.4,
+   "word": "rumah,"
+  },
+  {
+   "start": 12.06,
+   "end": 12.14,
+   "word": "dan"
+  },
+  {
+   "start": 12.14,
+   "end": 12.48,
+   "word": "Lala"
+  },
+  {
+   "start": 12.48,
+   "end": 12.84,
+   "word": "menyeduh"
+  },
+  {
+   "start": 12.84,
+   "end": 13.2,
+   "word": "kopi"
+  },
+  {
+   "start": 13.2,
+   "end": 13.48,
+   "word": "tubruk"
+  },
+  {
+   "start": 13.48,
+   "end": 13.68,
+   "word": "di"
+  },
+  {
+   "start": 13.68,
+   "end": 14.06,
+   "word": "pantry."
+  },
+  {
+   "start": 14.74,
+   "end": 15.48,
+   "word": "Anehnya,"
+  },
+  {
+   "start": 15.86,
+   "end": 16.22,
+   "word": "pagi"
+  },
+  {
+   "start": 16.22,
+   "end": 16.46,
+   "word": "itu"
+  },
+  {
+   "start": 16.46,
+   "end": 16.66,
+   "word": "semua"
+  },
+  {
+   "start": 16.66,
+   "end": 17.04,
+   "word": "orang"
+  },
+  {
+   "start": 17.04,
+   "end": 17.52,
+   "word": "mengobrol"
+  },
+  {
+   "start": 17.52,
+   "end": 17.8,
+   "word": "lebih"
+  },
+  {
+   "start": 17.8,
+   "end": 18.08,
+   "word": "lama"
+  },
+  {
+   "start": 18.08,
+   "end": 18.34,
+   "word": "dari"
+  },
+  {
+   "start": 18.34,
+   "end": 18.86,
+   "word": "biasanya."
+  },
+  {
+   "start": 19.68,
+   "end": 20.08,
+   "word": "Sejak"
+  },
+  {
+   "start": 20.08,
+   "end": 20.3,
+   "word": "hari"
+  },
+  {
+   "start": 20.3,
+   "end": 20.66,
+   "word": "itu,"
+  },
+  {
+   "start": 20.98,
+   "end": 21.42,
+   "word": "Senin"
+  },
+  {
+   "start": 21.42,
+   "end": 21.74,
+   "word": "tanpa"
+  },
+  {
+   "start": 21.74,
+   "end": 22.02,
+   "word": "mesin"
+  },
+  {
+   "start": 22.02,
+   "end": 22.4,
+   "word": "kopi"
+  },
+  {
+   "start": 22.4,
+   "end": 22.8,
+   "word": "justru"
+  },
+  {
+   "start": 22.8,
+   "end": 23.04,
+   "word": "jadi"
+  },
+  {
+   "start": 23.04,
+   "end": 23.56,
+   "word": "tradisi,"
+  },
+  {
+   "start": 24.0,
+   "end": 24.36,
+   "word": "kopi"
+  },
+  {
+   "start": 24.36,
+   "end": 24.66,
+   "word": "tubruk"
+  },
+  {
+   "start": 24.66,
+   "end": 24.94,
+   "word": "dan"
+  },
+  {
+   "start": 24.94,
+   "end": 25.3,
+   "word": "cerita"
+  },
+  {
+   "start": 25.3,
+   "end": 25.58,
+   "word": "akhir"
+  },
+  {
+   "start": 25.58,
+   "end": 25.96,
+   "word": "pekan."
+  },
+  {
+   "start": 25.96,
+   "end": 27.28,
+   "word": "Kadang"
+  },
+  {
+   "start": 27.28,
+   "end": 27.42,
+   "word": "yang"
+  },
+  {
+   "start": 27.42,
+   "end": 27.8,
+   "word": "rusak"
+  },
+  {
+   "start": 27.8,
+   "end": 28.02,
+   "word": "bukan"
+  },
+  {
+   "start": 28.02,
+   "end": 28.62,
+   "word": "harinya,"
+  },
+  {
+   "start": 28.94,
+   "end": 29.3,
+   "word": "hanya"
+  },
+  {
+   "start": 29.3,
+   "end": 30.14,
+   "word": "kebiasaannya."
+  },
+  {
+   "start": 30.7,
+   "end": 31.22,
+   "word": "Kalau"
+  },
+  {
+   "start": 31.22,
+   "end": 31.56,
+   "word": "mesin"
+  },
+  {
+   "start": 31.56,
+   "end": 31.84,
+   "word": "kopi"
+  },
+  {
+   "start": 31.84,
+   "end": 32.26,
+   "word": "kantormu"
+  },
+  {
+   "start": 32.26,
+   "end": 32.76,
+   "word": "rusak,"
+  },
+  {
+   "start": 33.14,
+   "end": 33.52,
+   "word": "timmu"
+  },
+  {
+   "start": 33.52,
+   "end": 33.98,
+   "word": "patungan"
+  },
+  {
+   "start": 33.98,
+   "end": 34.2,
+   "word": "beli"
+  },
+  {
+   "start": 34.2,
+   "end": 34.68,
+   "word": "kopi"
+  },
+  {
+   "start": 34.68,
+   "end": 34.9,
+   "word": "atau"
+  },
+  {
+   "start": 34.9,
+   "end": 35.3,
+   "word": "menunggu"
+  },
+  {
+   "start": 35.3,
+   "end": 35.72,
+   "word": "teknisi?"
+  }
+ ]
+}
