@@ -1,0 +1,729 @@
+{
+ "ep": 111,
+ "set": "office",
+ "sign": "KANTOR SURABAYA",
+ "signCol": "#14532d",
+ "sky": "#dcfce7",
+ "wall": "#f0fdf4",
+ "accent": "#16a34a",
+ "floor": "#bbf7d0",
+ "cast": [
+  {
+   "name": "Dian",
+   "skin": "#f2b183",
+   "shirt": "#16a34a",
+   "pants": "#173f67",
+   "shoes": "#ffffff",
+   "hair": "#24151d",
+   "hairStyle": "bun",
+   "boss": false
+  },
+  {
+   "name": "Pak Bambang",
+   "skin": "#c98a5e",
+   "shirt": "#374151",
+   "pants": "#20263a",
+   "shoes": "#151923",
+   "hair": "#c9ced6",
+   "hairStyle": "short",
+   "boss": true
+  },
+  {
+   "name": "Tono",
+   "skin": "#e8a06f",
+   "shirt": "#0ea5e9",
+   "pants": "#263238",
+   "shoes": "#ffffff",
+   "hair": "#181818",
+   "hairStyle": "cap",
+   "boss": false
+  }
+ ],
+ "story_prop": "envelope",
+ "phone": {
+  "title": "Pesan Lama",
+  "lines": [
+   "Kerja bagus, Dian",
+   "Saya percaya kamu",
+   "Simpan ya"
+  ]
+ },
+ "cards": [
+  [
+   "SATU KALIMAT",
+   0.42,
+   0.6,
+   "#9fd8ff"
+  ],
+  [
+   "DIINGAT BERTAHUN",
+   0.8,
+   0.95,
+   "#ffd166"
+  ]
+ ],
+ "shots": [
+  {
+   "type": "conflict",
+   "w": 1.0,
+   "moods": [
+    "worried",
+    "firm",
+    "worried"
+   ],
+   "narration": true
+  },
+  {
+   "type": "shock_cu",
+   "w": 1.0,
+   "moods": [
+    "shock",
+    "calm",
+    "shock"
+   ],
+   "narration": true
+  },
+  {
+   "type": "prop_cu",
+   "w": 1.0,
+   "moods": [
+    "happy",
+    "calm",
+    "calm"
+   ],
+   "narration": true,
+   "prop": "envelope"
+  },
+  {
+   "type": "desk_talk",
+   "w": 1.0,
+   "moods": [
+    "happy",
+    "happy",
+    "calm"
+   ],
+   "narration": true,
+   "prop": "envelope"
+  },
+  {
+   "type": "think_cu",
+   "w": 1.0,
+   "moods": [
+    "think",
+    "calm",
+    "calm"
+   ],
+   "narration": true
+  },
+  {
+   "type": "present",
+   "w": 1.0,
+   "moods": [
+    "happy",
+    "happy",
+    "shock"
+   ],
+   "narration": true,
+   "prop": "envelope"
+  },
+  {
+   "type": "two_shot",
+   "w": 1.0,
+   "moods": [
+    "happy",
+    "happy",
+    "calm"
+   ],
+   "narration": true
+  },
+  {
+   "type": "group",
+   "w": 1.0,
+   "moods": [
+    "happy",
+    "happy",
+    "happy"
+   ],
+   "narration": true
+  },
+  {
+   "type": "closing",
+   "w": 1.0,
+   "moods": [
+    "happy",
+    "happy",
+    "happy"
+   ],
+   "narration": true
+  }
+ ],
+ "fix": {},
+ "dur": 54.991,
+ "wordsData": [
+  {
+   "start": 0.0,
+   "end": 0.737,
+   "word": "Dian"
+  },
+  {
+   "start": 0.737,
+   "end": 1.242,
+   "word": "hampir"
+  },
+  {
+   "start": 1.242,
+   "end": 1.823,
+   "word": "menyerah"
+  },
+  {
+   "start": 1.823,
+   "end": 1.979,
+   "word": "di"
+  },
+  {
+   "start": 1.979,
+   "end": 2.25,
+   "word": "bulan"
+  },
+  {
+   "start": 2.25,
+   "end": 2.91,
+   "word": "pertamanya,"
+  },
+  {
+   "start": 3.201,
+   "end": 3.899,
+   "word": "sampai"
+  },
+  {
+   "start": 3.899,
+   "end": 4.753,
+   "word": "atasannya"
+  },
+  {
+   "start": 4.753,
+   "end": 5.49,
+   "word": "mengucapkan"
+  },
+  {
+   "start": 5.49,
+   "end": 5.897,
+   "word": "satu"
+  },
+  {
+   "start": 5.897,
+   "end": 6.363,
+   "word": "kalimat"
+  },
+  {
+   "start": 6.363,
+   "end": 6.809,
+   "word": "yang"
+  },
+  {
+   "start": 6.809,
+   "end": 7.1,
+   "word": "ia"
+  },
+  {
+   "start": 7.1,
+   "end": 7.449,
+   "word": "ingat"
+  },
+  {
+   "start": 7.449,
+   "end": 8.361,
+   "word": "bertahun-tahun."
+  },
+  {
+   "start": 8.807,
+   "end": 9.156,
+   "word": "Waktu"
+  },
+  {
+   "start": 9.156,
+   "end": 9.525,
+   "word": "itu"
+  },
+  {
+   "start": 9.525,
+   "end": 10.223,
+   "word": "laporan"
+  },
+  {
+   "start": 10.223,
+   "end": 10.533,
+   "word": "Dian"
+  },
+  {
+   "start": 10.533,
+   "end": 10.766,
+   "word": "salah"
+  },
+  {
+   "start": 10.766,
+   "end": 11.251,
+   "word": "hitung,"
+  },
+  {
+   "start": 11.794,
+   "end": 11.853,
+   "word": "dan"
+  },
+  {
+   "start": 11.853,
+   "end": 12.202,
+   "word": "ia"
+  },
+  {
+   "start": 12.202,
+   "end": 12.59,
+   "word": "siap"
+  },
+  {
+   "start": 12.59,
+   "end": 13.075,
+   "word": "dimarahi"
+  },
+  {
+   "start": 13.075,
+   "end": 13.249,
+   "word": "di"
+  },
+  {
+   "start": 13.249,
+   "end": 13.521,
+   "word": "depan"
+  },
+  {
+   "start": 13.521,
+   "end": 13.773,
+   "word": "tim."
+  },
+  {
+   "start": 14.297,
+   "end": 14.53,
+   "word": "Pak"
+  },
+  {
+   "start": 14.53,
+   "end": 14.937,
+   "word": "Bambang"
+  },
+  {
+   "start": 14.937,
+   "end": 15.306,
+   "word": "justru"
+  },
+  {
+   "start": 15.306,
+   "end": 15.674,
+   "word": "berkata"
+  },
+  {
+   "start": 15.674,
+   "end": 16.101,
+   "word": "pelan,"
+  },
+  {
+   "start": 16.76,
+   "end": 17.304,
+   "word": "kesalahan"
+  },
+  {
+   "start": 17.304,
+   "end": 17.595,
+   "word": "ini"
+  },
+  {
+   "start": 17.595,
+   "end": 17.944,
+   "word": "bisa"
+  },
+  {
+   "start": 17.944,
+   "end": 18.565,
+   "word": "diperbaiki,"
+  },
+  {
+   "start": 19.205,
+   "end": 19.457,
+   "word": "dan"
+  },
+  {
+   "start": 19.457,
+   "end": 19.728,
+   "word": "saya"
+  },
+  {
+   "start": 19.728,
+   "end": 20.194,
+   "word": "tahu"
+  },
+  {
+   "start": 20.194,
+   "end": 20.776,
+   "word": "kamu"
+  },
+  {
+   "start": 20.776,
+   "end": 21.048,
+   "word": "orang"
+  },
+  {
+   "start": 21.048,
+   "end": 21.242,
+   "word": "yang"
+  },
+  {
+   "start": 21.242,
+   "end": 21.629,
+   "word": "teliti."
+  },
+  {
+   "start": 22.25,
+   "end": 22.793,
+   "word": "Kalimat"
+  },
+  {
+   "start": 22.793,
+   "end": 23.278,
+   "word": "sederhana"
+  },
+  {
+   "start": 23.278,
+   "end": 23.666,
+   "word": "itu"
+  },
+  {
+   "start": 23.666,
+   "end": 24.171,
+   "word": "membuat"
+  },
+  {
+   "start": 24.171,
+   "end": 24.481,
+   "word": "Dian"
+  },
+  {
+   "start": 24.481,
+   "end": 25.005,
+   "word": "berani"
+  },
+  {
+   "start": 25.005,
+   "end": 25.47,
+   "word": "mengakui"
+  },
+  {
+   "start": 25.47,
+   "end": 25.858,
+   "word": "salah,"
+  },
+  {
+   "start": 26.402,
+   "end": 26.906,
+   "word": "memperbaiki"
+  },
+  {
+   "start": 26.906,
+   "end": 27.585,
+   "word": "laporan,"
+  },
+  {
+   "start": 27.759,
+   "end": 28.109,
+   "word": "dan"
+  },
+  {
+   "start": 28.109,
+   "end": 28.632,
+   "word": "belajar"
+  },
+  {
+   "start": 28.632,
+   "end": 29.04,
+   "word": "tanpa"
+  },
+  {
+   "start": 29.04,
+   "end": 29.331,
+   "word": "rasa"
+  },
+  {
+   "start": 29.331,
+   "end": 29.719,
+   "word": "takut."
+  },
+  {
+   "start": 30.184,
+   "end": 30.921,
+   "word": "Bertahun-tahun"
+  },
+  {
+   "start": 30.921,
+   "end": 31.445,
+   "word": "kemudian,"
+  },
+  {
+   "start": 31.93,
+   "end": 32.124,
+   "word": "saat"
+  },
+  {
+   "start": 32.124,
+   "end": 32.532,
+   "word": "Dian"
+  },
+  {
+   "start": 32.532,
+   "end": 32.803,
+   "word": "sudah"
+  },
+  {
+   "start": 32.803,
+   "end": 33.21,
+   "word": "menjadi"
+  },
+  {
+   "start": 33.21,
+   "end": 33.676,
+   "word": "senior,"
+  },
+  {
+   "start": 34.2,
+   "end": 34.394,
+   "word": "ia"
+  },
+  {
+   "start": 34.394,
+   "end": 34.859,
+   "word": "menyimpan"
+  },
+  {
+   "start": 34.859,
+   "end": 35.209,
+   "word": "kalimat"
+  },
+  {
+   "start": 35.209,
+   "end": 35.616,
+   "word": "itu"
+  },
+  {
+   "start": 35.616,
+   "end": 35.79,
+   "word": "di"
+  },
+  {
+   "start": 35.79,
+   "end": 36.101,
+   "word": "amplop"
+  },
+  {
+   "start": 36.101,
+   "end": 36.528,
+   "word": "kecil"
+  },
+  {
+   "start": 36.528,
+   "end": 36.722,
+   "word": "di"
+  },
+  {
+   "start": 36.722,
+   "end": 37.168,
+   "word": "mejanya."
+  },
+  {
+   "start": 37.769,
+   "end": 38.371,
+   "word": "Setiap"
+  },
+  {
+   "start": 38.371,
+   "end": 38.545,
+   "word": "ada"
+  },
+  {
+   "start": 38.545,
+   "end": 38.778,
+   "word": "anak"
+  },
+  {
+   "start": 38.778,
+   "end": 39.108,
+   "word": "baru"
+  },
+  {
+   "start": 39.108,
+   "end": 39.379,
+   "word": "yang"
+  },
+  {
+   "start": 39.379,
+   "end": 39.825,
+   "word": "gemetar"
+  },
+  {
+   "start": 39.825,
+   "end": 40.078,
+   "word": "karena"
+  },
+  {
+   "start": 40.078,
+   "end": 40.504,
+   "word": "salah,"
+  },
+  {
+   "start": 40.989,
+   "end": 41.242,
+   "word": "Dian"
+  },
+  {
+   "start": 41.242,
+   "end": 41.92,
+   "word": "mengucapkan"
+  },
+  {
+   "start": 41.92,
+   "end": 42.328,
+   "word": "kalimat"
+  },
+  {
+   "start": 42.328,
+   "end": 42.561,
+   "word": "yang"
+  },
+  {
+   "start": 42.561,
+   "end": 42.852,
+   "word": "sama."
+  },
+  {
+   "start": 43.589,
+   "end": 44.054,
+   "word": "Pujian"
+  },
+  {
+   "start": 44.054,
+   "end": 44.268,
+   "word": "yang"
+  },
+  {
+   "start": 44.268,
+   "end": 44.636,
+   "word": "tulus"
+  },
+  {
+   "start": 44.636,
+   "end": 45.044,
+   "word": "hanya"
+  },
+  {
+   "start": 45.044,
+   "end": 45.432,
+   "word": "butuh"
+  },
+  {
+   "start": 45.432,
+   "end": 45.8,
+   "word": "sepuluh"
+  },
+  {
+   "start": 45.8,
+   "end": 46.149,
+   "word": "detik,"
+  },
+  {
+   "start": 46.537,
+   "end": 46.984,
+   "word": "tetapi"
+  },
+  {
+   "start": 46.984,
+   "end": 47.236,
+   "word": "bisa"
+  },
+  {
+   "start": 47.236,
+   "end": 47.643,
+   "word": "tinggal"
+  },
+  {
+   "start": 47.643,
+   "end": 47.818,
+   "word": "di"
+  },
+  {
+   "start": 47.818,
+   "end": 48.089,
+   "word": "kepala"
+  },
+  {
+   "start": 48.089,
+   "end": 48.652,
+   "word": "seseorang"
+  },
+  {
+   "start": 48.652,
+   "end": 49.273,
+   "word": "seumur"
+  },
+  {
+   "start": 49.273,
+   "end": 49.874,
+   "word": "kariernya."
+  },
+  {
+   "start": 49.874,
+   "end": 50.941,
+   "word": "Kamu"
+  },
+  {
+   "start": 50.941,
+   "end": 51.174,
+   "word": "masih"
+  },
+  {
+   "start": 51.174,
+   "end": 51.581,
+   "word": "ingat"
+  },
+  {
+   "start": 51.581,
+   "end": 51.93,
+   "word": "pujian"
+  },
+  {
+   "start": 51.93,
+   "end": 52.318,
+   "word": "atasan"
+  },
+  {
+   "start": 52.318,
+   "end": 52.9,
+   "word": "lamamu"
+  },
+  {
+   "start": 52.9,
+   "end": 53.346,
+   "word": "atau"
+  },
+  {
+   "start": 53.346,
+   "end": 53.754,
+   "word": "sudah"
+  },
+  {
+   "start": 53.754,
+   "end": 54.122,
+   "word": "lupa"
+  },
+  {
+   "start": 54.122,
+   "end": 54.607,
+   "word": "semuanya?"
+  }
+ ]
+}
