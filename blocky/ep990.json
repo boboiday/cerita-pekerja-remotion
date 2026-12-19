@@ -151,7 +151,7 @@
   }
  ],
  "fix": {},
- "dur": 41.998,
+ "dur": 39.068,
  "wordsData": [
   {
    "start": 0.0,
@@ -539,58 +539,23 @@
    "word": "mili."
   },
   {
-   "start": 37.294,
-   "end": 37.56,
-   "word": "Ini"
-  },
-  {
-   "start": 37.56,
-   "end": 37.754,
-   "word": "link"
-  },
-  {
-   "start": 37.754,
-   "end": 38.285,
-   "word": "affiliate,"
-  },
-  {
-   "start": 38.55,
-   "end": 38.762,
-   "word": "aku"
-  },
-  {
-   "start": 38.762,
-   "end": 39.01,
-   "word": "bisa"
-  },
-  {
-   "start": 39.01,
-   "end": 39.24,
-   "word": "dapat"
-  },
-  {
-   "start": 39.24,
-   "end": 39.646,
-   "word": "komisi."
-  },
-  {
-   "start": 39.646,
-   "end": 40.619,
+   "start": 37.273,
+   "end": 38.022,
    "word": "Setiap"
   },
   {
-   "start": 40.619,
-   "end": 41.008,
+   "start": 38.022,
+   "end": 38.322,
    "word": "pekerja"
   },
   {
-   "start": 41.008,
-   "end": 41.202,
+   "start": 38.322,
+   "end": 38.471,
    "word": "punya"
   },
   {
-   "start": 41.202,
-   "end": 41.574,
+   "start": 38.471,
+   "end": 38.758,
    "word": "cerita."
   }
  ]
