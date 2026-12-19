@@ -1,0 +1,698 @@
+{
+ "ep": 114,
+ "set": "workshop",
+ "sign": "BENGKEL JEMBER",
+ "signCol": "#7f1d1d",
+ "sky": "#fee2e2",
+ "wall": "#fff7ed",
+ "accent": "#dc2626",
+ "floor": "#fef3c7",
+ "cast": [
+  {
+   "name": "Pak Slamet",
+   "skin": "#c98a5e",
+   "shirt": "#dc2626",
+   "pants": "#37474f",
+   "shoes": "#263238",
+   "hair": "#c9ced6",
+   "hairStyle": "cap",
+   "boss": false
+  },
+  {
+   "name": "Dika",
+   "skin": "#e8a06f",
+   "shirt": "#0ea5e9",
+   "pants": "#263238",
+   "shoes": "#ffffff",
+   "hair": "#181818",
+   "hairStyle": "short",
+   "boss": false
+  },
+  {
+   "name": "Rudi",
+   "skin": "#f2b183",
+   "shirt": "#f59e0b",
+   "pants": "#37474f",
+   "shoes": "#263238",
+   "hair": "#3a2418",
+   "hairStyle": "short",
+   "boss": false
+  }
+ ],
+ "story_prop": "machine",
+ "phone": {
+  "title": "Pesan Kampung",
+  "lines": [
+   "Minggu pagi ya",
+   "Bawa sarung tangan",
+   "Gratis, yang penting rajin"
+  ]
+ },
+ "cards": [
+  [
+   "MENGAJAR GRATIS",
+   0.42,
+   0.6,
+   "#ffd166"
+  ],
+  [
+   "MINGGU PAGI",
+   0.8,
+   0.95,
+   "#9fd8ff"
+  ]
+ ],
+ "shots": [
+  {
+   "type": "walk_in",
+   "w": 1.0,
+   "moods": [
+    "calm",
+    "worried",
+    "worried"
+   ],
+   "narration": true
+  },
+  {
+   "type": "prop_cu",
+   "w": 1.0,
+   "moods": [
+    "firm",
+    "shock",
+    "shock"
+   ],
+   "narration": true,
+   "prop": "machine"
+  },
+  {
+   "type": "conflict",
+   "w": 1.0,
+   "moods": [
+    "firm",
+    "worried",
+    "firm"
+   ],
+   "narration": true
+  },
+  {
+   "type": "phone_cu",
+   "w": 1.0,
+   "moods": [
+    "calm",
+    "think",
+    "calm"
+   ],
+   "narration": true
+  },
+  {
+   "type": "prop_wide",
+   "w": 1.0,
+   "moods": [
+    "happy",
+    "happy",
+    "happy"
+   ],
+   "narration": true,
+   "prop": "machine"
+  },
+  {
+   "type": "think_cu",
+   "w": 1.0,
+   "moods": [
+    "think",
+    "happy",
+    "calm"
+   ],
+   "narration": true
+  },
+  {
+   "type": "two_shot",
+   "w": 1.0,
+   "moods": [
+    "happy",
+    "happy",
+    "calm"
+   ],
+   "narration": true
+  },
+  {
+   "type": "group",
+   "w": 1.0,
+   "moods": [
+    "happy",
+    "happy",
+    "happy"
+   ],
+   "narration": true
+  },
+  {
+   "type": "closing",
+   "w": 1.0,
+   "moods": [
+    "happy",
+    "happy",
+    "happy"
+   ],
+   "narration": true
+  }
+ ],
+ "fix": {},
+ "dur": 54.291,
+ "wordsData": [
+  {
+   "start": 0.0,
+   "end": 0.98,
+   "word": "Bengkel"
+  },
+  {
+   "start": 0.98,
+   "end": 1.22,
+   "word": "Pak"
+  },
+  {
+   "start": 1.22,
+   "end": 1.76,
+   "word": "Slamet"
+  },
+  {
+   "start": 1.76,
+   "end": 2.42,
+   "word": "tutup"
+  },
+  {
+   "start": 2.42,
+   "end": 2.84,
+   "word": "setiap"
+  },
+  {
+   "start": 2.84,
+   "end": 3.26,
+   "word": "Minggu,"
+  },
+  {
+   "start": 3.68,
+   "end": 4.38,
+   "word": "tetapi"
+  },
+  {
+   "start": 4.38,
+   "end": 4.94,
+   "word": "pintunya"
+  },
+  {
+   "start": 4.94,
+   "end": 5.46,
+   "word": "justru"
+  },
+  {
+   "start": 5.46,
+   "end": 5.98,
+   "word": "terbuka"
+  },
+  {
+   "start": 5.98,
+   "end": 6.32,
+   "word": "untuk"
+  },
+  {
+   "start": 6.32,
+   "end": 6.86,
+   "word": "anak-anak"
+  },
+  {
+   "start": 6.86,
+   "end": 7.36,
+   "word": "kampung."
+  },
+  {
+   "start": 7.96,
+   "end": 8.22,
+   "word": "Di"
+  },
+  {
+   "start": 8.22,
+   "end": 8.84,
+   "word": "Jember,"
+  },
+  {
+   "start": 9.2,
+   "end": 9.48,
+   "word": "tukang"
+  },
+  {
+   "start": 9.48,
+   "end": 9.68,
+   "word": "las"
+  },
+  {
+   "start": 9.68,
+   "end": 10.12,
+   "word": "itu"
+  },
+  {
+   "start": 10.12,
+   "end": 10.7,
+   "word": "mengajar"
+  },
+  {
+   "start": 10.7,
+   "end": 11.28,
+   "word": "gratis"
+  },
+  {
+   "start": 11.28,
+   "end": 11.8,
+   "word": "setiap"
+  },
+  {
+   "start": 11.8,
+   "end": 12.02,
+   "word": "Minggu"
+  },
+  {
+   "start": 12.02,
+   "end": 12.58,
+   "word": "pagi,"
+  },
+  {
+   "start": 12.96,
+   "end": 13.3,
+   "word": "cara"
+  },
+  {
+   "start": 13.3,
+   "end": 13.84,
+   "word": "memegang"
+  },
+  {
+   "start": 13.84,
+   "end": 14.18,
+   "word": "mesin"
+  },
+  {
+   "start": 14.18,
+   "end": 14.42,
+   "word": "las"
+  },
+  {
+   "start": 14.42,
+   "end": 14.68,
+   "word": "dengan"
+  },
+  {
+   "start": 14.68,
+   "end": 15.18,
+   "word": "aman,"
+  },
+  {
+   "start": 15.68,
+   "end": 16.06,
+   "word": "membaca"
+  },
+  {
+   "start": 16.06,
+   "end": 16.54,
+   "word": "ukuran,"
+  },
+  {
+   "start": 16.92,
+   "end": 17.18,
+   "word": "dan"
+  },
+  {
+   "start": 17.18,
+   "end": 17.44,
+   "word": "tidak"
+  },
+  {
+   "start": 17.44,
+   "end": 17.82,
+   "word": "malu"
+  },
+  {
+   "start": 17.82,
+   "end": 18.26,
+   "word": "bertanya."
+  },
+  {
+   "start": 19.12,
+   "end": 19.52,
+   "word": "Ia"
+  },
+  {
+   "start": 19.52,
+   "end": 19.78,
+   "word": "hanya"
+  },
+  {
+   "start": 19.78,
+   "end": 20.12,
+   "word": "punya"
+  },
+  {
+   "start": 20.12,
+   "end": 20.42,
+   "word": "satu"
+  },
+  {
+   "start": 20.42,
+   "end": 20.76,
+   "word": "syarat,"
+  },
+  {
+   "start": 21.28,
+   "end": 21.8,
+   "word": "datang"
+  },
+  {
+   "start": 21.8,
+   "end": 22.06,
+   "word": "tepat"
+  },
+  {
+   "start": 22.06,
+   "end": 22.44,
+   "word": "waktu"
+  },
+  {
+   "start": 22.44,
+   "end": 23.04,
+   "word": "dan"
+  },
+  {
+   "start": 23.04,
+   "end": 23.52,
+   "word": "memakai"
+  },
+  {
+   "start": 23.52,
+   "end": 23.82,
+   "word": "sarung"
+  },
+  {
+   "start": 23.82,
+   "end": 24.26,
+   "word": "tangan."
+  },
+  {
+   "start": 24.94,
+   "end": 25.6,
+   "word": "Dika,"
+  },
+  {
+   "start": 25.9,
+   "end": 26.2,
+   "word": "anak"
+  },
+  {
+   "start": 26.2,
+   "end": 26.76,
+   "word": "tetangga"
+  },
+  {
+   "start": 26.76,
+   "end": 26.94,
+   "word": "yang"
+  },
+  {
+   "start": 26.94,
+   "end": 27.18,
+   "word": "dulu"
+  },
+  {
+   "start": 27.18,
+   "end": 27.5,
+   "word": "putus"
+  },
+  {
+   "start": 27.5,
+   "end": 28.06,
+   "word": "sekolah,"
+  },
+  {
+   "start": 28.4,
+   "end": 28.68,
+   "word": "kini"
+  },
+  {
+   "start": 28.68,
+   "end": 28.96,
+   "word": "sudah"
+  },
+  {
+   "start": 28.96,
+   "end": 29.56,
+   "word": "bekerja"
+  },
+  {
+   "start": 29.56,
+   "end": 29.74,
+   "word": "di"
+  },
+  {
+   "start": 29.74,
+   "end": 30.04,
+   "word": "Bengkel"
+  },
+  {
+   "start": 30.04,
+   "end": 30.5,
+   "word": "besar"
+  },
+  {
+   "start": 30.5,
+   "end": 30.88,
+   "word": "berkat"
+  },
+  {
+   "start": 30.88,
+   "end": 31.32,
+   "word": "pelajaran"
+  },
+  {
+   "start": 31.32,
+   "end": 31.62,
+   "word": "Minggu"
+  },
+  {
+   "start": 31.62,
+   "end": 31.96,
+   "word": "pagi"
+  },
+  {
+   "start": 31.96,
+   "end": 32.26,
+   "word": "itu."
+  },
+  {
+   "start": 32.94,
+   "end": 33.2,
+   "word": "Pak"
+  },
+  {
+   "start": 33.2,
+   "end": 33.62,
+   "word": "Slamet"
+  },
+  {
+   "start": 33.62,
+   "end": 33.94,
+   "word": "tidak"
+  },
+  {
+   "start": 33.94,
+   "end": 34.3,
+   "word": "pernah"
+  },
+  {
+   "start": 34.3,
+   "end": 34.72,
+   "word": "meminta"
+  },
+  {
+   "start": 34.72,
+   "end": 35.2,
+   "word": "bayaran."
+  },
+  {
+   "start": 35.84,
+   "end": 36.42,
+   "word": "Katanya,"
+  },
+  {
+   "start": 37.0,
+   "end": 37.3,
+   "word": "ilmu"
+  },
+  {
+   "start": 37.3,
+   "end": 37.54,
+   "word": "yang"
+  },
+  {
+   "start": 37.54,
+   "end": 38.06,
+   "word": "disimpan"
+  },
+  {
+   "start": 38.06,
+   "end": 38.4,
+   "word": "sendiri"
+  },
+  {
+   "start": 38.4,
+   "end": 38.78,
+   "word": "akan"
+  },
+  {
+   "start": 38.78,
+   "end": 39.4,
+   "word": "berkarat,"
+  },
+  {
+   "start": 39.6,
+   "end": 39.96,
+   "word": "seperti"
+  },
+  {
+   "start": 39.96,
+   "end": 40.54,
+   "word": "besi"
+  },
+  {
+   "start": 40.54,
+   "end": 40.68,
+   "word": "yang"
+  },
+  {
+   "start": 40.68,
+   "end": 40.9,
+   "word": "tidak"
+  },
+  {
+   "start": 40.9,
+   "end": 41.52,
+   "word": "dipakai."
+  },
+  {
+   "start": 42.4,
+   "end": 43.12,
+   "word": "Bengkelnya"
+  },
+  {
+   "start": 43.12,
+   "end": 43.36,
+   "word": "memang"
+  },
+  {
+   "start": 43.36,
+   "end": 43.92,
+   "word": "kecil,"
+  },
+  {
+   "start": 44.34,
+   "end": 44.86,
+   "word": "tetapi"
+  },
+  {
+   "start": 44.86,
+   "end": 45.68,
+   "word": "murid-muridnya"
+  },
+  {
+   "start": 45.68,
+   "end": 45.96,
+   "word": "kini"
+  },
+  {
+   "start": 45.96,
+   "end": 46.48,
+   "word": "tersebar"
+  },
+  {
+   "start": 46.48,
+   "end": 46.66,
+   "word": "di"
+  },
+  {
+   "start": 46.66,
+   "end": 46.86,
+   "word": "banyak"
+  },
+  {
+   "start": 46.86,
+   "end": 47.28,
+   "word": "kota."
+  },
+  {
+   "start": 47.28,
+   "end": 48.32,
+   "word": "Kalau"
+  },
+  {
+   "start": 48.32,
+   "end": 48.76,
+   "word": "punya"
+  },
+  {
+   "start": 48.76,
+   "end": 49.54,
+   "word": "keahlian,"
+  },
+  {
+   "start": 49.9,
+   "end": 50.08,
+   "word": "kamu"
+  },
+  {
+   "start": 50.08,
+   "end": 50.34,
+   "word": "mau"
+  },
+  {
+   "start": 50.34,
+   "end": 50.82,
+   "word": "mengajar"
+  },
+  {
+   "start": 50.82,
+   "end": 51.32,
+   "word": "gratis"
+  },
+  {
+   "start": 51.32,
+   "end": 51.44,
+   "word": "di"
+  },
+  {
+   "start": 51.44,
+   "end": 52.02,
+   "word": "kampungmu,"
+  },
+  {
+   "start": 52.32,
+   "end": 52.7,
+   "word": "atau"
+  },
+  {
+   "start": 52.7,
+   "end": 53.1,
+   "word": "hanya"
+  },
+  {
+   "start": 53.1,
+   "end": 53.34,
+   "word": "untuk"
+  },
+  {
+   "start": 53.34,
+   "end": 53.54,
+   "word": "yang"
+  },
+  {
+   "start": 53.54,
+   "end": 54.1,
+   "word": "membayar?"
+  }
+ ]
+}
