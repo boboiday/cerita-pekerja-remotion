@@ -46,13 +46,13 @@
    "Lebih 100 gram?!",
    0.14,
    0.32,
-   "#e63946"
+   "#ffd166"
   ],
   [
    "Jatah tetangga",
    0.76,
    0.9,
-   "#2a9d8f"
+   "#7bf1a8"
   ]
  ],
  "shots": [
@@ -138,7 +138,7 @@
    "prop": "scale"
   },
   {
-   "type": "reverse_shot",
+   "type": "ots_talk",
    "w": 13,
    "moods": [
     "think",
@@ -146,9 +146,9 @@
     "think"
    ],
    "narration": true,
-   "gesture": "hold",
+   "gesture": "point",
    "gesture_on": 0,
-   "focus": 0
+   "focus": 1
   },
   {
    "type": "reaction_cu",
@@ -159,7 +159,7 @@
     "shock"
    ],
    "narration": true,
-   "gesture": "cover_mouth",
+   "gesture": "shrug",
    "gesture_on": 0,
    "focus": 0
   },
