@@ -1,0 +1,857 @@
+{
+ "ep": 119,
+ "set": "parking",
+ "sign": "PARKIR BALIKPAPAN",
+ "story_prop": "motorcycle",
+ "cast": [
+  {
+   "name": "Doni",
+   "skin": "#e0ac69",
+   "shirt": "#fca311",
+   "pants": "#14213d",
+   "shoes": "#2b2d42",
+   "hair": "#1a1a1a",
+   "hairStyle": "spiky",
+   "accessory": "safety_helmet",
+   "helmetCol": "#d62828",
+   "outfit": "stripes",
+   "height": 0.98,
+   "boss": false
+  },
+  {
+   "name": "Pak Mulyono",
+   "skin": "#b57c4f",
+   "shirt": "#386641",
+   "pants": "#283618",
+   "shoes": "#1b1b1b",
+   "hair": "#555555",
+   "hairStyle": "bald",
+   "accessory": "peci",
+   "outfit": "safety",
+   "height": 0.95,
+   "boss": false
+  },
+  {
+   "name": "Wulan",
+   "skin": "#f2c6a0",
+   "shirt": "#b56576",
+   "pants": "#355070",
+   "shoes": "#6d597a",
+   "hair": "#2e1f1c",
+   "hairStyle": "long",
+   "accessory": "earrings",
+   "height": 0.89,
+   "boss": false
+  }
+ ],
+ "phone": {
+  "title": "CHAT KANTOR",
+  "lines": [
+   "Wulan: Don, di mana?",
+   "Doni: Parkiran penuh!",
+   "Wulan: Blok B kosong!",
+   "Doni: OTW putar balik!"
+  ]
+ },
+ "cards": [
+  [
+   "Tiap Senin penuh sesak",
+   0.14,
+   0.34,
+   "#d62828"
+  ],
+  [
+   "Ternyata salah baris!",
+   0.58,
+   0.8,
+   "#386641"
+  ]
+ ],
+ "shots": [
+  {
+   "type": "establishing",
+   "w": 15,
+   "moods": [
+    "shock",
+    "shock",
+    "shock"
+   ],
+   "narration": true,
+   "gesture": "hands_hips",
+   "gesture_on": 0,
+   "prop": "motorcycle",
+   "focus": 0
+  },
+  {
+   "type": "prop_cu",
+   "w": 16,
+   "moods": [
+    "worried",
+    "worried",
+    "worried"
+   ],
+   "narration": true,
+   "gesture": "hold",
+   "gesture_on": 0,
+   "prop": "motorcycle",
+   "focus": 0
+  },
+  {
+   "type": "low_angle",
+   "w": 15,
+   "moods": [
+    "angry",
+    "angry",
+    "angry"
+   ],
+   "narration": true,
+   "gesture": "wipe_sweat",
+   "gesture_on": 0,
+   "focus": 0
+  },
+  {
+   "type": "prop_wide",
+   "w": 14,
+   "moods": [
+    "confused",
+    "confused",
+    "confused"
+   ],
+   "narration": true,
+   "gesture": "scratch_head",
+   "gesture_on": 0,
+   "prop": "motorcycle",
+   "focus": 0
+  },
+  {
+   "type": "reaction_cu",
+   "w": 14,
+   "moods": [
+    "shock",
+    "shock",
+    "shock"
+   ],
+   "narration": true,
+   "gesture": "cover_mouth",
+   "gesture_on": 2,
+   "focus": 2
+  },
+  {
+   "type": "phone_cu",
+   "w": 15,
+   "moods": [
+    "happy",
+    "happy",
+    "happy"
+   ],
+   "narration": true,
+   "gesture": "hold",
+   "gesture_on": 0,
+   "focus": 0
+  },
+  {
+   "type": "depth_shot",
+   "w": 15,
+   "moods": [
+    "firm",
+    "firm",
+    "firm"
+   ],
+   "narration": true,
+   "gesture": "salute",
+   "gesture_on": 0,
+   "focus": 0
+  },
+  {
+   "type": "foreground_prop",
+   "w": 16,
+   "moods": [
+    "happy",
+    "happy",
+    "happy"
+   ],
+   "narration": true,
+   "gesture": "arms_up",
+   "gesture_on": 0,
+   "prop": "motorcycle",
+   "focus": 0
+  },
+  {
+   "type": "closing",
+   "w": 13,
+   "moods": [
+    "proud",
+    "proud",
+    "proud"
+   ],
+   "narration": true,
+   "gesture": "clap",
+   "gesture_on": 0,
+   "focus": 0
+  }
+ ],
+ "fix": {},
+ "dur": 54.991,
+ "wordsData": [
+  {
+   "start": 0.0,
+   "end": 0.499,
+   "word": "Senin"
+  },
+  {
+   "start": 0.499,
+   "end": 0.997,
+   "word": "pagi,"
+  },
+  {
+   "start": 1.112,
+   "end": 1.208,
+   "word": "di"
+  },
+  {
+   "start": 1.208,
+   "end": 1.611,
+   "word": "parkiran"
+  },
+  {
+   "start": 1.611,
+   "end": 1.994,
+   "word": "Balikpapan,"
+  },
+  {
+   "start": 2.589,
+   "end": 3.126,
+   "word": "motor"
+  },
+  {
+   "start": 3.126,
+   "end": 3.624,
+   "word": "Doni"
+  },
+  {
+   "start": 3.624,
+   "end": 3.912,
+   "word": "lagi"
+  },
+  {
+   "start": 3.912,
+   "end": 4.199,
+   "word": "-lagi"
+  },
+  {
+   "start": 4.199,
+   "end": 4.832,
+   "word": "tertahan"
+  },
+  {
+   "start": 4.832,
+   "end": 5.35,
+   "word": "tepat"
+  },
+  {
+   "start": 5.35,
+   "end": 5.523,
+   "word": "di"
+  },
+  {
+   "start": 5.523,
+   "end": 5.829,
+   "word": "depan"
+  },
+  {
+   "start": 5.829,
+   "end": 6.194,
+   "word": "baris"
+  },
+  {
+   "start": 6.194,
+   "end": 6.922,
+   "word": "penuh sesak."
+  },
+  {
+   "start": 7.152,
+   "end": 7.459,
+   "word": "Dari"
+  },
+  {
+   "start": 7.459,
+   "end": 7.747,
+   "word": "ujung"
+  },
+  {
+   "start": 7.747,
+   "end": 8.15,
+   "word": "kiri"
+  },
+  {
+   "start": 8.15,
+   "end": 8.514,
+   "word": "sampai"
+  },
+  {
+   "start": 8.514,
+   "end": 9.147,
+   "word": "kanan,"
+  },
+  {
+   "start": 9.3,
+   "end": 9.434,
+   "word": "tidak"
+  },
+  {
+   "start": 9.434,
+   "end": 9.684,
+   "word": "ada"
+  },
+  {
+   "start": 9.684,
+   "end": 10.125,
+   "word": "satu pun"
+  },
+  {
+   "start": 10.125,
+   "end": 10.547,
+   "word": "celah"
+  },
+  {
+   "start": 10.547,
+   "end": 11.026,
+   "word": "kosong"
+  },
+  {
+   "start": 11.026,
+   "end": 11.237,
+   "word": "yang"
+  },
+  {
+   "start": 11.237,
+   "end": 11.601,
+   "word": "muat"
+  },
+  {
+   "start": 11.601,
+   "end": 11.85,
+   "word": "untuk"
+  },
+  {
+   "start": 11.85,
+   "end": 12.1,
+   "word": "stang"
+  },
+  {
+   "start": 12.1,
+   "end": 12.713,
+   "word": "motornya."
+  },
+  {
+   "start": 13.058,
+   "end": 13.327,
+   "word": "Jam"
+  },
+  {
+   "start": 13.327,
+   "end": 13.806,
+   "word": "absen"
+  },
+  {
+   "start": 13.806,
+   "end": 14.171,
+   "word": "tinggal"
+  },
+  {
+   "start": 14.171,
+   "end": 14.382,
+   "word": "5"
+  },
+  {
+   "start": 14.382,
+   "end": 14.708,
+   "word": "menit"
+  },
+  {
+   "start": 14.708,
+   "end": 15.053,
+   "word": "lagi,"
+  },
+  {
+   "start": 15.455,
+   "end": 15.82,
+   "word": "keringat"
+  },
+  {
+   "start": 15.82,
+   "end": 16.242,
+   "word": "Doni"
+  },
+  {
+   "start": 16.242,
+   "end": 16.702,
+   "word": "langsung"
+  },
+  {
+   "start": 16.702,
+   "end": 17.162,
+   "word": "mengalir"
+  },
+  {
+   "start": 17.162,
+   "end": 17.546,
+   "word": "deras"
+  },
+  {
+   "start": 17.546,
+   "end": 18.044,
+   "word": "sambil"
+  },
+  {
+   "start": 18.044,
+   "end": 18.485,
+   "word": "memegang"
+  },
+  {
+   "start": 18.485,
+   "end": 18.754,
+   "word": "helm"
+  },
+  {
+   "start": 18.754,
+   "end": 19.348,
+   "word": "merahnya."
+  },
+  {
+   "start": 19.693,
+   "end": 20.038,
+   "word": "Ia"
+  },
+  {
+   "start": 20.038,
+   "end": 20.479,
+   "word": "mendorong"
+  },
+  {
+   "start": 20.479,
+   "end": 20.978,
+   "word": "motornya"
+  },
+  {
+   "start": 20.978,
+   "end": 21.381,
+   "word": "mundur"
+  },
+  {
+   "start": 21.381,
+   "end": 21.879,
+   "word": "pelan,"
+  },
+  {
+   "start": 22.09,
+   "end": 22.416,
+   "word": "sambil"
+  },
+  {
+   "start": 22.416,
+   "end": 22.876,
+   "word": "berputar"
+  },
+  {
+   "start": 22.876,
+   "end": 23.068,
+   "word": "dua"
+  },
+  {
+   "start": 23.068,
+   "end": 23.49,
+   "word": "kali"
+  },
+  {
+   "start": 23.49,
+   "end": 23.931,
+   "word": "mencari"
+  },
+  {
+   "start": 23.931,
+   "end": 24.314,
+   "word": "sudut"
+  },
+  {
+   "start": 24.314,
+   "end": 24.506,
+   "word": "yang"
+  },
+  {
+   "start": 24.506,
+   "end": 24.756,
+   "word": "belum"
+  },
+  {
+   "start": 24.756,
+   "end": 25.273,
+   "word": "terisi."
+  },
+  {
+   "start": 25.273,
+   "end": 26.117,
+   "word": "Wulan"
+  },
+  {
+   "start": 26.117,
+   "end": 26.328,
+   "word": "yang"
+  },
+  {
+   "start": 26.328,
+   "end": 26.558,
+   "word": "sudah"
+  },
+  {
+   "start": 26.558,
+   "end": 26.826,
+   "word": "tiba"
+  },
+  {
+   "start": 26.826,
+   "end": 27.267,
+   "word": "duluan"
+  },
+  {
+   "start": 27.267,
+   "end": 27.958,
+   "word": "terkejut,"
+  },
+  {
+   "start": 28.092,
+   "end": 28.552,
+   "word": "melihat"
+  },
+  {
+   "start": 28.552,
+   "end": 28.936,
+   "word": "Doni"
+  },
+  {
+   "start": 28.936,
+   "end": 29.319,
+   "word": "lewat"
+  },
+  {
+   "start": 29.319,
+   "end": 29.511,
+   "word": "di"
+  },
+  {
+   "start": 29.511,
+   "end": 29.895,
+   "word": "depannya"
+  },
+  {
+   "start": 29.895,
+   "end": 30.259,
+   "word": "untuk"
+  },
+  {
+   "start": 30.259,
+   "end": 30.662,
+   "word": "putaran"
+  },
+  {
+   "start": 30.662,
+   "end": 31.179,
+   "word": "ketiga."
+  },
+  {
+   "start": 31.582,
+   "end": 31.985,
+   "word": "Satu"
+  },
+  {
+   "start": 31.985,
+   "end": 32.368,
+   "word": "pesan"
+  },
+  {
+   "start": 32.368,
+   "end": 32.617,
+   "word": "masuk"
+  },
+  {
+   "start": 32.617,
+   "end": 32.943,
+   "word": "dari"
+  },
+  {
+   "start": 32.943,
+   "end": 33.308,
+   "word": "Wulan"
+  },
+  {
+   "start": 33.308,
+   "end": 33.864,
+   "word": "membongkar"
+  },
+  {
+   "start": 33.864,
+   "end": 34.554,
+   "word": "masalahnya."
+  },
+  {
+   "start": 34.919,
+   "end": 35.417,
+   "word": "Ternyata"
+  },
+  {
+   "start": 35.417,
+   "end": 35.858,
+   "word": "Doni"
+  },
+  {
+   "start": 35.858,
+   "end": 36.165,
+   "word": "sejak"
+  },
+  {
+   "start": 36.165,
+   "end": 36.51,
+   "word": "tadi"
+  },
+  {
+   "start": 36.51,
+   "end": 36.779,
+   "word": "masuk"
+  },
+  {
+   "start": 36.779,
+   "end": 37.124,
+   "word": "baris"
+  },
+  {
+   "start": 37.124,
+   "end": 37.277,
+   "word": "yang"
+  },
+  {
+   "start": 37.277,
+   "end": 37.565,
+   "word": "salah."
+  },
+  {
+   "start": 38.025,
+   "end": 38.198,
+   "word": "Pak"
+  },
+  {
+   "start": 38.198,
+   "end": 38.658,
+   "word": "Mulyono"
+  },
+  {
+   "start": 38.658,
+   "end": 39.175,
+   "word": "langsung"
+  },
+  {
+   "start": 39.175,
+   "end": 39.521,
+   "word": "memberi"
+  },
+  {
+   "start": 39.521,
+   "end": 39.942,
+   "word": "hormat"
+  },
+  {
+   "start": 39.942,
+   "end": 40.384,
+   "word": "sambil"
+  },
+  {
+   "start": 40.384,
+   "end": 40.882,
+   "word": "melambai"
+  },
+  {
+   "start": 40.882,
+   "end": 41.016,
+   "word": "ke"
+  },
+  {
+   "start": 41.016,
+   "end": 41.285,
+   "word": "arah"
+  },
+  {
+   "start": 41.285,
+   "end": 41.553,
+   "word": "lorong"
+  },
+  {
+   "start": 41.553,
+   "end": 41.956,
+   "word": "samping"
+  },
+  {
+   "start": 41.956,
+   "end": 42.186,
+   "word": "yang"
+  },
+  {
+   "start": 42.186,
+   "end": 42.55,
+   "word": "masih"
+  },
+  {
+   "start": 42.55,
+   "end": 42.838,
+   "word": "sangat"
+  },
+  {
+   "start": 42.838,
+   "end": 43.221,
+   "word": "lega."
+  },
+  {
+   "start": 43.528,
+   "end": 43.988,
+   "word": "Doni"
+  },
+  {
+   "start": 43.988,
+   "end": 44.353,
+   "word": "tertawa"
+  },
+  {
+   "start": 44.353,
+   "end": 44.775,
+   "word": "sendiri,"
+  },
+  {
+   "start": 45.235,
+   "end": 45.465,
+   "word": "karena"
+  },
+  {
+   "start": 45.465,
+   "end": 45.849,
+   "word": "baris"
+  },
+  {
+   "start": 45.849,
+   "end": 46.174,
+   "word": "kosong"
+  },
+  {
+   "start": 46.174,
+   "end": 46.443,
+   "word": "itu"
+  },
+  {
+   "start": 46.443,
+   "end": 47.037,
+   "word": "ternyata"
+  },
+  {
+   "start": 47.037,
+   "end": 47.459,
+   "word": "tepat"
+  },
+  {
+   "start": 47.459,
+   "end": 47.632,
+   "word": "di"
+  },
+  {
+   "start": 47.632,
+   "end": 47.919,
+   "word": "belakang"
+  },
+  {
+   "start": 47.919,
+   "end": 48.303,
+   "word": "tiang"
+  },
+  {
+   "start": 48.303,
+   "end": 48.706,
+   "word": "tempat"
+  },
+  {
+   "start": 48.706,
+   "end": 48.897,
+   "word": "ia"
+  },
+  {
+   "start": 48.897,
+   "end": 49.108,
+   "word": "tadi"
+  },
+  {
+   "start": 49.108,
+   "end": 49.549,
+   "word": "berhenti."
+  },
+  {
+   "start": 49.549,
+   "end": 50.221,
+   "word": "Kalau"
+  },
+  {
+   "start": 50.221,
+   "end": 50.508,
+   "word": "jadi"
+  },
+  {
+   "start": 50.508,
+   "end": 50.872,
+   "word": "kamu,"
+  },
+  {
+   "start": 51.256,
+   "end": 51.39,
+   "word": "lebih"
+  },
+  {
+   "start": 51.39,
+   "end": 51.793,
+   "word": "pilih"
+  },
+  {
+   "start": 51.793,
+   "end": 52.119,
+   "word": "berangkat"
+  },
+  {
+   "start": 52.119,
+   "end": 52.291,
+   "word": "lebih"
+  },
+  {
+   "start": 52.291,
+   "end": 52.963,
+   "word": "pagi"
+  },
+  {
+   "start": 52.963,
+   "end": 53.193,
+   "word": "atau"
+  },
+  {
+   "start": 53.193,
+   "end": 53.672,
+   "word": "nekat"
+  },
+  {
+   "start": 53.672,
+   "end": 53.979,
+   "word": "cari"
+  },
+  {
+   "start": 53.979,
+   "end": 54.209,
+   "word": "celah"
+  },
+  {
+   "start": 54.209,
+   "end": 54.688,
+   "word": "terakhir."
+  }
+ ]
+}
