@@ -1681,8 +1681,8 @@ function recoil(c, t, ph, k) {
   idle(c, t, ph);
   const a = smooth(clamp(k * 3));
   c.body.rotation.x = -.1 * a; c.body.rotation.z += .05 * a;
-  c.arms[0].rotation.set(-1.05 * a, 0, -.28 * a);
-  c.arms[1].rotation.set(-.95 * a - beat(t, ph) * .15, 0, .28 * a);
+  c.arms[0].rotation.set(-.6 * a, 0, -.22 * a);
+  c.arms[1].rotation.set(-.55 * a - beat(t, ph) * .12, 0, .22 * a);
   c.headG.rotation.x = -.12 * a;
 }
 function walkPose(c, t, ph, amt) {
@@ -1768,8 +1768,8 @@ function applyGesture(c, name, t, ph = 0) {
       c.body.rotation.x = -.04; c.headG.rotation.x = -.08;
       break;
     case 'shrug': // angkat bahu bingung
-      c.arms[0].rotation.set(-.75 - b * .18, 0, -.95);
-      c.arms[1].rotation.set(-.75 - b * .18, 0, .95);
+      c.arms[0].rotation.set(-.65 - b * .15, 0, -.55);
+      c.arms[1].rotation.set(-.65 - b * .15, 0, .55);
       c.headG.rotation.z = .16; c.body.position.y += b * .05;
       break;
     case 'clap': // tepuk tangan apresiasi
