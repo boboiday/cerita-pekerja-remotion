@@ -1681,8 +1681,8 @@ function recoil(c, t, ph, k) {
   idle(c, t, ph);
   const a = smooth(clamp(k * 3));
   c.body.rotation.x = -.1 * a; c.body.rotation.z += .05 * a;
-  c.arms[0].rotation.set(-1.5 * a, 0, -.6 * a);
-  c.arms[1].rotation.set(-1.3 * a - beat(t, ph) * .2, 0, .6 * a);
+  c.arms[0].rotation.set(-1.05 * a, 0, -.28 * a);
+  c.arms[1].rotation.set(-.95 * a - beat(t, ph) * .15, 0, .28 * a);
   c.headG.rotation.x = -.12 * a;
 }
 function walkPose(c, t, ph, amt) {
@@ -1998,7 +1998,7 @@ const SHOTS = {
   },
   // ---- shot library tambahan anti-template (20 Des 2026) ----
   establishing(t, k, lt, s, A, B) { // wide set + prop konflik, hook Naraksa
-    only([A, B]); place(A, -2.15, .1, .35); place(B, 2.15, -.25, -.35);
+    only([A, B]); place(A, -1.65, .35, .3); place(B, 1.85, -.25, -.35);
     listen(A, t, 0); listen(B, t, 2);
     A.headG.rotation.y = .4; B.headG.rotation.y = -.4;
     const m = STORY_PROPS[s.prop || CFG.story_prop];
@@ -2010,7 +2010,7 @@ const SHOTS = {
         showStoryProp(s.prop || CFG.story_prop, 0, 1.45, .85, (m.wide || .75) * 1.15, -.06);
       }
     }
-    cam(k, [0, 4.1, 14.6], [0, 2.35, 0], [0, 3.8, 13.4], [0, 2.3, 0]);
+    cam(k, [-.6, 3.3, 10.2], [-.4, 2.45, 0], [0, 3.9, 13.2], [0, 2.3, 0]); // hook: tokoh besar dulu, pull-back tunjukkan tempat
   },
   ots_talk(t, k, lt, s, A, B) { // over-shoulder: bahu A foreground, B bicara
     only([A, B]); place(A, -1.5, 2.15, Math.PI - .35); place(B, .75, -.35, -.22);
@@ -2075,17 +2075,17 @@ const SHOTS = {
     cam(k, [.3, 3.45, 11.6], [-.3, 2.35, 0], [.1, 3.35, 11.0], [-.3, 2.32, 0]);
   },
   foreground_prop(t, k, lt, s, A, B) { // prop besar foreground kiri, tokoh kanan
-    only([A, B]); place(A, 1.1, .15, -.25); place(B, 2.4, -.55, -.4);
+    only([A, B]); place(A, .95, .15, -.25); place(B, 2.15, -.55, -.4);
     listen(A, t, 0); A.headG.rotation.y = -.42; A.headG.rotation.x = .12;
     listen(B, t, 2); B.headG.rotation.y = -.45;
     const name = s.prop || CFG.story_prop;
     const m = STORY_PROPS[name];
     if (m) {
-      if (m.large) showStoryProp(name, -1.85, 0, 1.7, (m.wide || .95) * 1.05, .18);
+      if (m.large) showStoryProp(name, -1.3, 0, 1.45, (m.wide || .95) * .95, .18);
       else {
-        table.visible = true; table.position.set(-1.85, 0, 1.55);
-        table.rotation.y = .12; table.scale.setScalar(1.45);
-        showStoryProp(name, -1.85, 1.62, 1.6, (m.wide || .75) * 1.35, .12);
+        table.visible = true; table.position.set(-1.3, 0, 1.35);
+        table.rotation.y = .12; table.scale.setScalar(1.25);
+        showStoryProp(name, -1.3, 1.42, 1.4, (m.wide || .75) * 1.15, .12);
       }
     }
     cam(k, [.5, 3.3, 10.8], [-.15, 2.3, 0], [.3, 3.18, 10.1], [-.15, 2.28, 0]);
