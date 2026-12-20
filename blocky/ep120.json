@@ -1,0 +1,963 @@
+{
+ "ep": 120,
+ "set": "warehouse",
+ "sign": "GUDANG MANADO",
+ "story_prop": "id_card",
+ "cast": [
+  {
+   "name": "Sari",
+   "skin": "#e8b48f",
+   "shirt": "#8ac926",
+   "pants": "#2b2d42",
+   "shoes": "#3d405b",
+   "hair": "#222222",
+   "hairStyle": "bun",
+   "accessory": "glasses",
+   "outfit": "stripes",
+   "height": 0.91,
+   "boss": false
+  },
+  {
+   "name": "Pak Darma",
+   "skin": "#c68642",
+   "shirt": "#1d3557",
+   "pants": "#1b263b",
+   "shoes": "#0d1b2a",
+   "hair": "#3c3c3c",
+   "hairStyle": "short",
+   "accessory": "mustache",
+   "height": 1.1,
+   "boss": true
+  },
+  {
+   "name": "Tia",
+   "skin": "#f0c8a8",
+   "shirt": "#f4a261",
+   "pants": "#264653",
+   "shoes": "#3d2c2e",
+   "hair": "#332211",
+   "hairStyle": "hijab",
+   "hijabCol": "#e76f51",
+   "outfit": "apron",
+   "apronCol": "#e76f51",
+   "height": 0.86,
+   "boss": false
+  }
+ ],
+ "phone": {
+  "title": "UU 27/2026 Ps 80(2)",
+  "lines": [
+   "Perjanjian kerja tidak",
+   "dapat diubah kecuali",
+   "atas persetujuan",
+   "para pihak."
+  ]
+ },
+ "cards": [
+  [
+   "Jangan buru-buru teken",
+   0.36,
+   0.56,
+   "#6a4c93"
+  ],
+  [
+   "Simpan bukti tertulis",
+   0.66,
+   0.86,
+   "#1d3557"
+  ]
+ ],
+ "shots": [
+  {
+   "type": "conflict",
+   "w": 4.8,
+   "moods": [
+    "angry",
+    "angry",
+    "angry"
+   ],
+   "gesture": "point",
+   "gesture_on": 1,
+   "talk": 1,
+   "focus": 1
+  },
+  {
+   "type": "ots_talk",
+   "w": 4.025,
+   "moods": [
+    "shock",
+    "shock",
+    "shock"
+   ],
+   "gesture": "hands_hips",
+   "gesture_on": 0,
+   "talk": 0,
+   "focus": 1
+  },
+  {
+   "type": "prop_cu",
+   "w": 6.45,
+   "moods": [
+    "think",
+    "think",
+    "think"
+   ],
+   "gesture": "hold",
+   "gesture_on": 0,
+   "narration": true,
+   "prop": "id_card",
+   "focus": 0
+  },
+  {
+   "type": "talk_cu",
+   "w": 3.808,
+   "moods": [
+    "firm",
+    "firm",
+    "firm"
+   ],
+   "gesture": "point",
+   "gesture_on": 1,
+   "talk": 1
+  },
+  {
+   "type": "reaction_cu",
+   "w": 4.825,
+   "moods": [
+    "shock",
+    "shock",
+    "shock"
+   ],
+   "gesture": "cover_mouth",
+   "gesture_on": 2,
+   "narration": true,
+   "focus": 2
+  },
+  {
+   "type": "phone_cu",
+   "w": 11.509,
+   "moods": [
+    "firm",
+    "firm",
+    "firm"
+   ],
+   "gesture": "hold",
+   "gesture_on": 0,
+   "narration": true,
+   "focus": 0
+  },
+  {
+   "type": "push_in",
+   "w": 4.395,
+   "moods": [
+    "firm",
+    "firm",
+    "firm"
+   ],
+   "gesture": "hold",
+   "gesture_on": 0,
+   "talk": 0,
+   "focus": 0
+  },
+  {
+   "type": "reverse_shot",
+   "w": 9.042,
+   "moods": [
+    "calm",
+    "calm",
+    "calm"
+   ],
+   "gesture": "point",
+   "gesture_on": 0,
+   "narration": true,
+   "focus": 0
+  },
+  {
+   "type": "foreground_prop",
+   "w": 4.492,
+   "moods": [
+    "proud",
+    "proud",
+    "proud"
+   ],
+   "gesture": "pray_thanks",
+   "gesture_on": 0,
+   "narration": true,
+   "prop": "id_card",
+   "focus": 0
+  },
+  {
+   "type": "closing",
+   "w": 4.782,
+   "moods": [
+    "calm",
+    "calm",
+    "calm"
+   ],
+   "gesture": "wave",
+   "gesture_on": 0,
+   "narration": true,
+   "focus": 0
+  }
+ ],
+ "fix": {},
+ "dur": 58.129,
+ "wordsData": [
+  {
+   "start": 0.0,
+   "end": 0.283,
+   "word": "Sari,",
+   "speaker": "Pak Darma"
+  },
+  {
+   "start": 0.567,
+   "end": 0.9,
+   "word": "mulai",
+   "speaker": "Pak Darma"
+  },
+  {
+   "start": 0.9,
+   "end": 1.15,
+   "word": "besok",
+   "speaker": "Pak Darma"
+  },
+  {
+   "start": 1.15,
+   "end": 1.45,
+   "word": "kartu",
+   "speaker": "Pak Darma"
+  },
+  {
+   "start": 1.45,
+   "end": 1.917,
+   "word": "identitasmu",
+   "speaker": "Pak Darma"
+  },
+  {
+   "start": 1.917,
+   "end": 2.25,
+   "word": "diganti.",
+   "speaker": "Pak Darma"
+  },
+  {
+   "start": 2.55,
+   "end": 3.033,
+   "word": "Posisimu",
+   "speaker": "Pak Darma"
+  },
+  {
+   "start": 3.033,
+   "end": 3.367,
+   "word": "turun,",
+   "speaker": "Pak Darma"
+  },
+  {
+   "start": 3.717,
+   "end": 3.933,
+   "word": "gaji",
+   "speaker": "Pak Darma"
+  },
+  {
+   "start": 3.933,
+   "end": 4.2,
+   "word": "ikut",
+   "speaker": "Pak Darma"
+  },
+  {
+   "start": 4.2,
+   "end": 4.667,
+   "word": "menyesuaikan.",
+   "speaker": "Pak Darma"
+  },
+  {
+   "start": 4.933,
+   "end": 5.3,
+   "word": "Loh",
+   "speaker": "Sari"
+  },
+  {
+   "start": 5.3,
+   "end": 5.367,
+   "word": "Pak,",
+   "speaker": "Sari"
+  },
+  {
+   "start": 5.65,
+   "end": 5.867,
+   "word": "kenapa",
+   "speaker": "Sari"
+  },
+  {
+   "start": 5.867,
+   "end": 6.25,
+   "word": "mendadak",
+   "speaker": "Sari"
+  },
+  {
+   "start": 6.25,
+   "end": 6.483,
+   "word": "sekali?",
+   "speaker": "Sari"
+  },
+  {
+   "start": 6.917,
+   "end": 7.117,
+   "word": "Saya",
+   "speaker": "Sari"
+  },
+  {
+   "start": 7.117,
+   "end": 7.283,
+   "word": "belum",
+   "speaker": "Sari"
+  },
+  {
+   "start": 7.283,
+   "end": 7.5,
+   "word": "pernah",
+   "speaker": "Sari"
+  },
+  {
+   "start": 7.5,
+   "end": 7.783,
+   "word": "setuju",
+   "speaker": "Sari"
+  },
+  {
+   "start": 7.783,
+   "end": 8.05,
+   "word": "gaji",
+   "speaker": "Sari"
+  },
+  {
+   "start": 8.05,
+   "end": 8.583,
+   "word": "diturunkan.",
+   "speaker": "Sari"
+  },
+  {
+   "start": 8.825,
+   "end": 9.058,
+   "word": "Di"
+  },
+  {
+   "start": 9.058,
+   "end": 9.358,
+   "word": "gudang"
+  },
+  {
+   "start": 9.358,
+   "end": 9.692,
+   "word": "Manado"
+  },
+  {
+   "start": 9.692,
+   "end": 10.075,
+   "word": "itu,"
+  },
+  {
+   "start": 10.542,
+   "end": 10.908,
+   "word": "kartu"
+  },
+  {
+   "start": 10.908,
+   "end": 11.425,
+   "word": "identitas"
+  },
+  {
+   "start": 11.425,
+   "end": 11.825,
+   "word": "kerja"
+  },
+  {
+   "start": 11.825,
+   "end": 12.408,
+   "word": "mendadak"
+  },
+  {
+   "start": 12.408,
+   "end": 12.692,
+   "word": "menjadi"
+  },
+  {
+   "start": 12.692,
+   "end": 13.242,
+   "word": "pemicu"
+  },
+  {
+   "start": 13.242,
+   "end": 13.642,
+   "word": "perubahan"
+  },
+  {
+   "start": 13.642,
+   "end": 14.175,
+   "word": "jabatan"
+  },
+  {
+   "start": 14.175,
+   "end": 14.608,
+   "word": "dan"
+  },
+  {
+   "start": 14.608,
+   "end": 14.975,
+   "word": "gaji."
+  },
+  {
+   "start": 15.417,
+   "end": 15.667,
+   "word": "Ini",
+   "speaker": "Pak Darma"
+  },
+  {
+   "start": 15.667,
+   "end": 16.167,
+   "word": "keputusan",
+   "speaker": "Pak Darma"
+  },
+  {
+   "start": 16.167,
+   "end": 16.467,
+   "word": "manajemen.",
+   "speaker": "Pak Darma"
+  },
+  {
+   "start": 16.917,
+   "end": 17.167,
+   "word": "Tinggal",
+   "speaker": "Pak Darma"
+  },
+  {
+   "start": 17.167,
+   "end": 17.367,
+   "word": "tanda",
+   "speaker": "Pak Darma"
+  },
+  {
+   "start": 17.367,
+   "end": 17.6,
+   "word": "tangan",
+   "speaker": "Pak Darma"
+  },
+  {
+   "start": 17.6,
+   "end": 17.733,
+   "word": "hari",
+   "speaker": "Pak Darma"
+  },
+  {
+   "start": 17.733,
+   "end": 17.95,
+   "word": "ini",
+   "speaker": "Pak Darma"
+  },
+  {
+   "start": 17.95,
+   "end": 18.317,
+   "word": "supaya",
+   "speaker": "Pak Darma"
+  },
+  {
+   "start": 18.317,
+   "end": 18.55,
+   "word": "cepat",
+   "speaker": "Pak Darma"
+  },
+  {
+   "start": 18.55,
+   "end": 18.833,
+   "word": "beres.",
+   "speaker": "Pak Darma"
+  },
+  {
+   "start": 19.283,
+   "end": 19.567,
+   "word": "Tia"
+  },
+  {
+   "start": 19.567,
+   "end": 19.767,
+   "word": "yang"
+  },
+  {
+   "start": 19.767,
+   "end": 20.133,
+   "word": "berdiri"
+  },
+  {
+   "start": 20.133,
+   "end": 20.317,
+   "word": "di"
+  },
+  {
+   "start": 20.317,
+   "end": 20.567,
+   "word": "dekat"
+  },
+  {
+   "start": 20.567,
+   "end": 21.233,
+   "word": "rak kardus"
+  },
+  {
+   "start": 21.233,
+   "end": 21.867,
+   "word": "ikut"
+  },
+  {
+   "start": 21.867,
+   "end": 22.15,
+   "word": "menahan"
+  },
+  {
+   "start": 22.15,
+   "end": 22.6,
+   "word": "napas"
+  },
+  {
+   "start": 22.6,
+   "end": 23.033,
+   "word": "mendengar"
+  },
+  {
+   "start": 23.033,
+   "end": 23.433,
+   "word": "keputusan"
+  },
+  {
+   "start": 23.433,
+   "end": 23.75,
+   "word": "itu."
+  },
+  {
+   "start": 24.067,
+   "end": 24.633,
+   "word": "Padahal,"
+  },
+  {
+   "start": 24.983,
+   "end": 25.3,
+   "word": "Pasal"
+  },
+  {
+   "start": 25.3,
+   "end": 25.783,
+   "word": "80"
+  },
+  {
+   "start": 25.783,
+   "end": 26.3,
+   "word": "ayat"
+  },
+  {
+   "start": 26.3,
+   "end": 26.533,
+   "word": "2"
+  },
+  {
+   "start": 26.533,
+   "end": 26.983,
+   "word": "UU"
+  },
+  {
+   "start": 26.983,
+   "end": 27.417,
+   "word": "27"
+  },
+  {
+   "start": 27.417,
+   "end": 28.783,
+   "word": "-2026"
+  },
+  {
+   "start": 28.783,
+   "end": 29.4,
+   "word": "berbunyi,"
+  },
+  {
+   "start": 29.717,
+   "end": 30.2,
+   "word": "perjanjian"
+  },
+  {
+   "start": 30.2,
+   "end": 30.567,
+   "word": "kerja"
+  },
+  {
+   "start": 30.567,
+   "end": 30.767,
+   "word": "tidak"
+  },
+  {
+   "start": 30.767,
+   "end": 31.083,
+   "word": "dapat"
+  },
+  {
+   "start": 31.083,
+   "end": 31.467,
+   "word": "ditarik"
+  },
+  {
+   "start": 31.467,
+   "end": 31.833,
+   "word": "kembali"
+  },
+  {
+   "start": 31.833,
+   "end": 32.2,
+   "word": "dan"
+  },
+  {
+   "start": 32.2,
+   "end": 32.533,
+   "word": "atau"
+  },
+  {
+   "start": 32.533,
+   "end": 33.067,
+   "word": "diubah,"
+  },
+  {
+   "start": 33.25,
+   "end": 33.8,
+   "word": "kecuali"
+  },
+  {
+   "start": 33.8,
+   "end": 34.1,
+   "word": "atas"
+  },
+  {
+   "start": 34.1,
+   "end": 34.733,
+   "word": "persetujuan"
+  },
+  {
+   "start": 34.733,
+   "end": 34.95,
+   "word": "para"
+  },
+  {
+   "start": 34.95,
+   "end": 35.317,
+   "word": "pihak."
+  },
+  {
+   "start": 35.567,
+   "end": 35.8,
+   "word": "Saya",
+   "speaker": "Sari"
+  },
+  {
+   "start": 35.8,
+   "end": 36.05,
+   "word": "minta",
+   "speaker": "Sari"
+  },
+  {
+   "start": 36.05,
+   "end": 36.45,
+   "word": "keputusan",
+   "speaker": "Sari"
+  },
+  {
+   "start": 36.45,
+   "end": 36.95,
+   "word": "tertulis",
+   "speaker": "Sari"
+  },
+  {
+   "start": 36.95,
+   "end": 37.3,
+   "word": "beserta",
+   "speaker": "Sari"
+  },
+  {
+   "start": 37.3,
+   "end": 37.667,
+   "word": "dasar",
+   "speaker": "Sari"
+  },
+  {
+   "start": 37.667,
+   "end": 38.05,
+   "word": "perubahannya",
+   "speaker": "Sari"
+  },
+  {
+   "start": 38.05,
+   "end": 38.217,
+   "word": "dulu",
+   "speaker": "Sari"
+  },
+  {
+   "start": 38.217,
+   "end": 38.4,
+   "word": "Pak.",
+   "speaker": "Sari"
+  },
+  {
+   "start": 38.717,
+   "end": 38.85,
+   "word": "Saya",
+   "speaker": "Sari"
+  },
+  {
+   "start": 38.85,
+   "end": 39.017,
+   "word": "tidak",
+   "speaker": "Sari"
+  },
+  {
+   "start": 39.017,
+   "end": 39.183,
+   "word": "mau",
+   "speaker": "Sari"
+  },
+  {
+   "start": 39.183,
+   "end": 39.383,
+   "word": "buru",
+   "speaker": "Sari"
+  },
+  {
+   "start": 39.383,
+   "end": 39.517,
+   "word": "-buru.",
+   "speaker": "Sari"
+  },
+  {
+   "start": 39.812,
+   "end": 40.312,
+   "word": "Cek"
+  },
+  {
+   "start": 40.312,
+   "end": 40.596,
+   "word": "isi"
+  },
+  {
+   "start": 40.596,
+   "end": 41.062,
+   "word": "perjanjian"
+  },
+  {
+   "start": 41.062,
+   "end": 41.529,
+   "word": "kerja,"
+  },
+  {
+   "start": 41.863,
+   "end": 42.129,
+   "word": "PP"
+  },
+  {
+   "start": 42.129,
+   "end": 42.479,
+   "word": "atau"
+  },
+  {
+   "start": 42.479,
+   "end": 43.079,
+   "word": "PKB,"
+  },
+  {
+   "start": 43.362,
+   "end": 43.646,
+   "word": "minta"
+  },
+  {
+   "start": 43.646,
+   "end": 44.096,
+   "word": "keputusan"
+  },
+  {
+   "start": 44.096,
+   "end": 44.596,
+   "word": "tertulis"
+  },
+  {
+   "start": 44.596,
+   "end": 44.763,
+   "word": "dan"
+  },
+  {
+   "start": 44.763,
+   "end": 45.096,
+   "word": "dasar"
+  },
+  {
+   "start": 45.096,
+   "end": 45.596,
+   "word": "perubahan,"
+  },
+  {
+   "start": 46.013,
+   "end": 46.179,
+   "word": "jangan"
+  },
+  {
+   "start": 46.179,
+   "end": 46.429,
+   "word": "tanda"
+  },
+  {
+   "start": 46.429,
+   "end": 46.779,
+   "word": "tangan"
+  },
+  {
+   "start": 46.779,
+   "end": 47.096,
+   "word": "terburu"
+  },
+  {
+   "start": 47.096,
+   "end": 47.363,
+   "word": "-buru,"
+  },
+  {
+   "start": 47.713,
+   "end": 47.996,
+   "word": "lalu"
+  },
+  {
+   "start": 47.996,
+   "end": 48.296,
+   "word": "simpan"
+  },
+  {
+   "start": 48.296,
+   "end": 48.712,
+   "word": "bukti."
+  },
+  {
+   "start": 48.996,
+   "end": 49.212,
+   "word": "Dengan"
+  },
+  {
+   "start": 49.212,
+   "end": 49.529,
+   "word": "begitu,"
+  },
+  {
+   "start": 49.996,
+   "end": 50.312,
+   "word": "hakmu"
+  },
+  {
+   "start": 50.312,
+   "end": 50.629,
+   "word": "tetap"
+  },
+  {
+   "start": 50.629,
+   "end": 51.196,
+   "word": "terlindungi"
+  },
+  {
+   "start": 51.196,
+   "end": 51.562,
+   "word": "sebelum"
+  },
+  {
+   "start": 51.562,
+   "end": 51.746,
+   "word": "ada"
+  },
+  {
+   "start": 51.746,
+   "end": 52.363,
+   "word": "kesepakatan"
+  },
+  {
+   "start": 52.363,
+   "end": 52.696,
+   "word": "kedua"
+  },
+  {
+   "start": 52.696,
+   "end": 52.962,
+   "word": "-belah"
+  },
+  {
+   "start": 52.962,
+   "end": 53.229,
+   "word": "pihak."
+  },
+  {
+   "start": 53.463,
+   "end": 53.663,
+   "word": "Kalau"
+  },
+  {
+   "start": 53.663,
+   "end": 53.896,
+   "word": "jadi"
+  },
+  {
+   "start": 53.896,
+   "end": 54.229,
+   "word": "Sari,"
+  },
+  {
+   "start": 54.596,
+   "end": 54.779,
+   "word": "kamu"
+  },
+  {
+   "start": 54.779,
+   "end": 55.113,
+   "word": "langsung"
+  },
+  {
+   "start": 55.113,
+   "end": 55.279,
+   "word": "tanda"
+  },
+  {
+   "start": 55.279,
+   "end": 55.763,
+   "word": "tangan"
+  },
+  {
+   "start": 55.763,
+   "end": 56.112,
+   "word": "atau"
+  },
+  {
+   "start": 56.112,
+   "end": 56.396,
+   "word": "tahan"
+  },
+  {
+   "start": 56.396,
+   "end": 56.596,
+   "word": "dulu"
+  },
+  {
+   "start": 56.596,
+   "end": 56.946,
+   "word": "sampai"
+  },
+  {
+   "start": 56.946,
+   "end": 57.163,
+   "word": "ada"
+  },
+  {
+   "start": 57.163,
+   "end": 57.712,
+   "word": "kesepakatan?"
+  }
+ ],
+ "speakerColors": {
+  "Sari": "#ffd166",
+  "Pak Darma": "#9fd8ff"
+ }
+}
