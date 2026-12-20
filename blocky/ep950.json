@@ -159,8 +159,8 @@
    ],
    "narration": true,
    "gesture": "hands_hips",
-   "gesture_on": 0,
-   "focus": 0
+   "gesture_on": 2,
+   "focus": 2
   },
   {
    "type": "reaction_cu",
@@ -258,13 +258,8 @@
   },
   {
    "start": 4.15,
-   "end": 4.333,
-   "word": "di"
-  },
-  {
-   "start": 4.333,
    "end": 4.583,
-   "word": "denda"
+   "word": "didenda"
   },
   {
    "start": 4.583,
