@@ -62,26 +62,28 @@
    "w": 5.1,
    "moods": [
     "confused",
-    "confused",
-    "confused"
+    "firm",
+    "worried"
    ],
    "gesture": "point",
    "gesture_on": 0,
    "focus": 0,
+   "other": 1,
    "narration": true,
    "prop": "chair"
   },
   {
-   "type": "foreground_prop",
+   "type": "prop_cu",
    "w": 4.708,
    "moods": [
     "think",
-    "think",
-    "think"
+    "firm",
+    "worried"
    ],
    "gesture": "scratch_head",
    "gesture_on": 0,
    "focus": 0,
+   "other": 1,
    "narration": true,
    "prop": "chair"
   },
@@ -89,13 +91,14 @@
    "type": "ots_talk",
    "w": 1.434,
    "moods": [
+    "worried",
     "firm",
-    "firm",
-    "firm"
+    "worried"
    ],
    "gesture": "point",
    "gesture_on": 1,
-   "focus": 1,
+   "focus": 0,
+   "other": 1,
    "talk": 1
   },
   {
@@ -103,12 +106,13 @@
    "w": 4.691,
    "moods": [
     "confused",
-    "confused",
-    "confused"
+    "firm",
+    "worried"
    ],
    "gesture": "push",
    "gesture_on": 0,
    "focus": 0,
+   "other": 1,
    "narration": true,
    "prop": "chair"
   },
@@ -117,12 +121,13 @@
    "w": 2.3,
    "moods": [
     "worried",
-    "worried",
+    "firm",
     "worried"
    ],
-   "gesture": "point",
+   "gesture": "cover_mouth",
    "gesture_on": 2,
    "focus": 2,
+   "other": 0,
    "talk": 2
   },
   {
@@ -136,11 +141,12 @@
    "gesture": "hold",
    "gesture_on": 1,
    "focus": 1,
+   "other": 0,
    "narration": true,
    "prop": "photo_frame"
   },
   {
-   "type": "two_shot",
+   "type": "push_in",
    "w": 3.895,
    "moods": [
     "sad",
@@ -150,25 +156,12 @@
    "gesture": "hold",
    "gesture_on": 1,
    "focus": 1,
+   "other": 0,
    "talk": 1
   },
   {
-   "type": "depth_shot",
-   "w": 3.441,
-   "moods": [
-    "sad",
-    "sad",
-    "sad"
-   ],
-   "gesture": "pray_thanks",
-   "gesture_on": 1,
-   "focus": 1,
-   "narration": true,
-   "prop": "chair"
-  },
-  {
    "type": "prop_wide",
-   "w": 5.525,
+   "w": 3.441,
    "moods": [
     "sad",
     "sad",
@@ -176,26 +169,43 @@
    ],
    "gesture": "hold",
    "gesture_on": 2,
-   "focus": 2,
+   "focus": 0,
+   "other": 1,
    "narration": true,
    "prop": "chair"
+  },
+  {
+   "type": "foreground_prop",
+   "w": 5.525,
+   "moods": [
+    "sad",
+    "sad",
+    "happy"
+   ],
+   "gesture": "hold",
+   "gesture_on": 0,
+   "focus": 0,
+   "other": 2,
+   "narration": true,
+   "prop": "lunchbox"
   },
   {
    "type": "two_shot",
    "w": 3.675,
    "moods": [
     "sad",
-    "sad",
-    "sad"
+    "happy",
+    "happy"
    ],
    "gesture": "push",
    "gesture_on": 0,
    "focus": 0,
+   "other": 1,
    "narration": true,
    "prop": "chair"
   },
   {
-   "type": "group_reaction",
+   "type": "group",
    "w": 4.253,
    "moods": [
     "happy",
@@ -205,24 +215,25 @@
    "gesture": "pray_thanks",
    "gesture_on": 0,
    "focus": 0,
+   "other": 1,
    "narration": true
   },
   {
-   "type": "foreground_prop",
+   "type": "reaction_cu",
    "w": 3.48,
    "moods": [
     "happy",
     "happy",
     "happy"
    ],
-   "gesture": "hold",
+   "gesture": "pray_thanks",
    "gesture_on": 0,
    "focus": 0,
-   "narration": true,
-   "prop": "lunchbox"
+   "other": 1,
+   "narration": true
   },
   {
-   "type": "depth_shot",
+   "type": "prop_cu",
    "w": 4.002,
    "moods": [
     "happy",
@@ -232,20 +243,22 @@
    "gesture": "pray_thanks",
    "gesture_on": 1,
    "focus": 1,
+   "other": 0,
    "narration": true,
-   "prop": "photo_frame"
+   "prop": "chair"
   },
   {
-   "type": "closing",
+   "type": "group",
    "w": 4.002,
    "moods": [
     "happy",
     "happy",
     "happy"
    ],
-   "gesture": "wave",
-   "gesture_on": 2,
+   "gesture": "pray_thanks",
+   "gesture_on": 1,
    "focus": 0,
+   "other": 1,
    "narration": true
   }
  ],
