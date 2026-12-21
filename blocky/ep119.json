@@ -93,7 +93,7 @@
     "shock"
    ],
    "narration": true,
-   "gesture": "bow",
+   "gesture": "wipe_sweat",
    "gesture_on": 2,
    "focus": 0,
    "other": 2
@@ -107,7 +107,7 @@
     "sad"
    ],
    "narration": true,
-   "gesture": "point",
+   "gesture": "hands_hips",
    "gesture_on": 1,
    "focus": 1,
    "other": 0
@@ -135,7 +135,7 @@
     "worried"
    ],
    "narration": true,
-   "gesture": "bow",
+   "gesture": "count_money",
    "gesture_on": 1,
    "focus": 0
   },
@@ -177,7 +177,7 @@
     "happy"
    ],
    "narration": true,
-   "gesture": "carry",
+   "gesture": "pray_thanks",
    "gesture_on": 2,
    "focus": 2,
    "other": 0
