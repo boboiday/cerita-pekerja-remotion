@@ -1,0 +1,888 @@
+{
+ "ep": 122,
+ "set": "factory",
+ "sign": "KANTIN PABRIK",
+ "story_prop": "chair",
+ "cast": [
+  {
+   "name": "Bima",
+   "skin": "#d69a6f",
+   "shirt": "#2563eb",
+   "pants": "#1d3557",
+   "shoes": "#222222",
+   "hair": "#111111",
+   "hairStyle": "spiky",
+   "outfit": "stripes",
+   "height": 1.08
+  },
+  {
+   "name": "Pak Darma",
+   "skin": "#c68642",
+   "shirt": "#92400e",
+   "pants": "#1b263b",
+   "shoes": "#3d2c2e",
+   "hair": "#3c3c3c",
+   "hairStyle": "bald",
+   "accessory": "peci",
+   "outfit": "batik",
+   "height": 0.98
+  },
+  {
+   "name": "Sari",
+   "skin": "#e8b48f",
+   "shirt": "#f5e6c8",
+   "pants": "#264653",
+   "shoes": "#3d2c2e",
+   "hair": "#111111",
+   "hairStyle": "hijab",
+   "accessory": "glasses",
+   "outfit": "apron",
+   "apronCol": "#92400e",
+   "height": 1.02
+  }
+ ],
+ "cards": [
+  [
+   "Denda Rp500 ribu?!",
+   0.16,
+   0.3,
+   "#ffd166"
+  ],
+  [
+   "Kursi untuk Arman",
+   0.62,
+   0.76,
+   "#7bf1a8"
+  ]
+ ],
+ "shots": [
+  {
+   "type": "low_angle",
+   "w": 5.1,
+   "moods": [
+    "confused",
+    "confused",
+    "confused"
+   ],
+   "gesture": "point",
+   "gesture_on": 0,
+   "focus": 0,
+   "narration": true,
+   "prop": "chair"
+  },
+  {
+   "type": "foreground_prop",
+   "w": 4.708,
+   "moods": [
+    "think",
+    "think",
+    "think"
+   ],
+   "gesture": "scratch_head",
+   "gesture_on": 0,
+   "focus": 0,
+   "narration": true,
+   "prop": "chair"
+  },
+  {
+   "type": "ots_talk",
+   "w": 1.434,
+   "moods": [
+    "firm",
+    "firm",
+    "firm"
+   ],
+   "gesture": "point",
+   "gesture_on": 1,
+   "focus": 1,
+   "talk": 1
+  },
+  {
+   "type": "track_walk",
+   "w": 4.691,
+   "moods": [
+    "confused",
+    "confused",
+    "confused"
+   ],
+   "gesture": "push",
+   "gesture_on": 0,
+   "focus": 0,
+   "narration": true
+  },
+  {
+   "type": "reaction_cu",
+   "w": 2.3,
+   "moods": [
+    "worried",
+    "worried",
+    "worried"
+   ],
+   "gesture": "cover_mouth",
+   "gesture_on": 2,
+   "focus": 2,
+   "talk": 2
+  },
+  {
+   "type": "prop_cu",
+   "w": 4.25,
+   "moods": [
+    "sad",
+    "sad",
+    "sad"
+   ],
+   "gesture": "hold",
+   "gesture_on": 1,
+   "focus": 1,
+   "narration": true,
+   "prop": "photo_frame"
+  },
+  {
+   "type": "two_shot",
+   "w": 3.895,
+   "moods": [
+    "sad",
+    "sad",
+    "sad"
+   ],
+   "gesture": "hold",
+   "gesture_on": 1,
+   "focus": 1,
+   "talk": 1
+  },
+  {
+   "type": "depth_shot",
+   "w": 3.441,
+   "moods": [
+    "sad",
+    "sad",
+    "sad"
+   ],
+   "gesture": "pray_thanks",
+   "gesture_on": 1,
+   "focus": 1,
+   "narration": true,
+   "prop": "chair"
+  },
+  {
+   "type": "prop_wide",
+   "w": 5.525,
+   "moods": [
+    "sad",
+    "sad",
+    "sad"
+   ],
+   "gesture": "hold",
+   "gesture_on": 2,
+   "focus": 2,
+   "narration": true,
+   "prop": "chair"
+  },
+  {
+   "type": "track_walk",
+   "w": 3.675,
+   "moods": [
+    "sad",
+    "sad",
+    "sad"
+   ],
+   "gesture": "push",
+   "gesture_on": 0,
+   "focus": 0,
+   "narration": true
+  },
+  {
+   "type": "group_reaction",
+   "w": 4.253,
+   "moods": [
+    "happy",
+    "happy",
+    "happy"
+   ],
+   "gesture": "pray_thanks",
+   "gesture_on": 0,
+   "focus": 0,
+   "narration": true
+  },
+  {
+   "type": "foreground_prop",
+   "w": 3.48,
+   "moods": [
+    "happy",
+    "happy",
+    "happy"
+   ],
+   "gesture": "hold",
+   "gesture_on": 0,
+   "focus": 0,
+   "narration": true,
+   "prop": "lunchbox"
+  },
+  {
+   "type": "depth_shot",
+   "w": 4.002,
+   "moods": [
+    "happy",
+    "happy",
+    "happy"
+   ],
+   "gesture": "pray_thanks",
+   "gesture_on": 1,
+   "focus": 1,
+   "narration": true,
+   "prop": "photo_frame"
+  },
+  {
+   "type": "closing",
+   "w": 4.002,
+   "moods": [
+    "happy",
+    "happy",
+    "happy"
+   ],
+   "gesture": "wave",
+   "gesture_on": 2,
+   "focus": 0,
+   "narration": true
+  }
+ ],
+ "fix": {},
+ "dur": 54.772,
+ "wordsData": [
+  {
+   "start": 0.0,
+   "end": 0.4,
+   "word": "Di"
+  },
+  {
+   "start": 0.4,
+   "end": 0.717,
+   "word": "pabrik"
+  },
+  {
+   "start": 0.717,
+   "end": 1.033,
+   "word": "ini,"
+  },
+  {
+   "start": 1.467,
+   "end": 1.917,
+   "word": "setiap"
+  },
+  {
+   "start": 1.917,
+   "end": 2.317,
+   "word": "Jumat,"
+  },
+  {
+   "start": 2.617,
+   "end": 2.817,
+   "word": "satu"
+  },
+  {
+   "start": 2.817,
+   "end": 3.133,
+   "word": "kursi"
+  },
+  {
+   "start": 3.133,
+   "end": 3.517,
+   "word": "kosong"
+  },
+  {
+   "start": 3.517,
+   "end": 3.983,
+   "word": "wajib"
+  },
+  {
+   "start": 3.983,
+   "end": 4.25,
+   "word": "mendapat"
+  },
+  {
+   "start": 4.25,
+   "end": 4.55,
+   "word": "jatah"
+  },
+  {
+   "start": 4.55,
+   "end": 4.833,
+   "word": "makan."
+  },
+  {
+   "start": 5.6,
+   "end": 6.317,
+   "word": "Siapa pun"
+  },
+  {
+   "start": 6.317,
+   "end": 6.45,
+   "word": "yang"
+  },
+  {
+   "start": 6.45,
+   "end": 7.067,
+   "word": "mendudukinya"
+  },
+  {
+   "start": 7.067,
+   "end": 7.533,
+   "word": "didenda"
+  },
+  {
+   "start": 7.533,
+   "end": 7.883,
+   "word": "lima"
+  },
+  {
+   "start": 7.883,
+   "end": 8.283,
+   "word": "ratus"
+  },
+  {
+   "start": 8.283,
+   "end": 8.767,
+   "word": "ribu"
+  },
+  {
+   "start": 8.767,
+   "end": 9.15,
+   "word": "rupiah."
+  },
+  {
+   "start": 9.808,
+   "end": 10.175,
+   "word": "Jangan",
+   "speaker": "Pak Darma"
+  },
+  {
+   "start": 10.175,
+   "end": 10.425,
+   "word": "sentuh",
+   "speaker": "Pak Darma"
+  },
+  {
+   "start": 10.425,
+   "end": 10.625,
+   "word": "kursi",
+   "speaker": "Pak Darma"
+  },
+  {
+   "start": 10.625,
+   "end": 10.758,
+   "word": "itu,",
+   "speaker": "Pak Darma"
+  },
+  {
+   "start": 10.858,
+   "end": 10.992,
+   "word": "Bim.",
+   "speaker": "Pak Darma"
+  },
+  {
+   "start": 11.883,
+   "end": 12.35,
+   "word": "Saat"
+  },
+  {
+   "start": 12.35,
+   "end": 12.517,
+   "word": "semua"
+  },
+  {
+   "start": 12.517,
+   "end": 12.783,
+   "word": "orang"
+  },
+  {
+   "start": 12.783,
+   "end": 13.05,
+   "word": "sibuk"
+  },
+  {
+   "start": 13.05,
+   "end": 13.467,
+   "word": "bekerja,"
+  },
+  {
+   "start": 13.983,
+   "end": 14.217,
+   "word": "Bima"
+  },
+  {
+   "start": 14.217,
+   "end": 14.517,
+   "word": "nekat"
+  },
+  {
+   "start": 14.517,
+   "end": 14.917,
+   "word": "menggeser"
+  },
+  {
+   "start": 14.917,
+   "end": 15.2,
+   "word": "kursi"
+  },
+  {
+   "start": 15.2,
+   "end": 15.417,
+   "word": "itu."
+  },
+  {
+   "start": 16.083,
+   "end": 16.583,
+   "word": "Bima!",
+   "speaker": "Sari"
+  },
+  {
+   "start": 16.85,
+   "end": 17.05,
+   "word": "Itu",
+   "speaker": "Sari"
+  },
+  {
+   "start": 17.05,
+   "end": 17.233,
+   "word": "bukan",
+   "speaker": "Sari"
+  },
+  {
+   "start": 17.233,
+   "end": 17.533,
+   "word": "kursi",
+   "speaker": "Sari"
+  },
+  {
+   "start": 17.533,
+   "end": 17.933,
+   "word": "biasa!",
+   "speaker": "Sari"
+  },
+  {
+   "start": 18.65,
+   "end": 19.033,
+   "word": "Pak"
+  },
+  {
+   "start": 19.033,
+   "end": 19.283,
+   "word": "Darma"
+  },
+  {
+   "start": 19.283,
+   "end": 19.767,
+   "word": "kemudian"
+  },
+  {
+   "start": 19.767,
+   "end": 20.233,
+   "word": "mengambil"
+  },
+  {
+   "start": 20.233,
+   "end": 20.583,
+   "word": "sebuah"
+  },
+  {
+   "start": 20.583,
+   "end": 20.733,
+   "word": "foto"
+  },
+  {
+   "start": 20.733,
+   "end": 20.967,
+   "word": "lama"
+  },
+  {
+   "start": 20.967,
+   "end": 21.233,
+   "word": "dari"
+  },
+  {
+   "start": 21.233,
+   "end": 21.467,
+   "word": "laci"
+  },
+  {
+   "start": 21.467,
+   "end": 21.717,
+   "word": "meja"
+  },
+  {
+   "start": 21.717,
+   "end": 21.95,
+   "word": "makan."
+  },
+  {
+   "start": 22.683,
+   "end": 22.933,
+   "word": "Itu",
+   "speaker": "Pak Darma"
+  },
+  {
+   "start": 22.933,
+   "end": 23.217,
+   "word": "tempat",
+   "speaker": "Pak Darma"
+  },
+  {
+   "start": 23.217,
+   "end": 23.417,
+   "word": "makan",
+   "speaker": "Pak Darma"
+  },
+  {
+   "start": 23.417,
+   "end": 23.683,
+   "word": "milik",
+   "speaker": "Pak Darma"
+  },
+  {
+   "start": 23.683,
+   "end": 23.967,
+   "word": "Arman.",
+   "speaker": "Pak Darma"
+  },
+  {
+   "start": 24.367,
+   "end": 24.7,
+   "word": "Dia",
+   "speaker": "Pak Darma"
+  },
+  {
+   "start": 24.7,
+   "end": 24.933,
+   "word": "dulu",
+   "speaker": "Pak Darma"
+  },
+  {
+   "start": 24.933,
+   "end": 25.217,
+   "word": "selalu",
+   "speaker": "Pak Darma"
+  },
+  {
+   "start": 25.217,
+   "end": 25.433,
+   "word": "makan",
+   "speaker": "Pak Darma"
+  },
+  {
+   "start": 25.433,
+   "end": 25.717,
+   "word": "bersama",
+   "speaker": "Pak Darma"
+  },
+  {
+   "start": 25.717,
+   "end": 25.95,
+   "word": "kami.",
+   "speaker": "Pak Darma"
+  },
+  {
+   "start": 26.811,
+   "end": 27.311,
+   "word": "Arman"
+  },
+  {
+   "start": 27.311,
+   "end": 27.661,
+   "word": "adalah"
+  },
+  {
+   "start": 27.661,
+   "end": 27.977,
+   "word": "rekan"
+  },
+  {
+   "start": 27.977,
+   "end": 28.278,
+   "word": "kerja"
+  },
+  {
+   "start": 28.278,
+   "end": 28.444,
+   "word": "yang"
+  },
+  {
+   "start": 28.444,
+   "end": 28.644,
+   "word": "sudah"
+  },
+  {
+   "start": 28.644,
+   "end": 28.894,
+   "word": "lama"
+  },
+  {
+   "start": 28.894,
+   "end": 29.227,
+   "word": "tiada."
+  },
+  {
+   "start": 30.311,
+   "end": 30.777,
+   "word": "Sejak"
+  },
+  {
+   "start": 30.777,
+   "end": 30.994,
+   "word": "Arman"
+  },
+  {
+   "start": 30.994,
+   "end": 31.327,
+   "word": "pergi,"
+  },
+  {
+   "start": 31.777,
+   "end": 38.8,
+   "word": "teman-temannya"
+  },
+  {
+   "start": 32.261,
+   "end": 32.661,
+   "word": "selalu"
+  },
+  {
+   "start": 32.661,
+   "end": 33.061,
+   "word": "menyisakan"
+  },
+  {
+   "start": 33.061,
+   "end": 33.394,
+   "word": "satu"
+  },
+  {
+   "start": 33.394,
+   "end": 33.678,
+   "word": "porsi"
+  },
+  {
+   "start": 33.678,
+   "end": 33.894,
+   "word": "makan"
+  },
+  {
+   "start": 33.894,
+   "end": 34.227,
+   "word": "untuk"
+  },
+  {
+   "start": 34.227,
+   "end": 34.778,
+   "word": "mengenangnya."
+  },
+  {
+   "start": 35.811,
+   "end": 36.327,
+   "word": "Bima"
+  },
+  {
+   "start": 36.327,
+   "end": 36.777,
+   "word": "perlahan"
+  },
+  {
+   "start": 36.777,
+   "end": 37.294,
+   "word": "mengembalikan"
+  },
+  {
+   "start": 37.294,
+   "end": 37.627,
+   "word": "kursi"
+  },
+  {
+   "start": 37.627,
+   "end": 37.828,
+   "word": "itu"
+  },
+  {
+   "start": 37.828,
+   "end": 37.927,
+   "word": "ke"
+  },
+  {
+   "start": 37.927,
+   "end": 38.211,
+   "word": "tempat"
+  },
+  {
+   "start": 38.211,
+   "end": 38.528,
+   "word": "semula."
+  },
+  {
+   "start": 39.411,
+   "end": 39.644,
+   "word": "Hari"
+  },
+  {
+   "start": 39.644,
+   "end": 39.961,
+   "word": "itu,"
+  },
+  {
+   "start": 40.194,
+   "end": 40.527,
+   "word": "Bima"
+  },
+  {
+   "start": 40.527,
+   "end": 40.777,
+   "word": "ikut"
+  },
+  {
+   "start": 40.777,
+   "end": 41.244,
+   "word": "menyisihkan"
+  },
+  {
+   "start": 41.244,
+   "end": 41.577,
+   "word": "makanannya."
+  },
+  {
+   "start": 42.261,
+   "end": 42.627,
+   "word": "Bukan"
+  },
+  {
+   "start": 42.627,
+   "end": 42.844,
+   "word": "karena"
+  },
+  {
+   "start": 42.844,
+   "end": 43.111,
+   "word": "takut"
+  },
+  {
+   "start": 43.111,
+   "end": 43.377,
+   "word": "denda,"
+  },
+  {
+   "start": 43.827,
+   "end": 44.111,
+   "word": "tapi"
+  },
+  {
+   "start": 44.111,
+   "end": 44.378,
+   "word": "karena"
+  },
+  {
+   "start": 44.378,
+   "end": 44.811,
+   "word": "akhirnya"
+  },
+  {
+   "start": 44.811,
+   "end": 44.961,
+   "word": "dia"
+  },
+  {
+   "start": 44.961,
+   "end": 45.411,
+   "word": "mengerti"
+  },
+  {
+   "start": 45.411,
+   "end": 45.744,
+   "word": "arti"
+  },
+  {
+   "start": 45.744,
+   "end": 46.194,
+   "word": "kebersamaan."
+  },
+  {
+   "start": 47.211,
+   "end": 47.694,
+   "word": "Karena"
+  },
+  {
+   "start": 47.694,
+   "end": 48.477,
+   "word": "terkadang"
+  },
+  {
+   "start": 48.477,
+   "end": 49.011,
+   "word": "seseorang"
+  },
+  {
+   "start": 49.011,
+   "end": 49.177,
+   "word": "boleh"
+  },
+  {
+   "start": 49.177,
+   "end": 49.477,
+   "word": "pergi"
+  },
+  {
+   "start": 49.477,
+   "end": 49.644,
+   "word": "dari"
+  },
+  {
+   "start": 49.644,
+   "end": 49.911,
+   "word": "tempat"
+  },
+  {
+   "start": 49.911,
+   "end": 50.294,
+   "word": "kerja."
+  },
+  {
+   "start": 50.611,
+   "end": 51.027,
+   "word": "Tapi"
+  },
+  {
+   "start": 51.027,
+   "end": 51.561,
+   "word": "kenangannya"
+  },
+  {
+   "start": 51.561,
+   "end": 51.844,
+   "word": "tetap"
+  },
+  {
+   "start": 51.844,
+   "end": 52.211,
+   "word": "tinggal."
+  },
+  {
+   "start": 52.777,
+   "end": 53.244,
+   "word": "Setiap"
+  },
+  {
+   "start": 53.244,
+   "end": 53.661,
+   "word": "pekerja"
+  },
+  {
+   "start": 53.661,
+   "end": 53.994,
+   "word": "punya"
+  },
+  {
+   "start": 53.994,
+   "end": 54.378,
+   "word": "cerita."
+  }
+ ],
+ "speakerColors": {
+  "Sari": "#ffd166",
+  "Pak Darma": "#9fd8ff"
+ }
+}
