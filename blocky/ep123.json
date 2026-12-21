@@ -1,0 +1,907 @@
+{
+ "ep": 123,
+ "set": "security",
+ "sign": "POS JAGA MALAM",
+ "story_prop": "clock",
+ "cast": [
+  {
+   "name": "Rudi",
+   "skin": "#bc8153",
+   "shirt": "#1d3557",
+   "pants": "#22223b",
+   "shoes": "#111111",
+   "hair": "#1b1b1e",
+   "hairStyle": "curly",
+   "outfit": "safety",
+   "height": 1.08
+  },
+  {
+   "name": "Nia",
+   "skin": "#ecc09b",
+   "shirt": "#e63946",
+   "pants": "#3d405b",
+   "shoes": "#3d2c2e",
+   "hair": "#5a3a2a",
+   "hairStyle": "ponytail",
+   "accessory": "glasses",
+   "outfit": "stripes",
+   "height": 0.95
+  },
+  {
+   "name": "Wulan",
+   "skin": "#d69a6f",
+   "shirt": "#2a9d8f",
+   "pants": "#264653",
+   "shoes": "#222222",
+   "hair": "#f4a261",
+   "hairStyle": "hijab",
+   "hijabCol": "#ffd166",
+   "outfit": "apron",
+   "apronCol": "#7c3aed",
+   "height": 0.9
+  }
+ ],
+ "cards": [
+  [
+   "Jam berhenti 23.59?!",
+   0.14,
+   0.3,
+   "#ffd166"
+  ],
+  [
+   "Lima menit untuk Rudi",
+   0.74,
+   0.9,
+   "#7bf1a8"
+  ]
+ ],
+ "shots": [
+  {
+   "type": "foreground_prop",
+   "w": 16,
+   "moods": [
+    "firm",
+    "firm",
+    "firm"
+   ],
+   "narration": true,
+   "gesture": "point",
+   "gesture_on": 0,
+   "focus": 0,
+   "prop": "clock"
+  },
+  {
+   "type": "depth_shot",
+   "w": 16,
+   "moods": [
+    "tired",
+    "tired",
+    "tired"
+   ],
+   "narration": true,
+   "gesture": "salute",
+   "gesture_on": 0,
+   "focus": 0
+  },
+  {
+   "type": "prop_cu",
+   "w": 14,
+   "moods": [
+    "confused",
+    "confused",
+    "confused"
+   ],
+   "narration": true,
+   "gesture": "scratch_head",
+   "gesture_on": 0,
+   "focus": 0,
+   "prop": "clock"
+  },
+  {
+   "type": "track_walk",
+   "w": 13,
+   "moods": [
+    "worried",
+    "worried",
+    "worried"
+   ],
+   "narration": true,
+   "gesture": "phone_call",
+   "gesture_on": 0,
+   "focus": 0
+  },
+  {
+   "type": "two_shot",
+   "w": 12,
+   "moods": [
+    "shock",
+    "shock",
+    "shock"
+   ],
+   "narration": true,
+   "gesture": "cover_mouth",
+   "gesture_on": 1,
+   "focus": 1
+  },
+  {
+   "type": "prop_wide",
+   "w": 15,
+   "moods": [
+    "happy",
+    "happy",
+    "happy"
+   ],
+   "narration": true,
+   "gesture": "hold",
+   "gesture_on": 0,
+   "focus": 0,
+   "prop": "clock"
+  },
+  {
+   "type": "ots_talk",
+   "w": 14,
+   "moods": [
+    "think",
+    "think",
+    "think"
+   ],
+   "narration": true,
+   "gesture": "point",
+   "gesture_on": 1,
+   "focus": 1
+  },
+  {
+   "type": "group_reaction",
+   "w": 13,
+   "moods": [
+    "happy",
+    "happy",
+    "happy"
+   ],
+   "narration": true,
+   "gesture": "clap",
+   "gesture_on": 2,
+   "focus": 0
+  },
+  {
+   "type": "reaction_cu",
+   "w": 12,
+   "moods": [
+    "proud",
+    "proud",
+    "proud"
+   ],
+   "narration": true,
+   "gesture": "pray_thanks",
+   "gesture_on": 0,
+   "focus": 0
+  },
+  {
+   "type": "closing",
+   "w": 15,
+   "moods": [
+    "happy",
+    "happy",
+    "happy"
+   ],
+   "narration": true,
+   "gesture": "wave",
+   "gesture_on": 0,
+   "focus": 0
+  }
+ ],
+ "fix": {},
+ "dur": 51.534,
+ "wordsData": [
+  {
+   "start": 0.0,
+   "end": 0.38,
+   "word": "Di"
+  },
+  {
+   "start": 0.38,
+   "end": 0.72,
+   "word": "pos"
+  },
+  {
+   "start": 0.72,
+   "end": 1.06,
+   "word": "jaga"
+  },
+  {
+   "start": 1.06,
+   "end": 1.32,
+   "word": "ini,"
+  },
+  {
+   "start": 1.68,
+   "end": 1.9,
+   "word": "jam"
+  },
+  {
+   "start": 1.9,
+   "end": 2.22,
+   "word": "dinding"
+  },
+  {
+   "start": 2.22,
+   "end": 2.66,
+   "word": "wajib"
+  },
+  {
+   "start": 2.66,
+   "end": 3.02,
+   "word": "berhenti"
+  },
+  {
+   "start": 3.02,
+   "end": 3.24,
+   "word": "di"
+  },
+  {
+   "start": 3.24,
+   "end": 4.26,
+   "word": "23.59"
+  },
+  {
+   "start": 4.26,
+   "end": 5.34,
+   "word": "setiap"
+  },
+  {
+   "start": 5.34,
+   "end": 5.58,
+   "word": "malam"
+  },
+  {
+   "start": 5.58,
+   "end": 5.76,
+   "word": "tahun"
+  },
+  {
+   "start": 5.76,
+   "end": 6.06,
+   "word": "baru,"
+  },
+  {
+   "start": 6.28,
+   "end": 6.88,
+   "word": "kecuali"
+  },
+  {
+   "start": 6.88,
+   "end": 7.24,
+   "word": "jam"
+  },
+  {
+   "start": 7.24,
+   "end": 7.42,
+   "word": "Rudi."
+  },
+  {
+   "start": 7.86,
+   "end": 8.12,
+   "word": "Sudah"
+  },
+  {
+   "start": 8.12,
+   "end": 8.36,
+   "word": "lima"
+  },
+  {
+   "start": 8.36,
+   "end": 8.58,
+   "word": "tahun,"
+  },
+  {
+   "start": 8.98,
+   "end": 9.14,
+   "word": "Rudi"
+  },
+  {
+   "start": 9.14,
+   "end": 9.42,
+   "word": "jaga"
+  },
+  {
+   "start": 9.42,
+   "end": 9.7,
+   "word": "malam"
+  },
+  {
+   "start": 9.7,
+   "end": 10.1,
+   "word": "pergantian"
+  },
+  {
+   "start": 10.1,
+   "end": 10.4,
+   "word": "tahun."
+  },
+  {
+   "start": 10.84,
+   "end": 11.08,
+   "word": "Semua"
+  },
+  {
+   "start": 11.08,
+   "end": 11.34,
+   "word": "orang"
+  },
+  {
+   "start": 11.34,
+   "end": 11.66,
+   "word": "menghitung"
+  },
+  {
+   "start": 11.66,
+   "end": 12.08,
+   "word": "mundur,"
+  },
+  {
+   "start": 12.4,
+   "end": 12.56,
+   "word": "jam"
+  },
+  {
+   "start": 12.56,
+   "end": 12.96,
+   "word": "posnya"
+  },
+  {
+   "start": 12.96,
+   "end": 13.34,
+   "word": "selalu"
+  },
+  {
+   "start": 13.34,
+   "end": 13.62,
+   "word": "lima"
+  },
+  {
+   "start": 13.62,
+   "end": 13.84,
+   "word": "menit"
+  },
+  {
+   "start": 13.84,
+   "end": 14.06,
+   "word": "lebih"
+  },
+  {
+   "start": 14.06,
+   "end": 14.5,
+   "word": "lambat."
+  },
+  {
+   "start": 14.7,
+   "end": 14.82,
+   "word": "Ia"
+  },
+  {
+   "start": 14.82,
+   "end": 15.14,
+   "word": "mengganti"
+  },
+  {
+   "start": 15.14,
+   "end": 15.48,
+   "word": "baterai"
+  },
+  {
+   "start": 15.48,
+   "end": 15.66,
+   "word": "dua"
+  },
+  {
+   "start": 15.66,
+   "end": 15.92,
+   "word": "kali,"
+  },
+  {
+   "start": 16.24,
+   "end": 16.54,
+   "word": "tetap"
+  },
+  {
+   "start": 16.54,
+   "end": 16.9,
+   "word": "lambat."
+  },
+  {
+   "start": 17.14,
+   "end": 17.28,
+   "word": "Ia"
+  },
+  {
+   "start": 17.28,
+   "end": 17.62,
+   "word": "meminjam"
+  },
+  {
+   "start": 17.62,
+   "end": 17.82,
+   "word": "jam"
+  },
+  {
+   "start": 17.82,
+   "end": 18.1,
+   "word": "tangan"
+  },
+  {
+   "start": 18.1,
+   "end": 18.42,
+   "word": "temannya,"
+  },
+  {
+   "start": 18.86,
+   "end": 19.06,
+   "word": "tetap"
+  },
+  {
+   "start": 19.06,
+   "end": 19.52,
+   "word": "berbeda."
+  },
+  {
+   "start": 19.76,
+   "end": 19.94,
+   "word": "Ia"
+  },
+  {
+   "start": 19.94,
+   "end": 20.24,
+   "word": "mengetuk"
+  },
+  {
+   "start": 20.24,
+   "end": 20.44,
+   "word": "kaca"
+  },
+  {
+   "start": 20.44,
+   "end": 20.68,
+   "word": "jam"
+  },
+  {
+   "start": 20.68,
+   "end": 20.92,
+   "word": "tiga"
+  },
+  {
+   "start": 20.92,
+   "end": 21.24,
+   "word": "kali,"
+  },
+  {
+   "start": 21.52,
+   "end": 21.92,
+   "word": "berharap"
+  },
+  {
+   "start": 21.92,
+   "end": 22.34,
+   "word": "jarumnya"
+  },
+  {
+   "start": 22.34,
+   "end": 22.56,
+   "word": "mau"
+  },
+  {
+   "start": 22.56,
+   "end": 23.04,
+   "word": "berlari."
+  },
+  {
+   "start": 23.28,
+   "end": 23.52,
+   "word": "Jarum"
+  },
+  {
+   "start": 23.52,
+   "end": 23.72,
+   "word": "itu"
+  },
+  {
+   "start": 23.72,
+   "end": 23.98,
+   "word": "tetap"
+  },
+  {
+   "start": 23.98,
+   "end": 24.4,
+   "word": "santai,"
+  },
+  {
+   "start": 24.7,
+   "end": 24.8,
+   "word": "di"
+  },
+  {
+   "start": 24.8,
+   "end": 25.12,
+   "word": "luar"
+  },
+  {
+   "start": 25.12,
+   "end": 25.5,
+   "word": "kembang"
+  },
+  {
+   "start": 25.5,
+   "end": 25.78,
+   "word": "api"
+  },
+  {
+   "start": 25.78,
+   "end": 26.04,
+   "word": "mulai"
+  },
+  {
+   "start": 26.04,
+   "end": 26.3,
+   "word": "naik."
+  },
+  {
+   "start": 26.46,
+   "end": 26.7,
+   "word": "Rudi"
+  },
+  {
+   "start": 26.7,
+   "end": 27.2,
+   "word": "menyiapkan"
+  },
+  {
+   "start": 27.2,
+   "end": 27.44,
+   "word": "telepon"
+  },
+  {
+   "start": 27.44,
+   "end": 27.72,
+   "word": "untuk"
+  },
+  {
+   "start": 27.72,
+   "end": 28.18,
+   "word": "anaknya"
+  },
+  {
+   "start": 28.18,
+   "end": 28.3,
+   "word": "yang"
+  },
+  {
+   "start": 28.3,
+   "end": 28.6,
+   "word": "menunggu"
+  },
+  {
+   "start": 28.6,
+   "end": 28.72,
+   "word": "di"
+  },
+  {
+   "start": 28.72,
+   "end": 28.92,
+   "word": "rumah."
+  },
+  {
+   "start": 28.92,
+   "end": 29.8,
+   "word": "Tiba-tiba,"
+  },
+  {
+   "start": 29.96,
+   "end": 30.38,
+   "word": "Nia,"
+  },
+  {
+   "start": 30.58,
+   "end": 30.84,
+   "word": "rekan"
+  },
+  {
+   "start": 30.84,
+   "end": 31.02,
+   "word": "shift"
+  },
+  {
+   "start": 31.02,
+   "end": 31.48,
+   "word": "pagi,"
+  },
+  {
+   "start": 31.64,
+   "end": 32.04,
+   "word": "datang"
+  },
+  {
+   "start": 32.04,
+   "end": 32.32,
+   "word": "membawa"
+  },
+  {
+   "start": 32.32,
+   "end": 32.54,
+   "word": "dua"
+  },
+  {
+   "start": 32.54,
+   "end": 32.8,
+   "word": "gelas"
+  },
+  {
+   "start": 32.8,
+   "end": 33.16,
+   "word": "kopi."
+  },
+  {
+   "start": 33.34,
+   "end": 33.8,
+   "word": "Ternyata,"
+  },
+  {
+   "start": 34.08,
+   "end": 34.36,
+   "word": "Nia"
+  },
+  {
+   "start": 34.36,
+   "end": 34.54,
+   "word": "yang"
+  },
+  {
+   "start": 34.54,
+   "end": 35.0,
+   "word": "memundurkan"
+  },
+  {
+   "start": 35.0,
+   "end": 35.22,
+   "word": "jam"
+  },
+  {
+   "start": 35.22,
+   "end": 35.38,
+   "word": "pos"
+  },
+  {
+   "start": 35.38,
+   "end": 35.66,
+   "word": "lima"
+  },
+  {
+   "start": 35.66,
+   "end": 35.98,
+   "word": "menit,"
+  },
+  {
+   "start": 36.12,
+   "end": 36.44,
+   "word": "supaya"
+  },
+  {
+   "start": 36.44,
+   "end": 36.7,
+   "word": "Rudi"
+  },
+  {
+   "start": 36.7,
+   "end": 36.98,
+   "word": "punya"
+  },
+  {
+   "start": 36.98,
+   "end": 37.28,
+   "word": "waktu"
+  },
+  {
+   "start": 37.28,
+   "end": 37.74,
+   "word": "menelepon"
+  },
+  {
+   "start": 37.74,
+   "end": 38.2,
+   "word": "anaknya"
+  },
+  {
+   "start": 38.2,
+   "end": 38.62,
+   "word": "sebelum"
+  },
+  {
+   "start": 38.62,
+   "end": 38.78,
+   "word": "tahun"
+  },
+  {
+   "start": 38.78,
+   "end": 39.24,
+   "word": "berganti."
+  },
+  {
+   "start": 39.52,
+   "end": 39.84,
+   "word": "Tahun"
+  },
+  {
+   "start": 39.84,
+   "end": 40.04,
+   "word": "boleh"
+  },
+  {
+   "start": 40.04,
+   "end": 40.48,
+   "word": "berganti"
+  },
+  {
+   "start": 40.48,
+   "end": 40.72,
+   "word": "tepat"
+  },
+  {
+   "start": 40.72,
+   "end": 41.0,
+   "word": "waktu,"
+  },
+  {
+   "start": 41.3,
+   "end": 41.54,
+   "word": "tapi"
+  },
+  {
+   "start": 41.54,
+   "end": 41.98,
+   "word": "perhatian"
+  },
+  {
+   "start": 41.98,
+   "end": 42.26,
+   "word": "teman"
+  },
+  {
+   "start": 42.26,
+   "end": 42.58,
+   "word": "kerja"
+  },
+  {
+   "start": 42.58,
+   "end": 42.9,
+   "word": "kadang"
+  },
+  {
+   "start": 42.9,
+   "end": 43.34,
+   "word": "sengaja"
+  },
+  {
+   "start": 43.34,
+   "end": 43.48,
+   "word": "lebih"
+  },
+  {
+   "start": 43.48,
+   "end": 43.9,
+   "word": "lambat,"
+  },
+  {
+   "start": 44.04,
+   "end": 44.44,
+   "word": "supaya"
+  },
+  {
+   "start": 44.44,
+   "end": 44.68,
+   "word": "tidak"
+  },
+  {
+   "start": 44.68,
+   "end": 44.94,
+   "word": "ada"
+  },
+  {
+   "start": 44.94,
+   "end": 45.06,
+   "word": "yang"
+  },
+  {
+   "start": 45.06,
+   "end": 45.6,
+   "word": "tertinggal."
+  },
+  {
+   "start": 45.84,
+   "end": 46.1,
+   "word": "Malam"
+  },
+  {
+   "start": 46.1,
+   "end": 46.26,
+   "word": "tahun"
+  },
+  {
+   "start": 46.26,
+   "end": 46.48,
+   "word": "baru"
+  },
+  {
+   "start": 46.48,
+   "end": 46.72,
+   "word": "ini,"
+  },
+  {
+   "start": 46.98,
+   "end": 47.2,
+   "word": "kamu"
+  },
+  {
+   "start": 47.2,
+   "end": 47.52,
+   "word": "countdown"
+  },
+  {
+   "start": 47.52,
+   "end": 47.74,
+   "word": "di"
+  },
+  {
+   "start": 47.74,
+   "end": 47.96,
+   "word": "rumah"
+  },
+  {
+   "start": 47.96,
+   "end": 48.46,
+   "word": "atau"
+  },
+  {
+   "start": 48.46,
+   "end": 48.74,
+   "word": "masih"
+  },
+  {
+   "start": 48.74,
+   "end": 49.04,
+   "word": "jaga"
+  },
+  {
+   "start": 49.04,
+   "end": 49.1,
+   "word": "di"
+  },
+  {
+   "start": 49.1,
+   "end": 49.3,
+   "word": "tempat"
+  },
+  {
+   "start": 49.3,
+   "end": 49.68,
+   "word": "kerja,"
+  },
+  {
+   "start": 49.92,
+   "end": 50.34,
+   "word": "setiap"
+  },
+  {
+   "start": 50.34,
+   "end": 50.74,
+   "word": "pekerja"
+  },
+  {
+   "start": 50.74,
+   "end": 50.98,
+   "word": "punya"
+  },
+  {
+   "start": 50.98,
+   "end": 51.34,
+   "word": "cerita."
+  }
+ ]
+}
