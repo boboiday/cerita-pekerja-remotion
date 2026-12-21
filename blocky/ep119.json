@@ -64,7 +64,7 @@
     "calm"
    ],
    "narration": true,
-   "gesture": "hands_hips",
+   "gesture": "point",
    "gesture_on": 0,
    "focus": 1,
    "prop": "sack",
@@ -93,7 +93,7 @@
     "shock"
    ],
    "narration": true,
-   "gesture": "cover_mouth",
+   "gesture": "bow",
    "gesture_on": 2,
    "focus": 0,
    "other": 2
@@ -135,7 +135,7 @@
     "worried"
    ],
    "narration": true,
-   "gesture": "scratch_head",
+   "gesture": "bow",
    "gesture_on": 1,
    "focus": 0
   },
