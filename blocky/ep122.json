@@ -73,7 +73,7 @@
    "prop": "chair"
   },
   {
-   "type": "prop_cu",
+   "type": "foreground_prop",
    "w": 4.708,
    "moods": [
     "think",
@@ -117,14 +117,14 @@
    "prop": "chair"
   },
   {
-   "type": "reaction_cu",
+   "type": "talk_cu",
    "w": 2.3,
    "moods": [
     "worried",
     "firm",
     "worried"
    ],
-   "gesture": "cover_mouth",
+   "gesture": "point",
    "gesture_on": 2,
    "focus": 2,
    "other": 0,
