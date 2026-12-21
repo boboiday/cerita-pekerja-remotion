@@ -22,7 +22,7 @@
    "pants": "#3d405b",
    "shoes": "#3d2c2e",
    "hair": "#5a3a2a",
-   "hairStyle": "ponytail",
+   "hairStyle": "long",
    "accessory": "glasses",
    "outfit": "stripes",
    "height": 0.95
@@ -35,12 +35,17 @@
    "shoes": "#222222",
    "hair": "#f4a261",
    "hairStyle": "hijab",
-   "hijabCol": "#ffd166",
+   "hijabCol": "#0f766e",
    "outfit": "apron",
    "apronCol": "#7c3aed",
    "height": 0.9
   }
  ],
+ "sky": "#16233f",
+ "wall": "#2b3a55",
+ "floor": "#5b6b7a",
+ "accent": "#ffd166",
+ "signCol": "#0b1220",
  "cards": [
   [
    "Jam berhenti 23.59?!",
@@ -79,7 +84,7 @@
     "tired"
    ],
    "narration": true,
-   "gesture": "salute",
+   "gesture": "hands_hips",
    "gesture_on": 0,
    "focus": 0
   },
@@ -98,7 +103,7 @@
    "prop": "clock"
   },
   {
-   "type": "track_walk",
+   "type": "high_angle",
    "w": 13,
    "moods": [
     "worried",
@@ -119,7 +124,7 @@
     "shock"
    ],
    "narration": true,
-   "gesture": "cover_mouth",
+   "gesture": "point",
    "gesture_on": 1,
    "focus": 1
   },
@@ -159,7 +164,7 @@
     "happy"
    ],
    "narration": true,
-   "gesture": "clap",
+   "gesture": "thumbs_up",
    "gesture_on": 2,
    "focus": 0
   },
