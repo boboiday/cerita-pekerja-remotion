@@ -1,0 +1,911 @@
+{
+ "ep": 120,
+ "set": "construction",
+ "sign": "PROYEK MENARA BARU",
+ "story_prop": "helmet",
+ "cast": [
+  {
+   "name": "Sari",
+   "skin": "#e8b48f",
+   "shirt": "#ff8c42",
+   "pants": "#264653",
+   "shoes": "#3d2c2e",
+   "hair": "#1d1d1d",
+   "hairStyle": "ponytail",
+   "outfit": "safety",
+   "vest": "#ffd23f",
+   "height": 0.98
+  },
+  {
+   "name": "Pak Darma",
+   "skin": "#c68642",
+   "shirt": "#1d3557",
+   "pants": "#1b263b",
+   "shoes": "#0d1b2a",
+   "hair": "#3c3c3c",
+   "hairStyle": "short",
+   "accessory": "mustache",
+   "height": 1.08,
+   "boss": true
+  },
+  {
+   "name": "Bimo",
+   "skin": "#a9713f",
+   "shirt": "#2a9d8f",
+   "pants": "#263238",
+   "shoes": "#212121",
+   "hair": "#111111",
+   "hairStyle": "curly",
+   "accessory": "mask",
+   "outfit": "safety",
+   "vest": "#ff9f1c",
+   "height": 1.06
+  }
+ ],
+ "cards": [
+  [
+   "23 HELM TERBALIK",
+   0.2,
+   0.34,
+   "#ffd23f"
+  ],
+  [
+   "1 HELM TEGAK",
+   0.64,
+   0.78,
+   "#ff9f1c"
+  ]
+ ],
+ "shots": [
+  {
+   "type": "conflict",
+   "w": 6.241,
+   "moods": [
+    "firm",
+    "firm",
+    "firm"
+   ],
+   "gesture": "point",
+   "gesture_on": 1,
+   "focus": 1,
+   "talk": 1
+  },
+  {
+   "type": "prop_cu",
+   "w": 6.643,
+   "moods": [
+    "think",
+    "think",
+    "think"
+   ],
+   "gesture": "hold",
+   "gesture_on": 0,
+   "focus": 0,
+   "narration": true,
+   "prop": "helmet"
+  },
+  {
+   "type": "ots_talk",
+   "w": 3.723,
+   "moods": [
+    "confused",
+    "confused",
+    "confused"
+   ],
+   "gesture": "hands_hips",
+   "gesture_on": 0,
+   "focus": 1,
+   "talk": 0
+  },
+  {
+   "type": "talk_cu",
+   "w": 4.518,
+   "moods": [
+    "firm",
+    "firm",
+    "firm"
+   ],
+   "gesture": "point",
+   "gesture_on": 1,
+   "focus": 1,
+   "talk": 1
+  },
+  {
+   "type": "depth_shot",
+   "w": 5.911,
+   "moods": [
+    "worried",
+    "worried",
+    "worried"
+   ],
+   "gesture": "carry",
+   "gesture_on": 0,
+   "focus": 0,
+   "narration": true
+  },
+  {
+   "type": "reaction_cu",
+   "w": 6.5,
+   "moods": [
+    "shock",
+    "shock",
+    "shock"
+   ],
+   "gesture": "cover_mouth",
+   "gesture_on": 2,
+   "focus": 2,
+   "narration": true
+  },
+  {
+   "type": "push_in",
+   "w": 4.098,
+   "moods": [
+    "worried",
+    "worried",
+    "worried"
+   ],
+   "gesture": "pray_thanks",
+   "gesture_on": 0,
+   "focus": 0,
+   "talk": 0
+  },
+  {
+   "type": "foreground_prop",
+   "w": 5.527,
+   "moods": [
+    "proud",
+    "proud",
+    "proud"
+   ],
+   "gesture": "point",
+   "gesture_on": 1,
+   "focus": 0,
+   "narration": true,
+   "prop": "helmet"
+  },
+  {
+   "type": "two_shot",
+   "w": 5.556,
+   "moods": [
+    "calm",
+    "calm",
+    "calm"
+   ],
+   "gesture": "thumbs_up",
+   "gesture_on": 1,
+   "focus": 0,
+   "talk": 1
+  },
+  {
+   "type": "closing",
+   "w": 8.378,
+   "moods": [
+    "happy",
+    "happy",
+    "happy"
+   ],
+   "gesture": "wave",
+   "gesture_on": 0,
+   "focus": 0,
+   "narration": true
+  }
+ ],
+ "fix": {},
+ "dur": 57.113,
+ "wordsData": [
+  {
+   "start": 0.0,
+   "end": 0.464,
+   "word": "Di",
+   "speaker": "Pak Darma"
+  },
+  {
+   "start": 0.464,
+   "end": 0.804,
+   "word": "proyek",
+   "speaker": "Pak Darma"
+  },
+  {
+   "start": 0.804,
+   "end": 1.036,
+   "word": "ini,",
+   "speaker": "Pak Darma"
+  },
+  {
+   "start": 1.446,
+   "end": 1.857,
+   "word": "23",
+   "speaker": "Pak Darma"
+  },
+  {
+   "start": 1.857,
+   "end": 2.214,
+   "word": "helm",
+   "speaker": "Pak Darma"
+  },
+  {
+   "start": 2.214,
+   "end": 2.554,
+   "word": "kuning",
+   "speaker": "Pak Darma"
+  },
+  {
+   "start": 2.554,
+   "end": 3.036,
+   "word": "wajib",
+   "speaker": "Pak Darma"
+  },
+  {
+   "start": 3.036,
+   "end": 3.446,
+   "word": "digantung",
+   "speaker": "Pak Darma"
+  },
+  {
+   "start": 3.446,
+   "end": 3.857,
+   "word": "terbalik",
+   "speaker": "Pak Darma"
+  },
+  {
+   "start": 3.857,
+   "end": 4.196,
+   "word": "sebelum",
+   "speaker": "Pak Darma"
+  },
+  {
+   "start": 4.196,
+   "end": 4.464,
+   "word": "pulang.",
+   "speaker": "Pak Darma"
+  },
+  {
+   "start": 4.821,
+   "end": 5.339,
+   "word": "Kecuali",
+   "speaker": "Pak Darma"
+  },
+  {
+   "start": 5.339,
+   "end": 5.536,
+   "word": "helm",
+   "speaker": "Pak Darma"
+  },
+  {
+   "start": 5.536,
+   "end": 5.821,
+   "word": "Sari.",
+   "speaker": "Pak Darma"
+  },
+  {
+   "start": 6.241,
+   "end": 6.741,
+   "word": "Sore"
+  },
+  {
+   "start": 6.741,
+   "end": 7.08,
+   "word": "itu,"
+  },
+  {
+   "start": 7.509,
+   "end": 7.973,
+   "word": "22"
+  },
+  {
+   "start": 7.973,
+   "end": 8.366,
+   "word": "helm"
+  },
+  {
+   "start": 8.366,
+   "end": 8.705,
+   "word": "sudah"
+  },
+  {
+   "start": 8.705,
+   "end": 9.223,
+   "word": "terbalik"
+  },
+  {
+   "start": 9.223,
+   "end": 9.58,
+   "word": "di pagar"
+  },
+  {
+   "start": 9.58,
+   "end": 10.009,
+   "word": "proyek."
+  },
+  {
+   "start": 10.366,
+   "end": 10.866,
+   "word": "Hanya"
+  },
+  {
+   "start": 10.866,
+   "end": 11.116,
+   "word": "helm"
+  },
+  {
+   "start": 11.116,
+   "end": 11.455,
+   "word": "Sari"
+  },
+  {
+   "start": 11.455,
+   "end": 11.652,
+   "word": "yang"
+  },
+  {
+   "start": 11.652,
+   "end": 11.92,
+   "word": "tegak"
+  },
+  {
+   "start": 11.92,
+   "end": 12.045,
+   "word": "di"
+  },
+  {
+   "start": 12.045,
+   "end": 12.366,
+   "word": "meja."
+  },
+  {
+   "start": 13.196,
+   "end": 13.464,
+   "word": "Pak,",
+   "speaker": "Sari"
+  },
+  {
+   "start": 13.839,
+   "end": 14.196,
+   "word": "kenapa",
+   "speaker": "Sari"
+  },
+  {
+   "start": 14.196,
+   "end": 14.393,
+   "word": "helm",
+   "speaker": "Sari"
+  },
+  {
+   "start": 14.393,
+   "end": 14.625,
+   "word": "saya",
+   "speaker": "Sari"
+  },
+  {
+   "start": 14.625,
+   "end": 14.804,
+   "word": "tidak",
+   "speaker": "Sari"
+  },
+  {
+   "start": 14.804,
+   "end": 15.018,
+   "word": "boleh",
+   "speaker": "Sari"
+  },
+  {
+   "start": 15.018,
+   "end": 15.464,
+   "word": "digantung",
+   "speaker": "Sari"
+  },
+  {
+   "start": 15.464,
+   "end": 15.643,
+   "word": "seperti",
+   "speaker": "Sari"
+  },
+  {
+   "start": 15.643,
+   "end": 15.929,
+   "word": "yang",
+   "speaker": "Sari"
+  },
+  {
+   "start": 15.929,
+   "end": 16.161,
+   "word": "lain?",
+   "speaker": "Sari"
+  },
+  {
+   "start": 16.946,
+   "end": 17.482,
+   "word": "Namamu",
+   "speaker": "Pak Darma"
+  },
+  {
+   "start": 17.482,
+   "end": 17.661,
+   "word": "paling",
+   "speaker": "Pak Darma"
+  },
+  {
+   "start": 17.661,
+   "end": 18.018,
+   "word": "bawah",
+   "speaker": "Pak Darma"
+  },
+  {
+   "start": 18.018,
+   "end": 18.143,
+   "word": "di",
+   "speaker": "Pak Darma"
+  },
+  {
+   "start": 18.143,
+   "end": 18.446,
+   "word": "daftar.",
+   "speaker": "Pak Darma"
+  },
+  {
+   "start": 18.929,
+   "end": 19.125,
+   "word": "Tunggu",
+   "speaker": "Pak Darma"
+  },
+  {
+   "start": 19.125,
+   "end": 19.304,
+   "word": "semua",
+   "speaker": "Pak Darma"
+  },
+  {
+   "start": 19.304,
+   "end": 19.661,
+   "word": "pulang,",
+   "speaker": "Pak Darma"
+  },
+  {
+   "start": 19.857,
+   "end": 20.107,
+   "word": "baru",
+   "speaker": "Pak Darma"
+  },
+  {
+   "start": 20.107,
+   "end": 20.286,
+   "word": "kamu",
+   "speaker": "Pak Darma"
+  },
+  {
+   "start": 20.286,
+   "end": 20.5,
+   "word": "boleh",
+   "speaker": "Pak Darma"
+  },
+  {
+   "start": 20.5,
+   "end": 20.679,
+   "word": "pergi.",
+   "speaker": "Pak Darma"
+  },
+  {
+   "start": 21.536,
+   "end": 21.893,
+   "word": "Sari"
+  },
+  {
+   "start": 21.893,
+   "end": 22.214,
+   "word": "mencoba"
+  },
+  {
+   "start": 22.214,
+   "end": 22.857,
+   "word": "menggantungnya"
+  },
+  {
+   "start": 22.857,
+   "end": 23.054,
+   "word": "3"
+  },
+  {
+   "start": 23.054,
+   "end": 23.375,
+   "word": "kali."
+  },
+  {
+   "start": 24.0,
+   "end": 24.25,
+   "word": "3"
+  },
+  {
+   "start": 24.25,
+   "end": 24.482,
+   "word": "kali"
+  },
+  {
+   "start": 24.482,
+   "end": 24.804,
+   "word": "pula"
+  },
+  {
+   "start": 24.804,
+   "end": 25.286,
+   "word": "Pak Darma"
+  },
+  {
+   "start": 25.286,
+   "end": 25.946,
+   "word": "menurunkannya"
+  },
+  {
+   "start": 25.946,
+   "end": 26.518,
+   "word": "diam-diam."
+  },
+  {
+   "start": 27.446,
+   "end": 27.857,
+   "word": "Bimo"
+  },
+  {
+   "start": 27.857,
+   "end": 28.018,
+   "word": "yang"
+  },
+  {
+   "start": 28.018,
+   "end": 28.25,
+   "word": "siap"
+  },
+  {
+   "start": 28.25,
+   "end": 28.518,
+   "word": "pulang"
+  },
+  {
+   "start": 28.518,
+   "end": 28.875,
+   "word": "berhenti"
+  },
+  {
+   "start": 28.875,
+   "end": 29.054,
+   "word": "di"
+  },
+  {
+   "start": 29.054,
+   "end": 29.375,
+   "word": "gerbang."
+  },
+  {
+   "start": 29.982,
+   "end": 30.357,
+   "word": "Ia"
+  },
+  {
+   "start": 30.357,
+   "end": 30.714,
+   "word": "menatap"
+  },
+  {
+   "start": 30.714,
+   "end": 30.929,
+   "word": "helm"
+  },
+  {
+   "start": 30.929,
+   "end": 31.321,
+   "word": "tegak"
+  },
+  {
+   "start": 31.321,
+   "end": 31.589,
+   "word": "itu,"
+  },
+  {
+   "start": 32.0,
+   "end": 32.375,
+   "word": "lalu"
+  },
+  {
+   "start": 32.375,
+   "end": 32.732,
+   "word": "menatap"
+  },
+  {
+   "start": 32.732,
+   "end": 33.018,
+   "word": "Sari."
+  },
+  {
+   "start": 33.875,
+   "end": 34.054,
+   "word": "Pak,",
+   "speaker": "Sari"
+  },
+  {
+   "start": 34.464,
+   "end": 34.661,
+   "word": "kalau",
+   "speaker": "Sari"
+  },
+  {
+   "start": 34.661,
+   "end": 34.875,
+   "word": "saya",
+   "speaker": "Sari"
+  },
+  {
+   "start": 34.875,
+   "end": 35.125,
+   "word": "pulang",
+   "speaker": "Sari"
+  },
+  {
+   "start": 35.125,
+   "end": 35.571,
+   "word": "terakhir,",
+   "speaker": "Sari"
+  },
+  {
+   "start": 35.893,
+   "end": 36.125,
+   "word": "siapa",
+   "speaker": "Sari"
+  },
+  {
+   "start": 36.125,
+   "end": 36.25,
+   "word": "yang",
+   "speaker": "Sari"
+  },
+  {
+   "start": 36.25,
+   "end": 36.643,
+   "word": "memastikan",
+   "speaker": "Sari"
+  },
+  {
+   "start": 36.643,
+   "end": 36.893,
+   "word": "saya",
+   "speaker": "Sari"
+  },
+  {
+   "start": 36.893,
+   "end": 37.232,
+   "word": "selamat?",
+   "speaker": "Sari"
+  },
+  {
+   "start": 38.045,
+   "end": 38.491,
+   "word": "Ternyata"
+  },
+  {
+   "start": 38.491,
+   "end": 38.759,
+   "word": "helm"
+  },
+  {
+   "start": 38.759,
+   "end": 39.152,
+   "word": "tegak"
+  },
+  {
+   "start": 39.152,
+   "end": 39.384,
+   "word": "tanda"
+  },
+  {
+   "start": 39.384,
+   "end": 39.67,
+   "word": "hitung"
+  },
+  {
+   "start": 39.67,
+   "end": 40.134,
+   "word": "terakhir:"
+  },
+  {
+   "start": 40.67,
+   "end": 40.92,
+   "word": "1"
+  },
+  {
+   "start": 40.92,
+   "end": 41.259,
+   "word": "orang"
+  },
+  {
+   "start": 41.259,
+   "end": 41.545,
+   "word": "masih"
+  },
+  {
+   "start": 41.545,
+   "end": 41.991,
+   "word": "bekerja"
+  },
+  {
+   "start": 41.991,
+   "end": 42.17,
+   "word": "di"
+  },
+  {
+   "start": 42.17,
+   "end": 42.455,
+   "word": "lantai"
+  },
+  {
+   "start": 42.455,
+   "end": 42.634,
+   "word": "12."
+  },
+  {
+   "start": 43.455,
+   "end": 43.812,
+   "word": "Kamu",
+   "speaker": "Pak Darma"
+  },
+  {
+   "start": 43.812,
+   "end": 44.17,
+   "word": "petugas",
+   "speaker": "Pak Darma"
+  },
+  {
+   "start": 44.17,
+   "end": 44.33,
+   "word": "cek",
+   "speaker": "Pak Darma"
+  },
+  {
+   "start": 44.33,
+   "end": 44.687,
+   "word": "terakhir,",
+   "speaker": "Pak Darma"
+  },
+  {
+   "start": 44.741,
+   "end": 44.902,
+   "word": "Sari.",
+   "speaker": "Pak Darma"
+  },
+  {
+   "start": 45.437,
+   "end": 45.634,
+   "word": "Helm",
+   "speaker": "Pak Darma"
+  },
+  {
+   "start": 45.634,
+   "end": 46.027,
+   "word": "tegakmu",
+   "speaker": "Pak Darma"
+  },
+  {
+   "start": 46.027,
+   "end": 46.366,
+   "word": "penanda",
+   "speaker": "Pak Darma"
+  },
+  {
+   "start": 46.366,
+   "end": 46.616,
+   "word": "kamu",
+   "speaker": "Pak Darma"
+  },
+  {
+   "start": 46.616,
+   "end": 46.812,
+   "word": "belum",
+   "speaker": "Pak Darma"
+  },
+  {
+   "start": 46.812,
+   "end": 47.098,
+   "word": "keluar,",
+   "speaker": "Pak Darma"
+  },
+  {
+   "start": 47.545,
+   "end": 47.705,
+   "word": "jadi",
+   "speaker": "Pak Darma"
+  },
+  {
+   "start": 47.705,
+   "end": 47.937,
+   "word": "saya",
+   "speaker": "Pak Darma"
+  },
+  {
+   "start": 47.937,
+   "end": 48.312,
+   "word": "menunggu.",
+   "speaker": "Pak Darma"
+  },
+  {
+   "start": 49.137,
+   "end": 49.887,
+   "word": "Malam"
+  },
+  {
+   "start": 49.887,
+   "end": 50.101,
+   "word": "itu"
+  },
+  {
+   "start": 50.101,
+   "end": 50.547,
+   "word": "setelah"
+  },
+  {
+   "start": 50.547,
+   "end": 50.726,
+   "word": "cek"
+  },
+  {
+   "start": 50.726,
+   "end": 51.244,
+   "word": "selesai,"
+  },
+  {
+   "start": 51.601,
+   "end": 51.922,
+   "word": "Sari"
+  },
+  {
+   "start": 51.922,
+   "end": 52.351,
+   "word": "menggantung"
+  },
+  {
+   "start": 52.351,
+   "end": 52.762,
+   "word": "helmnya"
+  },
+  {
+   "start": 52.762,
+   "end": 53.101,
+   "word": "sendiri,"
+  },
+  {
+   "start": 53.44,
+   "end": 53.815,
+   "word": "lalu"
+  },
+  {
+   "start": 53.815,
+   "end": 54.101,
+   "word": "pulang"
+  },
+  {
+   "start": 54.101,
+   "end": 54.476,
+   "word": "selamat."
+  },
+  {
+   "start": 55.065,
+   "end": 55.654,
+   "word": "Setiap"
+  },
+  {
+   "start": 55.654,
+   "end": 56.047,
+   "word": "pekerja"
+  },
+  {
+   "start": 56.047,
+   "end": 56.279,
+   "word": "punya"
+  },
+  {
+   "start": 56.279,
+   "end": 56.708,
+   "word": "cerita."
+  }
+ ],
+ "speakerColors": {
+  "Sari": "#ffd166",
+  "Pak Darma": "#9fd8ff"
+ }
+}
