@@ -93,8 +93,8 @@
     "shock"
    ],
    "narration": true,
-   "gesture": "wipe_sweat",
-   "gesture_on": 2,
+   "gesture": "hold",
+   "gesture_on": 0,
    "focus": 0,
    "other": 2
   },
@@ -107,7 +107,7 @@
     "sad"
    ],
    "narration": true,
-   "gesture": "hands_hips",
+   "gesture": "scratch_head",
    "gesture_on": 1,
    "focus": 1,
    "other": 0
@@ -135,7 +135,7 @@
     "worried"
    ],
    "narration": true,
-   "gesture": "count_money",
+   "gesture": "bow",
    "gesture_on": 1,
    "focus": 0
   },
@@ -148,7 +148,7 @@
     "worried"
    ],
    "narration": true,
-   "gesture": "hold",
+   "gesture": "cover_mouth",
    "gesture_on": 0,
    "focus": 2,
    "other": 0
@@ -162,7 +162,7 @@
     "shock"
    ],
    "narration": true,
-   "gesture": "bow",
+   "gesture": "pray_thanks",
    "gesture_on": 0,
    "focus": 0,
    "prop": "sack",
@@ -177,7 +177,7 @@
     "happy"
    ],
    "narration": true,
-   "gesture": "pray_thanks",
+   "gesture": "thumbs_up",
    "gesture_on": 2,
    "focus": 2,
    "other": 0
