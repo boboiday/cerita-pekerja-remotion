@@ -84,7 +84,7 @@
     "tired"
    ],
    "narration": true,
-   "gesture": "hands_hips",
+   "gesture": "hold",
    "gesture_on": 0,
    "focus": 0
   },
@@ -111,7 +111,7 @@
     "worried"
    ],
    "narration": true,
-   "gesture": "phone_call",
+   "gesture": "scratch_head",
    "gesture_on": 0,
    "focus": 0
   },
