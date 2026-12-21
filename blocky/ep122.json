@@ -35,6 +35,7 @@
    "shoes": "#3d2c2e",
    "hair": "#111111",
    "hairStyle": "hijab",
+   "hijabCol": "#1f2937",
    "accessory": "glasses",
    "outfit": "apron",
    "apronCol": "#92400e",
@@ -57,7 +58,7 @@
  ],
  "shots": [
   {
-   "type": "low_angle",
+   "type": "establishing",
    "w": 5.1,
    "moods": [
     "confused",
@@ -98,7 +99,7 @@
    "talk": 1
   },
   {
-   "type": "track_walk",
+   "type": "depth_shot",
    "w": 4.691,
    "moods": [
     "confused",
@@ -118,7 +119,7 @@
     "worried",
     "worried"
    ],
-   "gesture": "cover_mouth",
+   "gesture": "point",
    "gesture_on": 2,
    "focus": 2,
    "talk": 2
@@ -179,7 +180,7 @@
    "prop": "chair"
   },
   {
-   "type": "track_walk",
+   "type": "two_shot",
    "w": 3.675,
    "moods": [
     "sad",
