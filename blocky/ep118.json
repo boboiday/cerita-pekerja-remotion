@@ -10,7 +10,7 @@
    "shirt": "#f97316",
    "pants": "#1f3a5f",
    "shoes": "#222222",
-   "hair": "#2b2b2b",
+   "hair": "#8d5a3b",
    "hairStyle": "bald",
    "accessory": "beard",
    "outfit": "safety",
@@ -22,7 +22,7 @@
    "shirt": "#0ea5a4",
    "pants": "#7c2d12",
    "shoes": "#3d2c2e",
-   "hair": "#1b1b1e",
+   "hair": "#6b3410",
    "hairStyle": "ponytail",
    "outfit": "stripes",
    "height": 0.94
@@ -67,7 +67,8 @@
    "gesture": "hold",
    "gesture_on": 0,
    "focus": 0,
-   "prop": "crate"
+   "prop": "crate",
+   "other": 2
   },
   {
    "type": "depth_shot",
@@ -78,9 +79,10 @@
     "calm"
    ],
    "narration": true,
-   "gesture": "carry",
+   "gesture": "scratch_head",
    "gesture_on": 0,
-   "focus": 0
+   "focus": 0,
+   "other": 1
   },
   {
    "type": "prop_cu",
@@ -105,7 +107,7 @@
     "worried"
    ],
    "narration": true,
-   "gesture": "cover_mouth",
+   "gesture": "bow",
    "gesture_on": 2,
    "focus": 0
   },
@@ -118,9 +120,10 @@
     "think"
    ],
    "narration": true,
-   "gesture": "push",
+   "gesture": "carry",
    "gesture_on": 0,
-   "focus": 0
+   "focus": 0,
+   "other": 2
   },
   {
    "type": "high_angle",
@@ -131,7 +134,7 @@
     "calm"
    ],
    "narration": true,
-   "gesture": "wipe_sweat",
+   "gesture": "push",
    "gesture_on": 0,
    "focus": 0
   },
@@ -146,7 +149,8 @@
    "narration": true,
    "gesture": "point",
    "gesture_on": 2,
-   "focus": 2
+   "focus": 0,
+   "other": 2
   },
   {
    "type": "reaction_cu",
@@ -157,7 +161,7 @@
     "proud"
    ],
    "narration": true,
-   "gesture": "scratch_head",
+   "gesture": "thumbs_up",
    "gesture_on": 1,
    "focus": 1
   },
@@ -170,10 +174,11 @@
     "proud"
    ],
    "narration": true,
-   "gesture": "clap",
+   "gesture": "pray_thanks",
    "gesture_on": 1,
-   "focus": 0,
-   "prop": "crate"
+   "focus": 1,
+   "prop": "crate",
+   "other": 0
   },
   {
    "type": "closing",
