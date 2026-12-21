@@ -1,0 +1,881 @@
+{
+ "ep": 118,
+ "set": "port",
+ "sign": "PELABUHAN TIMUR",
+ "story_prop": "crate",
+ "cast": [
+  {
+   "name": "Bambang",
+   "skin": "#8d5a3b",
+   "shirt": "#f97316",
+   "pants": "#1f3a5f",
+   "shoes": "#222222",
+   "hair": "#2b2b2b",
+   "hairStyle": "bald",
+   "accessory": "beard",
+   "outfit": "safety",
+   "height": 1.08
+  },
+  {
+   "name": "Lilis",
+   "skin": "#ecc09b",
+   "shirt": "#0ea5a4",
+   "pants": "#7c2d12",
+   "shoes": "#3d2c2e",
+   "hair": "#1b1b1e",
+   "hairStyle": "ponytail",
+   "outfit": "stripes",
+   "height": 0.94
+  },
+  {
+   "name": "Dedi",
+   "skin": "#bc8153",
+   "shirt": "#7c3aed",
+   "pants": "#264653",
+   "shoes": "#1f2421",
+   "hair": "#1b1b1e",
+   "hairStyle": "short",
+   "accessory": "peci",
+   "outfit": "batik",
+   "height": 1.0
+  }
+ ],
+ "cards": [
+  [
+   "Peti 7 wajib pulang",
+   0.16,
+   0.3,
+   "#ffd166"
+  ],
+  [
+   "Isinya berubah!",
+   0.8,
+   0.93,
+   "#7bf1a8"
+  ]
+ ],
+ "shots": [
+  {
+   "type": "foreground_prop",
+   "w": 14,
+   "moods": [
+    "firm",
+    "worried",
+    "calm"
+   ],
+   "narration": true,
+   "gesture": "hold",
+   "gesture_on": 0,
+   "focus": 0,
+   "prop": "crate"
+  },
+  {
+   "type": "depth_shot",
+   "w": 14,
+   "moods": [
+    "worried",
+    "shock",
+    "calm"
+   ],
+   "narration": true,
+   "gesture": "carry",
+   "gesture_on": 0,
+   "focus": 0
+  },
+  {
+   "type": "prop_cu",
+   "w": 13,
+   "moods": [
+    "worried",
+    "think",
+    "calm"
+   ],
+   "narration": true,
+   "gesture": "count_money",
+   "gesture_on": 1,
+   "focus": 1,
+   "prop": "crate"
+  },
+  {
+   "type": "group_reaction",
+   "w": 13,
+   "moods": [
+    "shock",
+    "shock",
+    "worried"
+   ],
+   "narration": true,
+   "gesture": "cover_mouth",
+   "gesture_on": 2,
+   "focus": 0
+  },
+  {
+   "type": "track_walk",
+   "w": 13,
+   "moods": [
+    "tired",
+    "worried",
+    "think"
+   ],
+   "narration": true,
+   "gesture": "push",
+   "gesture_on": 0,
+   "focus": 0
+  },
+  {
+   "type": "high_angle",
+   "w": 13,
+   "moods": [
+    "tired",
+    "worried",
+    "calm"
+   ],
+   "narration": true,
+   "gesture": "wipe_sweat",
+   "gesture_on": 0,
+   "focus": 0
+  },
+  {
+   "type": "ots_talk",
+   "w": 13,
+   "moods": [
+    "worried",
+    "think",
+    "firm"
+   ],
+   "narration": true,
+   "gesture": "point",
+   "gesture_on": 2,
+   "focus": 2
+  },
+  {
+   "type": "reaction_cu",
+   "w": 14,
+   "moods": [
+    "calm",
+    "shock",
+    "proud"
+   ],
+   "narration": true,
+   "gesture": "scratch_head",
+   "gesture_on": 1,
+   "focus": 1
+  },
+  {
+   "type": "prop_wide",
+   "w": 14,
+   "moods": [
+    "happy",
+    "happy",
+    "proud"
+   ],
+   "narration": true,
+   "gesture": "clap",
+   "gesture_on": 1,
+   "focus": 0,
+   "prop": "crate"
+  },
+  {
+   "type": "closing",
+   "w": 21,
+   "moods": [
+    "happy",
+    "happy",
+    "happy"
+   ],
+   "narration": true,
+   "gesture": "wave",
+   "gesture_on": 0,
+   "focus": 0
+  }
+ ],
+ "fix": {},
+ "dur": 56.047,
+ "wordsData": [
+  {
+   "start": 0.0,
+   "end": 0.283,
+   "word": "Di"
+  },
+  {
+   "start": 0.283,
+   "end": 0.683,
+   "word": "pelabuhan"
+  },
+  {
+   "start": 0.683,
+   "end": 1.033,
+   "word": "ini,"
+  },
+  {
+   "start": 1.483,
+   "end": 1.733,
+   "word": "peti"
+  },
+  {
+   "start": 1.733,
+   "end": 1.933,
+   "word": "nomor"
+  },
+  {
+   "start": 1.933,
+   "end": 2.15,
+   "word": "7"
+  },
+  {
+   "start": 2.15,
+   "end": 2.65,
+   "word": "wajib"
+  },
+  {
+   "start": 2.65,
+   "end": 3.0,
+   "word": "pulang"
+  },
+  {
+   "start": 3.0,
+   "end": 3.467,
+   "word": "sebelum"
+  },
+  {
+   "start": 3.467,
+   "end": 3.75,
+   "word": "kapal"
+  },
+  {
+   "start": 3.75,
+   "end": 4.133,
+   "word": "berangkat,"
+  },
+  {
+   "start": 4.417,
+   "end": 5.033,
+   "word": "kecuali"
+  },
+  {
+   "start": 5.033,
+   "end": 5.4,
+   "word": "petinya"
+  },
+  {
+   "start": 5.4,
+   "end": 5.783,
+   "word": "kosong."
+  },
+  {
+   "start": 6.467,
+   "end": 6.783,
+   "word": "Pagi"
+  },
+  {
+   "start": 6.783,
+   "end": 7.1,
+   "word": "ini,"
+  },
+  {
+   "start": 7.517,
+   "end": 7.8,
+   "word": "Bambang"
+  },
+  {
+   "start": 7.8,
+   "end": 8.133,
+   "word": "menemukan"
+  },
+  {
+   "start": 8.133,
+   "end": 8.483,
+   "word": "peti"
+  },
+  {
+   "start": 8.483,
+   "end": 8.7,
+   "word": "itu"
+  },
+  {
+   "start": 8.7,
+   "end": 9.1,
+   "word": "penuh"
+  },
+  {
+   "start": 9.1,
+   "end": 9.483,
+   "word": "17"
+  },
+  {
+   "start": 9.483,
+   "end": 9.783,
+   "word": "karung"
+  },
+  {
+   "start": 9.783,
+   "end": 10.1,
+   "word": "kopi."
+  },
+  {
+   "start": 10.467,
+   "end": 11.0,
+   "word": "Labelnya"
+  },
+  {
+   "start": 11.0,
+   "end": 11.567,
+   "word": "bertuliskan"
+  },
+  {
+   "start": 11.567,
+   "end": 11.983,
+   "word": "kosong."
+  },
+  {
+   "start": 12.567,
+   "end": 12.967,
+   "word": "Lilis"
+  },
+  {
+   "start": 12.967,
+   "end": 13.35,
+   "word": "menghitung"
+  },
+  {
+   "start": 13.35,
+   "end": 13.617,
+   "word": "3"
+  },
+  {
+   "start": 13.617,
+   "end": 13.9,
+   "word": "kali."
+  },
+  {
+   "start": 14.283,
+   "end": 14.817,
+   "word": "Hasilnya"
+  },
+  {
+   "start": 14.817,
+   "end": 15.117,
+   "word": "tetap"
+  },
+  {
+   "start": 15.117,
+   "end": 15.3,
+   "word": "17,"
+  },
+  {
+   "start": 15.783,
+   "end": 16.1,
+   "word": "bukan"
+  },
+  {
+   "start": 16.1,
+   "end": 16.517,
+   "word": "0"
+  },
+  {
+   "start": 16.517,
+   "end": 16.683,
+   "word": "di"
+  },
+  {
+   "start": 16.683,
+   "end": 16.917,
+   "word": "daftar"
+  },
+  {
+   "start": 16.917,
+   "end": 17.2,
+   "word": "muatan."
+  },
+  {
+   "start": 17.883,
+   "end": 18.233,
+   "word": "Kalau"
+  },
+  {
+   "start": 18.233,
+   "end": 18.483,
+   "word": "peti"
+  },
+  {
+   "start": 18.483,
+   "end": 18.667,
+   "word": "penuh"
+  },
+  {
+   "start": 18.667,
+   "end": 18.867,
+   "word": "ikut"
+  },
+  {
+   "start": 18.867,
+   "end": 19.283,
+   "word": "berangkat,"
+  },
+  {
+   "start": 19.65,
+   "end": 19.883,
+   "word": "upah"
+  },
+  {
+   "start": 19.883,
+   "end": 20.15,
+   "word": "bongkar"
+  },
+  {
+   "start": 20.15,
+   "end": 20.4,
+   "word": "mereka"
+  },
+  {
+   "start": 20.4,
+   "end": 20.883,
+   "word": "dipotong"
+  },
+  {
+   "start": 20.883,
+   "end": 21.1,
+   "word": "200"
+  },
+  {
+   "start": 21.1,
+   "end": 21.533,
+   "word": "ribu"
+  },
+  {
+   "start": 21.533,
+   "end": 21.85,
+   "word": "rupiah."
+  },
+  {
+   "start": 22.483,
+   "end": 23.067,
+   "word": "Bambang"
+  },
+  {
+   "start": 23.067,
+   "end": 23.483,
+   "word": "menggotong"
+  },
+  {
+   "start": 23.483,
+   "end": 23.783,
+   "word": "peti"
+  },
+  {
+   "start": 23.783,
+   "end": 24.267,
+   "word": "mengelilingi"
+  },
+  {
+   "start": 24.267,
+   "end": 24.633,
+   "word": "dermaga"
+  },
+  {
+   "start": 24.633,
+   "end": 25.067,
+   "word": "mencari"
+  },
+  {
+   "start": 25.067,
+   "end": 25.55,
+   "word": "pemiliknya."
+  },
+  {
+   "start": 26.017,
+   "end": 26.333,
+   "word": "Semua"
+  },
+  {
+   "start": 26.333,
+   "end": 26.65,
+   "word": "kapal"
+  },
+  {
+   "start": 26.65,
+   "end": 26.958,
+   "word": "mengaku"
+  },
+  {
+   "start": 26.958,
+   "end": 27.267,
+   "word": "bukan"
+  },
+  {
+   "start": 27.267,
+   "end": 27.467,
+   "word": "punya"
+  },
+  {
+   "start": 27.467,
+   "end": 27.733,
+   "word": "mereka."
+  },
+  {
+   "start": 28.583,
+   "end": 28.883,
+   "word": "Ia"
+  },
+  {
+   "start": 28.883,
+   "end": 29.3,
+   "word": "menurunkan"
+  },
+  {
+   "start": 29.3,
+   "end": 29.65,
+   "word": "isinya"
+  },
+  {
+   "start": 29.65,
+   "end": 29.933,
+   "word": "satu"
+  },
+  {
+   "start": 29.933,
+   "end": 30.15,
+   "word": "per"
+  },
+  {
+   "start": 30.15,
+   "end": 30.367,
+   "word": "satu"
+  },
+  {
+   "start": 30.367,
+   "end": 30.85,
+   "word": "sampai"
+  },
+  {
+   "start": 30.85,
+   "end": 31.283,
+   "word": "peti"
+  },
+  {
+   "start": 31.283,
+   "end": 31.667,
+   "word": "benar-benar"
+  },
+  {
+   "start": 31.667,
+   "end": 32.017,
+   "word": "kosong"
+  },
+  {
+   "start": 32.017,
+   "end": 32.4,
+   "word": "menjelang"
+  },
+  {
+   "start": 32.4,
+   "end": 32.617,
+   "word": "jam"
+  },
+  {
+   "start": 32.617,
+   "end": 32.867,
+   "word": "11."
+  },
+  {
+   "start": 33.583,
+   "end": 33.9,
+   "word": "Dedi"
+  },
+  {
+   "start": 33.9,
+   "end": 34.433,
+   "word": "berbisik,"
+  },
+  {
+   "start": 34.8,
+   "end": 35.0,
+   "word": "peti"
+  },
+  {
+   "start": 35.0,
+   "end": 35.267,
+   "word": "kosong"
+  },
+  {
+   "start": 35.267,
+   "end": 35.417,
+   "word": "boleh"
+  },
+  {
+   "start": 35.417,
+   "end": 35.833,
+   "word": "tinggal."
+  },
+  {
+   "start": 36.067,
+   "end": 36.383,
+   "word": "Tapi"
+  },
+  {
+   "start": 36.383,
+   "end": 36.633,
+   "word": "karung"
+  },
+  {
+   "start": 36.633,
+   "end": 36.85,
+   "word": "kopi"
+  },
+  {
+   "start": 36.85,
+   "end": 37.017,
+   "word": "tadi"
+  },
+  {
+   "start": 37.017,
+   "end": 37.25,
+   "word": "pulang"
+  },
+  {
+   "start": 37.25,
+   "end": 37.392,
+   "word": "ke"
+  },
+  {
+   "start": 37.392,
+   "end": 37.533,
+   "word": "mana?"
+  },
+  {
+   "start": 37.95,
+   "end": 38.383,
+   "word": "Ternyata"
+  },
+  {
+   "start": 38.383,
+   "end": 38.583,
+   "word": "label"
+  },
+  {
+   "start": 38.583,
+   "end": 39.033,
+   "word": "kosong"
+  },
+  {
+   "start": 39.033,
+   "end": 39.2,
+   "word": "kode"
+  },
+  {
+   "start": 39.2,
+   "end": 39.483,
+   "word": "lama."
+  },
+  {
+   "start": 39.833,
+   "end": 40.3,
+   "word": "Artinya"
+  },
+  {
+   "start": 40.3,
+   "end": 40.733,
+   "word": "peti"
+  },
+  {
+   "start": 40.733,
+   "end": 41.05,
+   "word": "dibayar"
+  },
+  {
+   "start": 41.05,
+   "end": 41.4,
+   "word": "lunas"
+  },
+  {
+   "start": 41.4,
+   "end": 41.6,
+   "word": "oleh"
+  },
+  {
+   "start": 41.6,
+   "end": 41.917,
+   "word": "17"
+  },
+  {
+   "start": 41.917,
+   "end": 42.5,
+   "word": "keluarga"
+  },
+  {
+   "start": 42.5,
+   "end": 42.833,
+   "word": "nelayan."
+  },
+  {
+   "start": 43.233,
+   "end": 43.883,
+   "word": "Mereka"
+  },
+  {
+   "start": 43.883,
+   "end": 44.15,
+   "word": "mengisi"
+  },
+  {
+   "start": 44.15,
+   "end": 44.35,
+   "word": "peti"
+  },
+  {
+   "start": 44.35,
+   "end": 44.617,
+   "word": "lagi."
+  },
+  {
+   "start": 44.617,
+   "end": 45.25,
+   "word": "Kini"
+  },
+  {
+   "start": 45.25,
+   "end": 45.45,
+   "word": "dengan"
+  },
+  {
+   "start": 45.45,
+   "end": 45.75,
+   "word": "17"
+  },
+  {
+   "start": 45.75,
+   "end": 46.233,
+   "word": "rantang"
+  },
+  {
+   "start": 46.233,
+   "end": 46.4,
+   "word": "makan"
+  },
+  {
+   "start": 46.4,
+   "end": 46.817,
+   "word": "siang"
+  },
+  {
+   "start": 46.817,
+   "end": 47.1,
+   "word": "untuk"
+  },
+  {
+   "start": 47.1,
+   "end": 47.383,
+   "word": "awak"
+  },
+  {
+   "start": 47.383,
+   "end": 47.683,
+   "word": "kapal."
+  },
+  {
+   "start": 48.167,
+   "end": 48.45,
+   "word": "Yang"
+  },
+  {
+   "start": 48.45,
+   "end": 48.75,
+   "word": "wajib"
+  },
+  {
+   "start": 48.75,
+   "end": 49.0,
+   "word": "pulang"
+  },
+  {
+   "start": 49.0,
+   "end": 49.183,
+   "word": "bukan"
+  },
+  {
+   "start": 49.183,
+   "end": 49.583,
+   "word": "petinya,"
+  },
+  {
+   "start": 49.85,
+   "end": 50.183,
+   "word": "tapi"
+  },
+  {
+   "start": 50.183,
+   "end": 50.467,
+   "word": "terima"
+  },
+  {
+   "start": 50.467,
+   "end": 50.717,
+   "word": "kasihnya."
+  },
+  {
+   "start": 51.3,
+   "end": 51.867,
+   "word": "Kode"
+  },
+  {
+   "start": 51.867,
+   "end": 52.083,
+   "word": "apa"
+  },
+  {
+   "start": 52.267,
+   "end": 52.483,
+   "word": "yang"
+  },
+  {
+   "start": 52.483,
+   "end": 52.65,
+   "word": "cuma"
+  },
+  {
+   "start": 52.65,
+   "end": 53.133,
+   "word": "dimengerti"
+  },
+  {
+   "start": 53.133,
+   "end": 53.3,
+   "word": "orang"
+  },
+  {
+   "start": 53.3,
+   "end": 53.533,
+   "word": "lama"
+  },
+  {
+   "start": 53.533,
+   "end": 53.683,
+   "word": "di"
+  },
+  {
+   "start": 53.683,
+   "end": 54.017,
+   "word": "tempatmu?"
+  },
+  {
+   "start": 54.5,
+   "end": 54.933,
+   "word": "Setiap"
+  },
+  {
+   "start": 54.933,
+   "end": 55.25,
+   "word": "pekerja"
+  },
+  {
+   "start": 55.25,
+   "end": 55.45,
+   "word": "punya"
+  },
+  {
+   "start": 55.45,
+   "end": 55.783,
+   "word": "cerita."
+  }
+ ]
+}
