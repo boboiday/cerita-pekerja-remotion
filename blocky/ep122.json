@@ -109,7 +109,8 @@
    "gesture": "push",
    "gesture_on": 0,
    "focus": 0,
-   "narration": true
+   "narration": true,
+   "prop": "chair"
   },
   {
    "type": "reaction_cu",
@@ -190,7 +191,8 @@
    "gesture": "push",
    "gesture_on": 0,
    "focus": 0,
-   "narration": true
+   "narration": true,
+   "prop": "chair"
   },
   {
    "type": "group_reaction",

@@ -1917,6 +1917,12 @@ const SHOTS = {
   },
   two_shot(t, k, lt, s, A, B) {
     only([A, B]); place(A, -1.32, .35, .2); place(B, 1.32, .15, -.2);
+    // prop besar wajib tampil utuh (gate EP122: kursi didorong tapi tak terlihat)
+    if (s.prop && STORY_PROPS[s.prop] && STORY_PROPS[s.prop].large) {
+      const a = smooth(clamp(lt / 2.2));
+      const x = s.gesture === 'push' ? lerp(-.6, .2, a) : 0;
+      showStoryProp(s.prop, x, 0, 1.2, (STORY_PROPS[s.prop].wide || .95) * .92, .12);
+    }
     if (s.narration) { listen(A, t, 0); listen(B, t, 2); }
     else if (s.talk != null ? cast[s.talk] === A : Math.sin(t * 1.3) > 0) { talk(A, t, 0, 1); listen(B, t, 2); }
     else { listen(A, t, 0); talk(B, t, 2, 0); }
@@ -2025,6 +2031,13 @@ const SHOTS = {
     place(A, lerp(-2.5, -1.15, a), lerp(-1.15, 1.55, a), lerp(.55, .18, a));
     if (a < 1) walkPose(A, t, 0, 1); else listen(A, t, 0);
     place(B, 1.55, -.55, -.3); listen(B, t, 2); B.headG.rotation.y = -.35;
+    // prop besar wajib tampil utuh (gate EP122); gesture push = prop ikut bergeser
+    if (s.prop && STORY_PROPS[s.prop] && STORY_PROPS[s.prop].large) {
+      if (s.gesture === 'push')
+        showStoryProp(s.prop, lerp(-1.55, -.25, a), 0, lerp(-.55, 2.05, a),
+          (STORY_PROPS[s.prop].wide || .95) * .92, .15);
+      else showStoryProp(s.prop, 0, 0, .9, (STORY_PROPS[s.prop].wide || .95) * .92, .1);
+    }
     cam(k, [.4, 3.5, 11.8], [0, 2.35, 0], [-.2, 3.3, 10.9], [0, 2.3, 0]);
   },
   low_angle(t, k, lt, s, A, B) { // ancaman/otoritas dari bawah
