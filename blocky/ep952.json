@@ -91,12 +91,12 @@
     "shock"
    ],
    "narration": true,
-   "gesture": "cover_mouth",
+   "gesture": "point",
    "gesture_on": 2,
    "focus": 0
   },
   {
-   "type": "track_walk",
+   "type": "low_angle",
    "w": 14,
    "moods": [
     "tired",
@@ -157,7 +157,7 @@
     "shock"
    ],
    "narration": true,
-   "gesture": "cover_mouth",
+   "gesture": "scratch_head",
    "gesture_on": 0,
    "focus": 0
   },
