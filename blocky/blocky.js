@@ -1394,7 +1394,7 @@ const trolleyProp = mkProp(g => { // troli gudang + kardus
   const tb1 = rbox(g, .18, 1.0, 0, 1.45, 1.0, 1.0, '#c9a35c', .06);
   const tb2 = rbox(g, .18, 1.72, 0, 1.15, .45, .85, '#a67c52', .05);
   tb1.userData.trolleyBox = true; tb2.userData.trolleyBox = true;
-  const tm = rbox(g, -1.2, 1.82, .3, .18, .18, .24, '#ff1744', .03);
+  const tm = rbox(g, -1.18, 1.66, .32, .24, .3, .26, '#ff1744', .03);
   tm.userData.trolleyMark = true; tm.visible = false; // lakban merah EP127
 });
 const motorcycleProp = mkProp(g => { // motor bebek orisinal
@@ -1760,7 +1760,7 @@ function applyGesture(c, name, t, ph = 0) {
       c.legs[1].rotation.x = -Math.sin(t * 7 + ph) * .22;
       break;
     case 'push': // mendorong troli/benda berat
-      c.arms[0].rotation.set(-1.45, 0, -.28); c.arms[1].rotation.set(-1.45, 0, .28);
+      c.arms[0].rotation.set(-1.45, 0, -.1); c.arms[1].rotation.set(-1.45, 0, .1); // EP127 lengan push sempit, tak menyentuh sebelah
       c.body.rotation.x = .3 + Math.sin(t * 6 + ph) * .04;
       c.legs[0].rotation.x = .45; c.legs[1].rotation.x = -.4;
       break;

@@ -46,7 +46,7 @@
   [
    "Lakbannya masih nempel",
    0.448,
-   0.5,
+   0.468,
    "#ff8fa3"
   ],
   [
@@ -107,7 +107,7 @@
    "prop_empty": true
   },
   {
-   "type": "foreground_prop",
+   "type": "group",
    "w": 1.64,
    "moods": [
     "shock",
@@ -225,14 +225,14 @@
    "prop_mark": true
   },
   {
-   "type": "group",
+   "type": "two_shot",
    "w": 5.82,
    "moods": [
     "happy",
     "proud"
    ],
-   "focus": 0,
-   "other": 1,
+   "focus": 1,
+   "other": 0,
    "narration": true,
    "gesture": "point",
    "gesture_on": 1,
@@ -241,7 +241,7 @@
    "prop_mark": true
   },
   {
-   "type": "two_shot",
+   "type": "group",
    "w": 4.74,
    "moods": [
     "happy",
