@@ -1656,7 +1656,7 @@ function showTableProp(s, x, z) {
     doc.visible = true; doc.position.set(x, 1.16, z);
     doc.rotation.set(-Math.PI / 2 + .06, 0, -.04); doc.scale.setScalar(.9); return;
   }
-  showStoryProp(name, x, 1.11, z, .62, -.12);
+  showStoryProp(name, x, 1.11, z, name === 'scissors' ? .88 : .62, -.12);
 }
 
 const PROPS = [doc, phone, table, qMark, insertBackdrop, insertSurface,
@@ -2123,7 +2123,7 @@ const SHOTS = {
     cam(k, [.3, 3.45, 11.6], [-.3, 2.35, 0], [.1, 3.35, 11.0], [-.3, 2.32, 0]);
   },
   foreground_prop(t, k, lt, s, A, B) { // prop besar foreground kiri, tokoh kanan
-    only([A, B]); place(A, .8, .15, -.25); place(B, 2.5, -.75, -.4);
+    only([A, B]); place(A, .8, .15, -.25); place(B, 2.3, -.75, -.4);
     listen(A, t, 0); A.headG.rotation.y = -.42; A.headG.rotation.x = .12;
     listen(B, t, 2); B.headG.rotation.y = -.45;
     const name = s.prop || CFG.story_prop;
