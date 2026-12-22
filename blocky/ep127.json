@@ -1,0 +1,980 @@
+{
+ "ep": 127,
+ "set": "warehouse",
+ "sign": "GUDANG LORONG 4",
+ "story_prop": "trolley",
+ "cast": [
+  {
+   "name": "Dimas",
+   "skin": "#a96b3f",
+   "shirt": "#ffb703",
+   "pants": "#264653",
+   "shoes": "#111111",
+   "hair": "#141414",
+   "hairStyle": "cap",
+   "capCol": "#1d3557",
+   "outfit": "safety",
+   "vest": "#c8f542",
+   "height": 1.04
+  },
+  {
+   "name": "Pak Wira",
+   "skin": "#c98a5a",
+   "shirt": "#6a4c93",
+   "pants": "#22223b",
+   "shoes": "#3d2c2e",
+   "hair": "#dddddd",
+   "hairStyle": "short",
+   "accessory": "beard",
+   "outfit": "batik",
+   "accent": "#ffd23f",
+   "height": 0.94
+  }
+ ],
+ "sky": "#bfe3dd",
+ "wall": "#d8e2dc",
+ "floor": "#8a9a8b",
+ "accent": "#ffb703",
+ "signCol": "#173f67",
+ "cards": [
+  [
+   "LORONG 4",
+   0.117,
+   0.185,
+   "#ffd166"
+  ],
+  [
+   "Lakbannya masih nempel",
+   0.448,
+   0.5,
+   "#ff8fa3"
+  ],
+  [
+   "Titik buta kamera",
+   0.6,
+   0.655,
+   "#7bf1a8"
+  ],
+  [
+   "Istirahat 5 menit",
+   0.675,
+   0.73,
+   "#ffd166"
+  ]
+ ],
+ "shots": [
+  {
+   "type": "establishing",
+   "w": 6.56,
+   "moods": [
+    "confused",
+    "calm"
+   ],
+   "focus": 0,
+   "other": 1,
+   "narration": true,
+   "gesture": "point",
+   "gesture_on": 0,
+   "prop": "trolley",
+   "prop_empty": true
+  },
+  {
+   "type": "prop_cu",
+   "w": 3.52,
+   "moods": [
+    "confused",
+    "calm"
+   ],
+   "focus": 0,
+   "other": 1,
+   "narration": true,
+   "prop": "trolley",
+   "prop_empty": true
+  },
+  {
+   "type": "depth_shot",
+   "w": 4.18,
+   "moods": [
+    "firm",
+    "calm"
+   ],
+   "focus": 0,
+   "other": 1,
+   "narration": true,
+   "gesture": "push",
+   "gesture_on": 0,
+   "prop": "trolley",
+   "prop_empty": true
+  },
+  {
+   "type": "foreground_prop",
+   "w": 1.64,
+   "moods": [
+    "shock",
+    "calm"
+   ],
+   "focus": 0,
+   "other": 1,
+   "narration": true,
+   "gesture": "scratch_head",
+   "gesture_on": 0,
+   "prop": "trolley",
+   "prop_empty": true
+  },
+  {
+   "type": "two_shot",
+   "w": 3.12,
+   "moods": [
+    "firm",
+    "calm"
+   ],
+   "focus": 0,
+   "other": 1,
+   "narration": true,
+   "gesture": "push",
+   "gesture_on": 0,
+   "prop": "trolley",
+   "prop_empty": true
+  },
+  {
+   "type": "prop_cu",
+   "w": 2.74,
+   "moods": [
+    "firm",
+    "calm"
+   ],
+   "focus": 0,
+   "other": 1,
+   "narration": true,
+   "prop": "trolley",
+   "prop_empty": true,
+   "prop_mark": true
+  },
+  {
+   "type": "prop_wide",
+   "w": 4.52,
+   "moods": [
+    "shock",
+    "proud"
+   ],
+   "focus": 0,
+   "other": 1,
+   "narration": true,
+   "gesture": "cover_mouth",
+   "gesture_on": 0,
+   "prop": "trolley",
+   "prop_empty": true,
+   "prop_mark": true
+  },
+  {
+   "type": "reaction_cu",
+   "w": 1.76,
+   "moods": [
+    "shock",
+    "calm"
+   ],
+   "focus": 0,
+   "other": 1,
+   "narration": true,
+   "gesture": "cover_mouth",
+   "gesture_on": 0
+  },
+  {
+   "type": "ots_talk",
+   "w": 3.22,
+   "moods": [
+    "confused",
+    "happy"
+   ],
+   "focus": 0,
+   "other": 1,
+   "narration": true,
+   "gesture": "clap",
+   "gesture_on": 1
+  },
+  {
+   "type": "low_angle",
+   "w": 4.8,
+   "moods": [
+    "confused",
+    "proud"
+   ],
+   "focus": 1,
+   "other": 0,
+   "narration": true,
+   "gesture": "point",
+   "gesture_on": 1,
+   "prop": "trolley",
+   "prop_empty": true,
+   "prop_mark": true
+  },
+  {
+   "type": "sit_prop",
+   "w": 5.22,
+   "moods": [
+    "happy",
+    "tired"
+   ],
+   "focus": 1,
+   "other": 0,
+   "narration": true,
+   "gesture": "sit_rest",
+   "gesture_on": 1,
+   "prop": "trolley",
+   "prop_empty": true,
+   "prop_mark": true
+  },
+  {
+   "type": "group",
+   "w": 5.82,
+   "moods": [
+    "happy",
+    "proud"
+   ],
+   "focus": 0,
+   "other": 1,
+   "narration": true,
+   "gesture": "point",
+   "gesture_on": 1,
+   "prop": "trolley",
+   "prop_empty": true,
+   "prop_mark": true
+  },
+  {
+   "type": "two_shot",
+   "w": 4.74,
+   "moods": [
+    "happy",
+    "happy"
+   ],
+   "focus": 0,
+   "other": 1,
+   "narration": true,
+   "gesture": "thumbs_up",
+   "gesture_on": 0,
+   "prop": "trolley",
+   "prop_empty": true,
+   "prop_mark": true
+  },
+  {
+   "type": "closing",
+   "w": 4.278,
+   "moods": [
+    "happy",
+    "happy"
+   ],
+   "focus": 0,
+   "other": 1,
+   "narration": true,
+   "gesture": "wave",
+   "gesture_on": 0,
+   "prop": "trolley",
+   "prop_empty": true,
+   "prop_mark": true
+  }
+ ],
+ "fix": {},
+ "dur": 56.118,
+ "wordsData": [
+  {
+   "start": 0.0,
+   "end": 0.42,
+   "word": "Di"
+  },
+  {
+   "start": 0.42,
+   "end": 0.74,
+   "word": "gudang"
+  },
+  {
+   "start": 0.74,
+   "end": 1.1,
+   "word": "ini"
+  },
+  {
+   "start": 1.1,
+   "end": 1.56,
+   "word": "ada"
+  },
+  {
+   "start": 1.56,
+   "end": 2.1,
+   "word": "12"
+  },
+  {
+   "start": 2.1,
+   "end": 2.6,
+   "word": "lorong,"
+  },
+  {
+   "start": 2.78,
+   "end": 3.3,
+   "word": "40"
+  },
+  {
+   "start": 3.3,
+   "end": 3.96,
+   "word": "troli"
+  },
+  {
+   "start": 3.96,
+   "end": 4.36,
+   "word": "dan"
+  },
+  {
+   "start": 4.36,
+   "end": 4.8,
+   "word": "satu"
+  },
+  {
+   "start": 4.8,
+   "end": 5.08,
+   "word": "yang"
+  },
+  {
+   "start": 5.08,
+   "end": 5.54,
+   "word": "selalu"
+  },
+  {
+   "start": 5.54,
+   "end": 5.84,
+   "word": "pulang"
+  },
+  {
+   "start": 5.84,
+   "end": 6.16,
+   "word": "sendiri."
+  },
+  {
+   "start": 6.56,
+   "end": 6.98,
+   "word": "Troli"
+  },
+  {
+   "start": 6.98,
+   "end": 7.32,
+   "word": "nomor"
+  },
+  {
+   "start": 7.32,
+   "end": 7.56,
+   "word": "7,"
+  },
+  {
+   "start": 7.92,
+   "end": 8.38,
+   "word": "selalu"
+  },
+  {
+   "start": 8.38,
+   "end": 8.76,
+   "word": "berhenti"
+  },
+  {
+   "start": 8.76,
+   "end": 9.06,
+   "word": "di"
+  },
+  {
+   "start": 9.06,
+   "end": 9.36,
+   "word": "lorong"
+  },
+  {
+   "start": 9.36,
+   "end": 9.66,
+   "word": "4."
+  },
+  {
+   "start": 10.08,
+   "end": 10.62,
+   "word": "Dimas,"
+  },
+  {
+   "start": 10.78,
+   "end": 11.08,
+   "word": "petugas"
+  },
+  {
+   "start": 11.08,
+   "end": 11.38,
+   "word": "baru,"
+  },
+  {
+   "start": 11.76,
+   "end": 12.18,
+   "word": "menaruhnya"
+  },
+  {
+   "start": 12.18,
+   "end": 12.32,
+   "word": "di"
+  },
+  {
+   "start": 12.32,
+   "end": 12.54,
+   "word": "lorong"
+  },
+  {
+   "start": 12.54,
+   "end": 12.82,
+   "word": "9"
+  },
+  {
+   "start": 12.82,
+   "end": 13.42,
+   "word": "sebelum"
+  },
+  {
+   "start": 13.42,
+   "end": 13.6,
+   "word": "makan"
+  },
+  {
+   "start": 13.6,
+   "end": 13.98,
+   "word": "siang,"
+  },
+  {
+   "start": 14.26,
+   "end": 14.56,
+   "word": "balik"
+  },
+  {
+   "start": 14.56,
+   "end": 14.86,
+   "word": "lagi"
+  },
+  {
+   "start": 14.86,
+   "end": 15.04,
+   "word": "ke"
+  },
+  {
+   "start": 15.04,
+   "end": 15.24,
+   "word": "lorong"
+  },
+  {
+   "start": 15.24,
+   "end": 15.54,
+   "word": "4."
+  },
+  {
+   "start": 15.9,
+   "end": 16.48,
+   "word": "Besoknya,"
+  },
+  {
+   "start": 16.84,
+   "end": 16.96,
+   "word": "ia"
+  },
+  {
+   "start": 16.96,
+   "end": 17.26,
+   "word": "dorong"
+  },
+  {
+   "start": 17.26,
+   "end": 17.84,
+   "word": "jauh-jauh"
+  },
+  {
+   "start": 17.84,
+   "end": 18.14,
+   "word": "ke dekat"
+  },
+  {
+   "start": 18.14,
+   "end": 18.42,
+   "word": "pintu"
+  },
+  {
+   "start": 18.42,
+   "end": 18.82,
+   "word": "bongkar,"
+  },
+  {
+   "start": 19.02,
+   "end": 19.34,
+   "word": "lalu"
+  },
+  {
+   "start": 19.34,
+   "end": 19.52,
+   "word": "ia"
+  },
+  {
+   "start": 19.52,
+   "end": 19.86,
+   "word": "tandai"
+  },
+  {
+   "start": 19.86,
+   "end": 20.46,
+   "word": "pegangannya"
+  },
+  {
+   "start": 20.46,
+   "end": 20.74,
+   "word": "dengan"
+  },
+  {
+   "start": 20.74,
+   "end": 21.12,
+   "word": "lakban"
+  },
+  {
+   "start": 21.12,
+   "end": 21.46,
+   "word": "merah."
+  },
+  {
+   "start": 21.76,
+   "end": 22.02,
+   "word": "Sore"
+  },
+  {
+   "start": 22.02,
+   "end": 22.34,
+   "word": "harinya,"
+  },
+  {
+   "start": 22.72,
+   "end": 22.96,
+   "word": "troli"
+  },
+  {
+   "start": 22.96,
+   "end": 23.18,
+   "word": "7"
+  },
+  {
+   "start": 23.18,
+   "end": 23.48,
+   "word": "sudah"
+  },
+  {
+   "start": 23.48,
+   "end": 23.82,
+   "word": "parkir"
+  },
+  {
+   "start": 23.82,
+   "end": 24.06,
+   "word": "lagi"
+  },
+  {
+   "start": 24.06,
+   "end": 24.24,
+   "word": "di"
+  },
+  {
+   "start": 24.24,
+   "end": 24.44,
+   "word": "lorong"
+  },
+  {
+   "start": 24.44,
+   "end": 24.72,
+   "word": "4,"
+  },
+  {
+   "start": 25.08,
+   "end": 25.52,
+   "word": "lakbannya"
+  },
+  {
+   "start": 25.52,
+   "end": 25.84,
+   "word": "masih"
+  },
+  {
+   "start": 25.84,
+   "end": 26.28,
+   "word": "menempel."
+  },
+  {
+   "start": 26.28,
+   "end": 27.02,
+   "word": "Dimas"
+  },
+  {
+   "start": 27.02,
+   "end": 27.28,
+   "word": "mulai"
+  },
+  {
+   "start": 27.28,
+   "end": 27.6,
+   "word": "merinding."
+  },
+  {
+   "start": 28.04,
+   "end": 28.2,
+   "word": "Pak"
+  },
+  {
+   "start": 28.2,
+   "end": 28.46,
+   "word": "Wira,"
+  },
+  {
+   "start": 28.7,
+   "end": 28.88,
+   "word": "senior"
+  },
+  {
+   "start": 28.88,
+   "end": 29.34,
+   "word": "20"
+  },
+  {
+   "start": 29.34,
+   "end": 29.66,
+   "word": "tahun,"
+  },
+  {
+   "start": 29.98,
+   "end": 30.2,
+   "word": "cuma"
+  },
+  {
+   "start": 30.2,
+   "end": 30.54,
+   "word": "tertawa"
+  },
+  {
+   "start": 30.54,
+   "end": 30.94,
+   "word": "kecil."
+  },
+  {
+   "start": 31.26,
+   "end": 31.74,
+   "word": "Ternyata"
+  },
+  {
+   "start": 31.74,
+   "end": 32.02,
+   "word": "bukan"
+  },
+  {
+   "start": 32.02,
+   "end": 32.42,
+   "word": "troli-nya"
+  },
+  {
+   "start": 32.42,
+   "end": 32.64,
+   "word": "yang"
+  },
+  {
+   "start": 32.64,
+   "end": 32.82,
+   "word": "jalan"
+  },
+  {
+   "start": 32.82,
+   "end": 33.18,
+   "word": "sendiri."
+  },
+  {
+   "start": 33.58,
+   "end": 33.82,
+   "word": "Lorong"
+  },
+  {
+   "start": 33.82,
+   "end": 34.04,
+   "word": "4"
+  },
+  {
+   "start": 34.04,
+   "end": 34.38,
+   "word": "itu"
+  },
+  {
+   "start": 34.38,
+   "end": 34.7,
+   "word": "titik"
+  },
+  {
+   "start": 34.7,
+   "end": 34.98,
+   "word": "buta"
+  },
+  {
+   "start": 34.98,
+   "end": 35.22,
+   "word": "kamera"
+  },
+  {
+   "start": 35.22,
+   "end": 35.8,
+   "word": "pengawas."
+  },
+  {
+   "start": 36.06,
+   "end": 36.62,
+   "word": "Di situlah"
+  },
+  {
+   "start": 36.62,
+   "end": 36.82,
+   "word": "semua"
+  },
+  {
+   "start": 36.82,
+   "end": 37.28,
+   "word": "petugas"
+  },
+  {
+   "start": 37.28,
+   "end": 37.74,
+   "word": "bergantian"
+  },
+  {
+   "start": 37.74,
+   "end": 38.08,
+   "word": "duduk"
+  },
+  {
+   "start": 38.08,
+   "end": 38.28,
+   "word": "5"
+  },
+  {
+   "start": 38.28,
+   "end": 38.62,
+   "word": "menit,"
+  },
+  {
+   "start": 38.78,
+   "end": 39.2,
+   "word": "meluruskan"
+  },
+  {
+   "start": 39.2,
+   "end": 39.64,
+   "word": "punggung"
+  },
+  {
+   "start": 39.64,
+   "end": 40.16,
+   "word": "tanpa"
+  },
+  {
+   "start": 40.16,
+   "end": 40.56,
+   "word": "tercatat"
+  },
+  {
+   "start": 40.56,
+   "end": 40.98,
+   "word": "malas."
+  },
+  {
+   "start": 41.28,
+   "end": 41.54,
+   "word": "Troli"
+  },
+  {
+   "start": 41.54,
+   "end": 41.72,
+   "word": "7"
+  },
+  {
+   "start": 41.72,
+   "end": 42.08,
+   "word": "cuma"
+  },
+  {
+   "start": 42.08,
+   "end": 42.48,
+   "word": "penanda:"
+  },
+  {
+   "start": 42.84,
+   "end": 43.04,
+   "word": "kalau"
+  },
+  {
+   "start": 43.04,
+   "end": 43.22,
+   "word": "dia"
+  },
+  {
+   "start": 43.22,
+   "end": 43.54,
+   "word": "parkir"
+  },
+  {
+   "start": 43.54,
+   "end": 43.68,
+   "word": "di"
+  },
+  {
+   "start": 43.68,
+   "end": 43.92,
+   "word": "sana,"
+  },
+  {
+   "start": 44.26,
+   "end": 44.6,
+   "word": "berarti"
+  },
+  {
+   "start": 44.6,
+   "end": 44.82,
+   "word": "ada"
+  },
+  {
+   "start": 44.82,
+   "end": 44.98,
+   "word": "yang"
+  },
+  {
+   "start": 44.98,
+   "end": 45.2,
+   "word": "sedang"
+  },
+  {
+   "start": 45.2,
+   "end": 45.76,
+   "word": "istirahat,"
+  },
+  {
+   "start": 45.76,
+   "end": 46.0,
+   "word": "dan"
+  },
+  {
+   "start": 46.0,
+   "end": 46.3,
+   "word": "jangan"
+  },
+  {
+   "start": 46.3,
+   "end": 46.8,
+   "word": "diganggu."
+  },
+  {
+   "start": 47.1,
+   "end": 47.54,
+   "word": "Kadang"
+  },
+  {
+   "start": 47.54,
+   "end": 48.08,
+   "word": "solidaritas"
+  },
+  {
+   "start": 48.08,
+   "end": 48.5,
+   "word": "pekerja"
+  },
+  {
+   "start": 48.5,
+   "end": 48.94,
+   "word": "bentuknya"
+  },
+  {
+   "start": 48.94,
+   "end": 49.1,
+   "word": "bukan"
+  },
+  {
+   "start": 49.1,
+   "end": 49.62,
+   "word": "kata-kata,"
+  },
+  {
+   "start": 49.94,
+   "end": 50.2,
+   "word": "tapi"
+  },
+  {
+   "start": 50.2,
+   "end": 50.6,
+   "word": "troli"
+  },
+  {
+   "start": 50.6,
+   "end": 50.74,
+   "word": "yang"
+  },
+  {
+   "start": 50.74,
+   "end": 51.1,
+   "word": "selalu"
+  },
+  {
+   "start": 51.1,
+   "end": 51.46,
+   "word": "kembali."
+  },
+  {
+   "start": 51.84,
+   "end": 51.98,
+   "word": "Di"
+  },
+  {
+   "start": 51.98,
+   "end": 52.16,
+   "word": "tempat"
+  },
+  {
+   "start": 52.16,
+   "end": 52.66,
+   "word": "kerjamu,"
+  },
+  {
+   "start": 52.88,
+   "end": 53.04,
+   "word": "ada"
+  },
+  {
+   "start": 53.04,
+   "end": 53.2,
+   "word": "kode"
+  },
+  {
+   "start": 53.2,
+   "end": 53.62,
+   "word": "diam-diam"
+  },
+  {
+   "start": 53.62,
+   "end": 53.82,
+   "word": "kayak"
+  },
+  {
+   "start": 53.82,
+   "end": 54.14,
+   "word": "gini?"
+  },
+  {
+   "start": 54.5,
+   "end": 54.78,
+   "word": "Setiap"
+  },
+  {
+   "start": 54.78,
+   "end": 55.16,
+   "word": "pekerja"
+  },
+  {
+   "start": 55.16,
+   "end": 55.46,
+   "word": "punya"
+  },
+  {
+   "start": 55.46,
+   "end": 55.82,
+   "word": "cerita."
+  }
+ ]
+}
