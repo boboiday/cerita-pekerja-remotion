@@ -14,6 +14,14 @@ jobs:
   render:
     runs-on: ubuntu-latest
     timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { chunk: 0, start: 0, end: 816 }
+          - { chunk: 1, start: 816, end: 1632 }
+          - { chunk: 2, start: 1632, end: 2448 }
+          - { chunk: 3, start: 2448, end: 99999 }
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -41,11 +49,11 @@ jobs:
       - name: Render full 1080x1920
         if: inputs.mode == 'full'
         working-directory: blocky
-        env: { EP: "960" }
+        env: { EP: "960", START_FRAME: "${{ matrix.start }}", END_FRAME: "${{ matrix.end }}" }
         run: node render.cjs out/ep960_blocky.mp4 1080 1920 24
       - uses: actions/upload-artifact@v4
         with:
-          name: blocky-ep960-${{ inputs.mode }}
+          name: blocky-ep960-${{ inputs.mode }}-${{ matrix.chunk }}
           path: |
             blocky/out/still-*.jpg
             blocky/out/ep960_blocky.mp4
