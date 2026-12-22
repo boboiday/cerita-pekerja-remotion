@@ -28,7 +28,7 @@ jobs:
           else npx -y @puppeteer/browsers install chrome@stable --path "$HOME/browsers";
                echo "CHROME=$(find "$HOME/browsers" -name chrome -type f | head -1)" >> "$GITHUB_ENV"; fi
       - name: Install ffmpeg
-        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+        run: command -v ffmpeg >/dev/null || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
       - name: Render stills
         if: inputs.mode == 'stills'
         working-directory: blocky
