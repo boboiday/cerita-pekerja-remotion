@@ -59,7 +59,7 @@
  "shots": [
   {
    "type": "establishing",
-   "w": 12.33,
+   "w": 12.67,
    "moods": [
     "firm",
     "calm",
@@ -74,7 +74,7 @@
   },
   {
    "type": "two_shot",
-   "w": 5.71,
+   "w": 5.7,
    "moods": [
     "worried",
     "happy",
@@ -89,7 +89,7 @@
   },
   {
    "type": "ots_talk",
-   "w": 11.0,
+   "w": 10.99,
    "moods": [
     "calm",
     "happy",
@@ -103,7 +103,7 @@
   },
   {
    "type": "two_shot",
-   "w": 6.264,
+   "w": 5.034,
    "moods": [
     "calm",
     "happy",
@@ -117,7 +117,7 @@
   },
   {
    "type": "exit_walk",
-   "w": 4.936,
+   "w": 5.066,
    "moods": [
     "calm",
     "happy",
@@ -131,7 +131,7 @@
   },
   {
    "type": "depth_shot",
-   "w": 10.13,
+   "w": 10.11,
    "moods": [
     "confused",
     "happy",
@@ -146,7 +146,7 @@
   },
   {
    "type": "desk_talk",
-   "w": 4.88,
+   "w": 4.84,
    "moods": [
     "confused",
     "happy",
@@ -175,7 +175,7 @@
   },
   {
    "type": "two_shot",
-   "w": 8.6,
+   "w": 8.53,
    "moods": [
     "confused",
     "calm",
@@ -190,7 +190,7 @@
   },
   {
    "type": "hook_doc",
-   "w": 10.84,
+   "w": 10.77,
    "moods": [
     "firm",
     "calm",
@@ -205,7 +205,7 @@
   },
   {
    "type": "paper_cu",
-   "w": 11.26,
+   "w": 11.21,
    "moods": [
     "worried",
     "calm",
@@ -220,7 +220,7 @@
   },
   {
    "type": "shock_cu",
-   "w": 9.73,
+   "w": 9.68,
    "moods": [
     "shock",
     "calm",
@@ -235,7 +235,7 @@
   },
   {
    "type": "reaction_cu",
-   "w": 6.52,
+   "w": 6.49,
    "moods": [
     "worried",
     "calm",
@@ -250,7 +250,7 @@
   },
   {
    "type": "two_shot",
-   "w": 4.82,
+   "w": 4.76,
    "moods": [
     "worried",
     "happy",
@@ -265,7 +265,7 @@
   },
   {
    "type": "conflict",
-   "w": 4.85,
+   "w": 4.7,
    "moods": [
     "firm",
     "calm",
@@ -280,7 +280,7 @@
   },
   {
    "type": "reverse_shot",
-   "w": 11.288,
+   "w": 10.058,
    "moods": [
     "shock",
     "happy",
@@ -294,7 +294,7 @@
   },
   {
    "type": "closing",
-   "w": 3.082,
+   "w": 3.795,
    "moods": [
     "sad",
     "happy",
