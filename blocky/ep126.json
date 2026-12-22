@@ -136,7 +136,7 @@
    "narration": true
   },
   {
-   "type": "prop_cu",
+   "type": "depth_shot",
    "w": 4.25,
    "moods": [
     "calm",
@@ -166,7 +166,7 @@
    "prop": "lunchbox"
   },
   {
-   "type": "track_walk",
+   "type": "exit_walk",
    "w": 5.54,
    "moods": [
     "calm",
@@ -181,7 +181,7 @@
    "prop": "lunchbox"
   },
   {
-   "type": "reverse_shot",
+   "type": "prop_wide",
    "w": 4.4,
    "moods": [
     "happy",
@@ -196,7 +196,7 @@
    "prop": "lunchbox"
   },
   {
-   "type": "ots_talk",
+   "type": "two_shot",
    "w": 3.01,
    "moods": [
     "proud",
