@@ -1,0 +1,873 @@
+{
+ "ep": 128,
+ "set": "workshop",
+ "sign": "KONVEKSI BERKAH",
+ "story_prop": "sewing",
+ "cast": [
+  {
+   "name": "Wiryo",
+   "skin": "#a96b3f",
+   "shirt": "#2a9d8f",
+   "pants": "#3d405b",
+   "shoes": "#111111",
+   "hair": "#dddddd",
+   "hairStyle": "short",
+   "accessory": "glasses",
+   "outfit": "apron",
+   "height": 1.0
+  },
+  {
+   "name": "Dina",
+   "skin": "#ecc09b",
+   "shirt": "#ef476f",
+   "pants": "#22333b",
+   "shoes": "#ffffff",
+   "hair": "#7b2d8b",
+   "hairStyle": "hijab",
+   "outfit": "apron",
+   "height": 0.95
+  },
+  {
+   "name": "Rani",
+   "skin": "#c98a5a",
+   "shirt": "#ffd166",
+   "pants": "#5a189a",
+   "shoes": "#222222",
+   "hair": "#141414",
+   "hairStyle": "bun",
+   "outfit": "stripes",
+   "height": 0.98
+  }
+ ],
+ "sky": "#ffe8d6",
+ "wall": "#f4e1c1",
+ "floor": "#8a5a33",
+ "accent": "#ef476f",
+ "signCol": "#5a189a",
+ "cards": [
+  [
+   "Jahitan 99: berhenti",
+   0.15,
+   0.3,
+   "#ffd166"
+  ],
+  [
+   "Istirahat 10 detik",
+   0.58,
+   0.72,
+   "#7bf1a8"
+  ],
+  [
+   "Jahitan 100: jalan lagi",
+   0.8,
+   0.93,
+   "#7bf1a8"
+  ]
+ ],
+ "shots": [
+  {
+   "type": "prop_wide",
+   "w": 4.056,
+   "moods": [
+    "calm",
+    "tired",
+    "calm"
+   ],
+   "gesture": "type",
+   "gesture_on": 1,
+   "focus": 1,
+   "other": 0,
+   "narration": true,
+   "prop": "sewing"
+  },
+  {
+   "type": "prop_cu",
+   "w": 4.056,
+   "moods": [
+    "calm",
+    "shock",
+    "calm"
+   ],
+   "gesture": "hold",
+   "gesture_on": 1,
+   "focus": 1,
+   "other": 0,
+   "narration": true,
+   "prop": "sewing"
+  },
+  {
+   "type": "foreground_prop",
+   "w": 3.244,
+   "moods": [
+    "calm",
+    "shock",
+    "calm"
+   ],
+   "gesture": "point",
+   "gesture_on": 1,
+   "focus": 1,
+   "other": 0,
+   "talk": 1,
+   "prop": "sewing"
+  },
+  {
+   "type": "ots_talk",
+   "w": 3.139,
+   "moods": [
+    "firm",
+    "confused",
+    "calm"
+   ],
+   "gesture": "point",
+   "gesture_on": 0,
+   "focus": 0,
+   "other": 1,
+   "talk": 0,
+   "prop": "sewing"
+  },
+  {
+   "type": "two_shot",
+   "w": 2.278,
+   "moods": [
+    "calm",
+    "confused",
+    "calm"
+   ],
+   "gesture": "shrug",
+   "gesture_on": 1,
+   "focus": 1,
+   "other": 0,
+   "talk": 1,
+   "prop": "sewing"
+  },
+  {
+   "type": "establishing",
+   "w": 4.978,
+   "moods": [
+    "calm",
+    "tired",
+    "tired"
+   ],
+   "gesture": "type",
+   "gesture_on": 1,
+   "focus": 1,
+   "other": 2,
+   "narration": true,
+   "prop": "sewing"
+  },
+  {
+   "type": "high_angle",
+   "w": 4.978,
+   "moods": [
+    "calm",
+    "tired",
+    "calm"
+   ],
+   "gesture": "wipe_sweat",
+   "gesture_on": 1,
+   "focus": 1,
+   "other": 0,
+   "narration": true,
+   "prop": "sewing"
+  },
+  {
+   "type": "depth_shot",
+   "w": 3.14,
+   "moods": [
+    "firm",
+    "worried",
+    "calm"
+   ],
+   "gesture": "point",
+   "gesture_on": 0,
+   "focus": 0,
+   "other": 1,
+   "talk": 0,
+   "prop": "sewing"
+  },
+  {
+   "type": "reaction_cu",
+   "w": 2.478,
+   "moods": [
+    "proud",
+    "happy",
+    "happy"
+   ],
+   "gesture": "arms_up",
+   "gesture_on": 1,
+   "focus": 1,
+   "other": 0,
+   "talk": 1
+  },
+  {
+   "type": "prop_cu",
+   "w": 8.017,
+   "moods": [
+    "proud",
+    "calm",
+    "calm"
+   ],
+   "gesture": "hold",
+   "gesture_on": 0,
+   "focus": 0,
+   "other": 1,
+   "narration": true,
+   "prop": "sewing"
+  },
+  {
+   "type": "low_angle",
+   "w": 3.287,
+   "moods": [
+    "proud",
+    "happy",
+    "calm"
+   ],
+   "gesture": "thumbs_up",
+   "gesture_on": 0,
+   "focus": 0,
+   "other": 1,
+   "talk": 0,
+   "prop": "sewing"
+  },
+  {
+   "type": "prop_wide",
+   "w": 3.959,
+   "moods": [
+    "proud",
+    "happy",
+    "happy"
+   ],
+   "gesture": "type",
+   "gesture_on": 1,
+   "focus": 1,
+   "other": 0,
+   "talk": 1,
+   "prop": "sewing"
+  },
+  {
+   "type": "group_reaction",
+   "w": 4.38,
+   "moods": [
+    "happy",
+    "happy",
+    "happy"
+   ],
+   "gesture": "clap",
+   "gesture_on": 2,
+   "focus": 2,
+   "other": 1,
+   "narration": true,
+   "prop": "sewing"
+  },
+  {
+   "type": "closing",
+   "w": 4.38,
+   "moods": [
+    "happy",
+    "happy",
+    "happy"
+   ],
+   "gesture": "wave",
+   "gesture_on": 1,
+   "focus": 1,
+   "other": 0,
+   "narration": true,
+   "prop": "sewing"
+  }
+ ],
+ "fix": {},
+ "dur": 56.369,
+ "wordsData": [
+  {
+   "start": 0.0,
+   "end": 0.348,
+   "word": "Di"
+  },
+  {
+   "start": 0.348,
+   "end": 0.922,
+   "word": "konveksi"
+  },
+  {
+   "start": 0.922,
+   "end": 1.287,
+   "word": "ini,"
+  },
+  {
+   "start": 1.739,
+   "end": 1.965,
+   "word": "mesin"
+  },
+  {
+   "start": 1.965,
+   "end": 2.226,
+   "word": "nomor"
+  },
+  {
+   "start": 2.226,
+   "end": 2.557,
+   "word": "tiga"
+  },
+  {
+   "start": 2.557,
+   "end": 3.235,
+   "word": "selalu"
+  },
+  {
+   "start": 3.235,
+   "end": 3.722,
+   "word": "berhenti"
+  },
+  {
+   "start": 3.722,
+   "end": 4.296,
+   "word": "tepat"
+  },
+  {
+   "start": 4.296,
+   "end": 4.522,
+   "word": "di"
+  },
+  {
+   "start": 4.522,
+   "end": 4.939,
+   "word": "jahitan"
+  },
+  {
+   "start": 4.939,
+   "end": 5.217,
+   "word": "ke"
+  },
+  {
+   "start": 5.217,
+   "end": 5.826,
+   "word": "sembilan puluh sembilan."
+  },
+  {
+   "start": 6.783,
+   "end": 7.287,
+   "word": "Setiap"
+  },
+  {
+   "start": 7.287,
+   "end": 7.548,
+   "word": "hari."
+  },
+  {
+   "start": 8.113,
+   "end": 8.461,
+   "word": "Pak,",
+   "speaker": "Dina"
+  },
+  {
+   "start": 8.826,
+   "end": 9.122,
+   "word": "berhenti",
+   "speaker": "Dina"
+  },
+  {
+   "start": 9.122,
+   "end": 9.504,
+   "word": "lagi.",
+   "speaker": "Dina"
+  },
+  {
+   "start": 9.87,
+   "end": 10.27,
+   "word": "Jahitan",
+   "speaker": "Dina"
+  },
+  {
+   "start": 10.27,
+   "end": 10.391,
+   "word": "ke",
+   "speaker": "Dina"
+  },
+  {
+   "start": 10.391,
+   "end": 10.826,
+   "word": "sembilan puluh sembilan.",
+   "speaker": "Dina"
+  },
+  {
+   "start": 11.783,
+   "end": 12.148,
+   "word": "Bukan",
+   "speaker": "Wiryo"
+  },
+  {
+   "start": 12.148,
+   "end": 12.53,
+   "word": "rusak",
+   "speaker": "Wiryo"
+  },
+  {
+   "start": 12.53,
+   "end": 12.757,
+   "word": "Din.",
+   "speaker": "Wiryo"
+  },
+  {
+   "start": 13.139,
+   "end": 13.383,
+   "word": "Itu",
+   "speaker": "Wiryo"
+  },
+  {
+   "start": 13.383,
+   "end": 13.765,
+   "word": "pengingat",
+   "speaker": "Wiryo"
+  },
+  {
+   "start": 13.765,
+   "end": 13.887,
+   "word": "dari",
+   "speaker": "Wiryo"
+  },
+  {
+   "start": 13.887,
+   "end": 14.183,
+   "word": "saya.",
+   "speaker": "Wiryo"
+  },
+  {
+   "start": 14.704,
+   "end": 15.261,
+   "word": "Pengingat",
+   "speaker": "Dina"
+  },
+  {
+   "start": 15.261,
+   "end": 15.365,
+   "word": "kok",
+   "speaker": "Dina"
+  },
+  {
+   "start": 15.365,
+   "end": 15.817,
+   "word": "menghentikan",
+   "speaker": "Dina"
+  },
+  {
+   "start": 15.817,
+   "end": 16.461,
+   "word": "kerjaan?",
+   "speaker": "Dina"
+  },
+  {
+   "start": 17.235,
+   "end": 18.0,
+   "word": "Dina"
+  },
+  {
+   "start": 18.0,
+   "end": 18.417,
+   "word": "baru"
+  },
+  {
+   "start": 18.417,
+   "end": 18.643,
+   "word": "tiga"
+  },
+  {
+   "start": 18.643,
+   "end": 18.87,
+   "word": "hari"
+  },
+  {
+   "start": 18.87,
+   "end": 19.252,
+   "word": "kerja."
+  },
+  {
+   "start": 19.948,
+   "end": 20.33,
+   "word": "Matanya"
+  },
+  {
+   "start": 20.33,
+   "end": 20.817,
+   "word": "perih,"
+  },
+  {
+   "start": 21.217,
+   "end": 21.583,
+   "word": "tangannya"
+  },
+  {
+   "start": 21.583,
+   "end": 22.122,
+   "word": "kesemutan,"
+  },
+  {
+   "start": 22.574,
+   "end": 23.113,
+   "word": "tapi"
+  },
+  {
+   "start": 23.113,
+   "end": 23.583,
+   "word": "target"
+  },
+  {
+   "start": 23.583,
+   "end": 23.843,
+   "word": "dua ratus"
+  },
+  {
+   "start": 23.843,
+   "end": 24.557,
+   "word": "baju"
+  },
+  {
+   "start": 24.557,
+   "end": 25.148,
+   "word": "membuatnya"
+  },
+  {
+   "start": 25.148,
+   "end": 25.391,
+   "word": "terus"
+  },
+  {
+   "start": 25.391,
+   "end": 26.0,
+   "word": "memaksa."
+  },
+  {
+   "start": 26.939,
+   "end": 27.113,
+   "word": "Biar",
+   "speaker": "Wiryo"
+  },
+  {
+   "start": 27.113,
+   "end": 27.53,
+   "word": "matamu",
+   "speaker": "Wiryo"
+  },
+  {
+   "start": 27.53,
+   "end": 27.757,
+   "word": "lepas",
+   "speaker": "Wiryo"
+  },
+  {
+   "start": 27.757,
+   "end": 27.948,
+   "word": "dari",
+   "speaker": "Wiryo"
+  },
+  {
+   "start": 27.948,
+   "end": 28.4,
+   "word": "jarum,",
+   "speaker": "Wiryo"
+  },
+  {
+   "start": 28.696,
+   "end": 28.957,
+   "word": "regangkan",
+   "speaker": "Wiryo"
+  },
+  {
+   "start": 28.957,
+   "end": 29.357,
+   "word": "tanganmu",
+   "speaker": "Wiryo"
+  },
+  {
+   "start": 29.357,
+   "end": 29.565,
+   "word": "dulu.",
+   "speaker": "Wiryo"
+  },
+  {
+   "start": 30.07,
+   "end": 30.435,
+   "word": "Sudah",
+   "speaker": "Dina"
+  },
+  {
+   "start": 30.435,
+   "end": 30.591,
+   "word": "Pak,",
+   "speaker": "Dina"
+  },
+  {
+   "start": 30.957,
+   "end": 31.2,
+   "word": "punggung",
+   "speaker": "Dina"
+  },
+  {
+   "start": 31.2,
+   "end": 31.374,
+   "word": "saya",
+   "speaker": "Dina"
+  },
+  {
+   "start": 31.374,
+   "end": 31.722,
+   "word": "tegakkan",
+   "speaker": "Dina"
+  },
+  {
+   "start": 31.722,
+   "end": 32.017,
+   "word": "juga.",
+   "speaker": "Dina"
+  },
+  {
+   "start": 32.974,
+   "end": 33.27,
+   "word": "Pak"
+  },
+  {
+   "start": 33.27,
+   "end": 33.67,
+   "word": "Wiryo"
+  },
+  {
+   "start": 33.67,
+   "end": 34.261,
+   "word": "memasang"
+  },
+  {
+   "start": 34.261,
+   "end": 34.626,
+   "word": "penghitung"
+  },
+  {
+   "start": 34.626,
+   "end": 35.043,
+   "word": "kecil"
+  },
+  {
+   "start": 35.043,
+   "end": 35.2,
+   "word": "di"
+  },
+  {
+   "start": 35.2,
+   "end": 35.461,
+   "word": "mesin"
+  },
+  {
+   "start": 35.461,
+   "end": 35.687,
+   "word": "itu."
+  },
+  {
+   "start": 36.417,
+   "end": 36.713,
+   "word": "Tiap"
+  },
+  {
+   "start": 36.713,
+   "end": 37.27,
+   "word": "sembilan puluh sembilan"
+  },
+  {
+   "start": 37.27,
+   "end": 38.104,
+   "word": "jahitan,"
+  },
+  {
+   "start": 38.539,
+   "end": 38.8,
+   "word": "mesin"
+  },
+  {
+   "start": 38.8,
+   "end": 39.217,
+   "word": "berhenti"
+  },
+  {
+   "start": 39.217,
+   "end": 39.565,
+   "word": "sepuluh"
+  },
+  {
+   "start": 39.565,
+   "end": 39.948,
+   "word": "detik."
+  },
+  {
+   "start": 40.591,
+   "end": 40.817,
+   "word": "Nah,",
+   "speaker": "Wiryo"
+  },
+  {
+   "start": 41.113,
+   "end": 41.496,
+   "word": "jahitan",
+   "speaker": "Wiryo"
+  },
+  {
+   "start": 41.496,
+   "end": 41.635,
+   "word": "ke",
+   "speaker": "Wiryo"
+  },
+  {
+   "start": 41.635,
+   "end": 41.948,
+   "word": "seratus",
+   "speaker": "Wiryo"
+  },
+  {
+   "start": 41.948,
+   "end": 42.539,
+   "word": "mulai",
+   "speaker": "Wiryo"
+  },
+  {
+   "start": 42.539,
+   "end": 42.696,
+   "word": "dengan",
+   "speaker": "Wiryo"
+  },
+  {
+   "start": 42.696,
+   "end": 43.043,
+   "word": "postur",
+   "speaker": "Wiryo"
+  },
+  {
+   "start": 43.043,
+   "end": 43.374,
+   "word": "benar.",
+   "speaker": "Wiryo"
+  },
+  {
+   "start": 43.826,
+   "end": 44.104,
+   "word": "Jalan",
+   "speaker": "Dina"
+  },
+  {
+   "start": 44.104,
+   "end": 44.574,
+   "word": "lagi!",
+   "speaker": "Dina"
+  },
+  {
+   "start": 44.939,
+   "end": 45.113,
+   "word": "Yang",
+   "speaker": "Dina"
+  },
+  {
+   "start": 45.113,
+   "end": 45.461,
+   "word": "dijaga",
+   "speaker": "Dina"
+  },
+  {
+   "start": 45.461,
+   "end": 45.826,
+   "word": "ternyata",
+   "speaker": "Dina"
+  },
+  {
+   "start": 45.826,
+   "end": 46.226,
+   "word": "saya,",
+   "speaker": "Dina"
+  },
+  {
+   "start": 46.487,
+   "end": 46.696,
+   "word": "bukan",
+   "speaker": "Dina"
+  },
+  {
+   "start": 46.696,
+   "end": 47.304,
+   "word": "mesinnya.",
+   "speaker": "Dina"
+  },
+  {
+   "start": 47.924,
+   "end": 48.759,
+   "word": "Berhenti"
+  },
+  {
+   "start": 48.759,
+   "end": 49.263,
+   "word": "sebentar"
+  },
+  {
+   "start": 49.263,
+   "end": 49.524,
+   "word": "bukan"
+  },
+  {
+   "start": 49.524,
+   "end": 50.098,
+   "word": "malas."
+  },
+  {
+   "start": 50.22,
+   "end": 50.724,
+   "word": "Itu"
+  },
+  {
+   "start": 50.724,
+   "end": 51.003,
+   "word": "cara"
+  },
+  {
+   "start": 51.003,
+   "end": 51.507,
+   "word": "penjahit"
+  },
+  {
+   "start": 51.507,
+   "end": 51.994,
+   "word": "bertahan"
+  },
+  {
+   "start": 51.994,
+   "end": 52.463,
+   "word": "sampai"
+  },
+  {
+   "start": 52.463,
+   "end": 52.916,
+   "word": "jahitan"
+  },
+  {
+   "start": 52.916,
+   "end": 53.507,
+   "word": "terakhir."
+  },
+  {
+   "start": 54.133,
+   "end": 54.707,
+   "word": "Setiap"
+  },
+  {
+   "start": 54.707,
+   "end": 55.177,
+   "word": "pekerja"
+  },
+  {
+   "start": 55.177,
+   "end": 55.524,
+   "word": "punya"
+  },
+  {
+   "start": 55.524,
+   "end": 55.977,
+   "word": "cerita."
+  }
+ ],
+ "speakerColors": {
+  "Dina": "#ef476f",
+  "Wiryo": "#2a9d8f"
+ }
+}
