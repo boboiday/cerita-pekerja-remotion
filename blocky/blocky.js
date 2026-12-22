@@ -1611,7 +1611,7 @@ const STORY_PROPS = {
   ladder:   { g: ladderProp,   cam: 6.2, h: 3.0, large: true, wide: 1.0 },
   trolley:  { g: trolleyProp,  cam: 6.0, h: 2.1, large: true, wide: 1.0 },
   motorcycle:{ g: motorcycleProp, cam: 7.2, h: 2.3, large: true, wide: 1.12 },
-  scissors: { g: scissorsProp, cam: 4.5, h: 1.95, wide: .6 },
+  scissors: { g: scissorsProp, cam: 4.5, h: 1.95, wide: 1.0 },
   stethoscope:{ g: stethoscopeProp, cam: 4.9, h: 2.45, wide: .62 },
   book:     { g: bookProp,     cam: 4.8, h: 1.7, wide: .7 },
   lunchbox: { g: lunchboxProp, cam: 4.9, h: 2.3, wide: .75 },
@@ -1626,7 +1626,7 @@ const STORY_PROPS = {
   fish:     { g: fishProp,     cam: 5.2, h: 1.5, wide: .95 },
   vegetables:{ g: vegetableProp, cam: 5.2, h: 1.7, wide: .95 },
   trophy:   { g: trophyProp,   cam: 4.9, h: 2.2, wide: .72 },
-  mannequin:{ g: mannequinProp, cam: 5.0, h: 2.4, wide: .8 },
+  mannequin:{ g: mannequinProp, cam: 5.0, h: 2.4, wide: 1.2 },
   document: { g: doc,          cam: 5.2, h: 1.8, scale: 1.75, center: .51, wide: .55 },
 };
 function showStoryProp(name, x, surfaceY, z, mul = 1, ry = 0, tilt = 0) {
@@ -1998,7 +1998,7 @@ const SHOTS = {
         // terbaca. Upright lama ketutup panel depan laci jadi huruf C.
         const m2 = showStoryProp('ring', .15, 2.03, .95, .8);
         m2.g.rotation.x = -Math.PI / 2; // pusat torus lokal y .74 -> z -.49
-      } else showStoryProp(name, 0, 1.93, .35, .7, .1);
+      } else showStoryProp(name, 0, 1.98, .35, name === 'scissors' ? .95 : .7, .1);
       cam(k, [.3, 7.0, 6.1], [0, 1.68, .2], [.12, 6.7, 5.65], [0, 1.66, .2]);
       return;
     }
@@ -2123,7 +2123,7 @@ const SHOTS = {
     cam(k, [.3, 3.45, 11.6], [-.3, 2.35, 0], [.1, 3.35, 11.0], [-.3, 2.32, 0]);
   },
   foreground_prop(t, k, lt, s, A, B) { // prop besar foreground kiri, tokoh kanan
-    only([A, B]); place(A, .95, .15, -.25); place(B, 2.15, -.55, -.4);
+    only([A, B]); place(A, .8, .15, -.25); place(B, 2.5, -.75, -.4);
     listen(A, t, 0); A.headG.rotation.y = -.42; A.headG.rotation.x = .12;
     listen(B, t, 2); B.headG.rotation.y = -.45;
     const name = s.prop || CFG.story_prop;

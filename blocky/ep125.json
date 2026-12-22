@@ -105,7 +105,7 @@
    "prop": "padlock"
   },
   {
-   "type": "track_walk",
+   "type": "walk_in",
    "w": 4.719,
    "moods": [
     "calm",
@@ -189,15 +189,15 @@
    "setting": "drawer"
   },
   {
-   "type": "reverse_shot",
+   "type": "desk_talk",
    "w": 2.239,
    "moods": [
     "proud",
     "calm",
     "worried"
    ],
-   "focus": 2,
-   "other": 0,
+   "focus": 0,
+   "other": 2,
    "narration": true,
    "gesture": "hold",
    "gesture_on": 0,
@@ -233,7 +233,7 @@
    "prop_tilt": -16
   },
   {
-   "type": "foreground_prop",
+   "type": "prop_wide",
    "w": 3.289,
    "moods": [
     "proud",
