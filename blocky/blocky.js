@@ -2059,7 +2059,7 @@ const SHOTS = {
     B.headG.rotation.y = -.25;
     if (s.prop && STORY_PROPS[s.prop] && STORY_PROPS[s.prop].large)
       showStoryProp(s.prop, .15, 0, 1.5, (STORY_PROPS[s.prop].wide || .95) * .92, .1, tiltOf(s, lt));
-    cam(k, [-.7, 1.15, 9.4], [.1, 2.75, 0], [-.45, 1.05, 8.7], [.1, 2.8, 0]);
+    cam(k, [-.7, 1.35, 11.2], [.1, 2.6, 0], [-.45, 1.25, 10.4], [.1, 2.65, 0]); // EP124: sign utuh
   },
   high_angle(t, k, lt, s, A) { // tokoh kecil sendirian di set
     only([A]); place(A, 0, .35, .12); idle(A, t, 0);

@@ -76,7 +76,7 @@
    "prop_tilt": -38
   },
   {
-   "type": "foreground_prop",
+   "type": "prop_wide",
    "w": 6.12,
    "moods": [
     "firm",
@@ -171,7 +171,7 @@
    "prop_tilt": 0
   },
   {
-   "type": "ots_talk",
+   "type": "talk_cu",
    "w": 2.296,
    "moods": [
     "calm",
@@ -180,8 +180,8 @@
    ],
    "gesture": "cover_mouth",
    "gesture_on": 1,
-   "focus": 0,
-   "other": 1,
+   "focus": 1,
+   "other": 0,
    "talk": 1
   },
   {
