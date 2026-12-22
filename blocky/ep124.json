@@ -1,0 +1,899 @@
+{
+ "ep": 124,
+ "set": "parking",
+ "sign": "PARKIR BERKAH",
+ "story_prop": "cone",
+ "cast": [
+  {
+   "name": "Bimo",
+   "skin": "#a96b3f",
+   "shirt": "#f77f00",
+   "pants": "#22333b",
+   "shoes": "#111111",
+   "hair": "#141414",
+   "hairStyle": "spiky",
+   "outfit": "safety",
+   "height": 1.06
+  },
+  {
+   "name": "Sari",
+   "skin": "#ecc09b",
+   "shirt": "#4361ee",
+   "pants": "#3d405b",
+   "shoes": "#ffffff",
+   "hair": "#2b2118",
+   "hairStyle": "ponytail",
+   "outfit": "stripes",
+   "height": 0.97
+  },
+  {
+   "name": "Pak RT",
+   "skin": "#c98a5a",
+   "shirt": "#7f4f24",
+   "pants": "#222222",
+   "shoes": "#3d2c2e",
+   "hair": "#dddddd",
+   "hairStyle": "bald",
+   "accessory": "peci",
+   "outfit": "batik",
+   "height": 0.92
+  }
+ ],
+ "sky": "#a8dcff",
+ "wall": "#cfe4d8",
+ "floor": "#7d8a96",
+ "accent": "#ffd23f",
+ "signCol": "#173f67",
+ "cards": [
+  [
+   "Cone wajib miring?!",
+   0.16,
+   0.32,
+   "#ffd166"
+  ],
+  [
+   "Miring itu kode",
+   0.72,
+   0.88,
+   "#7bf1a8"
+  ]
+ ],
+ "shots": [
+  {
+   "type": "establishing",
+   "w": 6.12,
+   "moods": [
+    "firm",
+    "confused",
+    "calm"
+   ],
+   "gesture": "point",
+   "gesture_on": 0,
+   "focus": 0,
+   "other": 1,
+   "narration": true,
+   "prop": "cone",
+   "prop_tilt": -38
+  },
+  {
+   "type": "foreground_prop",
+   "w": 6.12,
+   "moods": [
+    "firm",
+    "confused",
+    "calm"
+   ],
+   "gesture": "hold",
+   "gesture_on": 0,
+   "focus": 0,
+   "other": 1,
+   "narration": true,
+   "prop": "cone",
+   "prop_tilt": -38
+  },
+  {
+   "type": "prop_cu",
+   "w": 1.953,
+   "moods": [
+    "calm",
+    "happy",
+    "calm"
+   ],
+   "gesture": "point",
+   "gesture_on": 1,
+   "focus": 1,
+   "other": 0,
+   "talk": 1,
+   "prop": "cone",
+   "prop_tilt": -38
+  },
+  {
+   "type": "two_shot",
+   "w": 2.649,
+   "moods": [
+    "firm",
+    "confused",
+    "calm"
+   ],
+   "gesture": "point",
+   "gesture_on": 0,
+   "focus": 0,
+   "other": 1,
+   "talk": 0,
+   "prop": "cone",
+   "prop_tilt": -38
+  },
+  {
+   "type": "track_walk",
+   "w": 3.213,
+   "moods": [
+    "worried",
+    "happy",
+    "calm"
+   ],
+   "gesture": "push",
+   "gesture_on": 1,
+   "focus": 1,
+   "other": 0,
+   "talk": 1,
+   "prop": "cone",
+   "prop_tilt_from": -38,
+   "prop_tilt_to": 0
+  },
+  {
+   "type": "reaction_cu",
+   "w": 4.5,
+   "moods": [
+    "shock",
+    "happy",
+    "calm"
+   ],
+   "gesture": "arms_up",
+   "gesture_on": 0,
+   "focus": 0,
+   "other": 1,
+   "narration": true
+  },
+  {
+   "type": "low_angle",
+   "w": 4.305,
+   "moods": [
+    "firm",
+    "shock",
+    "calm"
+   ],
+   "gesture": "point",
+   "gesture_on": 0,
+   "focus": 1,
+   "other": 0,
+   "talk": 0,
+   "prop": "cone",
+   "prop_tilt": 0
+  },
+  {
+   "type": "ots_talk",
+   "w": 2.296,
+   "moods": [
+    "calm",
+    "confused",
+    "calm"
+   ],
+   "gesture": "cover_mouth",
+   "gesture_on": 1,
+   "focus": 0,
+   "other": 1,
+   "talk": 1
+  },
+  {
+   "type": "depth_shot",
+   "w": 3.973,
+   "moods": [
+    "calm",
+    "confused",
+    "proud"
+   ],
+   "gesture": "hold",
+   "gesture_on": 2,
+   "focus": 2,
+   "other": 0,
+   "narration": true,
+   "prop": "cone",
+   "prop_tilt": 0
+  },
+  {
+   "type": "two_shot",
+   "w": 3.851,
+   "moods": [
+    "proud",
+    "happy",
+    "proud"
+   ],
+   "gesture": "point",
+   "gesture_on": 0,
+   "focus": 0,
+   "other": 2,
+   "talk": 0,
+   "prop": "cone",
+   "prop_tilt_from": 0,
+   "prop_tilt_to": -38
+  },
+  {
+   "type": "foreground_prop",
+   "w": 3.318,
+   "moods": [
+    "proud",
+    "happy",
+    "proud"
+   ],
+   "gesture": "thumbs_up",
+   "gesture_on": 1,
+   "focus": 1,
+   "other": 0,
+   "talk": 1,
+   "prop": "cone",
+   "prop_tilt": -38
+  },
+  {
+   "type": "foreground_prop",
+   "w": 5.307,
+   "moods": [
+    "happy",
+    "happy",
+    "proud"
+   ],
+   "gesture": "hold",
+   "gesture_on": 2,
+   "focus": 2,
+   "other": 1,
+   "narration": true,
+   "prop": "cone",
+   "prop_tilt": -38
+  },
+  {
+   "type": "closing",
+   "w": 5.307,
+   "moods": [
+    "happy",
+    "happy",
+    "happy"
+   ],
+   "gesture": "wave",
+   "gesture_on": 0,
+   "focus": 0,
+   "other": 1,
+   "narration": true,
+   "prop": "cone",
+   "prop_tilt": -38
+  }
+ ],
+ "fix": {},
+ "dur": 52.92,
+ "wordsData": [
+  {
+   "start": 0.0,
+   "end": 0.426,
+   "word": "Di"
+  },
+  {
+   "start": 0.426,
+   "end": 0.833,
+   "word": "parkiran"
+  },
+  {
+   "start": 0.833,
+   "end": 1.278,
+   "word": "ini"
+  },
+  {
+   "start": 1.278,
+   "end": 1.704,
+   "word": "ada"
+  },
+  {
+   "start": 1.704,
+   "end": 2.222,
+   "word": "27"
+  },
+  {
+   "start": 2.222,
+   "end": 3.0,
+   "word": "motor,"
+  },
+  {
+   "start": 3.333,
+   "end": 3.852,
+   "word": "sembilan"
+  },
+  {
+   "start": 3.852,
+   "end": 4.37,
+   "word": "cone,"
+  },
+  {
+   "start": 4.685,
+   "end": 4.741,
+   "word": "dan"
+  },
+  {
+   "start": 4.741,
+   "end": 5.111,
+   "word": "satu"
+  },
+  {
+   "start": 5.111,
+   "end": 5.426,
+   "word": "aturan"
+  },
+  {
+   "start": 5.426,
+   "end": 5.907,
+   "word": "aneh:"
+  },
+  {
+   "start": 6.426,
+   "end": 6.833,
+   "word": "Cone"
+  },
+  {
+   "start": 6.833,
+   "end": 7.056,
+   "word": "nomor"
+  },
+  {
+   "start": 7.056,
+   "end": 7.5,
+   "word": "sembilan"
+  },
+  {
+   "start": 7.833,
+   "end": 8.222,
+   "word": "wajib"
+  },
+  {
+   "start": 8.222,
+   "end": 8.556,
+   "word": "miring"
+  },
+  {
+   "start": 8.556,
+   "end": 9.111,
+   "word": "45"
+  },
+  {
+   "start": 9.111,
+   "end": 9.907,
+   "word": "derajat."
+  },
+  {
+   "start": 10.444,
+   "end": 11.093,
+   "word": "Kecuali"
+  },
+  {
+   "start": 11.093,
+   "end": 11.278,
+   "word": "saya"
+  },
+  {
+   "start": 11.278,
+   "end": 11.519,
+   "word": "yang"
+  },
+  {
+   "start": 11.519,
+   "end": 11.926,
+   "word": "jaga."
+  },
+  {
+   "start": 12.241,
+   "end": 12.593,
+   "word": "Mas,",
+   "speaker": "Sari"
+  },
+  {
+   "start": 12.944,
+   "end": 13.315,
+   "word": "cone-nya",
+   "speaker": "Sari"
+  },
+  {
+   "start": 13.315,
+   "end": 13.741,
+   "word": "jatuh",
+   "speaker": "Sari"
+  },
+  {
+   "start": 13.741,
+   "end": 13.926,
+   "word": "tuh.",
+   "speaker": "Sari"
+  },
+  {
+   "start": 14.352,
+   "end": 14.722,
+   "word": "Bukan",
+   "speaker": "Bimo"
+  },
+  {
+   "start": 14.722,
+   "end": 15.074,
+   "word": "jatuh,",
+   "speaker": "Bimo"
+  },
+  {
+   "start": 15.093,
+   "end": 15.296,
+   "word": "Mbak.",
+   "speaker": "Bimo"
+  },
+  {
+   "start": 15.537,
+   "end": 15.704,
+   "word": "Itu",
+   "speaker": "Bimo"
+  },
+  {
+   "start": 15.704,
+   "end": 15.87,
+   "word": "memang",
+   "speaker": "Bimo"
+  },
+  {
+   "start": 15.87,
+   "end": 16.167,
+   "word": "wajib",
+   "speaker": "Bimo"
+  },
+  {
+   "start": 16.167,
+   "end": 16.593,
+   "word": "miring.",
+   "speaker": "Bimo"
+  },
+  {
+   "start": 16.981,
+   "end": 17.463,
+   "word": "Rapi",
+   "speaker": "Sari"
+  },
+  {
+   "start": 17.463,
+   "end": 17.685,
+   "word": "itu",
+   "speaker": "Sari"
+  },
+  {
+   "start": 17.685,
+   "end": 18.185,
+   "word": "tegak,",
+   "speaker": "Sari"
+  },
+  {
+   "start": 18.204,
+   "end": 18.5,
+   "word": "Mas.",
+   "speaker": "Sari"
+  },
+  {
+   "start": 18.944,
+   "end": 19.167,
+   "word": "Saya",
+   "speaker": "Sari"
+  },
+  {
+   "start": 19.167,
+   "end": 19.556,
+   "word": "tegakkan",
+   "speaker": "Sari"
+  },
+  {
+   "start": 19.556,
+   "end": 19.759,
+   "word": "ya.",
+   "speaker": "Sari"
+  },
+  {
+   "start": 20.259,
+   "end": 20.611,
+   "word": "Cone"
+  },
+  {
+   "start": 20.611,
+   "end": 21.019,
+   "word": "tegak."
+  },
+  {
+   "start": 21.704,
+   "end": 22.093,
+   "word": "Motor"
+  },
+  {
+   "start": 22.093,
+   "end": 22.481,
+   "word": "Sari"
+  },
+  {
+   "start": 22.481,
+   "end": 22.778,
+   "word": "mulai"
+  },
+  {
+   "start": 22.778,
+   "end": 23.13,
+   "word": "maju"
+  },
+  {
+   "start": 23.13,
+   "end": 23.278,
+   "word": "ke"
+  },
+  {
+   "start": 23.278,
+   "end": 23.574,
+   "word": "petak"
+  },
+  {
+   "start": 23.574,
+   "end": 23.759,
+   "word": "yang"
+  },
+  {
+   "start": 23.759,
+   "end": 24.185,
+   "word": "kosong."
+  },
+  {
+   "start": 24.741,
+   "end": 25.296,
+   "word": "Berhenti,",
+   "speaker": "Bimo"
+  },
+  {
+   "start": 25.315,
+   "end": 25.481,
+   "word": "Mbak.",
+   "speaker": "Bimo"
+  },
+  {
+   "start": 25.796,
+   "end": 26.074,
+   "word": "Petak",
+   "speaker": "Bimo"
+  },
+  {
+   "start": 26.074,
+   "end": 26.222,
+   "word": "itu",
+   "speaker": "Bimo"
+  },
+  {
+   "start": 26.222,
+   "end": 26.519,
+   "word": "lubangnya",
+   "speaker": "Bimo"
+  },
+  {
+   "start": 26.519,
+   "end": 26.815,
+   "word": "tiga puluh",
+   "speaker": "Bimo"
+  },
+  {
+   "start": 26.815,
+   "end": 27.093,
+   "word": "senti.",
+   "speaker": "Bimo"
+  },
+  {
+   "start": 27.426,
+   "end": 27.648,
+   "word": "Cone",
+   "speaker": "Bimo"
+  },
+  {
+   "start": 27.648,
+   "end": 27.981,
+   "word": "miring",
+   "speaker": "Bimo"
+  },
+  {
+   "start": 27.981,
+   "end": 28.167,
+   "word": "itu",
+   "speaker": "Bimo"
+  },
+  {
+   "start": 28.167,
+   "end": 28.574,
+   "word": "tandanya.",
+   "speaker": "Bimo"
+  },
+  {
+   "start": 29.037,
+   "end": 29.537,
+   "word": "Jadi,",
+   "speaker": "Sari"
+  },
+  {
+   "start": 29.759,
+   "end": 30.259,
+   "word": "miringnya",
+   "speaker": "Sari"
+  },
+  {
+   "start": 30.259,
+   "end": 30.5,
+   "word": "itu",
+   "speaker": "Sari"
+  },
+  {
+   "start": 30.5,
+   "end": 30.907,
+   "word": "kode?",
+   "speaker": "Sari"
+  },
+  {
+   "start": 31.417,
+   "end": 31.657,
+   "word": "Pak"
+  },
+  {
+   "start": 31.657,
+   "end": 31.824,
+   "word": "RT"
+  },
+  {
+   "start": 31.824,
+   "end": 32.38,
+   "word": "datang"
+  },
+  {
+   "start": 32.38,
+   "end": 32.731,
+   "word": "membawa"
+  },
+  {
+   "start": 32.731,
+   "end": 33.25,
+   "word": "kapur,"
+  },
+  {
+   "start": 33.546,
+   "end": 33.88,
+   "word": "lalu"
+  },
+  {
+   "start": 33.88,
+   "end": 34.306,
+   "word": "mengangguk"
+  },
+  {
+   "start": 34.306,
+   "end": 34.713,
+   "word": "pelan."
+  },
+  {
+   "start": 35.269,
+   "end": 35.62,
+   "word": "Kode",
+   "speaker": "Bimo"
+  },
+  {
+   "start": 35.62,
+   "end": 35.787,
+   "word": "dari",
+   "speaker": "Bimo"
+  },
+  {
+   "start": 35.787,
+   "end": 35.954,
+   "word": "Pak",
+   "speaker": "Bimo"
+  },
+  {
+   "start": 35.954,
+   "end": 36.157,
+   "word": "RT.",
+   "speaker": "Bimo"
+  },
+  {
+   "start": 36.583,
+   "end": 36.75,
+   "word": "Yang",
+   "speaker": "Bimo"
+  },
+  {
+   "start": 36.75,
+   "end": 37.028,
+   "word": "tegak",
+   "speaker": "Bimo"
+  },
+  {
+   "start": 37.028,
+   "end": 37.157,
+   "word": "buat",
+   "speaker": "Bimo"
+  },
+  {
+   "start": 37.157,
+   "end": 37.546,
+   "word": "jalan,",
+   "speaker": "Bimo"
+  },
+  {
+   "start": 37.731,
+   "end": 37.88,
+   "word": "yang",
+   "speaker": "Bimo"
+  },
+  {
+   "start": 37.88,
+   "end": 38.213,
+   "word": "miring",
+   "speaker": "Bimo"
+  },
+  {
+   "start": 38.213,
+   "end": 38.361,
+   "word": "buat",
+   "speaker": "Bimo"
+  },
+  {
+   "start": 38.361,
+   "end": 38.75,
+   "word": "lubang.",
+   "speaker": "Bimo"
+  },
+  {
+   "start": 39.102,
+   "end": 39.657,
+   "word": "Oke.",
+   "speaker": "Sari"
+  },
+  {
+   "start": 40.176,
+   "end": 40.731,
+   "word": "Sekarang",
+   "speaker": "Sari"
+  },
+  {
+   "start": 40.731,
+   "end": 40.954,
+   "word": "saya",
+   "speaker": "Sari"
+  },
+  {
+   "start": 40.954,
+   "end": 41.139,
+   "word": "yang",
+   "speaker": "Sari"
+  },
+  {
+   "start": 41.139,
+   "end": 41.38,
+   "word": "ikut",
+   "speaker": "Sari"
+  },
+  {
+   "start": 41.38,
+   "end": 41.583,
+   "word": "jaga",
+   "speaker": "Sari"
+  },
+  {
+   "start": 41.583,
+   "end": 42.028,
+   "word": "kodenya.",
+   "speaker": "Sari"
+  },
+  {
+   "start": 42.605,
+   "end": 42.975,
+   "word": "Cone"
+  },
+  {
+   "start": 42.975,
+   "end": 43.216,
+   "word": "itu"
+  },
+  {
+   "start": 43.216,
+   "end": 43.586,
+   "word": "kembali"
+  },
+  {
+   "start": 43.586,
+   "end": 44.031,
+   "word": "miring,"
+  },
+  {
+   "start": 44.345,
+   "end": 44.605,
+   "word": "garis"
+  },
+  {
+   "start": 44.605,
+   "end": 45.012,
+   "word": "kapur"
+  },
+  {
+   "start": 45.012,
+   "end": 45.494,
+   "word": "melingkari"
+  },
+  {
+   "start": 45.494,
+   "end": 46.049,
+   "word": "lubangnya."
+  },
+  {
+   "start": 46.79,
+   "end": 47.345,
+   "word": "Kadang"
+  },
+  {
+   "start": 47.345,
+   "end": 47.494,
+   "word": "yang"
+  },
+  {
+   "start": 47.494,
+   "end": 47.994,
+   "word": "kelihatan"
+  },
+  {
+   "start": 47.994,
+   "end": 48.568,
+   "word": "berantakan"
+  },
+  {
+   "start": 48.568,
+   "end": 49.216,
+   "word": "justru"
+  },
+  {
+   "start": 49.216,
+   "end": 49.531,
+   "word": "tanda"
+  },
+  {
+   "start": 49.531,
+   "end": 49.753,
+   "word": "ada"
+  },
+  {
+   "start": 49.753,
+   "end": 49.956,
+   "word": "yang"
+  },
+  {
+   "start": 49.956,
+   "end": 50.382,
+   "word": "menjaga."
+  },
+  {
+   "start": 51.031,
+   "end": 51.531,
+   "word": "Setiap"
+  },
+  {
+   "start": 51.531,
+   "end": 51.975,
+   "word": "pekerja"
+  },
+  {
+   "start": 51.975,
+   "end": 52.271,
+   "word": "punya"
+  },
+  {
+   "start": 52.271,
+   "end": 52.679,
+   "word": "cerita."
+  }
+ ],
+ "speakerColors": {
+  "Sari": "#4361ee",
+  "Bimo": "#f77f00"
+ }
+}
