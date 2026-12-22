@@ -204,7 +204,7 @@
    "prop": "scissors"
   },
   {
-   "type": "foreground_prop",
+   "type": "prop_wide",
    "w": 3.625,
    "moods": [
     "calm",
