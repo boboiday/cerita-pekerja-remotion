@@ -1,0 +1,893 @@
+{
+ "ep": 126,
+ "set": "kitchen",
+ "sign": "DAPUR KANTIN",
+ "story_prop": "rice_cooker",
+ "cast": [
+  {
+   "name": "Bu Ratna",
+   "skin": "#c98a5a",
+   "shirt": "#fff3e0",
+   "pants": "#5d4037",
+   "shoes": "#222222",
+   "hair": "#2b2118",
+   "hairStyle": "bun",
+   "accessory": "chef_hat",
+   "outfit": "apron",
+   "apronCol": "#c62828",
+   "height": 0.98
+  },
+  {
+   "name": "Pak Dedi",
+   "skin": "#a96b3f",
+   "shirt": "#1b2a4a",
+   "pants": "#16213a",
+   "shoes": "#111111",
+   "hair": "#141414",
+   "hairStyle": "cap",
+   "capCol": "#1b2a4a",
+   "outfit": "safety",
+   "height": 1.05
+  },
+  {
+   "name": "Rian",
+   "skin": "#ecc09b",
+   "shirt": "#2e7d6b",
+   "pants": "#37474f",
+   "shoes": "#ffffff",
+   "hair": "#141414",
+   "hairStyle": "spiky",
+   "outfit": "stripes",
+   "height": 1.0
+  }
+ ],
+ "sky": "#f7e8d0",
+ "wall": "#f3e5cf",
+ "floor": "#8d6e63",
+ "accent": "#c62828",
+ "signCol": "#5d4037",
+ "cards": [
+  [
+   "Jam 23.00 masak lagi",
+   0.2,
+   0.3,
+   "#ffd166"
+  ],
+  [
+   "Porsi kedua",
+   0.68,
+   0.8,
+   "#7bf1a8"
+  ]
+ ],
+ "shots": [
+  {
+   "type": "establishing",
+   "w": 6.38,
+   "moods": [
+    "calm",
+    "confused",
+    "tired"
+   ],
+   "gesture": "point",
+   "gesture_on": 0,
+   "focus": 0,
+   "other": 1,
+   "narration": true,
+   "prop": "rice_cooker"
+  },
+  {
+   "type": "prop_cu",
+   "w": 2.84,
+   "moods": [
+    "calm",
+    "confused",
+    "tired"
+   ],
+   "gesture": "hold",
+   "gesture_on": 0,
+   "focus": 0,
+   "other": 1,
+   "narration": true,
+   "prop": "rice_cooker"
+  },
+  {
+   "type": "foreground_prop",
+   "w": 4.43,
+   "moods": [
+    "calm",
+    "shock",
+    "tired"
+   ],
+   "gesture": "scratch_head",
+   "gesture_on": 1,
+   "focus": 1,
+   "other": 0,
+   "narration": true,
+   "prop": "rice_cooker"
+  },
+  {
+   "type": "two_shot",
+   "w": 4.38,
+   "moods": [
+    "firm",
+    "confused",
+    "calm"
+   ],
+   "gesture": "hold",
+   "gesture_on": 0,
+   "focus": 0,
+   "other": 1,
+   "narration": true,
+   "prop": "rice_cooker"
+  },
+  {
+   "type": "reaction_cu",
+   "w": 4.12,
+   "moods": [
+    "calm",
+    "confused",
+    "calm"
+   ],
+   "gesture": "scratch_head",
+   "gesture_on": 1,
+   "focus": 1,
+   "other": 0,
+   "narration": true
+  },
+  {
+   "type": "prop_cu",
+   "w": 4.25,
+   "moods": [
+    "calm",
+    "think",
+    "calm"
+   ],
+   "gesture": "point",
+   "gesture_on": 1,
+   "focus": 1,
+   "other": 0,
+   "narration": true,
+   "prop": "rice_cooker"
+  },
+  {
+   "type": "prop_wide",
+   "w": 2.32,
+   "moods": [
+    "calm",
+    "think",
+    "tired"
+   ],
+   "gesture": "hold",
+   "gesture_on": 1,
+   "focus": 1,
+   "other": 2,
+   "narration": true,
+   "prop": "lunchbox"
+  },
+  {
+   "type": "track_walk",
+   "w": 5.54,
+   "moods": [
+    "calm",
+    "worried",
+    "tired"
+   ],
+   "gesture": "carry",
+   "gesture_on": 2,
+   "focus": 2,
+   "other": 0,
+   "narration": true,
+   "prop": "lunchbox"
+  },
+  {
+   "type": "reverse_shot",
+   "w": 4.4,
+   "moods": [
+    "happy",
+    "calm",
+    "shock"
+   ],
+   "gesture": "hold",
+   "gesture_on": 0,
+   "focus": 0,
+   "other": 2,
+   "narration": true,
+   "prop": "lunchbox"
+  },
+  {
+   "type": "ots_talk",
+   "w": 3.01,
+   "moods": [
+    "proud",
+    "calm",
+    "happy"
+   ],
+   "gesture": "point",
+   "gesture_on": 0,
+   "focus": 0,
+   "other": 2,
+   "narration": true,
+   "prop": "lunchbox"
+  },
+  {
+   "type": "foreground_prop",
+   "w": 2.49,
+   "moods": [
+    "happy",
+    "happy",
+    "happy"
+   ],
+   "gesture": "thumbs_up",
+   "gesture_on": 2,
+   "focus": 2,
+   "other": 0,
+   "narration": true,
+   "prop": "lunchbox"
+  },
+  {
+   "type": "two_shot",
+   "w": 2.9,
+   "moods": [
+    "calm",
+    "proud",
+    "happy"
+   ],
+   "gesture": "salute",
+   "gesture_on": 1,
+   "focus": 1,
+   "other": 0,
+   "narration": true,
+   "prop": "rice_cooker"
+  },
+  {
+   "type": "high_angle",
+   "w": 4.49,
+   "moods": [
+    "happy",
+    "proud",
+    "happy"
+   ],
+   "gesture": "pray_thanks",
+   "gesture_on": 1,
+   "focus": 1,
+   "other": 0,
+   "narration": true,
+   "prop": "rice_cooker"
+  },
+  {
+   "type": "closing",
+   "w": 1.665,
+   "moods": [
+    "happy",
+    "happy",
+    "happy"
+   ],
+   "gesture": "wave",
+   "gesture_on": 0,
+   "focus": 0,
+   "other": 1,
+   "narration": true,
+   "prop": "lunchbox"
+  }
+ ],
+ "fix": {},
+ "dur": 53.215,
+ "wordsData": [
+  {
+   "start": 0.0,
+   "end": 0.5,
+   "word": "Di"
+  },
+  {
+   "start": 0.5,
+   "end": 0.9,
+   "word": "dapur"
+  },
+  {
+   "start": 0.9,
+   "end": 1.32,
+   "word": "kantin"
+  },
+  {
+   "start": 1.32,
+   "end": 1.64,
+   "word": "ini,"
+  },
+  {
+   "start": 2.08,
+   "end": 2.34,
+   "word": "rice"
+  },
+  {
+   "start": 2.34,
+   "end": 2.6,
+   "word": "cooker"
+  },
+  {
+   "start": 2.6,
+   "end": 3.16,
+   "word": "selalu"
+  },
+  {
+   "start": 3.16,
+   "end": 3.56,
+   "word": "masak"
+  },
+  {
+   "start": 3.56,
+   "end": 3.8,
+   "word": "2"
+  },
+  {
+   "start": 3.8,
+   "end": 4.2,
+   "word": "kali"
+  },
+  {
+   "start": 4.2,
+   "end": 4.76,
+   "word": "setiap"
+  },
+  {
+   "start": 4.76,
+   "end": 5.2,
+   "word": "23"
+  },
+  {
+   "start": 5.2,
+   "end": 6.18,
+   "word": "Desember."
+  },
+  {
+   "start": 6.58,
+   "end": 7.02,
+   "word": "Porsi"
+  },
+  {
+   "start": 7.02,
+   "end": 7.3,
+   "word": "pertama,"
+  },
+  {
+   "start": 7.76,
+   "end": 8.04,
+   "word": "habis"
+  },
+  {
+   "start": 8.04,
+   "end": 8.24,
+   "word": "jam"
+  },
+  {
+   "start": 8.24,
+   "end": 8.54,
+   "word": "9"
+  },
+  {
+   "start": 8.54,
+   "end": 9.06,
+   "word": "malam."
+  },
+  {
+   "start": 9.38,
+   "end": 9.8,
+   "word": "Porsi"
+  },
+  {
+   "start": 9.8,
+   "end": 10.16,
+   "word": "kedua,"
+  },
+  {
+   "start": 10.4,
+   "end": 10.7,
+   "word": "mulai"
+  },
+  {
+   "start": 10.7,
+   "end": 10.92,
+   "word": "tepat"
+  },
+  {
+   "start": 10.92,
+   "end": 11.12,
+   "word": "jam"
+  },
+  {
+   "start": 11.12,
+   "end": 11.46,
+   "word": "11,"
+  },
+  {
+   "start": 11.92,
+   "end": 12.22,
+   "word": "saat"
+  },
+  {
+   "start": 12.22,
+   "end": 12.76,
+   "word": "dapur"
+  },
+  {
+   "start": 12.76,
+   "end": 13.0,
+   "word": "sudah"
+  },
+  {
+   "start": 13.0,
+   "end": 13.42,
+   "word": "gelap."
+  },
+  {
+   "start": 13.88,
+   "end": 14.48,
+   "word": "Bu Ratna,"
+  },
+  {
+   "start": 14.84,
+   "end": 15.0,
+   "word": "juru"
+  },
+  {
+   "start": 15.0,
+   "end": 15.24,
+   "word": "masak"
+  },
+  {
+   "start": 15.24,
+   "end": 15.74,
+   "word": "kantin,"
+  },
+  {
+   "start": 16.06,
+   "end": 16.26,
+   "word": "tidak"
+  },
+  {
+   "start": 16.26,
+   "end": 16.64,
+   "word": "pernah"
+  },
+  {
+   "start": 16.64,
+   "end": 17.08,
+   "word": "mematikan"
+  },
+  {
+   "start": 17.08,
+   "end": 17.74,
+   "word": "colokannya."
+  },
+  {
+   "start": 18.32,
+   "end": 18.54,
+   "word": "Pak"
+  },
+  {
+   "start": 18.54,
+   "end": 18.86,
+   "word": "Dedi,"
+  },
+  {
+   "start": 19.14,
+   "end": 19.28,
+   "word": "satpam"
+  },
+  {
+   "start": 19.46,
+   "end": 19.62,
+   "word": "shift"
+  },
+  {
+   "start": 19.62,
+   "end": 20.08,
+   "word": "malam,"
+  },
+  {
+   "start": 20.36,
+   "end": 20.68,
+   "word": "awalnya"
+  },
+  {
+   "start": 20.68,
+   "end": 21.1,
+   "word": "mengira"
+  },
+  {
+   "start": 21.1,
+   "end": 21.58,
+   "word": "Bu Ratna"
+  },
+  {
+   "start": 21.58,
+   "end": 21.84,
+   "word": "lupa."
+  },
+  {
+   "start": 22.46,
+   "end": 22.7,
+   "word": "Tiga"
+  },
+  {
+   "start": 22.7,
+   "end": 23.12,
+   "word": "malam"
+  },
+  {
+   "start": 23.12,
+   "end": 23.32,
+   "word": "ia"
+  },
+  {
+   "start": 23.32,
+   "end": 23.9,
+   "word": "mencatat."
+  },
+  {
+   "start": 24.22,
+   "end": 24.46,
+   "word": "Nasi"
+  },
+  {
+   "start": 24.46,
+   "end": 24.9,
+   "word": "matang,"
+  },
+  {
+   "start": 25.22,
+   "end": 25.48,
+   "word": "lampu"
+  },
+  {
+   "start": 25.48,
+   "end": 25.78,
+   "word": "hijau"
+  },
+  {
+   "start": 25.78,
+   "end": 26.26,
+   "word": "menyala,"
+  },
+  {
+   "start": 26.54,
+   "end": 26.86,
+   "word": "lalu"
+  },
+  {
+   "start": 26.86,
+   "end": 27.18,
+   "word": "rantang"
+  },
+  {
+   "start": 27.18,
+   "end": 27.56,
+   "word": "kosong"
+  },
+  {
+   "start": 27.56,
+   "end": 27.96,
+   "word": "menunggu"
+  },
+  {
+   "start": 27.96,
+   "end": 28.1,
+   "word": "di"
+  },
+  {
+   "start": 28.1,
+   "end": 28.34,
+   "word": "pintu"
+  },
+  {
+   "start": 28.34,
+   "end": 28.72,
+   "word": "dapur."
+  },
+  {
+   "start": 28.72,
+   "end": 29.46,
+   "word": "Malam"
+  },
+  {
+   "start": 29.46,
+   "end": 29.88,
+   "word": "Natal,"
+  },
+  {
+   "start": 30.14,
+   "end": 30.48,
+   "word": "pekerja"
+  },
+  {
+   "start": 30.48,
+   "end": 30.74,
+   "word": "gudang"
+  },
+  {
+   "start": 30.74,
+   "end": 31.1,
+   "word": "terakhir"
+  },
+  {
+   "start": 31.1,
+   "end": 31.4,
+   "word": "pulang"
+  },
+  {
+   "start": 31.4,
+   "end": 31.64,
+   "word": "paling"
+  },
+  {
+   "start": 31.64,
+   "end": 32.06,
+   "word": "larut."
+  },
+  {
+   "start": 32.34,
+   "end": 32.6,
+   "word": "Perut"
+  },
+  {
+   "start": 32.6,
+   "end": 33.02,
+   "word": "kosong,"
+  },
+  {
+   "start": 33.22,
+   "end": 33.52,
+   "word": "ongkos"
+  },
+  {
+   "start": 33.52,
+   "end": 33.68,
+   "word": "pas-pasan."
+  },
+  {
+   "start": 34.44,
+   "end": 34.94,
+   "word": "Bu Ratna"
+  },
+  {
+   "start": 34.94,
+   "end": 35.28,
+   "word": "membuka"
+  },
+  {
+   "start": 35.28,
+   "end": 35.5,
+   "word": "rice"
+  },
+  {
+   "start": 35.5,
+   "end": 35.74,
+   "word": "cooker,"
+  },
+  {
+   "start": 36.16,
+   "end": 36.42,
+   "word": "mengisi"
+  },
+  {
+   "start": 36.42,
+   "end": 36.88,
+   "word": "rantang,"
+  },
+  {
+   "start": 37.04,
+   "end": 37.32,
+   "word": "lalu"
+  },
+  {
+   "start": 37.32,
+   "end": 37.92,
+   "word": "menyerahkannya"
+  },
+  {
+   "start": 37.92,
+   "end": 38.06,
+   "word": "di"
+  },
+  {
+   "start": 38.06,
+   "end": 38.46,
+   "word": "pintu."
+  },
+  {
+   "start": 38.86,
+   "end": 39.12,
+   "word": "Ini"
+  },
+  {
+   "start": 39.12,
+   "end": 39.62,
+   "word": "tradisi"
+  },
+  {
+   "start": 39.62,
+   "end": 40.04,
+   "word": "Bu Sumi,"
+  },
+  {
+   "start": 40.4,
+   "end": 40.56,
+   "word": "juru"
+  },
+  {
+   "start": 40.56,
+   "end": 40.9,
+   "word": "masak"
+  },
+  {
+   "start": 40.9,
+   "end": 41.22,
+   "word": "sebelum"
+  },
+  {
+   "start": 41.22,
+   "end": 41.48,
+   "word": "saya."
+  },
+  {
+   "start": 41.86,
+   "end": 42.2,
+   "word": "Porsi"
+  },
+  {
+   "start": 42.2,
+   "end": 42.56,
+   "word": "kedua,"
+  },
+  {
+   "start": 42.68,
+   "end": 42.88,
+   "word": "untuk"
+  },
+  {
+   "start": 42.88,
+   "end": 43.1,
+   "word": "yang"
+  },
+  {
+   "start": 43.1,
+   "end": 43.4,
+   "word": "pulang"
+  },
+  {
+   "start": 43.4,
+   "end": 43.62,
+   "word": "paling"
+  },
+  {
+   "start": 43.62,
+   "end": 43.92,
+   "word": "akhir."
+  },
+  {
+   "start": 44.4,
+   "end": 44.66,
+   "word": "Sejak"
+  },
+  {
+   "start": 44.66,
+   "end": 44.94,
+   "word": "itu,"
+  },
+  {
+   "start": 45.06,
+   "end": 45.24,
+   "word": "Pak"
+  },
+  {
+   "start": 45.24,
+   "end": 45.42,
+   "word": "Dedy"
+  },
+  {
+   "start": 45.42,
+   "end": 45.58,
+   "word": "tidak"
+  },
+  {
+   "start": 45.58,
+   "end": 45.88,
+   "word": "lagi"
+  },
+  {
+   "start": 45.88,
+   "end": 46.26,
+   "word": "mematikan"
+  },
+  {
+   "start": 46.26,
+   "end": 46.54,
+   "word": "rice"
+  },
+  {
+   "start": 46.54,
+   "end": 46.84,
+   "word": "cooker."
+  },
+  {
+   "start": 47.28,
+   "end": 47.54,
+   "word": "Ia"
+  },
+  {
+   "start": 47.54,
+   "end": 47.92,
+   "word": "menunggu"
+  },
+  {
+   "start": 47.92,
+   "end": 48.18,
+   "word": "lampunya"
+  },
+  {
+   "start": 48.18,
+   "end": 48.66,
+   "word": "hijau."
+  },
+  {
+   "start": 48.9,
+   "end": 49.16,
+   "word": "karena"
+  },
+  {
+   "start": 49.16,
+   "end": 49.34,
+   "word": "di"
+  },
+  {
+   "start": 49.34,
+   "end": 49.56,
+   "word": "malam"
+  },
+  {
+   "start": 49.56,
+   "end": 49.76,
+   "word": "paling"
+  },
+  {
+   "start": 49.76,
+   "end": 50.14,
+   "word": "sepi,"
+  },
+  {
+   "start": 50.38,
+   "end": 50.7,
+   "word": "seseorang"
+  },
+  {
+   "start": 50.7,
+   "end": 51.0,
+   "word": "tetap"
+  },
+  {
+   "start": 51.0,
+   "end": 51.42,
+   "word": "diingat."
+  },
+  {
+   "start": 51.68,
+   "end": 52.0,
+   "word": "Setiap"
+  },
+  {
+   "start": 52.0,
+   "end": 52.36,
+   "word": "pekerja"
+  },
+  {
+   "start": 52.36,
+   "end": 52.56,
+   "word": "punya"
+  },
+  {
+   "start": 52.56,
+   "end": 52.94,
+   "word": "cerita."
+  }
+ ]
+}
