@@ -1792,7 +1792,7 @@ function applyGesture(c, name, t, ph = 0) {
       c.headG.rotation.z = .14; c.headG.rotation.x += Math.sin(t * 4.6 + ph) * .04;
       break;
     case 'cover_mouth': // kaget tutup mulut (tangan di bawah dagu, wajah bebas)
-      c.arms[1].rotation.set(-1.95, 0, .55); c.arms[0].rotation.set(-1.6, 0, -.6);
+      c.arms[1].rotation.set(-1.3, 0, .16); c.arms[0].rotation.set(-1.05, 0, -.16); // EP124: lama lengan melebar horizontal
       c.body.rotation.x = -.07; c.headG.rotation.x = -.1;
       break;
     case 'scratch_head': // garuk kepala mikir
