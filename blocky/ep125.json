@@ -1,0 +1,1006 @@
+{
+ "ep": 125,
+ "set": "barbershop",
+ "sign": "PANGKAS BANG UDIN",
+ "story_prop": "scissors",
+ "cast": [
+  {
+   "name": "Bang Udin",
+   "skin": "#a96b3f",
+   "shirt": "#0f766e",
+   "pants": "#263238",
+   "shoes": "#111111",
+   "hair": "#141414",
+   "hairStyle": "short",
+   "accessory": "beard",
+   "outfit": "apron",
+   "apronCol": "#263238",
+   "height": 1.05
+  },
+  {
+   "name": "Pak Haji",
+   "skin": "#c98a5a",
+   "shirt": "#7f4f24",
+   "pants": "#3d2c2e",
+   "shoes": "#222222",
+   "hair": "#dddddd",
+   "hairStyle": "bald",
+   "accessory": "peci",
+   "outfit": "batik",
+   "height": 0.95
+  },
+  {
+   "name": "Rian",
+   "skin": "#ecc09b",
+   "shirt": "#4361ee",
+   "pants": "#3d405b",
+   "shoes": "#ffffff",
+   "hair": "#2b2118",
+   "hairStyle": "curly",
+   "outfit": "stripes",
+   "height": 0.88
+  }
+ ],
+ "sky": "#f7e8ff",
+ "wall": "#fdf4e3",
+ "floor": "#e3d0b8",
+ "accent": "#d90429",
+ "signCol": "#263238",
+ "cards": [
+  [
+   "Gunting #3 dikunci!",
+   0.17,
+   0.3,
+   "#ffd166"
+  ],
+  [
+   "Rabu = hari latihan",
+   0.7,
+   0.83,
+   "#7bf1a8"
+  ]
+ ],
+ "shots": [
+  {
+   "type": "foreground_prop",
+   "w": 2.011,
+   "moods": [
+    "firm",
+    "confused",
+    "calm"
+   ],
+   "focus": 0,
+   "other": 1,
+   "narration": true,
+   "gesture": "hands_hips",
+   "gesture_on": 0,
+   "prop": "scissors"
+  },
+  {
+   "type": "establishing",
+   "w": 2.458,
+   "moods": [
+    "firm",
+    "confused",
+    "worried"
+   ],
+   "focus": 0,
+   "other": 2,
+   "narration": true,
+   "gesture": "point",
+   "gesture_on": 0,
+   "prop": "scissors"
+  },
+  {
+   "type": "prop_cu",
+   "w": 3.812,
+   "moods": [
+    "calm",
+    "calm",
+    "calm"
+   ],
+   "focus": 0,
+   "other": 1,
+   "narration": true,
+   "prop": "padlock"
+  },
+  {
+   "type": "track_walk",
+   "w": 4.719,
+   "moods": [
+    "calm",
+    "happy",
+    "calm"
+   ],
+   "focus": 1,
+   "other": 0,
+   "narration": true,
+   "gesture": "point",
+   "gesture_on": 1
+  },
+  {
+   "type": "two_shot",
+   "w": 3.781,
+   "moods": [
+    "confused",
+    "proud",
+    "calm"
+   ],
+   "focus": 1,
+   "other": 0,
+   "narration": true,
+   "gesture": "point",
+   "gesture_on": 1
+  },
+  {
+   "type": "conflict",
+   "w": 3.657,
+   "moods": [
+    "firm",
+    "confused",
+    "worried"
+   ],
+   "focus": 0,
+   "other": 1,
+   "narration": true,
+   "gesture": "hands_hips",
+   "gesture_on": 0
+  },
+  {
+   "type": "group_reaction",
+   "w": 2.421,
+   "moods": [
+    "confused",
+    "shock",
+    "worried"
+   ],
+   "focus": 1,
+   "other": 0,
+   "narration": true,
+   "gesture": "shrug",
+   "gesture_on": 1
+  },
+  {
+   "type": "depth_shot",
+   "w": 3.328,
+   "moods": [
+    "calm",
+    "calm",
+    "worried"
+   ],
+   "focus": 2,
+   "other": 0,
+   "narration": true,
+   "gesture": "sweep",
+   "gesture_on": 2
+  },
+  {
+   "type": "prop_cu",
+   "w": 2.239,
+   "moods": [
+    "calm",
+    "calm",
+    "calm"
+   ],
+   "focus": 0,
+   "other": 2,
+   "narration": true,
+   "prop": "scissors",
+   "setting": "drawer"
+  },
+  {
+   "type": "reverse_shot",
+   "w": 2.239,
+   "moods": [
+    "proud",
+    "calm",
+    "worried"
+   ],
+   "focus": 2,
+   "other": 0,
+   "narration": true,
+   "gesture": "hold",
+   "gesture_on": 0,
+   "prop": "scissors"
+  },
+  {
+   "type": "foreground_prop",
+   "w": 3.625,
+   "moods": [
+    "calm",
+    "happy",
+    "worried"
+   ],
+   "focus": 2,
+   "other": 0,
+   "narration": true,
+   "gesture": "hold",
+   "gesture_on": 2,
+   "prop": "scissors"
+  },
+  {
+   "type": "prop_cu",
+   "w": 3.781,
+   "moods": [
+    "calm",
+    "calm",
+    "calm"
+   ],
+   "focus": 0,
+   "other": 2,
+   "narration": true,
+   "prop": "scissors",
+   "prop_tilt": -16
+  },
+  {
+   "type": "foreground_prop",
+   "w": 3.289,
+   "moods": [
+    "proud",
+    "happy",
+    "firm"
+   ],
+   "focus": 2,
+   "other": 0,
+   "narration": true,
+   "gesture": "type",
+   "gesture_on": 2,
+   "prop": "mannequin"
+  },
+  {
+   "type": "group",
+   "w": 2.938,
+   "moods": [
+    "proud",
+    "happy",
+    "happy"
+   ],
+   "focus": 1,
+   "other": 2,
+   "narration": true,
+   "gesture": "clap",
+   "gesture_on": 1
+  },
+  {
+   "type": "ots_talk",
+   "w": 2.891,
+   "moods": [
+    "calm",
+    "happy",
+    "proud"
+   ],
+   "focus": 0,
+   "other": 1,
+   "narration": true,
+   "gesture": "thumbs_up",
+   "gesture_on": 1
+  },
+  {
+   "type": "two_shot",
+   "w": 2.718,
+   "moods": [
+    "happy",
+    "happy",
+    "proud"
+   ],
+   "focus": 2,
+   "other": 1,
+   "narration": true,
+   "gesture": "arms_up",
+   "gesture_on": 2
+  },
+  {
+   "type": "prop_wide",
+   "w": 3.555,
+   "moods": [
+    "proud",
+    "happy",
+    "proud"
+   ],
+   "focus": 0,
+   "other": 2,
+   "narration": true,
+   "gesture": "hold",
+   "gesture_on": 0,
+   "prop": "scissors"
+  },
+  {
+   "type": "closing",
+   "w": 1.833,
+   "moods": [
+    "happy",
+    "happy",
+    "happy"
+   ],
+   "focus": 0,
+   "other": 1,
+   "narration": true,
+   "gesture": "wave",
+   "gesture_on": 0
+  }
+ ],
+ "fix": {},
+ "dur": 55.294,
+ "wordsData": [
+  {
+   "start": 0.0,
+   "end": 0.406,
+   "word": "Di"
+  },
+  {
+   "start": 0.406,
+   "end": 0.719,
+   "word": "pangkas"
+  },
+  {
+   "start": 0.719,
+   "end": 1.062,
+   "word": "rambut"
+  },
+  {
+   "start": 1.062,
+   "end": 1.375,
+   "word": "ini,"
+  },
+  {
+   "start": 1.844,
+   "end": 2.172,
+   "word": "gunting"
+  },
+  {
+   "start": 2.172,
+   "end": 2.469,
+   "word": "nomor"
+  },
+  {
+   "start": 2.469,
+   "end": 2.812,
+   "word": "tiga"
+  },
+  {
+   "start": 2.812,
+   "end": 3.578,
+   "word": "dikunci"
+  },
+  {
+   "start": 3.578,
+   "end": 3.953,
+   "word": "setiap"
+  },
+  {
+   "start": 3.953,
+   "end": 4.266,
+   "word": "Rabu."
+  },
+  {
+   "start": 4.672,
+   "end": 5.047,
+   "word": "Bukan"
+  },
+  {
+   "start": 5.047,
+   "end": 5.469,
+   "word": "hilang,"
+  },
+  {
+   "start": 5.797,
+   "end": 6.203,
+   "word": "gunting"
+  },
+  {
+   "start": 6.203,
+   "end": 6.469,
+   "word": "itu"
+  },
+  {
+   "start": 6.469,
+   "end": 6.906,
+   "word": "tidur"
+  },
+  {
+   "start": 6.906,
+   "end": 7.062,
+   "word": "di"
+  },
+  {
+   "start": 7.062,
+   "end": 7.281,
+   "word": "laci"
+  },
+  {
+   "start": 7.281,
+   "end": 7.656,
+   "word": "bergembok"
+  },
+  {
+   "start": 7.656,
+   "end": 8.016,
+   "word": "kecil."
+  },
+  {
+   "start": 8.547,
+   "end": 8.75,
+   "word": "Pak"
+  },
+  {
+   "start": 8.75,
+   "end": 9.094,
+   "word": "Haji,"
+  },
+  {
+   "start": 9.391,
+   "end": 9.656,
+   "word": "pelanggan"
+  },
+  {
+   "start": 9.656,
+   "end": 9.953,
+   "word": "tetap"
+  },
+  {
+   "start": 9.953,
+   "end": 10.188,
+   "word": "12"
+  },
+  {
+   "start": 10.188,
+   "end": 10.641,
+   "word": "tahun,"
+  },
+  {
+   "start": 11.141,
+   "end": 11.469,
+   "word": "justru"
+  },
+  {
+   "start": 11.469,
+   "end": 11.797,
+   "word": "datang"
+  },
+  {
+   "start": 11.797,
+   "end": 12.016,
+   "word": "tiap"
+  },
+  {
+   "start": 12.016,
+   "end": 12.281,
+   "word": "Rabu"
+  },
+  {
+   "start": 12.281,
+   "end": 12.75,
+   "word": "memintanya."
+  },
+  {
+   "start": 13.25,
+   "end": 13.75,
+   "word": "Katanya"
+  },
+  {
+   "start": 14.016,
+   "end": 14.344,
+   "word": "potongan"
+  },
+  {
+   "start": 14.344,
+   "end": 14.531,
+   "word": "paling"
+  },
+  {
+   "start": 14.531,
+   "end": 14.922,
+   "word": "rapi"
+  },
+  {
+   "start": 14.922,
+   "end": 15.156,
+   "word": "cuma"
+  },
+  {
+   "start": 15.156,
+   "end": 15.5,
+   "word": "lahir"
+  },
+  {
+   "start": 15.5,
+   "end": 15.656,
+   "word": "dari"
+  },
+  {
+   "start": 15.656,
+   "end": 16.016,
+   "word": "gunting"
+  },
+  {
+   "start": 16.016,
+   "end": 16.234,
+   "word": "nomor"
+  },
+  {
+   "start": 16.234,
+   "end": 16.5,
+   "word": "tiga."
+  },
+  {
+   "start": 17.062,
+   "end": 17.281,
+   "word": "Bang"
+  },
+  {
+   "start": 17.281,
+   "end": 17.578,
+   "word": "Udin"
+  },
+  {
+   "start": 17.578,
+   "end": 17.969,
+   "word": "geleng."
+  },
+  {
+   "start": 18.375,
+   "end": 18.562,
+   "word": "Hari"
+  },
+  {
+   "start": 18.562,
+   "end": 18.781,
+   "word": "lain"
+  },
+  {
+   "start": 18.781,
+   "end": 19.078,
+   "word": "boleh,"
+  },
+  {
+   "start": 19.516,
+   "end": 19.797,
+   "word": "Rabu"
+  },
+  {
+   "start": 19.797,
+   "end": 20.078,
+   "word": "jangan."
+  },
+  {
+   "start": 20.797,
+   "end": 21.094,
+   "word": "Kursi"
+  },
+  {
+   "start": 21.094,
+   "end": 21.391,
+   "word": "tunggu"
+  },
+  {
+   "start": 21.391,
+   "end": 21.625,
+   "word": "sampai"
+  },
+  {
+   "start": 21.625,
+   "end": 22.0,
+   "word": "penuh"
+  },
+  {
+   "start": 22.0,
+   "end": 22.188,
+   "word": "orang"
+  },
+  {
+   "start": 22.188,
+   "end": 22.641,
+   "word": "penasaran."
+  },
+  {
+   "start": 23.078,
+   "end": 23.5,
+   "word": "Rian"
+  },
+  {
+   "start": 23.5,
+   "end": 23.672,
+   "word": "si"
+  },
+  {
+   "start": 23.672,
+   "end": 23.844,
+   "word": "anak"
+  },
+  {
+   "start": 23.844,
+   "end": 24.25,
+   "word": "magang"
+  },
+  {
+   "start": 24.25,
+   "end": 24.469,
+   "word": "cuma"
+  },
+  {
+   "start": 24.469,
+   "end": 24.891,
+   "word": "menunduk"
+  },
+  {
+   "start": 24.891,
+   "end": 25.234,
+   "word": "menyapu"
+  },
+  {
+   "start": 25.234,
+   "end": 25.469,
+   "word": "rambut"
+  },
+  {
+   "start": 25.469,
+   "end": 25.594,
+   "word": "di"
+  },
+  {
+   "start": 25.594,
+   "end": 25.922,
+   "word": "lantai."
+  },
+  {
+   "start": 26.453,
+   "end": 26.719,
+   "word": "Jam"
+  },
+  {
+   "start": 26.719,
+   "end": 27.031,
+   "word": "4"
+  },
+  {
+   "start": 27.031,
+   "end": 27.312,
+   "word": "sore,"
+  },
+  {
+   "start": 27.656,
+   "end": 27.875,
+   "word": "laci"
+  },
+  {
+   "start": 27.875,
+   "end": 28.234,
+   "word": "dibuka."
+  },
+  {
+   "start": 28.75,
+   "end": 29.031,
+   "word": "Gunting"
+  },
+  {
+   "start": 29.031,
+   "end": 29.266,
+   "word": "nomor"
+  },
+  {
+   "start": 29.266,
+   "end": 29.531,
+   "word": "tiga"
+  },
+  {
+   "start": 29.656,
+   "end": 29.781,
+   "word": "keluar"
+  },
+  {
+   "start": 29.781,
+   "end": 30.422,
+   "word": "pelan-pelan."
+  },
+  {
+   "start": 30.906,
+   "end": 31.078,
+   "word": "Tangan"
+  },
+  {
+   "start": 31.078,
+   "end": 31.438,
+   "word": "Rian"
+  },
+  {
+   "start": 31.438,
+   "end": 31.906,
+   "word": "gemetar"
+  },
+  {
+   "start": 31.906,
+   "end": 32.422,
+   "word": "memegangnya,"
+  },
+  {
+   "start": 32.719,
+   "end": 33.0,
+   "word": "seperti"
+  },
+  {
+   "start": 33.0,
+   "end": 33.484,
+   "word": "memegang"
+  },
+  {
+   "start": 33.484,
+   "end": 33.734,
+   "word": "telur"
+  },
+  {
+   "start": 33.734,
+   "end": 34.016,
+   "word": "retak."
+  },
+  {
+   "start": 34.562,
+   "end": 35.016,
+   "word": "Ternyata"
+  },
+  {
+   "start": 35.016,
+   "end": 35.406,
+   "word": "gunting"
+  },
+  {
+   "start": 35.406,
+   "end": 35.562,
+   "word": "itu"
+  },
+  {
+   "start": 35.562,
+   "end": 36.031,
+   "word": "tumpul,"
+  },
+  {
+   "start": 36.375,
+   "end": 36.734,
+   "word": "sengaja"
+  },
+  {
+   "start": 36.734,
+   "end": 37.219,
+   "word": "disimpan"
+  },
+  {
+   "start": 37.219,
+   "end": 37.406,
+   "word": "buat"
+  },
+  {
+   "start": 37.406,
+   "end": 37.859,
+   "word": "latihan."
+  },
+  {
+   "start": 38.281,
+   "end": 38.719,
+   "word": "Rabu"
+  },
+  {
+   "start": 38.719,
+   "end": 38.984,
+   "word": "adalah"
+  },
+  {
+   "start": 38.984,
+   "end": 39.281,
+   "word": "hari"
+  },
+  {
+   "start": 39.281,
+   "end": 39.609,
+   "word": "Rian"
+  },
+  {
+   "start": 39.609,
+   "end": 39.938,
+   "word": "belajar"
+  },
+  {
+   "start": 39.938,
+   "end": 40.375,
+   "word": "memotong"
+  },
+  {
+   "start": 40.375,
+   "end": 40.484,
+   "word": "di"
+  },
+  {
+   "start": 40.484,
+   "end": 40.75,
+   "word": "kepala"
+  },
+  {
+   "start": 40.75,
+   "end": 41.172,
+   "word": "manekin."
+  },
+  {
+   "start": 41.547,
+   "end": 41.984,
+   "word": "Potongannya"
+  },
+  {
+   "start": 41.984,
+   "end": 42.266,
+   "word": "rapi."
+  },
+  {
+   "start": 42.719,
+   "end": 42.922,
+   "word": "Pak"
+  },
+  {
+   "start": 42.922,
+   "end": 43.156,
+   "word": "Haji"
+  },
+  {
+   "start": 43.156,
+   "end": 43.391,
+   "word": "tepuk"
+  },
+  {
+   "start": 43.391,
+   "end": 43.641,
+   "word": "tangan"
+  },
+  {
+   "start": 43.641,
+   "end": 43.844,
+   "word": "paling"
+  },
+  {
+   "start": 43.844,
+   "end": 44.078,
+   "word": "keras."
+  },
+  {
+   "start": 44.516,
+   "end": 44.875,
+   "word": "Minggu"
+  },
+  {
+   "start": 44.875,
+   "end": 45.156,
+   "word": "depan"
+  },
+  {
+   "start": 45.156,
+   "end": 45.328,
+   "word": "saya"
+  },
+  {
+   "start": 45.328,
+   "end": 45.594,
+   "word": "tetap"
+  },
+  {
+   "start": 45.594,
+   "end": 45.812,
+   "word": "datang"
+  },
+  {
+   "start": 45.812,
+   "end": 46.234,
+   "word": "Rabu,"
+  },
+  {
+   "start": 46.406,
+   "end": 46.688,
+   "word": "kata"
+  },
+  {
+   "start": 46.688,
+   "end": 46.75,
+   "word": "Pak"
+  },
+  {
+   "start": 46.75,
+   "end": 47.0,
+   "word": "Haji."
+  },
+  {
+   "start": 47.375,
+   "end": 47.578,
+   "word": "Bukan"
+  },
+  {
+   "start": 47.578,
+   "end": 47.719,
+   "word": "buat"
+  },
+  {
+   "start": 47.719,
+   "end": 48.25,
+   "word": "dicukur,"
+  },
+  {
+   "start": 48.453,
+   "end": 48.703,
+   "word": "buat"
+  },
+  {
+   "start": 48.703,
+   "end": 48.969,
+   "word": "lihat"
+  },
+  {
+   "start": 48.969,
+   "end": 49.25,
+   "word": "Rian"
+  },
+  {
+   "start": 49.25,
+   "end": 49.422,
+   "word": "naik"
+  },
+  {
+   "start": 49.422,
+   "end": 49.719,
+   "word": "kelas."
+  },
+  {
+   "start": 50.094,
+   "end": 50.562,
+   "word": "Kadang"
+  },
+  {
+   "start": 50.562,
+   "end": 50.687,
+   "word": "yang"
+  },
+  {
+   "start": 50.687,
+   "end": 51.141,
+   "word": "dikunci"
+  },
+  {
+   "start": 51.141,
+   "end": 51.344,
+   "word": "bukan"
+  },
+  {
+   "start": 51.344,
+   "end": 51.828,
+   "word": "bendanya,"
+  },
+  {
+   "start": 52.062,
+   "end": 52.375,
+   "word": "tapi"
+  },
+  {
+   "start": 52.375,
+   "end": 52.891,
+   "word": "kesempatan"
+  },
+  {
+   "start": 52.891,
+   "end": 53.281,
+   "word": "belajar."
+  },
+  {
+   "start": 53.641,
+   "end": 54.016,
+   "word": "Setiap"
+  },
+  {
+   "start": 54.016,
+   "end": 54.375,
+   "word": "pekerja"
+  },
+  {
+   "start": 54.375,
+   "end": 54.641,
+   "word": "punya"
+  },
+  {
+   "start": 54.641,
+   "end": 54.984,
+   "word": "cerita."
+  }
+ ]
+}
