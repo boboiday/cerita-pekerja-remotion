@@ -1529,9 +1529,9 @@ const keyHangProp = mkProp(g => { // EP131 state 3: papan pos, 3 gantungan, 1 ku
   const collar = cyl(k, 0, -.62, 0, .12, .15, '#c98f12');
   rbox(k, .15, -1.08, 0, .28, .13, .07, GOLD, .03);
   rbox(k, .13, -1.28, 0, .24, .13, .07, GOLD, .03);
-  cyl(g, 1.45, 2.75, .1, .05, 1.1, '#263238'); // tiang lampu pos
-  const lamp = ball(g, 1.45, 3.38, .1, .3, '#ffd23f'); lamp.scale.z = .8;
-  cyl(g, 1.45, 3.62, .1, .42, .12, '#263238');
+  cyl(g, -1.5, 2.75, .1, .05, 1.1, '#263238'); // tiang lampu pos
+  const lamp = ball(g, -1.5, 3.38, .1, .3, '#ffd23f'); lamp.scale.z = .8;
+  cyl(g, -1.5, 3.62, .1, .42, .12, '#263238');
 });
 const photoFrameProp = mkProp(g => { // bingkai foto keluarga (siluet orisinal)
   rbox(g, 0, 1.0, 0, 1.55, 1.95, .16, '#8a5a33', .05);
