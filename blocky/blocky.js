@@ -1512,10 +1512,9 @@ const padlockOpenProp = mkProp(g => { // EP131 state 2: gembok TERBUKA, kunci ma
   cyl(g, 0, .86, .27, .17, .08, '#263238').rotation.x = Math.PI / 2;
   rbox(g, 0, .58, .27, .14, .38, .06, '#263238', .05);
   for (const x of [-.42, .42]) cyl(g, x, .28, .26, .07, .06, '#b8860b').rotation.x = Math.PI / 2;
-  const k = new THREE.Group(); k.position.set(.05, .86, .62); k.rotation.x = Math.PI / 2 - .18; g.add(k);
-  const bow = torus(k, 0, .95, 0, .3, .07, GOLD);
-  tube(k, [0, .68, 0], [0, -.1, 0], .065, GOLD);
-  rbox(k, .14, .05, 0, .26, .12, .07, GOLD, .03);
+  torus(g, .05, .86, 1.02, .3, .07, GOLD); // ring kunci menghadap kamera
+  tube(g, [.05, .86, .72], [.05, .86, .2], .065, GOLD); // batang masuk lubang gembok
+  rbox(g, .2, .72, .55, .07, .26, .13, GOLD, .03); // gigi kunci terlihat dari samping
 });
 const keyHangProp = mkProp(g => { // EP131 state 3: papan pos, 3 gantungan, 1 kunci tergantung + lampu pos
   rbox(g, 0, 1.55, -.18, 2.3, 1.9, .18, '#5b3a1e', .06);
@@ -2177,7 +2176,7 @@ const SHOTS = {
     if (s.narration) listen(B, t, 2); else talk(B, t, 2, 1);
     B.headG.rotation.y = .3;
     const m = STORY_PROPS[s.prop || CFG.story_prop];
-    if (m && !m.large) showStoryProp(s.prop || CFG.story_prop, .55, 1.05, .75, (m.wide || .75) * .9, .15);
+    if (m && !m.large) showStoryProp(s.prop || CFG.story_prop, -1.55, 1.35, .55, (m.wide || .75) * 1.0, .15);
     cam(k, [.85, 3.5, 9.0], [-.25, 2.5, 0], [.6, 3.4, 8.4], [-.25, 2.48, 0]);
   },
   track_walk(t, k, lt, s, A, B) { // kamera track mengikuti A jalan melintasi set

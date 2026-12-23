@@ -63,8 +63,8 @@
   ],
   [
    "Jam 23.00",
-   0.78,
-   0.86,
+   0.76,
+   0.84,
    "#ffd166"
   ]
  ],
@@ -114,15 +114,15 @@
    "gesture_on": 0
   },
   {
-   "type": "walk_in",
+   "type": "two_shot",
    "w": 1.339,
    "moods": [
     "confused",
-    "firm",
+    "calm",
     "calm"
    ],
    "focus": 0,
-   "other": 1,
+   "other": 2,
    "narration": true,
    "gesture": "scratch_head",
    "gesture_on": 0
