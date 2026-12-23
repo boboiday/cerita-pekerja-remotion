@@ -1,0 +1,846 @@
+{
+ "ep": 130,
+ "set": "warung",
+ "sign": "WARUNG BU RATNA",
+ "story_prop": "gallon",
+ "cast": [
+  {
+   "name": "Bu Ratna",
+   "skin": "#c98a5a",
+   "shirt": "#b71c1c",
+   "pants": "#4e342e",
+   "shoes": "#263238",
+   "hair": "#3e2723",
+   "hairStyle": "bun",
+   "accessory": "glasses",
+   "outfit": "apron",
+   "apronCol": "#fff8e1",
+   "height": 0.92,
+   "boss": false
+  },
+  {
+   "name": "Dimas",
+   "skin": "#a96b3f",
+   "shirt": "#00897b",
+   "pants": "#263238",
+   "shoes": "#111111",
+   "hair": "#141414",
+   "hairStyle": "cap",
+   "capCol": "#2e7d32",
+   "outfit": "safety",
+   "height": 1.06,
+   "boss": false
+  },
+  {
+   "name": "Sinta",
+   "skin": "#ecc09b",
+   "shirt": "#ffffff",
+   "pants": "#00838f",
+   "shoes": "#ffffff",
+   "hair": "#2b2118",
+   "hairStyle": "ponytail",
+   "accessory": "headband",
+   "height": 0.98,
+   "boss": false
+  }
+ ],
+ "sky": "#16213e",
+ "wall": "#ffe9c9",
+ "floor": "#c98a5a",
+ "accent": "#b71c1c",
+ "signCol": "#7f1d1d",
+ "cards": [
+  [
+   "Khusus shift malam",
+   0.3,
+   0.42,
+   "#ffd166"
+  ],
+  [
+   "Satu galon disisihkan",
+   0.72,
+   0.84,
+   "#7bf1a8"
+  ]
+ ],
+ "shots": [
+  {
+   "type": "foreground_prop",
+   "w": 1.873,
+   "moods": [
+    "firm",
+    "confused",
+    "calm"
+   ],
+   "focus": 0,
+   "other": 1,
+   "narration": true,
+   "gesture": "point",
+   "gesture_on": 0,
+   "prop": "gallon"
+  },
+  {
+   "type": "establishing",
+   "w": 1.873,
+   "moods": [
+    "firm",
+    "worried",
+    "calm"
+   ],
+   "focus": 0,
+   "other": 2,
+   "narration": true,
+   "gesture": "hands_hips",
+   "gesture_on": 0,
+   "prop": "gallon"
+  },
+  {
+   "type": "two_shot",
+   "w": 1.854,
+   "moods": [
+    "firm",
+    "confused",
+    "worried"
+   ],
+   "focus": 1,
+   "other": 0,
+   "narration": true,
+   "gesture": "point",
+   "gesture_on": 1
+  },
+  {
+   "type": "prop_wide",
+   "w": 1.517,
+   "moods": [
+    "firm",
+    "worried",
+    "calm"
+   ],
+   "focus": 0,
+   "other": 1,
+   "narration": true,
+   "gesture": "hold",
+   "gesture_on": 0,
+   "prop": "gallon"
+  },
+  {
+   "type": "prop_cu",
+   "w": 1.674,
+   "moods": [
+    "calm",
+    "calm",
+    "calm"
+   ],
+   "focus": 0,
+   "other": 1,
+   "narration": true,
+   "prop": "gallon"
+  },
+  {
+   "type": "two_shot",
+   "w": 1.116,
+   "moods": [
+    "firm",
+    "worried",
+    "calm"
+   ],
+   "focus": 0,
+   "other": 1,
+   "narration": true,
+   "gesture": "point",
+   "gesture_on": 0
+  },
+  {
+   "type": "walk_in",
+   "w": 1.632,
+   "moods": [
+    "calm",
+    "tired",
+    "calm"
+   ],
+   "focus": 1,
+   "other": 0,
+   "narration": true,
+   "gesture": "carry",
+   "gesture_on": 1
+  },
+  {
+   "type": "reaction_cu",
+   "w": 1.336,
+   "moods": [
+    "calm",
+    "tired",
+    "calm"
+   ],
+   "focus": 1,
+   "other": 0,
+   "narration": true,
+   "gesture": "wipe_sweat",
+   "gesture_on": 1
+  },
+  {
+   "type": "prop_wide",
+   "w": 1.582,
+   "moods": [
+    "proud",
+    "tired",
+    "calm"
+   ],
+   "focus": 0,
+   "other": 1,
+   "narration": true,
+   "gesture": "hold",
+   "gesture_on": 0,
+   "prop": "gallon"
+  },
+  {
+   "type": "reaction_cu",
+   "w": 1.055,
+   "moods": [
+    "proud",
+    "happy",
+    "calm"
+   ],
+   "focus": 1,
+   "other": 0,
+   "narration": true,
+   "gesture": "thumbs_up",
+   "gesture_on": 1
+  },
+  {
+   "type": "walk_in",
+   "w": 1.246,
+   "moods": [
+    "calm",
+    "happy",
+    "tired"
+   ],
+   "focus": 2,
+   "other": 0,
+   "narration": true,
+   "gesture": "wave",
+   "gesture_on": 2
+  },
+  {
+   "type": "prop_wide",
+   "w": 1.246,
+   "moods": [
+    "proud",
+    "happy",
+    "happy"
+   ],
+   "focus": 2,
+   "other": 0,
+   "narration": true,
+   "gesture": "hold",
+   "gesture_on": 2,
+   "prop": "gallon"
+  },
+  {
+   "type": "group_reaction",
+   "w": 1.624,
+   "moods": [
+    "happy",
+    "happy",
+    "happy"
+   ],
+   "focus": 1,
+   "other": 2,
+   "narration": true,
+   "gesture": "thumbs_up",
+   "gesture_on": 1
+  },
+  {
+   "type": "exit_walk",
+   "w": 1.328,
+   "moods": [
+    "proud",
+    "happy",
+    "happy"
+   ],
+   "focus": 0,
+   "other": 1,
+   "narration": true,
+   "gesture": "wave",
+   "gesture_on": 0
+  },
+  {
+   "type": "depth_shot",
+   "w": 2.234,
+   "moods": [
+    "sad",
+    "calm",
+    "calm"
+   ],
+   "focus": 0,
+   "other": 1,
+   "narration": true,
+   "gesture": "pray_thanks",
+   "gesture_on": 0
+  },
+  {
+   "type": "reverse_shot",
+   "w": 2.5,
+   "moods": [
+    "sad",
+    "worried",
+    "calm"
+   ],
+   "focus": 0,
+   "other": 2,
+   "narration": true,
+   "gesture": "hold",
+   "gesture_on": 0,
+   "prop": "gallon",
+   "zoom_punch": {
+    "at": 0.7,
+    "zoom": 1.6,
+    "mode": "rebound"
+   }
+  },
+  {
+   "type": "ots_talk",
+   "w": 2.427,
+   "moods": [
+    "proud",
+    "calm",
+    "happy"
+   ],
+   "focus": 0,
+   "other": 1,
+   "narration": true,
+   "gesture": "point",
+   "gesture_on": 0
+  },
+  {
+   "type": "two_shot",
+   "w": 1.41,
+   "moods": [
+    "firm",
+    "confused",
+    "calm"
+   ],
+   "focus": 0,
+   "other": 1,
+   "narration": true,
+   "gesture": "hands_hips",
+   "gesture_on": 0
+  },
+  {
+   "type": "group",
+   "w": 1.154,
+   "moods": [
+    "proud",
+    "happy",
+    "happy"
+   ],
+   "focus": 2,
+   "other": 0,
+   "narration": true,
+   "gesture": "clap",
+   "gesture_on": 2
+  },
+  {
+   "type": "prop_wide",
+   "w": 1.602,
+   "moods": [
+    "proud",
+    "happy",
+    "happy"
+   ],
+   "focus": 0,
+   "other": 1,
+   "narration": true,
+   "gesture": "hold",
+   "gesture_on": 0,
+   "prop": "gallon"
+  },
+  {
+   "type": "group_reaction",
+   "w": 1.31,
+   "moods": [
+    "happy",
+    "happy",
+    "happy"
+   ],
+   "focus": 1,
+   "other": 2,
+   "narration": true,
+   "gesture": "arms_up",
+   "gesture_on": 1
+  },
+  {
+   "type": "closing",
+   "w": 1.812,
+   "moods": [
+    "happy",
+    "happy",
+    "happy"
+   ],
+   "focus": 0,
+   "other": 1,
+   "narration": true,
+   "gesture": "wave",
+   "gesture_on": 0
+  }
+ ],
+ "fix": {},
+ "dur": 35.405,
+ "wordsData": [
+  {
+   "start": 0.0,
+   "end": 0.532,
+   "word": "Galon"
+  },
+  {
+   "start": 0.532,
+   "end": 0.839,
+   "word": "itu"
+  },
+  {
+   "start": 0.839,
+   "end": 1.145,
+   "word": "jangan"
+  },
+  {
+   "start": 1.145,
+   "end": 1.613,
+   "word": "dijual,"
+  },
+  {
+   "start": 1.895,
+   "end": 2.202,
+   "word": "kata"
+  },
+  {
+   "start": 2.202,
+   "end": 2.637,
+   "word": "Bu Ratna"
+  },
+  {
+   "start": 2.637,
+   "end": 2.992,
+   "word": "tiap"
+  },
+  {
+   "start": 2.992,
+   "end": 3.234,
+   "word": "malam"
+  },
+  {
+   "start": 3.234,
+   "end": 3.605,
+   "word": "Natal."
+  },
+  {
+   "start": 3.887,
+   "end": 4.355,
+   "word": "Pembeli"
+  },
+  {
+   "start": 4.355,
+   "end": 4.726,
+   "word": "antre,"
+  },
+  {
+   "start": 5.008,
+   "end": 5.315,
+   "word": "tapi"
+  },
+  {
+   "start": 5.315,
+   "end": 5.653,
+   "word": "galon"
+  },
+  {
+   "start": 5.653,
+   "end": 5.863,
+   "word": "penuh"
+  },
+  {
+   "start": 5.863,
+   "end": 6.137,
+   "word": "itu"
+  },
+  {
+   "start": 6.137,
+   "end": 6.508,
+   "word": "tetap"
+  },
+  {
+   "start": 6.508,
+   "end": 6.589,
+   "word": "di"
+  },
+  {
+   "start": 6.589,
+   "end": 6.976,
+   "word": "pojok."
+  },
+  {
+   "start": 7.258,
+   "end": 7.5,
+   "word": "Ada"
+  },
+  {
+   "start": 7.5,
+   "end": 7.758,
+   "word": "tanda"
+  },
+  {
+   "start": 7.758,
+   "end": 8.032,
+   "word": "kertas"
+  },
+  {
+   "start": 8.032,
+   "end": 8.435,
+   "word": "kecil,"
+  },
+  {
+   "start": 8.718,
+   "end": 9.089,
+   "word": "khusus"
+  },
+  {
+   "start": 9.089,
+   "end": 9.315,
+   "word": "shift"
+  },
+  {
+   "start": 9.315,
+   "end": 9.766,
+   "word": "malam."
+  },
+  {
+   "start": 10.048,
+   "end": 10.419,
+   "word": "Kurir"
+  },
+  {
+   "start": 10.419,
+   "end": 10.806,
+   "word": "datang"
+  },
+  {
+   "start": 10.806,
+   "end": 11.065,
+   "word": "membawa"
+  },
+  {
+   "start": 11.065,
+   "end": 11.339,
+   "word": "botol"
+  },
+  {
+   "start": 11.339,
+   "end": 11.758,
+   "word": "kosong,"
+  },
+  {
+   "start": 12.04,
+   "end": 12.411,
+   "word": "wajahnya"
+  },
+  {
+   "start": 12.411,
+   "end": 12.734,
+   "word": "lelah."
+  },
+  {
+   "start": 13.016,
+   "end": 13.532,
+   "word": "Bu Ratna"
+  },
+  {
+   "start": 13.532,
+   "end": 13.839,
+   "word": "menuang"
+  },
+  {
+   "start": 13.839,
+   "end": 14.194,
+   "word": "airnya"
+  },
+  {
+   "start": 14.194,
+   "end": 14.516,
+   "word": "pelan,"
+  },
+  {
+   "start": 14.758,
+   "end": 15.032,
+   "word": "tanpa"
+  },
+  {
+   "start": 15.032,
+   "end": 15.371,
+   "word": "bertanya,"
+  },
+  {
+   "start": 15.653,
+   "end": 16.024,
+   "word": "lalu"
+  },
+  {
+   "start": 16.024,
+   "end": 16.298,
+   "word": "perawat"
+  },
+  {
+   "start": 16.298,
+   "end": 16.556,
+   "word": "pulang"
+  },
+  {
+   "start": 16.556,
+   "end": 16.815,
+   "word": "shift"
+  },
+  {
+   "start": 16.815,
+   "end": 17.121,
+   "word": "ikut"
+  },
+  {
+   "start": 17.121,
+   "end": 17.363,
+   "word": "mengisi"
+  },
+  {
+   "start": 17.363,
+   "end": 17.863,
+   "word": "botolnya."
+  },
+  {
+   "start": 18.145,
+   "end": 18.468,
+   "word": "Keduanya"
+  },
+  {
+   "start": 18.468,
+   "end": 18.984,
+   "word": "tersenyum,"
+  },
+  {
+   "start": 19.266,
+   "end": 19.508,
+   "word": "lalu"
+  },
+  {
+   "start": 19.508,
+   "end": 19.879,
+   "word": "kembali"
+  },
+  {
+   "start": 19.879,
+   "end": 20.266,
+   "word": "menembus"
+  },
+  {
+   "start": 20.266,
+   "end": 20.524,
+   "word": "malam"
+  },
+  {
+   "start": 20.524,
+   "end": 20.815,
+   "word": "dingin."
+  },
+  {
+   "start": 21.097,
+   "end": 21.403,
+   "word": "Dulu"
+  },
+  {
+   "start": 21.403,
+   "end": 21.677,
+   "word": "suami"
+  },
+  {
+   "start": 21.677,
+   "end": 22.113,
+   "word": "Bu Ratna"
+  },
+  {
+   "start": 22.113,
+   "end": 22.597,
+   "word": "satpam malam"
+  },
+  {
+   "start": 22.597,
+   "end": 23.048,
+   "word": "Natal."
+  },
+  {
+   "start": 23.331,
+   "end": 23.476,
+   "word": "Ia"
+  },
+  {
+   "start": 23.476,
+   "end": 23.798,
+   "word": "selalu"
+  },
+  {
+   "start": 23.798,
+   "end": 24.234,
+   "word": "kehausan,"
+  },
+  {
+   "start": 24.516,
+   "end": 24.71,
+   "word": "warung"
+  },
+  {
+   "start": 24.71,
+   "end": 24.887,
+   "word": "lain"
+  },
+  {
+   "start": 24.887,
+   "end": 25.129,
+   "word": "sudah"
+  },
+  {
+   "start": 25.129,
+   "end": 25.548,
+   "word": "tutup."
+  },
+  {
+   "start": 25.831,
+   "end": 26.137,
+   "word": "Sejak"
+  },
+  {
+   "start": 26.137,
+   "end": 26.379,
+   "word": "itu"
+  },
+  {
+   "start": 26.379,
+   "end": 26.653,
+   "word": "satu"
+  },
+  {
+   "start": 26.653,
+   "end": 26.96,
+   "word": "galon"
+  },
+  {
+   "start": 26.96,
+   "end": 27.46,
+   "word": "disisihkan"
+  },
+  {
+   "start": 27.46,
+   "end": 27.734,
+   "word": "tiap"
+  },
+  {
+   "start": 27.734,
+   "end": 27.976,
+   "word": "tahun."
+  },
+  {
+   "start": 28.258,
+   "end": 28.468,
+   "word": "Bukan"
+  },
+  {
+   "start": 28.468,
+   "end": 28.677,
+   "word": "buat"
+  },
+  {
+   "start": 28.677,
+   "end": 29.032,
+   "word": "dijual,"
+  },
+  {
+   "start": 29.315,
+   "end": 29.573,
+   "word": "buat"
+  },
+  {
+   "start": 29.573,
+   "end": 29.911,
+   "word": "pekerja"
+  },
+  {
+   "start": 29.911,
+   "end": 30.04,
+   "word": "yang"
+  },
+  {
+   "start": 30.04,
+   "end": 30.202,
+   "word": "belum"
+  },
+  {
+   "start": 30.202,
+   "end": 30.54,
+   "word": "pulang."
+  },
+  {
+   "start": 30.823,
+   "end": 31.129,
+   "word": "Malam"
+  },
+  {
+   "start": 31.129,
+   "end": 31.323,
+   "word": "itu"
+  },
+  {
+   "start": 31.323,
+   "end": 31.71,
+   "word": "galonnya"
+  },
+  {
+   "start": 31.71,
+   "end": 32.081,
+   "word": "kosong,"
+  },
+  {
+   "start": 32.242,
+   "end": 32.516,
+   "word": "tapi"
+  },
+  {
+   "start": 32.516,
+   "end": 32.855,
+   "word": "warung"
+  },
+  {
+   "start": 32.855,
+   "end": 33.129,
+   "word": "terasa"
+  },
+  {
+   "start": 33.129,
+   "end": 33.452,
+   "word": "penuh."
+  },
+  {
+   "start": 33.734,
+   "end": 34.121,
+   "word": "Setiap"
+  },
+  {
+   "start": 34.121,
+   "end": 34.524,
+   "word": "pekerja"
+  },
+  {
+   "start": 34.524,
+   "end": 34.847,
+   "word": "punya"
+  },
+  {
+   "start": 34.847,
+   "end": 35.234,
+   "word": "cerita."
+  }
+ ]
+}
