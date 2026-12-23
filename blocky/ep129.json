@@ -41,8 +41,8 @@
   }
  ],
  "sky": "#2b3a55",
- "wall": "#b8c4d4",
- "floor": "#8a97a8",
+ "wall": "#8fa3ba",
+ "floor": "#6e7f94",
  "accent": "#d90429",
  "signCol": "#263238",
  "cards": [
@@ -73,12 +73,7 @@
    "narration": true,
    "gesture": "point",
    "gesture_on": 0,
-   "prop": "attendance_red",
-   "zoom_punch": {
-    "at": 0.4,
-    "zoom": 1.4,
-    "mode": "impact"
-   }
+   "prop": "attendance_red"
   },
   {
    "type": "establishing",
