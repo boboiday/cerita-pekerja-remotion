@@ -56,8 +56,8 @@
     "shock",
     "calm"
    ],
-   "focus": 0,
-   "other": 1,
+   "focus": 1,
+   "other": 0,
    "narration": true,
    "prop": "wallet",
    "gesture": "point",
@@ -146,7 +146,7 @@
    "prop": "wallet"
   },
   {
-   "type": "walk_in",
+   "type": "establishing",
    "w": 1.44,
    "moods": [
     "firm",
@@ -156,7 +156,7 @@
    "focus": 0,
    "other": 1,
    "narration": true,
-   "prop": "wallet",
+   "prop": "motorcycle",
    "gesture": "point",
    "gesture_on": 0
   },
@@ -278,7 +278,7 @@
    "other": 1,
    "narration": true,
    "prop": "wallet",
-   "gesture": "hands_hips",
+   "gesture": "thumbs_up",
    "gesture_on": 0
   },
   {
