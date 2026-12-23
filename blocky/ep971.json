@@ -1,0 +1,353 @@
+{
+ "ep": 971,
+ "set": "school",
+ "sign": "SEKOLAH HARAPAN",
+ "story_prop": "trophy",
+ "cast": [
+  {
+   "name": "Bu Maya",
+   "skin": "#c98a5a",
+   "shirt": "#0f766e",
+   "pants": "#263238",
+   "shoes": "#111111",
+   "hair": "#173f67",
+   "hairStyle": "hijab",
+   "hijabCol": "#14b8a6",
+   "accessory": "glasses",
+   "outfit": "batik",
+   "height": 1.0
+  },
+  {
+   "name": "Pak Bimo",
+   "skin": "#a96b3f",
+   "shirt": "#f59e0b",
+   "pants": "#3d405b",
+   "shoes": "#ffffff",
+   "hair": "#141414",
+   "hairStyle": "curly",
+   "accessory": "glasses",
+   "outfit": "stripes",
+   "height": 1.06
+  },
+  {
+   "name": "Nara",
+   "skin": "#ecc09b",
+   "shirt": "#4361ee",
+   "pants": "#263238",
+   "shoes": "#ff4757",
+   "hair": "#2b2118",
+   "hairStyle": "ponytail",
+   "height": 0.88
+  }
+ ],
+ "sky": "#dbeafe",
+ "wall": "#fef3c7",
+ "floor": "#d6c7a8",
+ "accent": "#dc2626",
+ "signCol": "#173f67",
+ "cards": [
+  [
+   "CRANE-RISE REVEAL",
+   0.14,
+   0.27,
+   "#ffd166"
+  ],
+  [
+   "CRASH-ZOOM PUNCH",
+   0.41,
+   0.53,
+   "#ff8fab"
+  ],
+  [
+   "OVERHEAD + SUNYI",
+   0.54,
+   0.68,
+   "#7bf1a8"
+  ],
+  [
+   "HIDDEN CUT REVERSE",
+   0.7,
+   0.84,
+   "#9fd8ff"
+  ]
+ ],
+ "shots": [
+  {
+   "type": "foreground_prop",
+   "w": 2.6,
+   "moods": [
+    "firm",
+    "confused",
+    "calm"
+   ],
+   "focus": 0,
+   "other": 1,
+   "narration": true,
+   "gesture": "hands_hips",
+   "gesture_on": 0,
+   "prop": "trophy"
+  },
+  {
+   "type": "establishing",
+   "w": 3.2,
+   "moods": [
+    "calm",
+    "confused",
+    "worried"
+   ],
+   "focus": 0,
+   "other": 2,
+   "narration": true,
+   "gesture": "point",
+   "gesture_on": 0,
+   "prop": "trophy"
+  },
+  {
+   "type": "prop_cu",
+   "w": 2.4,
+   "moods": [
+    "calm",
+    "calm",
+    "calm"
+   ],
+   "focus": 0,
+   "other": 1,
+   "narration": true,
+   "prop": "trophy"
+  },
+  {
+   "type": "high_angle",
+   "w": 3.4,
+   "moods": [
+    "tired",
+    "confused",
+    "calm"
+   ],
+   "focus": 1,
+   "other": 0,
+   "narration": true,
+   "gesture": "scratch_head",
+   "gesture_on": 1,
+   "prop": "trophy"
+  },
+  {
+   "type": "track_walk",
+   "w": 3.0,
+   "moods": [
+    "calm",
+    "calm",
+    "proud"
+   ],
+   "focus": 2,
+   "other": 0,
+   "narration": true,
+   "gesture": "hold",
+   "gesture_on": 2,
+   "prop": "trophy"
+  },
+  {
+   "type": "reverse_shot",
+   "w": 3.0,
+   "moods": [
+    "shock",
+    "shock",
+    "proud"
+   ],
+   "focus": 2,
+   "other": 1,
+   "narration": true,
+   "gesture": "point",
+   "gesture_on": 2,
+   "prop": "trophy"
+  },
+  {
+   "type": "closing",
+   "w": 2.4,
+   "moods": [
+    "happy",
+    "happy",
+    "happy"
+   ],
+   "focus": 0,
+   "other": 2,
+   "narration": true,
+   "gesture": "wave",
+   "gesture_on": 0,
+   "prop": "trophy"
+  }
+ ],
+ "fix": {},
+ "dur": 20.0,
+ "wordsData": [
+  {
+   "start": 0.15,
+   "end": 0.58,
+   "word": "Piala"
+  },
+  {
+   "start": 0.61,
+   "end": 1.04,
+   "word": "ini"
+  },
+  {
+   "start": 1.07,
+   "end": 1.5,
+   "word": "selalu"
+  },
+  {
+   "start": 1.53,
+   "end": 1.96,
+   "word": "menghadap"
+  },
+  {
+   "start": 1.99,
+   "end": 2.42,
+   "word": "tembok."
+  },
+  {
+   "start": 2.75,
+   "end": 3.3,
+   "word": "Bukan"
+  },
+  {
+   "start": 3.33,
+   "end": 3.88,
+   "word": "rusak,"
+  },
+  {
+   "start": 3.91,
+   "end": 4.46,
+   "word": "kata"
+  },
+  {
+   "start": 4.49,
+   "end": 5.04,
+   "word": "Bu"
+  },
+  {
+   "start": 5.07,
+   "end": 5.62,
+   "word": "Maya."
+  },
+  {
+   "start": 5.95,
+   "end": 6.445,
+   "word": "Namanya"
+  },
+  {
+   "start": 6.475,
+   "end": 6.97,
+   "word": "sengaja"
+  },
+  {
+   "start": 7.0,
+   "end": 7.495,
+   "word": "disembunyikan"
+  },
+  {
+   "start": 7.525,
+   "end": 8.02,
+   "word": "dulu."
+  },
+  {
+   "start": 8.35,
+   "end": 8.94,
+   "word": "Setiap"
+  },
+  {
+   "start": 8.97,
+   "end": 9.56,
+   "word": "pagi,"
+  },
+  {
+   "start": 9.59,
+   "end": 10.18,
+   "word": "guru"
+  },
+  {
+   "start": 10.21,
+   "end": 10.8,
+   "word": "baru"
+  },
+  {
+   "start": 10.83,
+   "end": 11.42,
+   "word": "menatapnya."
+  },
+  {
+   "start": 11.75,
+   "end": 12.26,
+   "word": "Sampai"
+  },
+  {
+   "start": 12.29,
+   "end": 12.8,
+   "word": "Nara"
+  },
+  {
+   "start": 12.83,
+   "end": 13.34,
+   "word": "memutar"
+  },
+  {
+   "start": 13.37,
+   "end": 13.88,
+   "word": "piala"
+  },
+  {
+   "start": 13.91,
+   "end": 14.42,
+   "word": "itu."
+  },
+  {
+   "start": 14.75,
+   "end": 15.26,
+   "word": "Ternyata"
+  },
+  {
+   "start": 15.29,
+   "end": 15.8,
+   "word": "namanya"
+  },
+  {
+   "start": 15.83,
+   "end": 16.34,
+   "word": "guru"
+  },
+  {
+   "start": 16.37,
+   "end": 16.88,
+   "word": "honorer"
+  },
+  {
+   "start": 16.91,
+   "end": 17.42,
+   "word": "pertama."
+  },
+  {
+   "start": 17.75,
+   "end": 18.14,
+   "word": "Yang"
+  },
+  {
+   "start": 18.17,
+   "end": 18.56,
+   "word": "menang"
+  },
+  {
+   "start": 18.59,
+   "end": 18.98,
+   "word": "akhirnya"
+  },
+  {
+   "start": 19.01,
+   "end": 19.4,
+   "word": "pulang"
+  },
+  {
+   "start": 19.43,
+   "end": 19.82,
+   "word": "disebut."
+  }
+ ]
+}
