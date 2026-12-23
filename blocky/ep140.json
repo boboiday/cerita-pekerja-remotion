@@ -1,0 +1,809 @@
+{
+ "ep": 140,
+ "set": "warung",
+ "sign": "KANTIN PABRIK BAJA",
+ "story_prop": "lunchbox",
+ "cast": [
+  {
+   "name": "Raka",
+   "skin": "#a96b3f",
+   "shirt": "#2563eb",
+   "pants": "#263238",
+   "shoes": "#111111",
+   "hair": "#141414",
+   "hairStyle": "short",
+   "accessory": "safety_helmet",
+   "helmetCol": "#facc15",
+   "outfit": "safety",
+   "height": 1.05
+  },
+  {
+   "name": "Bu Sari",
+   "skin": "#c98a5a",
+   "shirt": "#0f766e",
+   "pants": "#263238",
+   "shoes": "#111111",
+   "hair": "#173f67",
+   "hairStyle": "hijab",
+   "hijabCol": "#dc2626",
+   "outfit": "apron",
+   "height": 0.96
+  },
+  {
+   "name": "Pak Bimo",
+   "skin": "#ecc09b",
+   "shirt": "#334155",
+   "pants": "#1e293b",
+   "shoes": "#111111",
+   "hair": "#2b2118",
+   "hairStyle": "curly",
+   "accessory": "glasses",
+   "outfit": "batik",
+   "height": 1.0
+  }
+ ],
+ "sky": "#fde68a",
+ "wall": "#fef3c7",
+ "floor": "#7c2d12",
+ "accent": "#dc2626",
+ "signCol": "#7c2d12",
+ "cards": [
+  [
+   "159 PEKERJAAN KRITIS",
+   0.38,
+   0.52,
+   "#dc2626"
+  ]
+ ],
+ "shots": [
+  {
+   "type": "conflict",
+   "w": 1.8,
+   "moods": [
+    "firm",
+    "worried",
+    "calm"
+   ],
+   "focus": 0,
+   "other": 1,
+   "narration": true,
+   "gesture": "point",
+   "gesture_on": 0,
+   "prop": "lunchbox",
+   "zoom_punch": {
+    "at": 0.35,
+    "zoom": 1.4,
+    "mode": "impact"
+   }
+  },
+  {
+   "type": "reaction_cu",
+   "w": 1.6,
+   "moods": [
+    "worried",
+    "sad",
+    "calm"
+   ],
+   "focus": 1,
+   "other": 0,
+   "narration": true,
+   "gesture": "shrug",
+   "gesture_on": 1,
+   "prop": "lunchbox"
+  },
+  {
+   "type": "establishing",
+   "w": 2.0,
+   "moods": [
+    "tired",
+    "calm",
+    "calm"
+   ],
+   "focus": 0,
+   "other": 1,
+   "narration": true,
+   "gesture": "hold",
+   "gesture_on": 0,
+   "prop": "lunchbox"
+  },
+  {
+   "type": "prop_cu",
+   "w": 1.7,
+   "moods": [
+    "worried",
+    "calm",
+    "calm"
+   ],
+   "focus": 0,
+   "other": 1,
+   "narration": true,
+   "gesture": "count_money",
+   "gesture_on": 0,
+   "prop": "cash"
+  },
+  {
+   "type": "prop_wide",
+   "w": 2.0,
+   "moods": [
+    "sad",
+    "worried",
+    "calm"
+   ],
+   "focus": 0,
+   "other": 1,
+   "narration": true,
+   "gesture": "count_money",
+   "gesture_on": 0,
+   "prop": "cash"
+  },
+  {
+   "type": "reaction_cu",
+   "w": 1.8,
+   "moods": [
+    "shock",
+    "worried",
+    "calm"
+   ],
+   "focus": 0,
+   "other": 1,
+   "narration": true,
+   "gesture": "cover_mouth",
+   "gesture_on": 0,
+   "prop": "wallet"
+  },
+  {
+   "type": "prop_cu",
+   "w": 1.9,
+   "moods": [
+    "firm",
+    "calm",
+    "think"
+   ],
+   "focus": 0,
+   "other": 2,
+   "narration": true,
+   "gesture": "point",
+   "gesture_on": 0,
+   "prop": "wrench",
+   "zoom_punch": {
+    "at": 0.4,
+    "zoom": 1.5,
+    "mode": "impact"
+   }
+  },
+  {
+   "type": "two_shot",
+   "w": 2.0,
+   "moods": [
+    "proud",
+    "calm",
+    "think"
+   ],
+   "focus": 0,
+   "other": 2,
+   "narration": true,
+   "gesture": "hold",
+   "gesture_on": 0,
+   "prop": "wrench"
+  },
+  {
+   "type": "track_walk",
+   "w": 1.9,
+   "moods": [
+    "firm",
+    "calm",
+    "calm"
+   ],
+   "focus": 0,
+   "other": 2,
+   "narration": true,
+   "gesture": "carry",
+   "gesture_on": 0,
+   "prop": "toolbox"
+  },
+  {
+   "type": "reaction_cu",
+   "w": 1.7,
+   "moods": [
+    "confused",
+    "calm",
+    "worried"
+   ],
+   "focus": 0,
+   "other": 2,
+   "narration": true,
+   "gesture": "shrug",
+   "gesture_on": 0,
+   "prop": "cash"
+  },
+  {
+   "type": "conflict",
+   "w": 2.0,
+   "moods": [
+    "firm",
+    "calm",
+    "shock"
+   ],
+   "focus": 0,
+   "other": 2,
+   "narration": true,
+   "gesture": "point",
+   "gesture_on": 0,
+   "prop": "lunchbox"
+  },
+  {
+   "type": "ots_talk",
+   "w": 2.0,
+   "moods": [
+    "firm",
+    "calm",
+    "think"
+   ],
+   "focus": 0,
+   "other": 2,
+   "narration": true,
+   "gesture": "hold",
+   "gesture_on": 0,
+   "prop": "book"
+  },
+  {
+   "type": "reverse_shot",
+   "w": 1.9,
+   "moods": [
+    "happy",
+    "calm",
+    "happy"
+   ],
+   "focus": 2,
+   "other": 0,
+   "narration": true,
+   "gesture": "thumbs_up",
+   "gesture_on": 2,
+   "prop": "book"
+  },
+  {
+   "type": "group_reaction",
+   "w": 1.9,
+   "moods": [
+    "happy",
+    "happy",
+    "happy"
+   ],
+   "focus": 0,
+   "other": 1,
+   "narration": true,
+   "gesture": "arms_up",
+   "gesture_on": 0,
+   "prop": "lunchbox"
+  },
+  {
+   "type": "prop_cu",
+   "w": 1.8,
+   "moods": [
+    "proud",
+    "happy",
+    "calm"
+   ],
+   "focus": 0,
+   "other": 1,
+   "narration": true,
+   "gesture": "hold",
+   "gesture_on": 0,
+   "prop": "lunchbox"
+  },
+  {
+   "type": "prop_wide",
+   "w": 1.9,
+   "moods": [
+    "happy",
+    "happy",
+    "happy"
+   ],
+   "focus": 0,
+   "other": 1,
+   "narration": true,
+   "gesture": "clap",
+   "gesture_on": 1,
+   "prop": "lunchbox"
+  },
+  {
+   "type": "depth_shot",
+   "w": 2.0,
+   "moods": [
+    "proud",
+    "happy",
+    "happy"
+   ],
+   "focus": 0,
+   "other": 2,
+   "narration": true,
+   "gesture": "thumbs_up",
+   "gesture_on": 0,
+   "prop": "wrench"
+  },
+  {
+   "type": "closing",
+   "w": 2.11,
+   "moods": [
+    "happy",
+    "happy",
+    "happy"
+   ],
+   "focus": 0,
+   "other": 1,
+   "narration": true,
+   "gesture": "wave",
+   "gesture_on": 0,
+   "prop": "lunchbox"
+  }
+ ],
+ "fix": {},
+ "dur": 35.01,
+ "wordsData": [
+  {
+   "start": 0.0,
+   "end": 0.66,
+   "word": "Lauknya"
+  },
+  {
+   "start": 0.66,
+   "end": 1.12,
+   "word": "menyusut"
+  },
+  {
+   "start": 1.12,
+   "end": 1.3,
+   "word": "lagi"
+  },
+  {
+   "start": 1.3,
+   "end": 1.46,
+   "word": "Bu!"
+  },
+  {
+   "start": 1.78,
+   "end": 1.98,
+   "word": "harga"
+  },
+  {
+   "start": 1.98,
+   "end": 2.28,
+   "word": "naik,"
+  },
+  {
+   "start": 2.48,
+   "end": 2.68,
+   "word": "gaji"
+  },
+  {
+   "start": 2.68,
+   "end": 2.84,
+   "word": "kami"
+  },
+  {
+   "start": 2.84,
+   "end": 3.22,
+   "word": "tetap."
+  },
+  {
+   "start": 3.54,
+   "end": 3.86,
+   "word": "Di kantin"
+  },
+  {
+   "start": 3.86,
+   "end": 4.12,
+   "word": "pabrik"
+  },
+  {
+   "start": 4.12,
+   "end": 4.38,
+   "word": "baja"
+  },
+  {
+   "start": 4.38,
+   "end": 4.52,
+   "word": "di"
+  },
+  {
+   "start": 4.52,
+   "end": 4.8,
+   "word": "Jawa,"
+  },
+  {
+   "start": 5.1,
+   "end": 5.3,
+   "word": "Raka"
+  },
+  {
+   "start": 5.3,
+   "end": 5.66,
+   "word": "menghitung"
+  },
+  {
+   "start": 5.66,
+   "end": 6.06,
+   "word": "sisa"
+  },
+  {
+   "start": 6.06,
+   "end": 6.24,
+   "word": "uang"
+  },
+  {
+   "start": 6.24,
+   "end": 6.48,
+   "word": "makan."
+  },
+  {
+   "start": 6.84,
+   "end": 7.02,
+   "word": "Tiga"
+  },
+  {
+   "start": 7.02,
+   "end": 7.24,
+   "word": "hari"
+  },
+  {
+   "start": 7.24,
+   "end": 7.4,
+   "word": "lagi"
+  },
+  {
+   "start": 7.4,
+   "end": 7.82,
+   "word": "gajian,"
+  },
+  {
+   "start": 8.04,
+   "end": 8.38,
+   "word": "dompetnya"
+  },
+  {
+   "start": 8.38,
+   "end": 8.64,
+   "word": "tinggal"
+  },
+  {
+   "start": 8.64,
+   "end": 8.9,
+   "word": "20"
+  },
+  {
+   "start": 8.9,
+   "end": 9.32,
+   "word": "ribu."
+  },
+  {
+   "start": 9.52,
+   "end": 9.92,
+   "word": "Padahal"
+  },
+  {
+   "start": 9.92,
+   "end": 10.24,
+   "word": "Kemnaker"
+  },
+  {
+   "start": 10.24,
+   "end": 10.5,
+   "word": "bilang,"
+  },
+  {
+   "start": 10.84,
+   "end": 11.02,
+   "word": "ada"
+  },
+  {
+   "start": 11.02,
+   "end": 12.06,
+   "word": "159"
+  },
+  {
+   "start": 12.06,
+   "end": 12.54,
+   "word": "pekerjaan"
+  },
+  {
+   "start": 12.54,
+   "end": 12.88,
+   "word": "kritis"
+  },
+  {
+   "start": 12.88,
+   "end": 12.98,
+   "word": "yang"
+  },
+  {
+   "start": 12.98,
+   "end": 13.28,
+   "word": "kekurangan"
+  },
+  {
+   "start": 13.28,
+   "end": 13.52,
+   "word": "orang."
+  },
+  {
+   "start": 13.94,
+   "end": 14.28,
+   "word": "Teknisi"
+  },
+  {
+   "start": 14.28,
+   "end": 14.5,
+   "word": "mesin"
+  },
+  {
+   "start": 14.5,
+   "end": 14.68,
+   "word": "seperti"
+  },
+  {
+   "start": 14.68,
+   "end": 14.98,
+   "word": "Raka,"
+  },
+  {
+   "start": 15.24,
+   "end": 15.62,
+   "word": "termasuk"
+  },
+  {
+   "start": 15.62,
+   "end": 15.74,
+   "word": "yang"
+  },
+  {
+   "start": 15.74,
+   "end": 16.02,
+   "word": "dicari"
+  },
+  {
+   "start": 16.02,
+   "end": 16.34,
+   "word": "industri"
+  },
+  {
+   "start": 16.34,
+   "end": 16.9,
+   "word": "hilirisasi."
+  },
+  {
+   "start": 17.3,
+   "end": 17.62,
+   "word": "Tapi"
+  },
+  {
+   "start": 17.62,
+   "end": 17.96,
+   "word": "dicari"
+  },
+  {
+   "start": 17.96,
+   "end": 18.16,
+   "word": "bukan"
+  },
+  {
+   "start": 18.16,
+   "end": 18.5,
+   "word": "berarti"
+  },
+  {
+   "start": 18.5,
+   "end": 18.74,
+   "word": "langsung"
+  },
+  {
+   "start": 18.74,
+   "end": 19.26,
+   "word": "sejahtera."
+  },
+  {
+   "start": 19.52,
+   "end": 19.92,
+   "word": "Raka"
+  },
+  {
+   "start": 19.92,
+   "end": 20.24,
+   "word": "berani"
+  },
+  {
+   "start": 20.24,
+   "end": 20.58,
+   "word": "bicara,"
+  },
+  {
+   "start": 20.94,
+   "end": 21.06,
+   "word": "ia"
+  },
+  {
+   "start": 21.06,
+   "end": 21.3,
+   "word": "minta"
+  },
+  {
+   "start": 21.3,
+   "end": 21.72,
+   "word": "pelatihan"
+  },
+  {
+   "start": 21.72,
+   "end": 22.28,
+   "word": "sertifikasi"
+  },
+  {
+   "start": 22.28,
+   "end": 22.42,
+   "word": "dan"
+  },
+  {
+   "start": 22.42,
+   "end": 22.7,
+   "word": "tunjangan"
+  },
+  {
+   "start": 22.7,
+   "end": 22.96,
+   "word": "makan"
+  },
+  {
+   "start": 22.96,
+   "end": 23.42,
+   "word": "bukan"
+  },
+  {
+   "start": 23.42,
+   "end": 23.74,
+   "word": "sekadar"
+  },
+  {
+   "start": 23.74,
+   "end": 24.08,
+   "word": "lembur."
+  },
+  {
+   "start": 24.4,
+   "end": 24.72,
+   "word": "Manajemen"
+  },
+  {
+   "start": 24.72,
+   "end": 25.18,
+   "word": "setuju,"
+  },
+  {
+   "start": 25.52,
+   "end": 25.72,
+   "word": "bulan"
+  },
+  {
+   "start": 25.72,
+   "end": 26.16,
+   "word": "berikutnya"
+  },
+  {
+   "start": 26.16,
+   "end": 26.54,
+   "word": "Raka"
+  },
+  {
+   "start": 26.54,
+   "end": 26.74,
+   "word": "naik"
+  },
+  {
+   "start": 26.74,
+   "end": 27.02,
+   "word": "level,"
+  },
+  {
+   "start": 27.36,
+   "end": 27.58,
+   "word": "kupon"
+  },
+  {
+   "start": 27.58,
+   "end": 27.8,
+   "word": "makan"
+  },
+  {
+   "start": 27.8,
+   "end": 28.2,
+   "word": "kembali"
+  },
+  {
+   "start": 28.2,
+   "end": 28.46,
+   "word": "penuh."
+  },
+  {
+   "start": 28.46,
+   "end": 29.1,
+   "word": "Lauknya"
+  },
+  {
+   "start": 29.1,
+   "end": 29.32,
+   "word": "utuh"
+  },
+  {
+   "start": 29.32,
+   "end": 29.56,
+   "word": "lagi."
+  },
+  {
+   "start": 29.9,
+   "end": 30.26,
+   "word": "Kadang"
+  },
+  {
+   "start": 30.26,
+   "end": 30.56,
+   "word": "kemenangan"
+  },
+  {
+   "start": 30.56,
+   "end": 30.94,
+   "word": "pekerja"
+  },
+  {
+   "start": 30.94,
+   "end": 31.26,
+   "word": "dimulai"
+  },
+  {
+   "start": 31.26,
+   "end": 31.4,
+   "word": "dari"
+  },
+  {
+   "start": 31.4,
+   "end": 31.64,
+   "word": "berani"
+  },
+  {
+   "start": 31.64,
+   "end": 32.0,
+   "word": "menghitung,"
+  },
+  {
+   "start": 32.24,
+   "end": 32.52,
+   "word": "lalu"
+  },
+  {
+   "start": 32.52,
+   "end": 32.74,
+   "word": "berani"
+  },
+  {
+   "start": 32.74,
+   "end": 33.06,
+   "word": "bicara."
+  },
+  {
+   "start": 33.4,
+   "end": 33.86,
+   "word": "Setiap"
+  },
+  {
+   "start": 33.86,
+   "end": 34.22,
+   "word": "pekerja"
+  },
+  {
+   "start": 34.22,
+   "end": 34.52,
+   "word": "punya"
+  },
+  {
+   "start": 34.52,
+   "end": 34.86,
+   "word": "cerita."
+  }
+ ]
+}
