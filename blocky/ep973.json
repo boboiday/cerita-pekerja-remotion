@@ -1,0 +1,407 @@
+{
+ "ep": 973,
+ "set": "laundry",
+ "sign": "LAUNDRY BERKAH",
+ "story_prop": "ring",
+ "cast": [
+  {
+   "name": "Dina",
+   "skin": "#c98a5a",
+   "shirt": "#0f766e",
+   "pants": "#263238",
+   "shoes": "#111111",
+   "hair": "#173f67",
+   "hairStyle": "hijab",
+   "hijabCol": "#f59e0b",
+   "accessory": "glasses",
+   "outfit": "apron",
+   "height": 1.0
+  },
+  {
+   "name": "Beni",
+   "skin": "#a96b3f",
+   "shirt": "#dc2626",
+   "pants": "#3d405b",
+   "shoes": "#ffffff",
+   "hair": "#141414",
+   "hairStyle": "spiky",
+   "outfit": "stripes",
+   "height": 1.06
+  },
+  {
+   "name": "Bu Ratna",
+   "skin": "#ecc09b",
+   "shirt": "#7c3aed",
+   "pants": "#263238",
+   "shoes": "#111111",
+   "hair": "#2b2118",
+   "hairStyle": "bun",
+   "accessory": "earrings",
+   "outfit": "batik",
+   "height": 0.94
+  }
+ ],
+ "sky": "#fde68a",
+ "wall": "#fef3c7",
+ "floor": "#134e4a",
+ "accent": "#dc2626",
+ "signCol": "#7c2d12",
+ "cards": [],
+ "shots": [
+  {
+   "type": "conflict",
+   "w": 1.62,
+   "moods": [
+    "firm",
+    "shock",
+    "calm"
+   ],
+   "focus": 0,
+   "other": 1,
+   "narration": true,
+   "gesture": "point",
+   "gesture_on": 0,
+   "prop": "washing_machine",
+   "zoom_punch": {
+    "at": 0.35,
+    "zoom": 1.6,
+    "mode": "impact"
+   }
+  },
+  {
+   "type": "reaction_cu",
+   "w": 1.44,
+   "moods": [
+    "firm",
+    "confused",
+    "calm"
+   ],
+   "focus": 1,
+   "other": 0,
+   "narration": true,
+   "gesture": "shrug",
+   "gesture_on": 1,
+   "prop": "basket"
+  },
+  {
+   "type": "prop_cu",
+   "w": 1.44,
+   "moods": [
+    "firm",
+    "shock",
+    "worried"
+   ],
+   "focus": 0,
+   "other": 1,
+   "narration": true,
+   "prop": "ring"
+  },
+  {
+   "type": "prop_wide",
+   "w": 2.5,
+   "moods": [
+    "firm",
+    "confused",
+    "worried"
+   ],
+   "focus": 0,
+   "other": 1,
+   "narration": true,
+   "gesture": "hold",
+   "gesture_on": 0,
+   "prop": "basket"
+  },
+  {
+   "type": "prop_cu",
+   "w": 1.2,
+   "moods": [
+    "happy",
+    "shock",
+    "happy"
+   ],
+   "focus": 0,
+   "other": 2,
+   "narration": true,
+   "prop": "ring",
+   "zoom_punch": {
+    "at": 0.35,
+    "zoom": 1.5,
+    "mode": "impact"
+   }
+  },
+  {
+   "type": "reverse_shot",
+   "w": 2.18,
+   "moods": [
+    "calm",
+    "calm",
+    "sad"
+   ],
+   "focus": 2,
+   "other": 0,
+   "narration": true,
+   "gesture": "cover_mouth",
+   "gesture_on": 2,
+   "prop": "ring"
+  },
+  {
+   "type": "group_reaction",
+   "w": 2.35,
+   "moods": [
+    "proud",
+    "happy",
+    "happy"
+   ],
+   "focus": 0,
+   "other": 1,
+   "narration": true,
+   "gesture": "point",
+   "gesture_on": 0,
+   "prop": "washing_machine"
+  },
+  {
+   "type": "closing",
+   "w": 1.47,
+   "moods": [
+    "happy",
+    "happy",
+    "happy"
+   ],
+   "focus": 0,
+   "other": 2,
+   "narration": true,
+   "gesture": "wave",
+   "gesture_on": 0,
+   "prop": "ring"
+  }
+ ],
+ "fix": {},
+ "dur": 14.2,
+ "wordsData": [
+  {
+   "start": 0.0,
+   "end": 0.18,
+   "word": "Berhenti!"
+  },
+  {
+   "start": 0.34,
+   "end": 0.58,
+   "word": "Seragam"
+  },
+  {
+   "start": 0.58,
+   "end": 0.72,
+   "word": "itu"
+  },
+  {
+   "start": 0.72,
+   "end": 0.88,
+   "word": "jangan"
+  },
+  {
+   "start": 0.88,
+   "end": 1.06,
+   "word": "masuk"
+  },
+  {
+   "start": 1.06,
+   "end": 1.3,
+   "word": "mesin"
+  },
+  {
+   "start": 1.3,
+   "end": 1.56,
+   "word": "tiga!"
+  },
+  {
+   "start": 1.68,
+   "end": 2.02,
+   "word": "Kenapa?"
+  },
+  {
+   "start": 2.18,
+   "end": 2.42,
+   "word": "Antrean"
+  },
+  {
+   "start": 2.42,
+   "end": 2.6,
+   "word": "sudah"
+  },
+  {
+   "start": 2.6,
+   "end": 3.0,
+   "word": "panjang!"
+  },
+  {
+   "start": 3.12,
+   "end": 3.24,
+   "word": "Di"
+  },
+  {
+   "start": 3.24,
+   "end": 3.4,
+   "word": "saku"
+  },
+  {
+   "start": 3.4,
+   "end": 3.58,
+   "word": "itu"
+  },
+  {
+   "start": 3.58,
+   "end": 3.76,
+   "word": "ada"
+  },
+  {
+   "start": 3.76,
+   "end": 4.04,
+   "word": "cincin"
+  },
+  {
+   "start": 4.04,
+   "end": 4.44,
+   "word": "pelanggan."
+  },
+  {
+   "start": 4.56,
+   "end": 4.76,
+   "word": "Dina"
+  },
+  {
+   "start": 4.76,
+   "end": 5.14,
+   "word": "membongkar"
+  },
+  {
+   "start": 5.14,
+   "end": 5.46,
+   "word": "keranjang."
+  },
+  {
+   "start": 5.62,
+   "end": 5.96,
+   "word": "Satu,"
+  },
+  {
+   "start": 6.06,
+   "end": 6.3,
+   "word": "dua,"
+  },
+  {
+   "start": 6.36,
+   "end": 6.62,
+   "word": "tiga"
+  },
+  {
+   "start": 6.62,
+   "end": 6.96,
+   "word": "kantong."
+  },
+  {
+   "start": 7.02,
+   "end": 7.3,
+   "word": "Cincinnya"
+  },
+  {
+   "start": 7.3,
+   "end": 7.6,
+   "word": "ketemu,"
+  },
+  {
+   "start": 7.72,
+   "end": 7.94,
+   "word": "masih"
+  },
+  {
+   "start": 7.94,
+   "end": 8.16,
+   "word": "utuh."
+  },
+  {
+   "start": 8.24,
+   "end": 8.52,
+   "word": "Pelanggan"
+  },
+  {
+   "start": 8.52,
+   "end": 8.96,
+   "word": "menangis."
+  },
+  {
+   "start": 9.04,
+   "end": 9.24,
+   "word": "Itu"
+  },
+  {
+   "start": 9.24,
+   "end": 9.62,
+   "word": "cincin"
+  },
+  {
+   "start": 9.62,
+   "end": 9.96,
+   "word": "almarhum"
+  },
+  {
+   "start": 9.96,
+   "end": 10.3,
+   "word": "ibunya."
+  },
+  {
+   "start": 10.46,
+   "end": 10.7,
+   "word": "Sejak"
+  },
+  {
+   "start": 10.7,
+   "end": 10.84,
+   "word": "hari"
+  },
+  {
+   "start": 10.84,
+   "end": 11.08,
+   "word": "itu,"
+  },
+  {
+   "start": 11.26,
+   "end": 11.48,
+   "word": "semua"
+  },
+  {
+   "start": 11.48,
+   "end": 11.84,
+   "word": "saku"
+  },
+  {
+   "start": 11.84,
+   "end": 12.28,
+   "word": "wajib"
+  },
+  {
+   "start": 12.28,
+   "end": 12.68,
+   "word": "diperiksa."
+  },
+  {
+   "start": 12.78,
+   "end": 13.1,
+   "word": "Setiap"
+  },
+  {
+   "start": 13.1,
+   "end": 13.44,
+   "word": "pekerja"
+  },
+  {
+   "start": 13.44,
+   "end": 13.68,
+   "word": "punya"
+  },
+  {
+   "start": 13.68,
+   "end": 14.0,
+   "word": "cerita."
+  }
+ ]
+}
