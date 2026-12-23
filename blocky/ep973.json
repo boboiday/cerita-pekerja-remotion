@@ -64,7 +64,7 @@
    "prop": "washing_machine",
    "zoom_punch": {
     "at": 0.35,
-    "zoom": 1.6,
+    "zoom": 1.4,
     "mode": "impact"
    }
   },
@@ -145,7 +145,7 @@
    "prop": "ring"
   },
   {
-   "type": "group_reaction",
+   "type": "establishing",
    "w": 2.35,
    "moods": [
     "proud",
