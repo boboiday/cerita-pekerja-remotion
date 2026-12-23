@@ -99,7 +99,7 @@
    "prop": "trophy",
    "zoom_punch": {
     "at": 0.7,
-    "zoom": 2.2,
+    "zoom": 1.8,
     "mode": "impact"
    }
   },
@@ -149,7 +149,7 @@
    "prop": "trophy",
    "zoom_punch": {
     "at": 0.8,
-    "zoom": 2.0,
+    "zoom": 1.8,
     "mode": "rebound"
    }
   },

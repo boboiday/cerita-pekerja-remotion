@@ -1845,7 +1845,7 @@ function zoomPunchSpec(s) {
   const z = s && s.zoom_punch;
   if (!z) return null;
   const o = z === true ? {} : z;
-  return { at: o.at ?? .8, zoom: o.zoom ?? 2.2, mode: o.mode || 'rebound' };
+  return { at: o.at ?? .8, zoom: o.zoom ?? 1.9, mode: o.mode || 'rebound' };
 }
 function zoomPunchAt(s, lt) { // faktor zoom pada lt detik sejak shot mulai
   const sp = zoomPunchSpec(s);
