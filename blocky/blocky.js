@@ -1459,7 +1459,7 @@ const gallonProp = mkProp(g => { // galon air
     c.fillStyle = '#b71c1c'; c.font = '900 52px Arial, sans-serif';
     c.fillText('TIDAK DIJUAL', w / 2, 252);
   });
-  panel(g, 0, .98, .64, .92, .54, shiftMalamTag);
+  panel(g, 0, 1.18, .7, .92, .54, shiftMalamTag);
 });
 const fanProp = mkProp(g => { // kipas angin berdiri
   cyl(g, 0, .12, 0, .55, .2, '#4361ee');

@@ -44,9 +44,9 @@
    "boss": false
   }
  ],
- "sky": "#16213e",
- "wall": "#ffe9c9",
- "floor": "#c98a5a",
+ "sky": "#101a33",
+ "wall": "#2e4468",
+ "floor": "#b07a4a",
  "accent": "#b71c1c",
  "signCol": "#7f1d1d",
  "cards": [
@@ -151,7 +151,7 @@
    "gesture_on": 0
   },
   {
-   "type": "walk_in",
+   "type": "depth_shot",
    "w": 1.632,
    "moods": [
     "calm",
@@ -208,7 +208,7 @@
    "gesture_on": 1
   },
   {
-   "type": "walk_in",
+   "type": "two_shot",
    "w": 1.246,
    "moods": [
     "calm",
@@ -254,15 +254,15 @@
    "type": "exit_walk",
    "w": 1.328,
    "moods": [
-    "proud",
     "happy",
-    "happy"
+    "happy",
+    "proud"
    ],
-   "focus": 0,
-   "other": 1,
+   "focus": 1,
+   "other": 0,
    "narration": true,
    "gesture": "wave",
-   "gesture_on": 0
+   "gesture_on": 1
   },
   {
    "type": "depth_shot",
@@ -279,7 +279,7 @@
    "gesture_on": 0
   },
   {
-   "type": "reverse_shot",
+   "type": "foreground_prop",
    "w": 2.5,
    "moods": [
     "sad",
@@ -287,19 +287,19 @@
     "calm"
    ],
    "focus": 0,
-   "other": 2,
+   "other": 1,
    "narration": true,
    "gesture": "hold",
    "gesture_on": 0,
    "prop": "gallon",
    "zoom_punch": {
     "at": 0.7,
-    "zoom": 1.6,
+    "zoom": 1.4,
     "mode": "rebound"
    }
   },
   {
-   "type": "ots_talk",
+   "type": "group",
    "w": 2.427,
    "moods": [
     "proud",
@@ -327,7 +327,7 @@
    "gesture_on": 0
   },
   {
-   "type": "group",
+   "type": "group_reaction",
    "w": 1.154,
    "moods": [
     "proud",
