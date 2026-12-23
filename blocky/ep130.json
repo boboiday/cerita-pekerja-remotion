@@ -134,7 +134,12 @@
    "focus": 0,
    "other": 1,
    "narration": true,
-   "prop": "gallon"
+   "prop": "gallon",
+   "zoom_punch": {
+    "at": 0.5,
+    "zoom": 1.4,
+    "mode": "rebound"
+   }
   },
   {
    "type": "two_shot",
@@ -279,7 +284,7 @@
    "gesture_on": 0
   },
   {
-   "type": "foreground_prop",
+   "type": "reverse_shot",
    "w": 2.5,
    "moods": [
     "sad",
@@ -287,16 +292,11 @@
     "calm"
    ],
    "focus": 0,
-   "other": 1,
+   "other": 2,
    "narration": true,
    "gesture": "hold",
    "gesture_on": 0,
-   "prop": "gallon",
-   "zoom_punch": {
-    "at": 0.7,
-    "zoom": 1.4,
-    "mode": "rebound"
-   }
+   "prop": "gallon"
   },
   {
    "type": "group",
