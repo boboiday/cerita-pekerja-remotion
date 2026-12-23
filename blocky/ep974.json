@@ -61,12 +61,7 @@
    "narration": true,
    "prop": "wallet",
    "gesture": "point",
-   "gesture_on": 0,
-   "zoom_punch": {
-    "at": 0.35,
-    "zoom": 1.4,
-    "mode": "impact"
-   }
+   "gesture_on": 0
   },
   {
    "type": "establishing",
@@ -120,7 +115,7 @@
    "focus": 0,
    "other": 1,
    "narration": true,
-   "prop": "id_card"
+   "prop": "wallet"
   },
   {
    "type": "prop_wide",
@@ -138,7 +133,7 @@
    "gesture_on": 0
   },
   {
-   "type": "track_walk",
+   "type": "depth_shot",
    "w": 0.96,
    "moods": [
     "firm",
@@ -235,7 +230,7 @@
    "other": 0,
    "narration": true,
    "prop": "wallet",
-   "gesture": "scratch_head",
+   "gesture": "shrug",
    "gesture_on": 1
   },
   {
@@ -272,7 +267,7 @@
    "gesture_on": 1
   },
   {
-   "type": "ots_talk",
+   "type": "two_shot",
    "w": 2.04,
    "moods": [
     "happy",
