@@ -36,8 +36,9 @@
    "pants": "#263238",
    "shoes": "#ff4757",
    "hair": "#2b2118",
-   "hairStyle": "ponytail",
-   "height": 0.88
+   "hairStyle": "bun",
+   "height": 0.88,
+   "accessory": "earrings"
   }
  ],
  "sky": "#dbeafe",
@@ -49,25 +50,25 @@
   [
    "CRANE-RISE REVEAL",
    0.14,
-   0.27,
+   0.28,
    "#ffd166"
   ],
   [
    "CRASH-ZOOM PUNCH",
-   0.41,
-   0.53,
+   0.3,
+   0.4,
    "#ff8fab"
   ],
   [
-   "OVERHEAD + SUNYI",
-   0.54,
-   0.68,
+   "RHYTHM INTERRUPT",
+   0.42,
+   0.56,
    "#7bf1a8"
   ],
   [
    "HIDDEN CUT REVERSE",
-   0.7,
-   0.84,
+   0.71,
+   0.85,
    "#9fd8ff"
   ]
  ],
@@ -81,9 +82,9 @@
     "calm"
    ],
    "focus": 0,
-   "other": 1,
+   "other": 2,
    "narration": true,
-   "gesture": "hands_hips",
+   "gesture": "point",
    "gesture_on": 0,
    "prop": "trophy"
   },
@@ -116,7 +117,7 @@
    "prop": "trophy"
   },
   {
-   "type": "high_angle",
+   "type": "prop_wide",
    "w": 3.4,
    "moods": [
     "tired",
