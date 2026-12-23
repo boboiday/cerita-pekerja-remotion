@@ -49,7 +49,7 @@
  "cards": [],
  "shots": [
   {
-   "type": "conflict",
+   "type": "two_shot",
    "w": 2.54,
    "moods": [
     "firm",
@@ -133,7 +133,7 @@
    "gesture_on": 0
   },
   {
-   "type": "depth_shot",
+   "type": "exit_walk",
    "w": 0.96,
    "moods": [
     "firm",
@@ -146,7 +146,7 @@
    "prop": "wallet"
   },
   {
-   "type": "depth_shot",
+   "type": "walk_in",
    "w": 1.44,
    "moods": [
     "firm",
@@ -219,7 +219,7 @@
    "gesture_on": 1
   },
   {
-   "type": "reverse_shot",
+   "type": "prop_wide",
    "w": 2.5,
    "moods": [
     "calm",
