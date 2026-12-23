@@ -1,0 +1,975 @@
+{
+ "ep": 974,
+ "set": "parking",
+ "sign": "NIGHT PARKING",
+ "story_prop": "wallet",
+ "night": true,
+ "sky": "#16283f",
+ "wall": "#1e3a5f",
+ "floor": "#334155",
+ "accent": "#f59e0b",
+ "signCol": "#0f2a44",
+ "cast": [
+  {
+   "name": "Maya",
+   "skin": "#c98a5a",
+   "shirt": "#0f766e",
+   "pants": "#263238",
+   "shoes": "#111111",
+   "hair": "#173f67",
+   "hairStyle": "hijab",
+   "hijabCol": "#f59e0b",
+   "outfit": "safety",
+   "height": 1.0
+  },
+  {
+   "name": "Daniel",
+   "skin": "#ecc09b",
+   "shirt": "#dc2626",
+   "pants": "#3d405b",
+   "shoes": "#ffffff",
+   "hair": "#2b2118",
+   "hairStyle": "curly",
+   "accessory": "glasses",
+   "outfit": "stripes",
+   "height": 1.08
+  },
+  {
+   "name": "Sam",
+   "skin": "#a96b3f",
+   "shirt": "#4361ee",
+   "pants": "#263238",
+   "shoes": "#111111",
+   "hair": "#141414",
+   "hairStyle": "bald",
+   "accessory": "beard",
+   "height": 0.95
+  }
+ ],
+ "cards": [],
+ "shots": [
+  {
+   "type": "conflict",
+   "w": 2.54,
+   "moods": [
+    "firm",
+    "shock",
+    "calm"
+   ],
+   "focus": 0,
+   "other": 1,
+   "narration": true,
+   "prop": "wallet",
+   "gesture": "point",
+   "gesture_on": 0,
+   "zoom_punch": {
+    "at": 0.35,
+    "zoom": 1.4,
+    "mode": "impact"
+   }
+  },
+  {
+   "type": "establishing",
+   "w": 1.94,
+   "moods": [
+    "proud",
+    "worried",
+    "calm"
+   ],
+   "focus": 0,
+   "other": 1,
+   "narration": true,
+   "prop": "wallet"
+  },
+  {
+   "type": "prop_wide",
+   "w": 2.04,
+   "moods": [
+    "firm",
+    "worried",
+    "calm"
+   ],
+   "focus": 1,
+   "other": 0,
+   "narration": true,
+   "prop": "wallet",
+   "gesture": "hold",
+   "gesture_on": 1
+  },
+  {
+   "type": "prop_cu",
+   "w": 1.46,
+   "moods": [
+    "shock",
+    "worried",
+    "calm"
+   ],
+   "focus": 0,
+   "other": 1,
+   "narration": true,
+   "prop": "cash"
+  },
+  {
+   "type": "prop_cu",
+   "w": 1.34,
+   "moods": [
+    "think",
+    "worried",
+    "calm"
+   ],
+   "focus": 0,
+   "other": 1,
+   "narration": true,
+   "prop": "id_card"
+  },
+  {
+   "type": "prop_wide",
+   "w": 1.04,
+   "moods": [
+    "sad",
+    "worried",
+    "calm"
+   ],
+   "focus": 0,
+   "other": 1,
+   "narration": true,
+   "prop": "photo_frame",
+   "gesture": "hold",
+   "gesture_on": 0
+  },
+  {
+   "type": "track_walk",
+   "w": 0.96,
+   "moods": [
+    "firm",
+    "worried",
+    "shock"
+   ],
+   "focus": 1,
+   "other": 0,
+   "narration": true,
+   "prop": "wallet"
+  },
+  {
+   "type": "depth_shot",
+   "w": 1.44,
+   "moods": [
+    "firm",
+    "worried",
+    "shock"
+   ],
+   "focus": 0,
+   "other": 1,
+   "narration": true,
+   "prop": "wallet",
+   "gesture": "point",
+   "gesture_on": 0
+  },
+  {
+   "type": "prop_wide",
+   "w": 1.24,
+   "moods": [
+    "firm",
+    "tired",
+    "calm"
+   ],
+   "focus": 0,
+   "other": 1,
+   "narration": true,
+   "prop": "motorcycle"
+  },
+  {
+   "type": "conflict",
+   "w": 1.6,
+   "moods": [
+    "firm",
+    "shock",
+    "calm"
+   ],
+   "focus": 0,
+   "other": 1,
+   "narration": true,
+   "prop": "id_card",
+   "gesture": "point",
+   "gesture_on": 0
+  },
+  {
+   "type": "shock_cu",
+   "w": 1.94,
+   "moods": [
+    "firm",
+    "shock",
+    "calm"
+   ],
+   "focus": 1,
+   "other": 0,
+   "narration": true,
+   "prop": "id_card",
+   "gesture": "cover_mouth",
+   "gesture_on": 1
+  },
+  {
+   "type": "two_shot",
+   "w": 1.02,
+   "moods": [
+    "calm",
+    "sad",
+    "calm"
+   ],
+   "focus": 1,
+   "other": 0,
+   "narration": true,
+   "prop": "wallet",
+   "gesture": "shrug",
+   "gesture_on": 1
+  },
+  {
+   "type": "reverse_shot",
+   "w": 2.5,
+   "moods": [
+    "calm",
+    "sad",
+    "calm"
+   ],
+   "focus": 1,
+   "other": 0,
+   "narration": true,
+   "prop": "wallet",
+   "gesture": "scratch_head",
+   "gesture_on": 1
+  },
+  {
+   "type": "prop_cu",
+   "w": 2.2,
+   "moods": [
+    "worried",
+    "sad",
+    "calm"
+   ],
+   "focus": 0,
+   "other": 1,
+   "narration": true,
+   "prop": "cash",
+   "zoom_punch": {
+    "at": 0.4,
+    "zoom": 1.5,
+    "mode": "impact"
+   }
+  },
+  {
+   "type": "two_shot",
+   "w": 1.7,
+   "moods": [
+    "calm",
+    "happy",
+    "calm"
+   ],
+   "focus": 1,
+   "other": 0,
+   "narration": true,
+   "prop": "cash",
+   "gesture": "hold",
+   "gesture_on": 1
+  },
+  {
+   "type": "ots_talk",
+   "w": 2.04,
+   "moods": [
+    "happy",
+    "happy",
+    "calm"
+   ],
+   "focus": 0,
+   "other": 1,
+   "narration": true,
+   "prop": "wallet",
+   "gesture": "hands_hips",
+   "gesture_on": 0
+  },
+  {
+   "type": "walk_in",
+   "w": 1.56,
+   "moods": [
+    "happy",
+    "happy",
+    "happy"
+   ],
+   "focus": 1,
+   "other": 0,
+   "narration": true,
+   "prop": "mug",
+   "gesture": "hold",
+   "gesture_on": 1
+  },
+  {
+   "type": "prop_cu",
+   "w": 1.32,
+   "moods": [
+    "happy",
+    "happy",
+    "happy"
+   ],
+   "focus": 1,
+   "other": 0,
+   "narration": true,
+   "prop": "mug"
+  },
+  {
+   "type": "group",
+   "w": 2.46,
+   "moods": [
+    "happy",
+    "happy",
+    "happy"
+   ],
+   "focus": 1,
+   "other": 0,
+   "narration": true,
+   "prop": "mug",
+   "gesture": "hold",
+   "gesture_on": 1
+  },
+  {
+   "type": "closing",
+   "w": 1.32,
+   "moods": [
+    "happy",
+    "happy",
+    "happy"
+   ],
+   "focus": 0,
+   "other": 1,
+   "narration": true,
+   "prop": "mug",
+   "gesture": "wave",
+   "gesture_on": 0
+  }
+ ],
+ "fix": {},
+ "dur": 33.66,
+ "wordsData": [
+  {
+   "start": 0.0,
+   "end": 0.6,
+   "word": "Stop!"
+  },
+  {
+   "start": 0.9,
+   "end": 1.1,
+   "word": "that"
+  },
+  {
+   "start": 1.1,
+   "end": 1.42,
+   "word": "wallet"
+  },
+  {
+   "start": 1.42,
+   "end": 1.68,
+   "word": "is"
+  },
+  {
+   "start": 1.68,
+   "end": 1.9,
+   "word": "not"
+  },
+  {
+   "start": 1.9,
+   "end": 2.24,
+   "word": "yours."
+  },
+  {
+   "start": 2.54,
+   "end": 2.92,
+   "word": "Maya,"
+  },
+  {
+   "start": 3.2,
+   "end": 3.28,
+   "word": "the"
+  },
+  {
+   "start": 3.28,
+   "end": 3.48,
+   "word": "night"
+  },
+  {
+   "start": 3.48,
+   "end": 3.84,
+   "word": "parking"
+  },
+  {
+   "start": 3.84,
+   "end": 4.26,
+   "word": "attendant,"
+  },
+  {
+   "start": 4.48,
+   "end": 4.66,
+   "word": "saw"
+  },
+  {
+   "start": 4.66,
+   "end": 4.82,
+   "word": "a"
+  },
+  {
+   "start": 4.82,
+   "end": 4.94,
+   "word": "man"
+  },
+  {
+   "start": 4.94,
+   "end": 5.2,
+   "word": "grab"
+  },
+  {
+   "start": 5.2,
+   "end": 5.38,
+   "word": "it"
+  },
+  {
+   "start": 5.38,
+   "end": 5.54,
+   "word": "from"
+  },
+  {
+   "start": 5.54,
+   "end": 5.66,
+   "word": "the"
+  },
+  {
+   "start": 5.66,
+   "end": 5.84,
+   "word": "wet"
+  },
+  {
+   "start": 5.84,
+   "end": 6.22,
+   "word": "ground."
+  },
+  {
+   "start": 6.52,
+   "end": 7.0,
+   "word": "Inside:"
+  },
+  {
+   "start": 7.3,
+   "end": 7.4,
+   "word": "rent"
+  },
+  {
+   "start": 7.4,
+   "end": 7.68,
+   "word": "money,"
+  },
+  {
+   "start": 7.98,
+   "end": 8.06,
+   "word": "an"
+  },
+  {
+   "start": 8.06,
+   "end": 8.24,
+   "word": "ID"
+  },
+  {
+   "start": 8.24,
+   "end": 8.58,
+   "word": "card,"
+  },
+  {
+   "start": 8.86,
+   "end": 8.98,
+   "word": "and"
+  },
+  {
+   "start": 8.98,
+   "end": 9.08,
+   "word": "a"
+  },
+  {
+   "start": 9.08,
+   "end": 9.32,
+   "word": "photo"
+  },
+  {
+   "start": 9.32,
+   "end": 9.56,
+   "word": "of"
+  },
+  {
+   "start": 9.56,
+   "end": 9.76,
+   "word": "two"
+  },
+  {
+   "start": 9.76,
+   "end": 10.06,
+   "word": "kids."
+  },
+  {
+   "start": 10.36,
+   "end": 10.54,
+   "word": "The"
+  },
+  {
+   "start": 10.54,
+   "end": 10.74,
+   "word": "man"
+  },
+  {
+   "start": 10.74,
+   "end": 11.02,
+   "word": "ran."
+  },
+  {
+   "start": 11.32,
+   "end": 11.62,
+   "word": "Maya"
+  },
+  {
+   "start": 11.62,
+   "end": 11.96,
+   "word": "chased"
+  },
+  {
+   "start": 11.96,
+   "end": 12.16,
+   "word": "him"
+  },
+  {
+   "start": 12.16,
+   "end": 12.4,
+   "word": "past"
+  },
+  {
+   "start": 12.4,
+   "end": 12.76,
+   "word": "twelve"
+  },
+  {
+   "start": 12.76,
+   "end": 13.14,
+   "word": "sleeping"
+  },
+  {
+   "start": 13.14,
+   "end": 13.7,
+   "word": "motorcycles."
+  },
+  {
+   "start": 14.0,
+   "end": 14.24,
+   "word": "Check"
+  },
+  {
+   "start": 14.24,
+   "end": 14.4,
+   "word": "the"
+  },
+  {
+   "start": 14.4,
+   "end": 14.72,
+   "word": "name,"
+  },
+  {
+   "start": 14.9,
+   "end": 15.04,
+   "word": "she"
+  },
+  {
+   "start": 15.04,
+   "end": 15.3,
+   "word": "shouted."
+  },
+  {
+   "start": 15.6,
+   "end": 15.74,
+   "word": "He"
+  },
+  {
+   "start": 15.74,
+   "end": 16.0,
+   "word": "froze."
+  },
+  {
+   "start": 16.3,
+   "end": 16.44,
+   "word": "The"
+  },
+  {
+   "start": 16.44,
+   "end": 16.62,
+   "word": "ID"
+  },
+  {
+   "start": 16.62,
+   "end": 16.94,
+   "word": "said"
+  },
+  {
+   "start": 16.94,
+   "end": 17.24,
+   "word": "Daniel."
+  },
+  {
+   "start": 17.54,
+   "end": 17.64,
+   "word": "His"
+  },
+  {
+   "start": 17.64,
+   "end": 17.86,
+   "word": "name"
+  },
+  {
+   "start": 17.86,
+   "end": 18.0,
+   "word": "was"
+  },
+  {
+   "start": 18.0,
+   "end": 18.26,
+   "word": "Daniel."
+  },
+  {
+   "start": 18.56,
+   "end": 18.74,
+   "word": "He"
+  },
+  {
+   "start": 18.74,
+   "end": 18.84,
+   "word": "had"
+  },
+  {
+   "start": 18.84,
+   "end": 19.08,
+   "word": "dropped"
+  },
+  {
+   "start": 19.08,
+   "end": 19.22,
+   "word": "it"
+  },
+  {
+   "start": 19.22,
+   "end": 19.34,
+   "word": "an"
+  },
+  {
+   "start": 19.34,
+   "end": 19.54,
+   "word": "hour"
+  },
+  {
+   "start": 19.54,
+   "end": 20.0,
+   "word": "earlier,"
+  },
+  {
+   "start": 20.16,
+   "end": 20.4,
+   "word": "searching"
+  },
+  {
+   "start": 20.4,
+   "end": 20.76,
+   "word": "everywhere."
+  },
+  {
+   "start": 21.06,
+   "end": 21.42,
+   "word": "Tomorrow,"
+  },
+  {
+   "start": 21.68,
+   "end": 21.8,
+   "word": "that"
+  },
+  {
+   "start": 21.8,
+   "end": 22.06,
+   "word": "money"
+  },
+  {
+   "start": 22.06,
+   "end": 22.3,
+   "word": "had"
+  },
+  {
+   "start": 22.3,
+   "end": 22.44,
+   "word": "to"
+  },
+  {
+   "start": 22.44,
+   "end": 22.58,
+   "word": "pay"
+  },
+  {
+   "start": 22.58,
+   "end": 22.74,
+   "word": "his"
+  },
+  {
+   "start": 22.74,
+   "end": 22.96,
+   "word": "rent."
+  },
+  {
+   "start": 23.26,
+   "end": 23.46,
+   "word": "He"
+  },
+  {
+   "start": 23.46,
+   "end": 23.66,
+   "word": "tried"
+  },
+  {
+   "start": 23.66,
+   "end": 23.78,
+   "word": "to"
+  },
+  {
+   "start": 23.78,
+   "end": 23.92,
+   "word": "give"
+  },
+  {
+   "start": 23.92,
+   "end": 24.18,
+   "word": "Maya"
+  },
+  {
+   "start": 24.18,
+   "end": 24.34,
+   "word": "a"
+  },
+  {
+   "start": 24.34,
+   "end": 24.66,
+   "word": "reward."
+  },
+  {
+   "start": 24.96,
+   "end": 25.16,
+   "word": "She"
+  },
+  {
+   "start": 25.16,
+   "end": 25.34,
+   "word": "shook"
+  },
+  {
+   "start": 25.34,
+   "end": 25.46,
+   "word": "her"
+  },
+  {
+   "start": 25.46,
+   "end": 25.68,
+   "word": "head."
+  },
+  {
+   "start": 25.68,
+   "end": 26.2,
+   "word": "Just"
+  },
+  {
+   "start": 26.2,
+   "end": 26.42,
+   "word": "drive"
+  },
+  {
+   "start": 26.42,
+   "end": 26.7,
+   "word": "safe."
+  },
+  {
+   "start": 27.0,
+   "end": 27.16,
+   "word": "The"
+  },
+  {
+   "start": 27.16,
+   "end": 27.36,
+   "word": "next"
+  },
+  {
+   "start": 27.36,
+   "end": 27.58,
+   "word": "night,"
+  },
+  {
+   "start": 27.74,
+   "end": 27.96,
+   "word": "Daniel"
+  },
+  {
+   "start": 27.96,
+   "end": 28.34,
+   "word": "returned"
+  },
+  {
+   "start": 28.34,
+   "end": 28.56,
+   "word": "with"
+  },
+  {
+   "start": 28.56,
+   "end": 28.76,
+   "word": "two"
+  },
+  {
+   "start": 28.76,
+   "end": 29.06,
+   "word": "hot"
+  },
+  {
+   "start": 29.06,
+   "end": 29.58,
+   "word": "coffees."
+  },
+  {
+   "start": 29.88,
+   "end": 30.02,
+   "word": "One"
+  },
+  {
+   "start": 30.02,
+   "end": 30.18,
+   "word": "for"
+  },
+  {
+   "start": 30.18,
+   "end": 30.42,
+   "word": "Maya,"
+  },
+  {
+   "start": 30.72,
+   "end": 30.86,
+   "word": "one"
+  },
+  {
+   "start": 30.86,
+   "end": 31.04,
+   "word": "for"
+  },
+  {
+   "start": 31.04,
+   "end": 31.28,
+   "word": "whoever"
+  },
+  {
+   "start": 31.28,
+   "end": 31.6,
+   "word": "needed"
+  },
+  {
+   "start": 31.6,
+   "end": 31.76,
+   "word": "it"
+  },
+  {
+   "start": 31.76,
+   "end": 32.04,
+   "word": "next."
+  },
+  {
+   "start": 32.34,
+   "end": 32.6,
+   "word": "Every"
+  },
+  {
+   "start": 32.6,
+   "end": 32.84,
+   "word": "worker"
+  },
+  {
+   "start": 32.84,
+   "end": 33.1,
+   "word": "has"
+  },
+  {
+   "start": 33.1,
+   "end": 33.2,
+   "word": "a"
+  },
+  {
+   "start": 33.2,
+   "end": 33.48,
+   "word": "story."
+  }
+ ],
+ "altCaptions": [
+  {
+   "start": 0,
+   "end": 2.54,
+   "text": "Berhenti! Dompet itu bukan milikmu!"
+  },
+  {
+   "start": 2.54,
+   "end": 6.52,
+   "text": "Maya, petugas parkir malam, melihat pria mengambilnya dari tanah basah."
+  },
+  {
+   "start": 6.52,
+   "end": 10.36,
+   "text": "Isinya: uang sewa, kartu identitas, dan foto dua anak."
+  },
+  {
+   "start": 10.36,
+   "end": 14.0,
+   "text": "Pria itu lari. Maya mengejarnya melewati dua belas motor yang tidur."
+  },
+  {
+   "start": 14.0,
+   "end": 15.6,
+   "text": "\"Periksa namanya!\" teriak Maya."
+  },
+  {
+   "start": 15.6,
+   "end": 18.56,
+   "text": "Dia membeku. Kartu itu bertuliskan Daniel. Namanya Daniel."
+  },
+  {
+   "start": 18.56,
+   "end": 21.06,
+   "text": "Dia menjatuhkannya sejam lalu, dan mencarinya ke mana-mana."
+  },
+  {
+   "start": 21.06,
+   "end": 23.26,
+   "text": "Besok, uang itu harus membayar sewanya."
+  },
+  {
+   "start": 23.26,
+   "end": 27.0,
+   "text": "Dia mencoba memberi imbalan. Maya menggeleng. \"Berkendaralah dengan aman.\""
+  },
+  {
+   "start": 27.0,
+   "end": 29.88,
+   "text": "Malam berikutnya, Daniel kembali dengan dua kopi panas."
+  },
+  {
+   "start": 29.88,
+   "end": 32.34,
+   "text": "Satu untuk Maya. Satu untuk siapa pun yang membutuhkannya."
+  },
+  {
+   "start": 32.34,
+   "end": 33.66,
+   "text": "Setiap pekerja punya cerita."
+  }
+ ],
+ "endBrand": "WORKER STORIES",
+ "endLines": [
+  "EVERY WORKER",
+  "HAS A STORY"
+ ],
+ "endSub": "SETIAP PEKERJA PUNYA CERITA"
+}
