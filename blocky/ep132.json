@@ -204,7 +204,7 @@
    "shade": true
   },
   {
-   "type": "high_angle",
+   "type": "climb_stop",
    "w": 1.392,
    "moods": [
     "sad",
@@ -253,7 +253,7 @@
    "prop": "harness_cu",
    "zoom_punch": {
     "at": 0.5,
-    "zoom": 1.5,
+    "zoom": 1.4,
     "mode": "impact"
    }
   },

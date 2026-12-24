@@ -1489,30 +1489,30 @@ const padlockProp = mkProp(g => { // gembok besar
 const ladderRedGeo = (g, harness) => { // EP132 tangga 9 anak, ke-7 MERAH tebal
   rbox(g, 0, .03, -.25, 3.1, .06, 2.6, '#2e4356', .02); // bayangan gelap di bawah tangga
   for (const s of [-1, 1]) {
-    rbox(g, s * .58, 2.2, 0, .17, 4.4, .17, '#ffb703', .04); // rel depan kuning
-    const back = rbox(g, s * .58, 2.05, -.95, .15, 4.1, .15, '#e85d04', .04);
+    rbox(g, s * .72, 2.2, 0, .18, 4.4, .18, '#ffb703', .04); // rel depan kuning
+    const back = rbox(g, s * .72, 2.05, -.95, .16, 4.1, .16, '#e85d04', .04);
     back.rotation.x = .1;
-    tube(g, [s * .58, .5, -.02], [s * .58, 2.6, -.9], .045, STEEL); // brace samping
+    tube(g, [s * .72, .5, -.02], [s * .72, 2.6, -.9], .045, STEEL); // brace samping
   }
   for (let i = 0; i < 9; i++) {
     const red = i === 6;
-    rbox(g, 0, .45 + i * .42, 0, 1.34, red ? .22 : .11, .48,
+    rbox(g, 0, .45 + i * .42, 0, 1.62, red ? .22 : .11, .48,
          red ? '#e01e26' : '#9fb3c4', .03);
     if (red) for (const x of [-.45, 0, .45])
       rbox(g, x, .45 + i * .42, .26, .2, .23, .05, '#ffffff', .01); // strip putih di anak merah
   }
-  rbox(g, 0, 4.38, -.42, 1.4, .15, 1.05, '#263238', .04); // platform atas
-  rbox(g, 0, 4.62, -.88, 1.4, .12, .12, '#ffb703', .03); // pagar platform
+  rbox(g, 0, 4.38, -.42, 1.68, .15, 1.05, '#263238', .04); // platform atas
+  rbox(g, 0, 4.62, -.88, 1.68, .12, .12, '#ffb703', .03); // pagar platform
   if (harness) { // state 3: sabuk harness di pinggang Dimas (kaki anak ke-8) + tali ke tiang angkur
-    const belt = torus(g, 0, 5.46, .49, .64, .1, '#ff6b1a');
+    const belt = torus(g, 0, 4.5, .33, .64, .11, '#ff6b1a');
     belt.rotation.x = Math.PI / 2; belt.scale.set(1.35, 1, 1);
     for (const s of [-1, 1]) // strap paha
-      tube(g, [s * .55, 5.42, .85], [s * .3, 4.75, .8], .07, '#ff6b1a');
-    torus(g, .3, 5.46, 1.18, .17, .05, GOLD); // carabiner kait terkunci di depan
-    cyl(g, 1.35, 3.45, -.35, .08, 6.9, STEEL); // tiang angkur perancah
-    tube(g, [1.35, 6.82, -.35], [.3, 6.82, .6], .06, STEEL); // lengan angkur
-    tube(g, [.3, 6.82, .6], [.3, 5.62, 1.18], .055, '#ffd23f'); // tali pengaman tegang
-    ball(g, .3, 6.82, .6, .12, '#e01e26'); // titik angkur merah
+      tube(g, [s * .55, 4.46, .72], [s * .3, 3.85, .68], .08, '#ff6b1a');
+    torus(g, .3, 4.5, 1.0, .19, .06, GOLD); // carabiner kait terkunci di depan
+    cyl(g, 1.5, 3.1, -.35, .08, 6.2, STEEL); // tiang angkur perancah
+    tube(g, [1.5, 6.05, -.35], [.3, 6.05, .55], .06, STEEL); // lengan angkur
+    tube(g, [.3, 6.05, .55], [.3, 4.68, 1.0], .065, '#ffd23f'); // tali pengaman tegang
+    ball(g, .3, 6.05, .55, .13, '#e01e26'); // titik angkur merah
   }
 };
 const ladderRedProp = mkProp(g => ladderRedGeo(g, false));
@@ -1642,9 +1642,9 @@ const STORY_PROPS = {
   chair:    { g: chairProp,    cam: 5.6, h: 2.5, large: true, wide: .95 },
   cone:     { g: coneProp,     cam: 5.2, h: 1.7, large: true, wide: .9 },
   padlock:  { g: padlockProp,  cam: 4.6, h: 1.95, wide: .7 },
-  ladder_red:{ g: ladderRedProp, cam: 7.8, h: 4.4, large: true, wide: .72 },
-  ladder_harness:{ g: ladderHarnessProp, cam: 7.8, h: 4.4, large: true, wide: .72 },
-  harness_cu:{ g: harnessCuProp, cam: 4.8, h: 2.3, wide: .85 },
+  ladder_red:{ g: ladderRedProp, cam: 8.4, h: 4.4, large: true, wide: 1.02 },
+  ladder_harness:{ g: ladderHarnessProp, cam: 8.4, h: 4.4, large: true, wide: 1.02 },
+  harness_cu:{ g: harnessCuProp, cam: 5.9, h: 2.3, wide: .85 },
   photo_frame:{ g: photoFrameProp, cam: 5.2, h: 2.1, wide: .85 },
   mirror:   { g: mirrorProp,   cam: 6.0, h: 2.9, large: true, wide: .95 },
   washing_machine:{ g: washingProp, cam: 5.8, h: 2.5, large: true, wide: 1.0 },
@@ -1925,23 +1925,23 @@ function applyZoomPunch(s, lt, t) {
 function climbShot(t, k, lt, s, A, B, mode) { // EP132
   only([A, B]);
   const prop = (mode === 'payoff' || mode === 'wide') ? 'ladder_harness' : 'ladder_red';
-  showStoryProp(prop, -.95, 0, .55, .72, .1);
-  place(A, -.95, .9, .1); A.root.position.y = 2.44; // sol nempel anak ke-8 (2.97+.42)*.72
+  showStoryProp(prop, -.95, 0, .55, 1.05, .1);
+  place(A, -.95, .9, .1); A.root.position.y = 3.24; // sol nempel anak merah ke-7 (2.97+.11)*1.05
   idle(A, t, 0);
-  A.arms[0].rotation.set(-2.05, 0, -.42); A.arms[1].rotation.set(-2.05, 0, .42); // pegang rel
+  A.arms[0].rotation.set(-1.65, 0, -.4); A.arms[1].rotation.set(-1.65, 0, .4); // pegang rel
   A.legs[0].rotation.x = 0; A.legs[1].rotation.x = -.42; // kaki kanan di anak merah ke-7
   A.headG.rotation.y = .45; A.headG.rotation.x = .28; // menunduk ke Rudi
-  place(B, 1.6, .8, -.38);
+  place(B, 1.8, .8, -.38);
   if (s.talk === 1) { point(B, t, 2, 0); B.arms[0].rotation.x = -2.3; }
   else if (mode === 'payoff' || mode === 'wide') {
     idle(B, t, 2); B.headG.rotation.x = -.22 + Math.sin(t * 3.2) * .09; // angguk payoff
   } else { listen(B, t, 2); B.headG.rotation.x = -.2; }
   B.headG.rotation.y = -.42;
-  if (mode === 'hook') cam(k, [.7, 3.6, 11.6], [-.3, 2.95, 0], [.35, 3.45, 10.8], [-.3, 2.9, 0],
+  if (mode === 'hook') cam(k, [.7, 4.1, 13.2], [-.3, 3.45, 0], [.35, 3.95, 12.4], [-.3, 3.4, 0],
     Math.max(0, .05 - lt * .05), t);
-  else if (mode === 'stop') cam(k, [-.2, 3.9, 9.8], [-.55, 3.15, 0], [-.45, 3.8, 9.1], [-.55, 3.1, 0]);
-  else if (mode === 'payoff') cam(k, [.55, 3.7, 11.4], [-.3, 3.0, 0], [.2, 3.55, 10.7], [-.3, 2.95, 0]);
-  else cam(k, [-.9, 4.1, 13.4], [-.35, 2.85, 0], [-.4, 3.9, 12.6], [-.35, 2.8, 0]);
+  else if (mode === 'stop') cam(k, [-.2, 4.4, 11.4], [-.55, 3.65, 0], [-.45, 4.3, 10.7], [-.55, 3.6, 0]);
+  else if (mode === 'payoff') cam(k, [.55, 4.2, 13.0], [-.3, 3.5, 0], [.2, 4.05, 12.3], [-.3, 3.45, 0]);
+  else cam(k, [-.9, 4.6, 15.2], [-.35, 3.35, 0], [-.4, 4.4, 14.4], [-.35, 3.3, 0]);
 }
 // ---------- shot library (fokus/other dari config, default 0/1) ----------
 const SHOTS = {
@@ -2415,7 +2415,7 @@ function frame(t) {
   const A = cast[shot.focus ?? 0] || cast[0];
   const B = cast[shot.other ?? (cast.indexOf(A) === 1 ? 0 : 1)] || cast[1] || cast[0];
   scene.background.set(shot.shade ? '#5f87a8' : COL.sky);
-  renderer.toneMappingExposure = shot.shade ? .78 : 1.12;
+  renderer.toneMappingExposure = shot.shade ? .62 : 1.12;
   SHOTS[shot.type](t, k, lt, shot, A, B);
   if (shot.gesture && GESTURES.includes(shot.gesture))
     applyGesture(cast[shot.gesture_on ?? shot.focus ?? 0] || A, shot.gesture, t, 0);
