@@ -83,8 +83,7 @@
    "other": 1,
    "gesture": "point",
    "gesture_on": 1,
-   "talk": 1,
-   "prop": "ladder_red"
+   "talk": 1
   },
   {
    "type": "climb_stop",
@@ -342,8 +341,7 @@
    "other": 1,
    "gesture": "wave",
    "gesture_on": 0,
-   "narration": true,
-   "prop": "ladder_red"
+   "narration": true
   }
  ],
  "fix": {},

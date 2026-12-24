@@ -1509,10 +1509,10 @@ const ladderRedGeo = (g, harness) => { // EP132 tangga 9 anak, ke-7 MERAH tebal
     for (const s of [-1, 1]) // strap paha
       tube(g, [s * .55, 4.46, .72], [s * .3, 3.85, .68], .08, '#ff6b1a');
     torus(g, .3, 4.5, 1.0, .19, .06, GOLD); // carabiner kait terkunci di depan
-    cyl(g, 1.5, 3.1, -.35, .08, 6.2, STEEL); // tiang angkur perancah
-    tube(g, [1.5, 6.05, -.35], [.3, 6.05, .55], .06, STEEL); // lengan angkur
-    tube(g, [.3, 6.05, .55], [.3, 4.68, 1.0], .065, '#ffd23f'); // tali pengaman tegang
-    ball(g, .3, 6.05, .55, .13, '#e01e26'); // titik angkur merah
+    cyl(g, 1.5, 3.4, -.35, .08, 6.8, STEEL); // tiang angkur perancah
+    tube(g, [1.5, 6.65, -.35], [.3, 6.65, .55], .06, STEEL); // lengan angkur di atas helm
+    tube(g, [.3, 6.65, .55], [.3, 4.68, 1.0], .065, '#ffd23f'); // tali pengaman tegang
+    ball(g, .3, 6.65, .55, .13, '#e01e26'); // titik angkur merah
   }
 };
 const ladderRedProp = mkProp(g => ladderRedGeo(g, false));
@@ -1928,7 +1928,7 @@ function climbShot(t, k, lt, s, A, B, mode) { // EP132
   showStoryProp(prop, -.95, 0, .55, 1.05, .1);
   place(A, -.95, .9, .1); A.root.position.y = 3.24; // sol nempel anak merah ke-7 (2.97+.11)*1.05
   idle(A, t, 0);
-  A.arms[0].rotation.set(-1.65, 0, -.4); A.arms[1].rotation.set(-1.65, 0, .4); // pegang rel
+  A.arms[0].rotation.set(-.95, 0, -.28); A.arms[1].rotation.set(-.95, 0, .28); // tangan pegang rel setinggi pinggang
   A.legs[0].rotation.x = 0; A.legs[1].rotation.x = -.42; // kaki kanan di anak merah ke-7
   A.headG.rotation.y = .45; A.headG.rotation.x = .28; // menunduk ke Rudi
   place(B, 1.8, .8, -.38);
