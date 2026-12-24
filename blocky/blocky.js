@@ -1640,7 +1640,7 @@ const STORY_PROPS = {
   motorcycle:{ g: motorcycleProp, cam: 7.2, h: 2.3, large: true, wide: 1.12 },
   scissors: { g: scissorsProp, cam: 4.5, h: 1.95, wide: .6 },
   stethoscope:{ g: stethoscopeProp, cam: 5.9, h: 2.45, wide: .92 },
-  stetho_neck:{ g: stethoNeckProp, cam: 5.2, h: 2.35, wide: 1.05 },
+  stetho_neck:{ g: stethoNeckProp, cam: 5.2, h: 2.35, wide: .92 },
   stetho_chest:{ g: stethoChestProp, cam: 5.7, h: 2.4, wide: .74 },
   stetho_hand:{ g: stethoHandProp, cam: 5.3, h: 2.3, wide: .82 },
   book:     { g: bookProp,     cam: 4.8, h: 1.7, wide: .7 },
@@ -2393,7 +2393,7 @@ function frame(t) {
   const A = cast[shot.focus ?? 0] || cast[0];
   const B = cast[shot.other ?? (cast.indexOf(A) === 1 ? 0 : 1)] || cast[1] || cast[0];
   scene.background.set(shot.cold ? '#7fa8c9' : (shot.warm ? '#ffd9a0' : COL.sky));
-  renderer.toneMappingExposure = shot.cold ? .8 : (shot.warm ? 1.2 : 1.12);
+  renderer.toneMappingExposure = shot.cold ? .74 : (shot.warm ? 1.2 : 1.12);
   SHOTS[shot.type](t, k, lt, shot, A, B);
   if (shot.gesture && GESTURES.includes(shot.gesture))
     applyGesture(cast[shot.gesture_on ?? shot.focus ?? 0] || A, shot.gesture, t, 0);
