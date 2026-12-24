@@ -72,12 +72,12 @@
    "type": "foreground_prop",
    "w": 1.384,
    "moods": [
-    "calm",
+    "tired",
     "angry",
     "tired"
    ],
    "focus": 1,
-   "other": 0,
+   "other": 2,
    "narration": true,
    "gesture": "point",
    "gesture_on": 1,

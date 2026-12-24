@@ -2156,7 +2156,7 @@ const SHOTS = {
     if (s.narration) listen(B, t, 2); else talk(B, t, 2, 1);
     B.headG.rotation.y = .3;
     const m = STORY_PROPS[s.prop || CFG.story_prop];
-    if (m && !m.large) showStoryProp(s.prop || CFG.story_prop, .55, 1.05, .75, (m.wide || .75) * .9, .15);
+    if (m && !m.large) showStoryProp(s.prop || CFG.story_prop, -1.9, 1.3, .55, (m.wide || .75) * 1.0, .15);
     cam(k, [.85, 3.5, 9.0], [-.25, 2.5, 0], [.6, 3.4, 8.4], [-.25, 2.48, 0]);
   },
   track_walk(t, k, lt, s, A, B) { // kamera track mengikuti A jalan melintasi set
