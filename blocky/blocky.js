@@ -2224,9 +2224,9 @@ const SHOTS = {
     if (m) {
       if (m.large) showStoryProp(name, -1.3, 0, 1.45, (m.wide || .95) * .95, .18, tiltOf(s, lt));
       else {
-        table.visible = true; table.position.set(-1.3, 0, 1.35);
+        table.visible = true; table.position.set(-1.12, 0, 1.35);
         table.rotation.y = .12; table.scale.setScalar(1.25);
-        showStoryProp(name, -1.3, 1.42, 1.4, (m.wide || .75) * 1.15, .12);
+        showStoryProp(name, -1.12, 1.42, 1.4, (m.wide || .75) * 1.15, .12);
       }
     }
     cam(k, [.5, 3.3, 10.8], [-.15, 2.3, 0], [.3, 3.18, 10.1], [-.15, 2.28, 0]);
