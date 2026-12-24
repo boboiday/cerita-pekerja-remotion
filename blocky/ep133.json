@@ -157,7 +157,7 @@
    "prop": "book_guru",
    "zoom_punch": {
     "at": 0.6,
-    "zoom": 1.5,
+    "zoom": 1.4,
     "mode": "impact"
    }
   },
@@ -341,7 +341,7 @@
    "prop": "book_wiryo",
    "zoom_punch": {
     "at": 0.5,
-    "zoom": 1.45,
+    "zoom": 1.4,
     "mode": "rebound"
    }
   },

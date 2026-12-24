@@ -2216,7 +2216,7 @@ const SHOTS = {
     cam(k, [.3, 3.45, 11.6], [-.3, 2.35, 0], [.1, 3.35, 11.0], [-.3, 2.32, 0]);
   },
   foreground_prop(t, k, lt, s, A, B) { // prop besar foreground kiri, tokoh kanan
-    only([A, B]); place(A, .78, .15, -.25); place(B, 1.82, -.55, -.4);
+    only([A, B]); place(A, .62, .15, -.25); place(B, 2.02, -.55, -.4);
     listen(A, t, 0); A.headG.rotation.y = -.42; A.headG.rotation.x = .12;
     listen(B, t, 2); B.headG.rotation.y = -.45;
     const name = s.prop || CFG.story_prop;
