@@ -24,7 +24,7 @@
    "pants": "#263238",
    "shoes": "#ffffff",
    "hair": "#3a2415",
-   "hairStyle": "ponytail",
+   "hairStyle": "long",
    "accessory": "earrings",
    "outfit": "stripes",
    "height": 1.0
@@ -141,7 +141,7 @@
    "gesture_on": 2
   },
   {
-   "type": "two_shot",
+   "type": "desk_talk",
    "w": 1.388,
    "moods": [
     "happy",
@@ -278,15 +278,10 @@
    "gesture": "point",
    "gesture_on": 0,
    "prop": "scale_pas",
-   "shade": true,
-   "zoom_punch": {
-    "at": 0.6,
-    "zoom": 1.6,
-    "mode": "rebound"
-   }
+   "shade": true
   },
   {
-   "type": "walk_in",
+   "type": "track_walk",
    "w": 1.162,
    "moods": [
     "calm",
@@ -300,7 +295,7 @@
    "gesture_on": 1
   },
   {
-   "type": "two_shot",
+   "type": "desk_talk",
    "w": 1.162,
    "moods": [
     "happy",
@@ -330,7 +325,7 @@
    "gesture_on": 2
   },
   {
-   "type": "two_shot",
+   "type": "prop_wide",
    "w": 1.319,
    "moods": [
     "shock",
@@ -357,10 +352,15 @@
    "other": 1,
    "narration": true,
    "prop": "scale_tambah",
-   "shade": true
+   "shade": true,
+   "zoom_punch": {
+    "at": 0.5,
+    "zoom": 1.5,
+    "mode": "impact"
+   }
   },
   {
-   "type": "two_shot",
+   "type": "prop_wide",
    "w": 2.26,
    "moods": [
     "happy",

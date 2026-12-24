@@ -1511,7 +1511,7 @@ const makeScale = (needleRot, pile, chili) => mkProp(g => { // timbangan duduk, 
   }
   if (chili) for (let i = 0; i < 5; i++) { // cabai merah tambahan pembeli di puncak
     const c = new THREE.Mesh(new THREE.ConeGeometry(.09, .42, 10), mat('#d90429', .35));
-    c.position.set(-.24 + i * .13, 1.78, .3); c.rotation.z = -.9 + i * .35;
+    c.position.set(-.3 + i * .15, 1.32, .52); c.rotation.z = -1.25 + i * .3;
     c.castShadow = true; g.add(c);
   }
 });
@@ -2380,8 +2380,8 @@ function frame(t) {
   if (clockMin) clockMin.rotation.z = -t * .05;
   const A = cast[shot.focus ?? 0] || cast[0];
   const B = cast[shot.other ?? (cast.indexOf(A) === 1 ? 0 : 1)] || cast[1] || cast[0];
-  scene.background.set(shot.shade ? '#6fae9d' : COL.sky);
-  renderer.toneMappingExposure = shot.shade ? .8 : 1.12;
+  scene.background.set(shot.shade ? '#4e7d6e' : COL.sky);
+  renderer.toneMappingExposure = shot.shade ? .66 : 1.12;
   SHOTS[shot.type](t, k, lt, shot, A, B);
   if (shot.gesture && GESTURES.includes(shot.gesture))
     applyGesture(cast[shot.gesture_on ?? shot.focus ?? 0] || A, shot.gesture, t, 0);
