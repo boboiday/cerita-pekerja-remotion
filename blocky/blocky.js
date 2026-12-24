@@ -1514,12 +1514,12 @@ const piketTex = rows => canvasTex(720, 520, (c, w, h) => {
   });
 });
 const openBook = rows => mkProp(g => { // buku piket TERBUKA, halaman daftar nama + centang
-  rbox(g, .25, .78, -.08, 2.05, 1.5, .12, '#0f766e', .05);
-  rbox(g, .25, .78, -.01, 1.94, 1.4, .1, '#fffdf4', .04);
-  panel(g, .25, .78, .055, 1.88, 1.36, piketTex(rows));
-  box(g, .25, .78, .06, .05, 1.36, .03, '#94a3b8'); // lipatan tengah
-  tube(g, [.75, .16, .22], [1.35, .34, .22], .045, '#2563eb'); // pulpen biru rebah
-  posLamp(g, -1.25);
+  rbox(g, 0, .78, -.08, 2.05, 1.5, .12, '#0f766e', .05);
+  rbox(g, 0, .78, -.01, 1.94, 1.4, .1, '#fffdf4', .04);
+  panel(g, 0, .78, .055, 1.88, 1.36, piketTex(rows));
+  box(g, 0, .78, .06, .05, 1.36, .03, '#94a3b8'); // lipatan tengah
+  tube(g, [.5, .16, .22], [1.1, .34, .22], .045, '#2563eb'); // pulpen biru rebah
+  posLamp(g, -1.5);
 });
 const bookClosedProp = mkProp(g => { // state 1: buku piket TERTUTUP di meja pos + lampu
   rbox(g, .3, .88, 0, 1.35, 1.72, .3, '#0f766e', .06);
