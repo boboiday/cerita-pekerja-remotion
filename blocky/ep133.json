@@ -23,7 +23,7 @@
    "shirt": "#1e3a5f",
    "pants": "#37474f",
    "shoes": "#222222",
-   "hair": "#dddddd",
+   "hair": "#444444",
    "hairStyle": "bald",
    "accessory": "peci",
    "outfit": "stripes",
@@ -115,7 +115,7 @@
    "night": true
   },
   {
-   "type": "walk_in",
+   "type": "depth_shot",
    "w": 1.247,
    "moods": [
     "worried",

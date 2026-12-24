@@ -1491,7 +1491,7 @@ const posLamp = (g, x) => { // lampu pos hangat (kontras sekolah gelap subuh)
   cyl(g, x, .75, .1, .055, 1.3, '#263238');
   const shadeM = new THREE.Mesh(new THREE.ConeGeometry(.42, .42, 24), mat('#b45309', .4));
   shadeM.position.set(x, 1.62, .1); shadeM.castShadow = true; g.add(shadeM);
-  const bulb = ball(g, x, 1.42, .16, .2, '#ffd23f'); bulb.scale.z = .8;
+  const bulb = ball(g, x, 1.42, .16, .24, '#ffd23f'); bulb.scale.z = .8; bulb.material = new THREE.MeshBasicMaterial({ color: '#ffdf6b' });
 };
 const piketTex = rows => canvasTex(720, 520, (c, w, h) => {
   c.fillStyle = '#fffdf4'; c.fillRect(0, 0, w, h);
@@ -1650,7 +1650,7 @@ const STORY_PROPS = {
   motorcycle:{ g: motorcycleProp, cam: 7.2, h: 2.3, large: true, wide: 1.12 },
   scissors: { g: scissorsProp, cam: 4.5, h: 1.95, wide: .6 },
   stethoscope:{ g: stethoscopeProp, cam: 4.9, h: 2.45, wide: .62 },
-  book:     { g: bookProp,     cam: 4.8, h: 1.7, wide: .7 },
+  book:     { g: bookGuruProp, cam: 5.6, h: 1.6, wide: .85 },
   book_closed:{ g: bookClosedProp, cam: 5.2, h: 1.85, wide: .8 },
   book_guru:{ g: bookGuruProp, cam: 5.6, h: 1.6, wide: .85 },
   book_tulis:{ g: bookTulisProp, cam: 5.6, h: 1.6, wide: .85 },
@@ -2173,7 +2173,7 @@ const SHOTS = {
     if (s.prop && STORY_PROPS[s.prop] && !STORY_PROPS[s.prop].large) {
       table.visible = true; table.position.set(0, 0, 1.55); table.rotation.y = 0;
       table.scale.setScalar(1.35);
-      showStoryProp(s.prop, 0, 1.5, 1.6, (STORY_PROPS[s.prop].wide || .75) * 1.1, -.05);
+      showStoryProp(s.prop, 0, 1.5, 1.78, (STORY_PROPS[s.prop].wide || .75) * .92, -.05);
     }
     A.headG.rotation.x = .24; A.arms[0].rotation.x = -.5; A.arms[1].rotation.x = -.5;
     cam(k, [.6, 7.6, 10.8], [0, 1.9, 0], [.3, 7.2, 10.0], [0, 1.85, 0]);
@@ -2216,7 +2216,7 @@ const SHOTS = {
     cam(k, [.3, 3.45, 11.6], [-.3, 2.35, 0], [.1, 3.35, 11.0], [-.3, 2.32, 0]);
   },
   foreground_prop(t, k, lt, s, A, B) { // prop besar foreground kiri, tokoh kanan
-    only([A, B]); place(A, .95, .15, -.25); place(B, 2.15, -.55, -.4);
+    only([A, B]); place(A, .78, .15, -.25); place(B, 1.82, -.55, -.4);
     listen(A, t, 0); A.headG.rotation.y = -.42; A.headG.rotation.x = .12;
     listen(B, t, 2); B.headG.rotation.y = -.45;
     const name = s.prop || CFG.story_prop;
@@ -2409,7 +2409,8 @@ function frame(t) {
   const A = cast[shot.focus ?? 0] || cast[0];
   const B = cast[shot.other ?? (cast.indexOf(A) === 1 ? 0 : 1)] || cast[1] || cast[0];
   scene.background.set(shot.night ? '#14263f' : COL.sky);
-  renderer.toneMappingExposure = shot.night ? .68 : 1.12;
+  renderer.toneMappingExposure = shot.night ? .40 : 1.12;
+  scene.fog = shot.night ? new THREE.Fog('#14263f', 9, 22) : null;
   SHOTS[shot.type](t, k, lt, shot, A, B);
   if (shot.gesture && GESTURES.includes(shot.gesture))
     applyGesture(cast[shot.gesture_on ?? shot.focus ?? 0] || A, shot.gesture, t, 0);
