@@ -11,7 +11,7 @@
    "pants": "#173f67",
    "shoes": "#f4f6f8",
    "hair": "#1a1210",
-   "hairStyle": "ponytail",
+   "hairStyle": "long",
    "accessory": "earrings",
    "height": 0.92
   },
@@ -21,7 +21,7 @@
    "shirt": "#f4f6f8",
    "pants": "#0e7c86",
    "shoes": "#263238",
-   "hair": "#cfcfcf",
+   "hair": "#6b6b6b",
    "hairStyle": "bun",
    "accessory": "glasses",
    "boss": false,
@@ -49,14 +49,14 @@
  "cards": [
   [
    "Malam Natal di klinik",
-   0.12,
-   0.2,
+   0.17,
+   0.25,
    "#a8dadc"
   ],
   [
    "Sepuluh detik dulu",
-   0.52,
-   0.6,
+   0.58,
+   0.66,
    "#ffd166"
   ],
   [
@@ -75,8 +75,8 @@
     "firm",
     "calm"
    ],
-   "focus": 0,
-   "other": 1,
+   "focus": 1,
+   "other": 0,
    "narration": true,
    "gesture": "hold",
    "gesture_on": 1,
@@ -128,7 +128,7 @@
    "cold": true
   },
   {
-   "type": "walk_in",
+   "type": "track_walk",
    "w": 1.309,
    "moods": [
     "worried",
