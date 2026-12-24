@@ -1,0 +1,930 @@
+{
+ "ep": 132,
+ "set": "construction",
+ "sign": "PROYEK MENARA",
+ "story_prop": "ladder_red",
+ "cast": [
+  {
+   "name": "Dimas",
+   "skin": "#c98a5a",
+   "shirt": "#1b7f5a",
+   "pants": "#263238",
+   "shoes": "#3d2c2e",
+   "hair": "#141414",
+   "hairStyle": "short",
+   "accessory": "safety_helmet",
+   "helmetCol": "#ffd23f",
+   "outfit": "safety",
+   "vest": "#c8f542",
+   "height": 0.96
+  },
+  {
+   "name": "Rudi",
+   "skin": "#8a5a33",
+   "shirt": "#274156",
+   "pants": "#37474f",
+   "shoes": "#111111",
+   "hair": "#4a4a4a",
+   "hairStyle": "short",
+   "accessory": "safety_helmet",
+   "helmetCol": "#ffffff",
+   "outfit": "safety",
+   "vest": "#ff8c1a",
+   "height": 1.07
+  }
+ ],
+ "sky": "#bfe8ff",
+ "wall": "#e8e2d4",
+ "floor": "#c2b49a",
+ "accent": "#ffb703",
+ "signCol": "#7c4a12",
+ "cards": [
+  [
+   "Anak ke-7 merah!",
+   0.16,
+   0.26,
+   "#ff8fa3"
+  ],
+  [
+   "Di atasnya wajib kait",
+   0.55,
+   0.65,
+   "#ffd166"
+  ],
+  [
+   "Terkunci. Lanjut.",
+   0.8,
+   0.9,
+   "#7bf1a8"
+  ]
+ ],
+ "shots": [
+  {
+   "type": "climb_hook",
+   "w": 1.517,
+   "moods": [
+    "shock",
+    "firm"
+   ],
+   "focus": 0,
+   "other": 1,
+   "gesture": "arms_up",
+   "gesture_on": 1,
+   "talk": 1
+  },
+  {
+   "type": "low_angle",
+   "w": 1.242,
+   "moods": [
+    "shock",
+    "firm"
+   ],
+   "focus": 0,
+   "other": 1,
+   "gesture": "point",
+   "gesture_on": 1,
+   "talk": 1,
+   "prop": "ladder_red"
+  },
+  {
+   "type": "climb_stop",
+   "w": 1.574,
+   "moods": [
+    "confused",
+    "firm"
+   ],
+   "focus": 0,
+   "other": 1,
+   "talk": 0
+  },
+  {
+   "type": "two_shot",
+   "w": 1.288,
+   "moods": [
+    "confused",
+    "firm"
+   ],
+   "focus": 0,
+   "other": 1,
+   "gesture": "shrug",
+   "gesture_on": 0,
+   "talk": 0,
+   "prop": "ladder_red"
+  },
+  {
+   "type": "prop_cu",
+   "w": 1.839,
+   "moods": [
+    "calm",
+    "calm"
+   ],
+   "focus": 0,
+   "other": 1,
+   "narration": true,
+   "prop": "ladder_red",
+   "zoom_punch": {
+    "at": 0.6,
+    "zoom": 1.5,
+    "mode": "impact"
+   }
+  },
+  {
+   "type": "establishing",
+   "w": 2.247,
+   "moods": [
+    "worried",
+    "firm"
+   ],
+   "focus": 0,
+   "other": 1,
+   "gesture": "point",
+   "gesture_on": 1,
+   "narration": true,
+   "prop": "ladder_red"
+  },
+  {
+   "type": "ots_talk",
+   "w": 1.717,
+   "moods": [
+    "worried",
+    "firm"
+   ],
+   "focus": 0,
+   "other": 1,
+   "talk": 1
+  },
+  {
+   "type": "conflict",
+   "w": 1.404,
+   "moods": [
+    "worried",
+    "firm"
+   ],
+   "focus": 0,
+   "other": 1,
+   "talk": 1
+  },
+  {
+   "type": "climb_stop",
+   "w": 1.896,
+   "moods": [
+    "confused",
+    "firm"
+   ],
+   "focus": 0,
+   "other": 1,
+   "talk": 0
+  },
+  {
+   "type": "depth_shot",
+   "w": 2.228,
+   "moods": [
+    "sad",
+    "calm"
+   ],
+   "focus": 0,
+   "other": 1,
+   "narration": true,
+   "prop": "ladder_red",
+   "shade": true
+  },
+  {
+   "type": "prop_wide",
+   "w": 1.949,
+   "moods": [
+    "sad",
+    "firm"
+   ],
+   "focus": 0,
+   "other": 1,
+   "gesture": "hold",
+   "gesture_on": 1,
+   "narration": true,
+   "prop": "ladder_red",
+   "shade": true
+  },
+  {
+   "type": "high_angle",
+   "w": 1.392,
+   "moods": [
+    "sad",
+    "calm"
+   ],
+   "focus": 0,
+   "other": 1,
+   "narration": true,
+   "shade": true
+  },
+  {
+   "type": "two_shot",
+   "w": 1.811,
+   "moods": [
+    "worried",
+    "firm"
+   ],
+   "focus": 0,
+   "other": 1,
+   "gesture": "point",
+   "gesture_on": 1,
+   "talk": 1,
+   "prop": "ladder_red"
+  },
+  {
+   "type": "push_in",
+   "w": 1.482,
+   "moods": [
+    "worried",
+    "firm"
+   ],
+   "focus": 1,
+   "other": 0,
+   "talk": 1
+  },
+  {
+   "type": "prop_cu",
+   "w": 0.974,
+   "moods": [
+    "proud",
+    "calm"
+   ],
+   "focus": 0,
+   "other": 1,
+   "talk": 0,
+   "prop": "harness_cu",
+   "zoom_punch": {
+    "at": 0.5,
+    "zoom": 1.5,
+    "mode": "impact"
+   }
+  },
+  {
+   "type": "climb_payoff",
+   "w": 0.974,
+   "moods": [
+    "proud",
+    "calm"
+   ],
+   "focus": 0,
+   "other": 1,
+   "talk": 0
+  },
+  {
+   "type": "climb_wide",
+   "w": 2.058,
+   "moods": [
+    "happy",
+    "proud"
+   ],
+   "focus": 0,
+   "other": 1,
+   "narration": true
+  },
+  {
+   "type": "reverse_shot",
+   "w": 1.684,
+   "moods": [
+    "happy",
+    "proud"
+   ],
+   "focus": 0,
+   "other": 1,
+   "narration": true
+  },
+  {
+   "type": "climb_payoff",
+   "w": 2.114,
+   "moods": [
+    "happy",
+    "proud"
+   ],
+   "focus": 0,
+   "other": 1,
+   "gesture": "thumbs_up",
+   "gesture_on": 1,
+   "talk": 1
+  },
+  {
+   "type": "group",
+   "w": 2.382,
+   "moods": [
+    "happy",
+    "proud"
+   ],
+   "focus": 0,
+   "other": 1,
+   "gesture": "thumbs_up",
+   "gesture_on": 0,
+   "narration": true,
+   "prop": "ladder_red"
+  },
+  {
+   "type": "prop_wide",
+   "w": 2.006,
+   "moods": [
+    "happy",
+    "happy"
+   ],
+   "focus": 0,
+   "other": 1,
+   "gesture": "hold",
+   "gesture_on": 0,
+   "narration": true,
+   "prop": "ladder_red"
+  },
+  {
+   "type": "closing",
+   "w": 1.881,
+   "moods": [
+    "happy",
+    "happy"
+   ],
+   "focus": 0,
+   "other": 1,
+   "gesture": "wave",
+   "gesture_on": 0,
+   "narration": true,
+   "prop": "ladder_red"
+  }
+ ],
+ "fix": {},
+ "dur": 37.659,
+ "wordsData": [
+  {
+   "start": 0.0,
+   "end": 0.586,
+   "word": "Dimas,",
+   "speaker": "Rudi"
+  },
+  {
+   "start": 0.724,
+   "end": 1.052,
+   "word": "berhenti!",
+   "speaker": "Rudi"
+  },
+  {
+   "start": 1.19,
+   "end": 1.397,
+   "word": "Kaki",
+   "speaker": "Rudi"
+  },
+  {
+   "start": 1.397,
+   "end": 1.569,
+   "word": "kamu",
+   "speaker": "Rudi"
+  },
+  {
+   "start": 1.569,
+   "end": 1.724,
+   "word": "sudah",
+   "speaker": "Rudi"
+  },
+  {
+   "start": 1.724,
+   "end": 1.948,
+   "word": "lewat",
+   "speaker": "Rudi"
+  },
+  {
+   "start": 1.948,
+   "end": 2.172,
+   "word": "garis",
+   "speaker": "Rudi"
+  },
+  {
+   "start": 2.172,
+   "end": 2.69,
+   "word": "merah!",
+   "speaker": "Rudi"
+  },
+  {
+   "start": 2.828,
+   "end": 3.328,
+   "word": "Garis",
+   "speaker": "Dimas"
+  },
+  {
+   "start": 3.328,
+   "end": 3.569,
+   "word": "merah",
+   "speaker": "Dimas"
+  },
+  {
+   "start": 3.569,
+   "end": 3.672,
+   "word": "yang",
+   "speaker": "Dimas"
+  },
+  {
+   "start": 3.672,
+   "end": 3.879,
+   "word": "mana,",
+   "speaker": "Dimas"
+  },
+  {
+   "start": 4.0,
+   "end": 4.069,
+   "word": "Pak?",
+   "speaker": "Dimas"
+  },
+  {
+   "start": 4.207,
+   "end": 4.362,
+   "word": "Ini",
+   "speaker": "Dimas"
+  },
+  {
+   "start": 4.362,
+   "end": 4.621,
+   "word": "cuma",
+   "speaker": "Dimas"
+  },
+  {
+   "start": 4.621,
+   "end": 4.828,
+   "word": "anak",
+   "speaker": "Dimas"
+  },
+  {
+   "start": 4.828,
+   "end": 5.086,
+   "word": "tangga",
+   "speaker": "Dimas"
+  },
+  {
+   "start": 5.086,
+   "end": 5.483,
+   "word": "ketujuh.",
+   "speaker": "Dimas"
+  },
+  {
+   "start": 5.621,
+   "end": 6.0,
+   "word": "Di"
+  },
+  {
+   "start": 6.0,
+   "end": 6.362,
+   "word": "proyek"
+  },
+  {
+   "start": 6.362,
+   "end": 6.655,
+   "word": "ini,"
+  },
+  {
+   "start": 6.793,
+   "end": 7.052,
+   "word": "anak"
+  },
+  {
+   "start": 7.052,
+   "end": 7.362,
+   "word": "tangga"
+  },
+  {
+   "start": 7.362,
+   "end": 7.793,
+   "word": "ketujuh"
+  },
+  {
+   "start": 7.793,
+   "end": 8.052,
+   "word": "dicat"
+  },
+  {
+   "start": 8.052,
+   "end": 8.448,
+   "word": "merah."
+  },
+  {
+   "start": 8.586,
+   "end": 9.017,
+   "word": "Bukan"
+  },
+  {
+   "start": 9.017,
+   "end": 9.569,
+   "word": "hiasan."
+  },
+  {
+   "start": 9.776,
+   "end": 9.966,
+   "word": "Di",
+   "speaker": "Rudi"
+  },
+  {
+   "start": 9.966,
+   "end": 10.345,
+   "word": "atas",
+   "speaker": "Rudi"
+  },
+  {
+   "start": 10.345,
+   "end": 10.638,
+   "word": "garis",
+   "speaker": "Rudi"
+  },
+  {
+   "start": 10.638,
+   "end": 10.845,
+   "word": "itu,",
+   "speaker": "Rudi"
+  },
+  {
+   "start": 10.983,
+   "end": 11.483,
+   "word": "wajib",
+   "speaker": "Rudi"
+  },
+  {
+   "start": 11.483,
+   "end": 11.759,
+   "word": "kait",
+   "speaker": "Rudi"
+  },
+  {
+   "start": 11.759,
+   "end": 12.224,
+   "word": "pengaman.",
+   "speaker": "Rudi"
+  },
+  {
+   "start": 12.362,
+   "end": 12.603,
+   "word": "Turun",
+   "speaker": "Rudi"
+  },
+  {
+   "start": 12.603,
+   "end": 12.759,
+   "word": "dulu.",
+   "speaker": "Rudi"
+  },
+  {
+   "start": 12.897,
+   "end": 13.19,
+   "word": "Saya",
+   "speaker": "Dimas"
+  },
+  {
+   "start": 13.19,
+   "end": 13.379,
+   "word": "cuma",
+   "speaker": "Dimas"
+  },
+  {
+   "start": 13.379,
+   "end": 13.603,
+   "word": "naik",
+   "speaker": "Dimas"
+  },
+  {
+   "start": 13.603,
+   "end": 13.741,
+   "word": "dua",
+   "speaker": "Dimas"
+  },
+  {
+   "start": 13.741,
+   "end": 13.897,
+   "word": "anak",
+   "speaker": "Dimas"
+  },
+  {
+   "start": 13.897,
+   "end": 14.172,
+   "word": "tangga",
+   "speaker": "Dimas"
+  },
+  {
+   "start": 14.172,
+   "end": 14.414,
+   "word": "lagi,",
+   "speaker": "Dimas"
+  },
+  {
+   "start": 14.517,
+   "end": 14.586,
+   "word": "Pak.",
+   "speaker": "Dimas"
+  },
+  {
+   "start": 14.793,
+   "end": 15.155,
+   "word": "Tahun"
+  },
+  {
+   "start": 15.155,
+   "end": 15.517,
+   "word": "lalu,"
+  },
+  {
+   "start": 15.655,
+   "end": 16.017,
+   "word": "seorang"
+  },
+  {
+   "start": 16.017,
+   "end": 16.448,
+   "word": "pekerja"
+  },
+  {
+   "start": 16.448,
+   "end": 17.0,
+   "word": "terpeleset"
+  },
+  {
+   "start": 17.0,
+   "end": 17.172,
+   "word": "dari"
+  },
+  {
+   "start": 17.172,
+   "end": 17.534,
+   "word": "tangga"
+  },
+  {
+   "start": 17.534,
+   "end": 17.69,
+   "word": "yang"
+  },
+  {
+   "start": 17.69,
+   "end": 17.966,
+   "word": "sama."
+  },
+  {
+   "start": 18.103,
+   "end": 18.534,
+   "word": "Sejak"
+  },
+  {
+   "start": 18.534,
+   "end": 18.845,
+   "word": "itu,"
+  },
+  {
+   "start": 18.983,
+   "end": 19.19,
+   "word": "garis"
+  },
+  {
+   "start": 19.19,
+   "end": 19.466,
+   "word": "merah"
+  },
+  {
+   "start": 19.466,
+   "end": 19.638,
+   "word": "jadi"
+  },
+  {
+   "start": 19.638,
+   "end": 20.155,
+   "word": "batasnya."
+  },
+  {
+   "start": 20.362,
+   "end": 20.621,
+   "word": "Dua",
+   "speaker": "Rudi"
+  },
+  {
+   "start": 20.621,
+   "end": 20.862,
+   "word": "anak",
+   "speaker": "Rudi"
+  },
+  {
+   "start": 20.862,
+   "end": 21.362,
+   "word": "tangga",
+   "speaker": "Rudi"
+  },
+  {
+   "start": 21.362,
+   "end": 21.966,
+   "word": "cukup",
+   "speaker": "Rudi"
+  },
+  {
+   "start": 21.966,
+   "end": 22.155,
+   "word": "buat",
+   "speaker": "Rudi"
+  },
+  {
+   "start": 22.155,
+   "end": 22.603,
+   "word": "jatuh.",
+   "speaker": "Rudi"
+  },
+  {
+   "start": 22.741,
+   "end": 23.052,
+   "word": "Pakai",
+   "speaker": "Rudi"
+  },
+  {
+   "start": 23.052,
+   "end": 23.517,
+   "word": "harness-nya.",
+   "speaker": "Rudi"
+  },
+  {
+   "start": 23.655,
+   "end": 24.0,
+   "word": "Sudah",
+   "speaker": "Dimas"
+  },
+  {
+   "start": 24.0,
+   "end": 24.31,
+   "word": "terkunci,",
+   "speaker": "Dimas"
+  },
+  {
+   "start": 24.448,
+   "end": 24.5,
+   "word": "Pak.",
+   "speaker": "Dimas"
+  },
+  {
+   "start": 24.638,
+   "end": 24.948,
+   "word": "Kaitnya",
+   "speaker": "Dimas"
+  },
+  {
+   "start": 24.948,
+   "end": 25.155,
+   "word": "bunyi",
+   "speaker": "Dimas"
+  },
+  {
+   "start": 25.155,
+   "end": 25.397,
+   "word": "klik.",
+   "speaker": "Dimas"
+  },
+  {
+   "start": 25.603,
+   "end": 26.034,
+   "word": "Dimas"
+  },
+  {
+   "start": 26.034,
+   "end": 26.328,
+   "word": "naik"
+  },
+  {
+   "start": 26.328,
+   "end": 26.603,
+   "word": "lagi."
+  },
+  {
+   "start": 26.741,
+   "end": 26.983,
+   "word": "Kali"
+  },
+  {
+   "start": 26.983,
+   "end": 27.259,
+   "word": "ini,"
+  },
+  {
+   "start": 27.397,
+   "end": 27.672,
+   "word": "talinya"
+  },
+  {
+   "start": 27.672,
+   "end": 28.121,
+   "word": "terkunci"
+  },
+  {
+   "start": 28.121,
+   "end": 28.31,
+   "word": "di"
+  },
+  {
+   "start": 28.31,
+   "end": 28.552,
+   "word": "atas"
+  },
+  {
+   "start": 28.552,
+   "end": 28.81,
+   "word": "garis"
+  },
+  {
+   "start": 28.81,
+   "end": 29.138,
+   "word": "merah."
+  },
+  {
+   "start": 29.345,
+   "end": 29.655,
+   "word": "Nah,",
+   "speaker": "Rudi"
+  },
+  {
+   "start": 29.793,
+   "end": 30.138,
+   "word": "sekarang",
+   "speaker": "Rudi"
+  },
+  {
+   "start": 30.138,
+   "end": 30.552,
+   "word": "lanjut.",
+   "speaker": "Rudi"
+  },
+  {
+   "start": 30.69,
+   "end": 31.172,
+   "word": "Pelan-pelan.",
+   "speaker": "Rudi"
+  },
+  {
+   "start": 31.459,
+   "end": 32.062,
+   "word": "Kadang,"
+  },
+  {
+   "start": 32.2,
+   "end": 32.51,
+   "word": "garis"
+  },
+  {
+   "start": 32.51,
+   "end": 32.769,
+   "word": "merah"
+  },
+  {
+   "start": 32.769,
+   "end": 32.941,
+   "word": "bukan"
+  },
+  {
+   "start": 32.941,
+   "end": 33.355,
+   "word": "larangan."
+  },
+  {
+   "start": 33.493,
+   "end": 33.752,
+   "word": "Itu"
+  },
+  {
+   "start": 33.752,
+   "end": 33.976,
+   "word": "cara"
+  },
+  {
+   "start": 33.976,
+   "end": 34.321,
+   "word": "senior"
+  },
+  {
+   "start": 34.321,
+   "end": 34.752,
+   "word": "menjaga"
+  },
+  {
+   "start": 34.752,
+   "end": 35.01,
+   "word": "yang"
+  },
+  {
+   "start": 35.01,
+   "end": 35.234,
+   "word": "baru."
+  },
+  {
+   "start": 35.234,
+   "end": 36.545,
+   "word": "Setiap"
+  },
+  {
+   "start": 36.545,
+   "end": 36.89,
+   "word": "pekerja"
+  },
+  {
+   "start": 36.89,
+   "end": 37.114,
+   "word": "punya"
+  },
+  {
+   "start": 37.114,
+   "end": 37.51,
+   "word": "cerita."
+  }
+ ],
+ "speakerColors": {
+  "Dimas": "#1b7f5a",
+  "Rudi": "#274156"
+ }
+}
