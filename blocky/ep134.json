@@ -1,0 +1,876 @@
+{
+ "ep": 134,
+ "set": "hospital",
+ "sign": "KLINIK MELATI",
+ "story_prop": "stethoscope",
+ "cast": [
+  {
+   "name": "Nadia",
+   "skin": "#d9a066",
+   "shirt": "#0e7c86",
+   "pants": "#173f67",
+   "shoes": "#f4f6f8",
+   "hair": "#1a1210",
+   "hairStyle": "ponytail",
+   "accessory": "earrings",
+   "height": 0.92
+  },
+  {
+   "name": "Bu Ratna",
+   "skin": "#c98a5a",
+   "shirt": "#f4f6f8",
+   "pants": "#0e7c86",
+   "shoes": "#263238",
+   "hair": "#cfcfcf",
+   "hairStyle": "bun",
+   "accessory": "glasses",
+   "boss": false,
+   "height": 1.04
+  },
+  {
+   "name": "Pak Yusuf",
+   "skin": "#a96b3f",
+   "shirt": "#e9a13b",
+   "pants": "#5b3a1e",
+   "shoes": "#263238",
+   "hair": "#e8e8e8",
+   "hairStyle": "curly",
+   "accessory": "beard",
+   "outfit": "stripes",
+   "boss": false,
+   "height": 0.88
+  }
+ ],
+ "sky": "#ffe8c2",
+ "wall": "#f3e9d7",
+ "floor": "#d8c9ae",
+ "accent": "#e76f51",
+ "signCol": "#0f4c5c",
+ "cards": [
+  [
+   "Malam Natal di klinik",
+   0.12,
+   0.2,
+   "#a8dadc"
+  ],
+  [
+   "Sepuluh detik dulu",
+   0.52,
+   0.6,
+   "#ffd166"
+  ],
+  [
+   "Dengar dulu, baru masuk",
+   0.78,
+   0.86,
+   "#7bf1a8"
+  ]
+ ],
+ "shots": [
+  {
+   "type": "foreground_prop",
+   "w": 1.676,
+   "moods": [
+    "worried",
+    "firm",
+    "calm"
+   ],
+   "focus": 0,
+   "other": 1,
+   "narration": true,
+   "gesture": "hold",
+   "gesture_on": 1,
+   "prop": "stetho_neck",
+   "cold": true
+  },
+  {
+   "type": "establishing",
+   "w": 2.307,
+   "moods": [
+    "worried",
+    "firm",
+    "calm"
+   ],
+   "focus": 0,
+   "other": 1,
+   "narration": true,
+   "gesture": "hold",
+   "gesture_on": 1,
+   "prop": "stethoscope",
+   "cold": true
+  },
+  {
+   "type": "high_angle",
+   "w": 2.541,
+   "moods": [
+    "worried",
+    "calm",
+    "calm"
+   ],
+   "focus": 0,
+   "other": 1,
+   "narration": true,
+   "cold": true
+  },
+  {
+   "type": "depth_shot",
+   "w": 1.309,
+   "moods": [
+    "worried",
+    "calm",
+    "calm"
+   ],
+   "focus": 0,
+   "other": 1,
+   "narration": true,
+   "gesture": "shrug",
+   "gesture_on": 0,
+   "cold": true
+  },
+  {
+   "type": "walk_in",
+   "w": 1.309,
+   "moods": [
+    "worried",
+    "calm",
+    "calm"
+   ],
+   "focus": 0,
+   "other": 1,
+   "narration": true,
+   "gesture": "shrug",
+   "gesture_on": 0,
+   "cold": true
+  },
+  {
+   "type": "two_shot",
+   "w": 1.98,
+   "moods": [
+    "shock",
+    "calm",
+    "calm"
+   ],
+   "focus": 0,
+   "other": 1,
+   "narration": true,
+   "gesture": "cover_mouth",
+   "gesture_on": 0,
+   "cold": true
+  },
+  {
+   "type": "prop_cu",
+   "w": 2.058,
+   "moods": [
+    "calm",
+    "calm",
+    "calm"
+   ],
+   "focus": 0,
+   "other": 1,
+   "narration": true,
+   "prop": "stethoscope",
+   "zoom_punch": {
+    "at": 0.6,
+    "zoom": 1.5,
+    "mode": "impact"
+   },
+   "cold": true
+  },
+  {
+   "type": "reverse_shot",
+   "w": 1.98,
+   "moods": [
+    "worried",
+    "calm",
+    "sad"
+   ],
+   "focus": 0,
+   "other": 2,
+   "narration": true,
+   "gesture": "shrug",
+   "gesture_on": 2,
+   "prop": "stethoscope",
+   "warm": true
+  },
+  {
+   "type": "two_shot",
+   "w": 2.439,
+   "moods": [
+    "calm",
+    "firm",
+    "calm"
+   ],
+   "focus": 1,
+   "other": 0,
+   "narration": true,
+   "gesture": "hold",
+   "gesture_on": 1,
+   "cold": true
+  },
+  {
+   "type": "prop_cu",
+   "w": 2.493,
+   "moods": [
+    "calm",
+    "calm",
+    "calm"
+   ],
+   "focus": 0,
+   "other": 1,
+   "narration": true,
+   "prop": "stetho_chest",
+   "zoom_punch": {
+    "at": 0.7,
+    "zoom": 1.5,
+    "mode": "rebound"
+   },
+   "cold": true
+  },
+  {
+   "type": "high_angle",
+   "w": 1.974,
+   "moods": [
+    "calm",
+    "calm",
+    "calm"
+   ],
+   "focus": 1,
+   "other": 0,
+   "narration": true,
+   "gesture": "pray_thanks",
+   "gesture_on": 1,
+   "cold": true
+  },
+  {
+   "type": "ots_talk",
+   "w": 1.341,
+   "moods": [
+    "worried",
+    "firm",
+    "calm"
+   ],
+   "focus": 0,
+   "other": 1,
+   "narration": true,
+   "gesture": "point",
+   "gesture_on": 1,
+   "cold": true
+  },
+  {
+   "type": "depth_shot",
+   "w": 1.341,
+   "moods": [
+    "calm",
+    "firm",
+    "calm"
+   ],
+   "focus": 1,
+   "other": 0,
+   "narration": true,
+   "gesture": "hold",
+   "gesture_on": 1,
+   "cold": true
+  },
+  {
+   "type": "reaction_cu",
+   "w": 1.231,
+   "moods": [
+    "shock",
+    "calm",
+    "calm"
+   ],
+   "focus": 0,
+   "other": 1,
+   "narration": true,
+   "gesture": "shrug",
+   "gesture_on": 0,
+   "cold": true
+  },
+  {
+   "type": "low_angle",
+   "w": 1.466,
+   "moods": [
+    "calm",
+    "firm",
+    "calm"
+   ],
+   "focus": 0,
+   "other": 1,
+   "narration": true,
+   "gesture": "hold",
+   "gesture_on": 1,
+   "cold": true
+  },
+  {
+   "type": "prop_cu",
+   "w": 1.44,
+   "moods": [
+    "calm",
+    "calm",
+    "calm"
+   ],
+   "focus": 0,
+   "other": 1,
+   "narration": true,
+   "prop": "stetho_hand",
+   "cold": true
+  },
+  {
+   "type": "ots_talk",
+   "w": 1.178,
+   "moods": [
+    "worried",
+    "proud",
+    "calm"
+   ],
+   "focus": 1,
+   "other": 0,
+   "narration": true,
+   "gesture": "hold",
+   "gesture_on": 0,
+   "cold": true
+  },
+  {
+   "type": "reaction_cu",
+   "w": 1.526,
+   "moods": [
+    "happy",
+    "calm",
+    "calm"
+   ],
+   "focus": 0,
+   "other": 1,
+   "narration": true,
+   "gesture": "hold",
+   "gesture_on": 0,
+   "warm": true
+  },
+  {
+   "type": "two_shot",
+   "w": 1.249,
+   "moods": [
+    "happy",
+    "proud",
+    "calm"
+   ],
+   "focus": 0,
+   "other": 1,
+   "narration": true,
+   "gesture": "thumbs_up",
+   "gesture_on": 0,
+   "warm": true
+  },
+  {
+   "type": "track_walk",
+   "w": 2.027,
+   "moods": [
+    "happy",
+    "proud",
+    "calm"
+   ],
+   "focus": 0,
+   "other": 1,
+   "narration": true,
+   "warm": true
+  },
+  {
+   "type": "two_shot",
+   "w": 1.395,
+   "moods": [
+    "happy",
+    "calm",
+    "happy"
+   ],
+   "focus": 2,
+   "other": 0,
+   "narration": true,
+   "gesture": "thumbs_up",
+   "gesture_on": 2,
+   "warm": true
+  },
+  {
+   "type": "closing",
+   "w": 2.037,
+   "moods": [
+    "happy",
+    "happy",
+    "happy"
+   ],
+   "focus": 0,
+   "other": 1,
+   "narration": true,
+   "gesture": "wave",
+   "gesture_on": 0,
+   "warm": true
+  }
+ ],
+ "fix": {},
+ "dur": 38.296,
+ "wordsData": [
+  {
+   "start": 0.0,
+   "end": 0.53,
+   "word": "Dengar"
+  },
+  {
+   "start": 0.53,
+   "end": 0.811,
+   "word": "dulu,"
+  },
+  {
+   "start": 0.951,
+   "end": 1.247,
+   "word": "Baru"
+  },
+  {
+   "start": 1.247,
+   "end": 1.606,
+   "word": "masuk,"
+  },
+  {
+   "start": 1.746,
+   "end": 2.042,
+   "word": "Tangan"
+  },
+  {
+   "start": 2.042,
+   "end": 2.354,
+   "word": "Nadia"
+  },
+  {
+   "start": 2.354,
+   "end": 2.868,
+   "word": "ditahan"
+  },
+  {
+   "start": 2.868,
+   "end": 3.024,
+   "word": "di"
+  },
+  {
+   "start": 3.024,
+   "end": 3.289,
+   "word": "depan"
+  },
+  {
+   "start": 3.289,
+   "end": 3.585,
+   "word": "pintu"
+  },
+  {
+   "start": 3.585,
+   "end": 3.913,
+   "word": "ruangan."
+  },
+  {
+   "start": 4.053,
+   "end": 4.458,
+   "word": "Malam"
+  },
+  {
+   "start": 4.458,
+   "end": 4.848,
+   "word": "Natal,"
+  },
+  {
+   "start": 4.988,
+   "end": 5.222,
+   "word": "lorong"
+  },
+  {
+   "start": 5.222,
+   "end": 5.565,
+   "word": "klinik"
+  },
+  {
+   "start": 5.565,
+   "end": 5.955,
+   "word": "dingin"
+  },
+  {
+   "start": 5.955,
+   "end": 6.126,
+   "word": "dan"
+  },
+  {
+   "start": 6.126,
+   "end": 6.454,
+   "word": "sepi."
+  },
+  {
+   "start": 6.594,
+   "end": 6.906,
+   "word": "Di luar"
+  },
+  {
+   "start": 6.906,
+   "end": 7.358,
+   "word": "orang-orang"
+  },
+  {
+   "start": 7.358,
+   "end": 7.81,
+   "word": "merayakan"
+  },
+  {
+   "start": 7.81,
+   "end": 8.2,
+   "word": "Natal"
+  },
+  {
+   "start": 8.2,
+   "end": 8.558,
+   "word": "bersama"
+  },
+  {
+   "start": 8.558,
+   "end": 9.072,
+   "word": "keluarga."
+  },
+  {
+   "start": 9.213,
+   "end": 9.649,
+   "word": "Nadia"
+  },
+  {
+   "start": 9.649,
+   "end": 9.992,
+   "word": "perawat"
+  },
+  {
+   "start": 9.992,
+   "end": 10.288,
+   "word": "baru,"
+  },
+  {
+   "start": 10.429,
+   "end": 10.569,
+   "word": "shift"
+  },
+  {
+   "start": 10.569,
+   "end": 11.052,
+   "word": "pertamanya."
+  },
+  {
+   "start": 11.193,
+   "end": 11.645,
+   "word": "Tangannya"
+  },
+  {
+   "start": 11.645,
+   "end": 12.097,
+   "word": "gemetar"
+  },
+  {
+   "start": 12.097,
+   "end": 12.502,
+   "word": "memegang"
+  },
+  {
+   "start": 12.502,
+   "end": 12.767,
+   "word": "gagang"
+  },
+  {
+   "start": 12.767,
+   "end": 13.11,
+   "word": "pintu."
+  },
+  {
+   "start": 13.25,
+   "end": 13.655,
+   "word": "Di dalam"
+  },
+  {
+   "start": 13.655,
+   "end": 14.17,
+   "word": "pasien"
+  },
+  {
+   "start": 14.17,
+   "end": 14.544,
+   "word": "menunggu"
+  },
+  {
+   "start": 14.544,
+   "end": 15.09,
+   "word": "sendirian."
+  },
+  {
+   "start": 15.23,
+   "end": 15.651,
+   "word": "Bu Ratna,"
+  },
+  {
+   "start": 15.651,
+   "end": 16.228,
+   "word": "seniornya,"
+  },
+  {
+   "start": 16.228,
+   "end": 16.461,
+   "word": "tidak"
+  },
+  {
+   "start": 16.461,
+   "end": 16.867,
+   "word": "buru-buru"
+  },
+  {
+   "start": 16.867,
+   "end": 17.21,
+   "word": "membuka"
+  },
+  {
+   "start": 17.21,
+   "end": 17.599,
+   "word": "pintu."
+  },
+  {
+   "start": 17.599,
+   "end": 18.316,
+   "word": "Dia"
+  },
+  {
+   "start": 18.316,
+   "end": 18.878,
+   "word": "menempelkan"
+  },
+  {
+   "start": 18.878,
+   "end": 19.392,
+   "word": "stetoskop"
+  },
+  {
+   "start": 19.392,
+   "end": 19.688,
+   "word": "ke dada"
+  },
+  {
+   "start": 19.688,
+   "end": 20.047,
+   "word": "sendiri."
+  },
+  {
+   "start": 20.187,
+   "end": 20.608,
+   "word": "Sepuluh"
+  },
+  {
+   "start": 20.608,
+   "end": 20.889,
+   "word": "detik."
+  },
+  {
+   "start": 21.029,
+   "end": 21.559,
+   "word": "Napasnya"
+  },
+  {
+   "start": 21.559,
+   "end": 21.995,
+   "word": "pelan."
+  },
+  {
+   "start": 22.136,
+   "end": 22.541,
+   "word": "Ternyata"
+  },
+  {
+   "start": 22.541,
+   "end": 22.822,
+   "word": "itu"
+  },
+  {
+   "start": 22.822,
+   "end": 23.32,
+   "word": "ritualnya"
+  },
+  {
+   "start": 23.32,
+   "end": 23.663,
+   "word": "sebelum"
+  },
+  {
+   "start": 23.663,
+   "end": 23.897,
+   "word": "masuk"
+  },
+  {
+   "start": 23.897,
+   "end": 24.178,
+   "word": "ruangan"
+  },
+  {
+   "start": 24.178,
+   "end": 24.677,
+   "word": "mana pun."
+  },
+  {
+   "start": 24.817,
+   "end": 25.331,
+   "word": "Bukan"
+  },
+  {
+   "start": 25.331,
+   "end": 25.518,
+   "word": "buat"
+  },
+  {
+   "start": 25.518,
+   "end": 25.908,
+   "word": "pasien."
+  },
+  {
+   "start": 26.048,
+   "end": 26.313,
+   "word": "Buat"
+  },
+  {
+   "start": 26.313,
+   "end": 26.797,
+   "word": "menenangkan"
+  },
+  {
+   "start": 26.797,
+   "end": 27.124,
+   "word": "dirinya"
+  },
+  {
+   "start": 27.124,
+   "end": 27.373,
+   "word": "dulu."
+  },
+  {
+   "start": 27.514,
+   "end": 27.888,
+   "word": "Lalu"
+  },
+  {
+   "start": 27.888,
+   "end": 28.402,
+   "word": "stetoskop"
+  },
+  {
+   "start": 28.402,
+   "end": 28.589,
+   "word": "itu"
+  },
+  {
+   "start": 28.589,
+   "end": 29.104,
+   "word": "diserahkan"
+  },
+  {
+   "start": 29.104,
+   "end": 29.462,
+   "word": "sebentar"
+  },
+  {
+   "start": 29.462,
+   "end": 29.665,
+   "word": "ke"
+  },
+  {
+   "start": 29.665,
+   "end": 29.992,
+   "word": "Nadia."
+  },
+  {
+   "start": 30.133,
+   "end": 30.569,
+   "word": "Nadia"
+  },
+  {
+   "start": 30.569,
+   "end": 31.177,
+   "word": "menempelkannya,"
+  },
+  {
+   "start": 31.317,
+   "end": 31.66,
+   "word": "menarik"
+  },
+  {
+   "start": 31.66,
+   "end": 32.034,
+   "word": "napas,"
+  },
+  {
+   "start": 32.175,
+   "end": 32.315,
+   "word": "lalu"
+  },
+  {
+   "start": 32.315,
+   "end": 32.767,
+   "word": "tersenyum."
+  },
+  {
+   "start": 32.907,
+   "end": 33.25,
+   "word": "Pintu"
+  },
+  {
+   "start": 33.25,
+   "end": 33.562,
+   "word": "dibuka."
+  },
+  {
+   "start": 33.702,
+   "end": 34.076,
+   "word": "Cahaya"
+  },
+  {
+   "start": 34.076,
+   "end": 34.388,
+   "word": "ruangan"
+  },
+  {
+   "start": 34.388,
+   "end": 34.793,
+   "word": "hangat."
+  },
+  {
+   "start": 34.934,
+   "end": 35.355,
+   "word": "Pasien"
+  },
+  {
+   "start": 35.355,
+   "end": 35.495,
+   "word": "pun"
+  },
+  {
+   "start": 35.495,
+   "end": 35.807,
+   "word": "ikut"
+  },
+  {
+   "start": 35.807,
+   "end": 36.259,
+   "word": "tersenyum."
+  },
+  {
+   "start": 36.259,
+   "end": 37.147,
+   "word": "Setiap"
+  },
+  {
+   "start": 37.147,
+   "end": 37.506,
+   "word": "pekerja"
+  },
+  {
+   "start": 37.506,
+   "end": 37.771,
+   "word": "punya"
+  },
+  {
+   "start": 37.771,
+   "end": 38.145,
+   "word": "cerita."
+  }
+ ]
+}
