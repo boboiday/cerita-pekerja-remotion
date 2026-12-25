@@ -12,6 +12,7 @@
    "shoes": "#0f172a",
    "hair": "#1a1210",
    "hairStyle": "ponytail",
+   "accessory": "earrings",
    "accent": "#ffd23f",
    "height": 0.95
   },
@@ -132,7 +133,7 @@
    "focus": 0,
    "other": 1,
    "narration": true,
-   "lamp": true,
+   "dim": true,
    "prop": "fan_in",
    "zoom_punch": {
     "at": 0.5,

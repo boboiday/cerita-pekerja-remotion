@@ -1492,7 +1492,7 @@ const fanDirGeo = (g, dir, bench) => { // EP139 kipas pos: dir -1 ke dalam pos, 
   rbox(g, 0, 1.62, 0, .34, .3, .34, '#263238', .06); // kotak kontrol di tiang
   ball(g, .1, 1.66, .19, .07, '#7bf1a8'); // lampu indikator hijau
   const head = new THREE.Group(); head.position.set(0, 2.18, 0);
-  head.rotation.y = dir * .82; g.add(head);
+  head.rotation.y = dir * .58; g.add(head);
   const cage = new THREE.Mesh(new THREE.TorusGeometry(.82, .065, 10, 44), mat('#d7e3ea', .3));
   cage.position.z = .14; cage.castShadow = true; head.add(cage);
   const cage2 = new THREE.Mesh(new THREE.TorusGeometry(.55, .04, 8, 36), mat('#9fb3c4', .35));
@@ -1511,16 +1511,13 @@ const fanDirGeo = (g, dir, bench) => { // EP139 kipas pos: dir -1 ke dalam pos, 
   }
   // pita angin + panah kuning: arah hembusan terbaca tanpa caption
   for (let i = 0; i < 3; i++) {
-    const rib = rbox(g, dir * (1.05 + i * .5), 2.5 - i * .34, .62 + i * .12,
-      .92, .1, .1, i === 1 ? '#e0f2fe' : '#7dd3fc', .04);
+    const rib = rbox(g, dir * (.82 + i * .36), 2.62 - i * .3, .55 + i * .1,
+      .68, .09, .09, i === 1 ? '#e0f2fe' : '#7dd3fc', .04);
     rib.rotation.y = dir * .5; rib.rotation.z = dir * (.1 - i * .07);
   }
-  const arrow = new THREE.Mesh(new THREE.ConeGeometry(.24, .62, 18), mat('#ffd23f', .3));
-  arrow.position.set(dir * 2.25, 2.18, 1.05); arrow.rotation.z = -dir * Math.PI / 2;
-  arrow.rotation.y = dir * .5; arrow.castShadow = true; g.add(arrow);
   if (bench) { // bangku tunggu ojek di arah hembusan + HP menyala
-    rbox(g, 2.15, .98, .55, 1.55, .15, .9, '#8a5a33', .05);
-    rbox(g, 2.15, 1.55, .14, 1.55, .95, .13, '#6b4423', .05);
+    rbox(g, 2.15, .98, .55, 2.25, .15, .95, '#a9713d', .05);
+    rbox(g, 2.15, 1.72, .12, 2.25, 1.25, .13, '#8a5a33', .05);
     for (const dx of [-.62, .62]) for (const dz of [.22, .88])
       cyl(g, 2.15 + dx, .46, dz, .07, .92, '#37474f');
     const ph = rbox(g, 2.85, 1.14, .95, .3, .06, .52, '#111827', .02);
@@ -1646,7 +1643,7 @@ const STORY_PROPS = {
   lunchbox: { g: lunchboxProp, cam: 4.9, h: 2.3, wide: .75 },
   gallon:   { g: gallonProp,   cam: 5.2, h: 2.3, wide: .9 },
   fan:      { g: fanProp,      cam: 5.8, h: 2.9, large: true, wide: .95 },
-  fan_in:   { g: fanInProp,    cam: 7.4, h: 2.9, large: true, wide: .95 },
+  fan_in:   { g: fanInProp,    cam: 8.6, h: 2.9, large: true, wide: .95 },
   fan_out:  { g: fanOutProp,   cam: 7.4, h: 2.9, large: true, wide: .95 },
   fan_payoff:{ g: fanPayoffProp, cam: 8.2, h: 2.9, large: true, wide: .95 },
   chair:    { g: chairProp,    cam: 5.6, h: 2.5, large: true, wide: .95 },
@@ -1949,8 +1946,8 @@ function fanShot(t, k, lt, s, mode) { // EP139: Rani=0 Jufri=1 Fajar=2
       Math.max(0, .04 - lt * .04), t);
   } else if (mode === 'turn') { // Jufri memutar kipas keluar ke jalan
     only([R, J]);
-    showStoryProp('fan_out', -.15, 0, 1.2, 1.0, .05);
-    place(J, 1.45, .3, -.5); idle(J, t, 2);
+    showStoryProp('fan_out', -.55, 0, 1.2, 1.0, .05);
+    place(J, 1.75, .3, -.5); idle(J, t, 2);
     J.arms[0].rotation.set(-1.35, 0, -.5); // tangan di kepala kipas
     J.headG.rotation.y = -.4;
     place(R, -1.95, .25, .42); listen(R, t, 0); R.headG.rotation.y = .48;
@@ -1958,7 +1955,7 @@ function fanShot(t, k, lt, s, mode) { // EP139: Rani=0 Jufri=1 Fajar=2
   } else if (mode === 'wait') { // Fajar duduk kena angin, satpam di latar
     only([R, J, F]);
     showStoryProp('fan_payoff', -1.6, 0, 1.1, .9, .05);
-    sitBench(F, .34, 1.6, .1); idle(F, t, 4);
+    sitBench(F, .5, 1.6, .1); idle(F, t, 4);
     F.legs[0].rotation.x = -.55; F.legs[1].rotation.x = -.55;
     F.arms[0].rotation.x = -.72; F.arms[1].rotation.x = -.72;
     F.headG.rotation.x = -.14; // wajah kena angin
@@ -1969,8 +1966,8 @@ function fanShot(t, k, lt, s, mode) { // EP139: Rani=0 Jufri=1 Fajar=2
     only([R, J, F]);
     showStoryProp('fan_out', -.05, 0, .8, .9, .05);
     place(R, 1.75, 2.35, Math.PI + .35); listen(R, t, 0);
-    place(J, -1.3, -.4, .3); talk(J, t, 2, 1); J.headG.rotation.y = .35;
-    place(F, -2.45, -.85, .35); idle(F, t, 4);
+    place(J, -1.05, -.4, .3); talk(J, t, 2, 1); J.headG.rotation.y = .35;
+    place(F, -2.35, -.5, .35); idle(F, t, 4);
     F.arms[1].rotation.set(-2.3, 0, .8); // usap keringat
     cam(k, [.95, 3.55, 9.4], [-.45, 2.45, 0], [.8, 3.45, 8.9], [-.45, 2.42, 0]);
   } else if (mode === 'payoff') { // order masuk: Fajar bangkit + melambai
@@ -1991,7 +1988,7 @@ function fanShot(t, k, lt, s, mode) { // EP139: Rani=0 Jufri=1 Fajar=2
     only([R, J]);
     showStoryProp('fan_out', 0, 0, 1.55, .92, .05);
     place(R, -1.9, .1, .22); idle(R, t, 0);
-    place(J, 1.9, .1, -.22); wave(J, t, 2);
+    place(J, 1.9, .1, -.22); wave(J, t, 2); J.arms[1].rotation.set(-2.65, 0, .85);
     cam(k, [0, 3.45, 11.7], [0, 2.4, 0], [0, 3.32, 11.0], [0, 2.38, 0]);
   }
 }
