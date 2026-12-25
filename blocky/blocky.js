@@ -1514,23 +1514,23 @@ const drawToolbox138 = (g, opt) => { // kotak perkakas TERBUKA, gembok terbuka m
   const lidPanel = panel(g, 0, 1.62, -.58, 1.8, .92, lidTex);
   lidPanel.rotation.x = -.42;
   // kunci inggris kiri (selalu ada)
-  tube(g, [-.62, .95, .18], [-.78, 1.72, .22], .075, STEEL);
-  const wr = torus(g, -.8, 1.86, .22, .19, .07, STEEL); wr.rotation.z = .3;
+  tube(g, [-.62, .95, .18], [-.76, 1.52, .22], .075, STEEL);
+  const wr = torus(g, -.78, 1.64, .22, .17, .065, STEEL); wr.rotation.z = .3;
   // palu kanan (selalu ada)
-  tube(g, [.66, .95, .1], [.82, 1.68, .14], .07, '#8a5a33');
-  const ham = rbox(g, .86, 1.78, .14, .52, .24, .24, DARKMETAL, .05); ham.rotation.z = .18;
+  tube(g, [.66, .95, .1], [.8, 1.48, .14], .07, '#8a5a33');
+  const ham = rbox(g, .84, 1.56, .14, .5, .23, .23, DARKMETAL, .05); ham.rotation.z = .18;
   if (opt.missing) { // obeng dipinjam: slot kosong bergaris kuning
     rbox(g, 0, 1.1, .22, .34, .08, .5, '#ffd23f', .03);
     rbox(g, 0, 1.13, .22, .22, .06, .38, '#3d1a1a', .02);
   } else { // obeng panjang tengah
-    tube(g, [.02, 1.45, .22], [.1, 2.02, .26], .045, STEEL);
+    tube(g, [.02, 1.42, .22], [.08, 1.82, .26], .045, STEEL);
     const grip = cyl(g, -.02, 1.18, .2, .13, .55, '#ffb703'); grip.rotation.z = .1;
     cyl(g, -.05, .95, .18, .145, .1, '#e85d04');
   }
   if (opt.clean) { // alat kembali bersih mengilap + lap biru
-    for (const [x, y] of [[-.35, 1.95], [.42, 2.05], [.15, 1.7]]) {
-      const sp = rbox(g, x, y, .45, .07, .34, .05, '#ffd23f', .02); sp.rotation.z = .6;
-      const sp2 = rbox(g, x, y, .45, .34, .07, .05, '#ffd23f', .02); sp2.rotation.z = .6;
+    for (const [x, y] of [[-.42, 1.78], [.45, 1.86], [.2, 1.55]]) {
+      const sp = rbox(g, x, y, .45, .06, .22, .05, '#ffd23f', .02); sp.rotation.z = .6;
+      const sp2 = rbox(g, x, y, .45, .22, .06, .05, '#ffd23f', .02); sp2.rotation.z = .6;
     }
     const cloth = rbox(g, -.72, .92, .55, .55, .5, .08, '#4361ee', .04); cloth.rotation.x = .15;
   }
@@ -1655,10 +1655,10 @@ const STORY_PROPS = {
   cash:     { g: cashProp,     cam: 4.7, h: 1.0, wide: .8 },
   calculator:{ g: calculatorProp, cam: 4.6, h: 1.7, wide: .65 },
   attendance:{ g: attendanceProp, cam: 5.0, h: 2.1, wide: .8 },
-  toolbox:  { g: toolboxOpenProp, cam: 5.4, h: 2.2, wide: .95 },
-  toolbox_note:{ g: toolboxNoteProp, cam: 5.4, h: 2.2, wide: .95 },
-  toolbox_clean:{ g: toolboxCleanProp, cam: 5.4, h: 2.2, wide: .95 },
-  toolbox_thanks:{ g: toolboxThanksProp, cam: 5.4, h: 2.2, wide: .95 },
+  toolbox:  { g: toolboxOpenProp, cam: 6.5, h: 2.2, wide: .95 },
+  toolbox_note:{ g: toolboxNoteProp, cam: 6.5, h: 2.2, wide: .95 },
+  toolbox_clean:{ g: toolboxCleanProp, cam: 6.5, h: 2.2, wide: .95 },
+  toolbox_thanks:{ g: toolboxThanksProp, cam: 6.5, h: 2.2, wide: .95 },
   ladder:   { g: ladderProp,   cam: 6.2, h: 3.0, large: true, wide: 1.0 },
   trolley:  { g: trolleyProp,  cam: 6.0, h: 2.1, large: true, wide: 1.0 },
   motorcycle:{ g: motorcycleProp, cam: 7.2, h: 2.3, large: true, wide: 1.12 },
@@ -1706,7 +1706,7 @@ function showTableProp(s, x, z) {
     doc.visible = true; doc.position.set(x, 1.16, z);
     doc.rotation.set(-Math.PI / 2 + .06, 0, -.04); doc.scale.setScalar(.9); return;
   }
-  showStoryProp(name, x, 1.11, z, .62, -.12);
+  showStoryProp(name, x, 1.11, z, name.startsWith('toolbox') ? .74 : .62, -.12);
 }
 
 const PROPS = [doc, phone, table, qMark, insertBackdrop, insertSurface,
@@ -2189,7 +2189,7 @@ const SHOTS = {
     if (s.narration) listen(B, t, 2); else talk(B, t, 2, 1);
     B.headG.rotation.y = .3;
     const m = STORY_PROPS[s.prop || CFG.story_prop];
-    if (m && !m.large) showStoryProp(s.prop || CFG.story_prop, -1.55, 1.35, .55, (m.wide || .75) * 1.0, .15);
+    if (m && !m.large) showStoryProp(s.prop || CFG.story_prop, -1.12, 1.3, .55, (m.wide || .75) * .88, .15);
     cam(k, [.85, 3.5, 9.0], [-.25, 2.5, 0], [.6, 3.4, 8.4], [-.25, 2.48, 0]);
   },
   track_walk(t, k, lt, s, A, B) { // kamera track mengikuti A jalan melintasi set
@@ -2229,9 +2229,9 @@ const SHOTS = {
     if (m) {
       if (m.large) showStoryProp(name, -1.3, 0, 1.45, (m.wide || .95) * .95, .18, tiltOf(s, lt));
       else {
-        table.visible = true; table.position.set(-1.3, 0, 1.35);
+        table.visible = true; table.position.set(-1.02, 0, 1.35);
         table.rotation.y = .12; table.scale.setScalar(1.25);
-        showStoryProp(name, -1.3, 1.42, 1.4, (m.wide || .75) * 1.15, .12);
+        showStoryProp(name, -1.02, 1.42, 1.4, (m.wide || .75) * 1.02, .12);
       }
     }
     cam(k, [.5, 3.3, 10.8], [-.15, 2.3, 0], [.3, 3.18, 10.1], [-.15, 2.28, 0]);
@@ -2413,9 +2413,9 @@ function frame(t) {
   if (clockMin) clockMin.rotation.z = -t * .05;
   const A = cast[shot.focus ?? 0] || cast[0];
   const B = cast[shot.other ?? (cast.indexOf(A) === 1 ? 0 : 1)] || cast[1] || cast[0];
-  scene.background.set(shot.shade ? '#6d8aa5' : (shot.bright ? '#cfe8f7' : COL.sky));
-  renderer.toneMappingExposure = shot.shade ? .58 : (shot.bright ? 1.24 : 1.12);
-  scene.fog = shot.shade ? new THREE.Fog('#6d8aa5', 10, 24) : null;
+  scene.background.set(shot.shade ? '#54748f' : (shot.bright ? '#cfe8f7' : COL.sky));
+  renderer.toneMappingExposure = shot.shade ? .42 : (shot.bright ? 1.24 : 1.12);
+  scene.fog = shot.shade ? new THREE.Fog('#54748f', 10, 24) : null;
   SHOTS[shot.type](t, k, lt, shot, A, B);
   if (shot.gesture && GESTURES.includes(shot.gesture))
     applyGesture(cast[shot.gesture_on ?? shot.focus ?? 0] || A, shot.gesture, t, 0);

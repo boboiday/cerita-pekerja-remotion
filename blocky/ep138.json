@@ -11,7 +11,7 @@
    "pants": "#263238",
    "shoes": "#111111",
    "hair": "#141414",
-   "hairStyle": "spiky",
+   "hairStyle": "short",
    "accessory": "safety_helmet",
    "helmetCol": "#ffd23f",
    "outfit": "safety",
@@ -37,7 +37,7 @@
    "pants": "#263238",
    "shoes": "#ffffff",
    "hair": "#2b2118",
-   "hairStyle": "bun",
+   "hairStyle": "long",
    "accessory": "safety_helmet",
    "helmetCol": "#ffffff",
    "outfit": "safety",
@@ -175,7 +175,7 @@
    "focus": 0,
    "other": 2,
    "narration": true,
-   "gesture": "wipe_sweat",
+   "gesture": "scratch_head",
    "gesture_on": 0,
    "bright": true
   },
@@ -265,7 +265,7 @@
    "focus": 0,
    "other": 1,
    "narration": true,
-   "gesture": "hands_hips",
+   "gesture": "thumbs_up",
    "gesture_on": 1,
    "bright": true
   },
@@ -358,7 +358,7 @@
    "prop": "toolbox_thanks",
    "zoom_punch": {
     "at": 0.5,
-    "zoom": 1.6,
+    "zoom": 1.45,
     "mode": "rebound"
    }
   },
