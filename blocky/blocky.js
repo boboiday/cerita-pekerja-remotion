@@ -1516,8 +1516,8 @@ const payungSawah = (flagCol, label, px, flow) => mkProp(g => { // payung penand
   }
 });
 const umbrellaAProp = payungSawah('#d90429', 'TITIK A', -.85, false);
-const umbrellaBProp = payungSawah('#f59e0b', 'TITIK B', -.3, false);
-const umbrellaCProp = payungSawah('#16a34a', 'GILIRANMU', -.3, true);
+const umbrellaBProp = payungSawah('#f59e0b', 'TITIK B', -.52, false);
+const umbrellaCProp = payungSawah('#16a34a', 'GILIRANMU', -.52, true);
 const photoFrameProp = mkProp(g => { // bingkai foto keluarga (siluet orisinal)
   rbox(g, 0, 1.0, 0, 1.55, 1.95, .16, '#8a5a33', .05);
   rbox(g, 0, 1.0, .1, 1.32, 1.72, .06, '#bfe9ff', .03);
@@ -2137,7 +2137,7 @@ const SHOTS = {
     cam(k, [.4, 3.5, 11.8], [0, 2.35, 0], [-.2, 3.3, 10.9], [0, 2.3, 0]);
   },
   low_angle(t, k, lt, s, A, B) { // ancaman/otoritas dari bawah
-    only([A, B]); place(A, -1.7, .75, .3); place(B, .95, -.15, -.18);
+    only([A, B]); place(A, -2.05, .75, .3); place(B, .95, -.15, -.18);
     listen(A, t, 0); A.headG.rotation.x = -.16; A.headG.rotation.y = .35;
     if (s.narration) listen(B, t, 2); else point(B, t, 2, 0);
     B.headG.rotation.y = -.25;
@@ -2189,7 +2189,7 @@ const SHOTS = {
     cam(k, [.3, 3.45, 11.6], [-.3, 2.35, 0], [.1, 3.35, 11.0], [-.3, 2.32, 0]);
   },
   foreground_prop(t, k, lt, s, A, B) { // prop besar foreground kiri, tokoh kanan
-    only([A, B]); place(A, .98, .15, -.25); place(B, 2.05, -.75, -.4);
+    only([A, B]); place(A, .92, .15, -.25); place(B, 2.0, -1.1, -.4);
     listen(A, t, 0); A.headG.rotation.y = -.42; A.headG.rotation.x = .12;
     listen(B, t, 2); B.headG.rotation.y = -.45;
     const name = s.prop || CFG.story_prop;
