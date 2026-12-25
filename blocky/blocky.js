@@ -1495,11 +1495,11 @@ const payungSawah = (flagCol, label, px, flow) => mkProp(g => { // payung penand
   }
   cyl(g, px, .36, -.05, 1.02, .07, '#14532d'); // teduh kecil di bawah payung
   tube(g, [px, .3, -.05], [px + .2, 2.45, -.05], .05, '#263238'); // tiang tertancap
-  const canopy = new THREE.Mesh(new THREE.ConeGeometry(1.38, .68, 24), mat('#2563eb', .4));
+  const canopy = new THREE.Mesh(new THREE.ConeGeometry(1.24, .68, 24), mat('#2563eb', .4));
   canopy.position.set(px + .24, 2.62, -.05); canopy.castShadow = true; g.add(canopy);
   for (let i = 0; i < 8; i++) {
     const a = i / 8 * Math.PI * 2;
-    ball(g, px + .24 + Math.cos(a) * 1.34, 2.32, -.05 + Math.sin(a) * 1.34, .09, '#ffd23f');
+    ball(g, px + .24 + Math.cos(a) * 1.2, 2.32, -.05 + Math.sin(a) * 1.2, .09, '#ffd23f');
   }
   ball(g, px + .24, 3.02, -.05, .13, flagCol); // ujung penanda warna state
   tube(g, [px + .55, 1.35, .3], [px + .55, 2.25, .3], .035, '#8a5a33'); // tiang bendera
@@ -1516,8 +1516,8 @@ const payungSawah = (flagCol, label, px, flow) => mkProp(g => { // payung penand
   }
 });
 const umbrellaAProp = payungSawah('#d90429', 'TITIK A', -.85, false);
-const umbrellaBProp = payungSawah('#f59e0b', 'TITIK B', .55, false);
-const umbrellaCProp = payungSawah('#16a34a', 'GILIRANMU', .55, true);
+const umbrellaBProp = payungSawah('#f59e0b', 'TITIK B', -.3, false);
+const umbrellaCProp = payungSawah('#16a34a', 'GILIRANMU', -.3, true);
 const photoFrameProp = mkProp(g => { // bingkai foto keluarga (siluet orisinal)
   rbox(g, 0, 1.0, 0, 1.55, 1.95, .16, '#8a5a33', .05);
   rbox(g, 0, 1.0, .1, 1.32, 1.72, .06, '#bfe9ff', .03);
@@ -2081,7 +2081,7 @@ const SHOTS = {
   prop_wide(t, k, lt, s, A, B) { // karakter bereaksi di sisi benda cerita
     const name = s.prop || CFG.story_prop;
     const m = STORY_PROPS[name] || STORY_PROPS.ring;
-    const spread = m.large ? 2.08 : 2.05;
+    const spread = m.large ? 1.82 : 2.05;
     only([A, B]); place(A, -spread, m.large ? -.15 : .25, .3);
     place(B, spread, m.large ? -.3 : .1, -.3);
     listen(A, t, 0); listen(B, t, 2);
@@ -2143,7 +2143,7 @@ const SHOTS = {
     B.headG.rotation.y = -.25;
     if (s.prop && STORY_PROPS[s.prop] && STORY_PROPS[s.prop].large)
       showStoryProp(s.prop, .15, 0, 1.5, (STORY_PROPS[s.prop].wide || .95) * .92, .1, tiltOf(s, lt));
-    cam(k, [-.7, 1.35, 11.2], [.1, 2.6, 0], [-.45, 1.25, 10.4], [.1, 2.65, 0]); // EP124: sign utuh
+    cam(k, [-.7, 1.35, 11.2], [-.32, 2.6, 0], [-.45, 1.25, 10.4], [-.32, 2.65, 0]); // EP124: sign utuh
   },
   high_angle(t, k, lt, s, A) { // tokoh kecil sendirian di set
     only([A]); place(A, 0, .35, .12); idle(A, t, 0);
@@ -2151,13 +2151,13 @@ const SHOTS = {
     cam(k, [.6, 7.6, 10.8], [0, 1.9, 0], [.3, 7.2, 10.0], [0, 1.85, 0]);
   },
   reverse_shot(t, k, lt, s, A, B) { // reverse reveal: dari belakang A ke B + prop
-    only([A, B]); place(A, 1.25, 2.35, Math.PI + .3); place(B, -.85, -.4, .22);
+    only([A, B]); place(A, 1.02, 2.35, Math.PI + .3); place(B, -.85, -.4, .22);
     listen(A, t, 0);
     if (s.narration) listen(B, t, 2); else talk(B, t, 2, 1);
     B.headG.rotation.y = .3;
     const m = STORY_PROPS[s.prop || CFG.story_prop];
     if (m && !m.large) showStoryProp(s.prop || CFG.story_prop, -1.55, 1.35, .55, (m.wide || .75) * 1.0, .15);
-    if (m && m.large) showStoryProp(s.prop || CFG.story_prop, -1.7, 0, 1.15, (m.wide || .95) * .8, .15);
+    if (m && m.large) showStoryProp(s.prop || CFG.story_prop, -1.32, 0, 1.15, (m.wide || .95) * .85, .15);
     cam(k, [.85, 3.5, 9.0], [-.25, 2.5, 0], [.6, 3.4, 8.4], [-.25, 2.48, 0]);
   },
   track_walk(t, k, lt, s, A, B) { // kamera track mengikuti A jalan melintasi set
@@ -2189,13 +2189,13 @@ const SHOTS = {
     cam(k, [.3, 3.45, 11.6], [-.3, 2.35, 0], [.1, 3.35, 11.0], [-.3, 2.32, 0]);
   },
   foreground_prop(t, k, lt, s, A, B) { // prop besar foreground kiri, tokoh kanan
-    only([A, B]); place(A, .78, .15, -.25); place(B, 1.95, -.55, -.4);
+    only([A, B]); place(A, .98, .15, -.25); place(B, 2.05, -.75, -.4);
     listen(A, t, 0); A.headG.rotation.y = -.42; A.headG.rotation.x = .12;
     listen(B, t, 2); B.headG.rotation.y = -.45;
     const name = s.prop || CFG.story_prop;
     const m = STORY_PROPS[name];
     if (m) {
-      if (m.large) showStoryProp(name, -1.3, 0, 1.45, (m.wide || .95) * .95, .18, tiltOf(s, lt));
+      if (m.large) showStoryProp(name, -1.02, 0, 1.45, (m.wide || .95) * .8, .18, tiltOf(s, lt));
       else {
         table.visible = true; table.position.set(-1.3, 0, 1.35);
         table.rotation.y = .12; table.scale.setScalar(1.25);
