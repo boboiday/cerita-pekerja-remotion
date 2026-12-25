@@ -1528,7 +1528,7 @@ const drawToolbox138 = (g, opt) => { // kotak perkakas TERBUKA, gembok terbuka m
     cyl(g, -.05, .95, .18, .145, .1, '#e85d04');
   }
   if (opt.clean) { // alat kembali bersih mengilap + lap biru
-    for (const [x, y] of [[-.42, 1.78], [.45, 1.86], [.2, 1.55]]) {
+    for (const [x, y] of [[-.72, 1.32], [.68, 1.42]]) {
       const sp = rbox(g, x, y, .45, .06, .22, .05, '#ffd23f', .02); sp.rotation.z = .6;
       const sp2 = rbox(g, x, y, .45, .22, .06, .05, '#ffd23f', .02); sp2.rotation.z = .6;
     }
@@ -2189,7 +2189,7 @@ const SHOTS = {
     if (s.narration) listen(B, t, 2); else talk(B, t, 2, 1);
     B.headG.rotation.y = .3;
     const m = STORY_PROPS[s.prop || CFG.story_prop];
-    if (m && !m.large) showStoryProp(s.prop || CFG.story_prop, -1.12, 1.3, .55, (m.wide || .75) * .88, .15);
+    if (m && !m.large) showStoryProp(s.prop || CFG.story_prop, -.2, 1.12, .55, (m.wide || .75) * .82, .15);
     cam(k, [.85, 3.5, 9.0], [-.25, 2.5, 0], [.6, 3.4, 8.4], [-.25, 2.48, 0]);
   },
   track_walk(t, k, lt, s, A, B) { // kamera track mengikuti A jalan melintasi set
