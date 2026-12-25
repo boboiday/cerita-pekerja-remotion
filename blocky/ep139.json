@@ -1,0 +1,981 @@
+{
+ "ep": 139,
+ "set": "security",
+ "sign": "POS MAKASSAR",
+ "story_prop": "fan_out",
+ "cast": [
+  {
+   "name": "Rani",
+   "skin": "#d9a066",
+   "shirt": "#1e3a5f",
+   "pants": "#111827",
+   "shoes": "#0f172a",
+   "hair": "#1a1210",
+   "hairStyle": "ponytail",
+   "accent": "#ffd23f",
+   "height": 0.95
+  },
+  {
+   "name": "Pak Jufri",
+   "skin": "#8a5a33",
+   "shirt": "#334155",
+   "pants": "#1f2937",
+   "shoes": "#111111",
+   "hair": "#6b6b6b",
+   "hairStyle": "short",
+   "accessory": "mustache",
+   "height": 1.06
+  },
+  {
+   "name": "Fajar",
+   "skin": "#a96b3f",
+   "shirt": "#0e9f6e",
+   "pants": "#263238",
+   "shoes": "#f4f6f8",
+   "hair": "#141414",
+   "hairStyle": "short",
+   "accessory": "safety_helmet",
+   "helmetCol": "#0e9f6e",
+   "height": 0.98
+  }
+ ],
+ "night": true,
+ "sky": "#14263f",
+ "wall": "#2b3a4a",
+ "floor": "#3d4c5c",
+ "accent": "#d90429",
+ "signCol": "#14263f",
+ "cards": [
+  [
+   "Kipasnya ke jalan!",
+   0.3,
+   0.4,
+   "#7dd3fc"
+  ],
+  [
+   "Bergantian ya",
+   0.55,
+   0.65,
+   "#ffd166"
+  ],
+  [
+   "Order masuk!",
+   0.78,
+   0.88,
+   "#7bf1a8"
+  ]
+ ],
+ "shots": [
+  {
+   "type": "fan_hook",
+   "w": 1.127,
+   "moods": [
+    "shock",
+    "firm",
+    "tired"
+   ],
+   "focus": 0,
+   "other": 1,
+   "talk": 1,
+   "dim": true
+  },
+  {
+   "type": "conflict",
+   "w": 0.922,
+   "moods": [
+    "confused",
+    "firm",
+    "tired"
+   ],
+   "focus": 0,
+   "other": 1,
+   "talk": 1,
+   "dim": true
+  },
+  {
+   "type": "reaction_cu",
+   "w": 1.833,
+   "moods": [
+    "worried",
+    "firm",
+    "tired"
+   ],
+   "focus": 0,
+   "other": 1,
+   "gesture": "wipe_sweat",
+   "gesture_on": 0,
+   "talk": 0,
+   "dim": true
+  },
+  {
+   "type": "establishing",
+   "w": 1.882,
+   "moods": [
+    "calm",
+    "calm",
+    "tired"
+   ],
+   "focus": 0,
+   "other": 1,
+   "narration": true,
+   "dim": true,
+   "prop": "fan_in"
+  },
+  {
+   "type": "prop_cu",
+   "w": 1.826,
+   "moods": [
+    "calm",
+    "calm",
+    "tired"
+   ],
+   "focus": 0,
+   "other": 1,
+   "narration": true,
+   "lamp": true,
+   "prop": "fan_in",
+   "zoom_punch": {
+    "at": 0.5,
+    "zoom": 1.5,
+    "mode": "impact"
+   }
+  },
+  {
+   "type": "depth_shot",
+   "w": 1.826,
+   "moods": [
+    "confused",
+    "calm",
+    "tired"
+   ],
+   "focus": 0,
+   "other": 1,
+   "gesture": "scratch_head",
+   "gesture_on": 0,
+   "narration": true,
+   "dim": true,
+   "prop": "fan_in"
+  },
+  {
+   "type": "fan_turn",
+   "w": 2.016,
+   "moods": [
+    "confused",
+    "firm",
+    "tired"
+   ],
+   "focus": 0,
+   "other": 1,
+   "talk": 1,
+   "lamp": true
+  },
+  {
+   "type": "two_shot",
+   "w": 1.586,
+   "moods": [
+    "confused",
+    "calm",
+    "tired"
+   ],
+   "focus": 0,
+   "other": 1,
+   "gesture": "shrug",
+   "gesture_on": 0,
+   "talk": 0,
+   "dim": true,
+   "prop": "fan_out"
+  },
+  {
+   "type": "high_angle",
+   "w": 1.298,
+   "moods": [
+    "confused",
+    "calm",
+    "tired"
+   ],
+   "focus": 0,
+   "other": 1,
+   "gesture": "shrug",
+   "gesture_on": 0,
+   "talk": 0,
+   "lamp": true
+  },
+  {
+   "type": "track_walk",
+   "w": 2.306,
+   "moods": [
+    "calm",
+    "calm",
+    "tired"
+   ],
+   "focus": 2,
+   "other": 1,
+   "narration": true,
+   "lamp": true,
+   "prop": "fan_out"
+  },
+  {
+   "type": "fan_wait",
+   "w": 2.238,
+   "moods": [
+    "calm",
+    "calm",
+    "tired"
+   ],
+   "focus": 2,
+   "other": 0,
+   "narration": true,
+   "lamp": true
+  },
+  {
+   "type": "prop_wide",
+   "w": 2.238,
+   "moods": [
+    "calm",
+    "calm",
+    "tired"
+   ],
+   "focus": 2,
+   "other": 0,
+   "gesture": "wipe_sweat",
+   "gesture_on": 2,
+   "narration": true,
+   "lamp": true,
+   "prop": "fan_out"
+  },
+  {
+   "type": "ots_talk",
+   "w": 1.439,
+   "moods": [
+    "confused",
+    "firm",
+    "tired"
+   ],
+   "focus": 0,
+   "other": 1,
+   "talk": 1,
+   "dim": true
+  },
+  {
+   "type": "fan_reverse",
+   "w": 1.178,
+   "moods": [
+    "calm",
+    "proud",
+    "tired"
+   ],
+   "focus": 0,
+   "other": 1,
+   "talk": 1,
+   "lamp": true,
+   "zoom_punch": {
+    "at": 0.45,
+    "zoom": 1.6,
+    "mode": "rebound"
+   }
+  },
+  {
+   "type": "talk_cu",
+   "w": 2.116,
+   "moods": [
+    "shock",
+    "proud",
+    "tired"
+   ],
+   "focus": 0,
+   "other": 1,
+   "gesture": "scratch_head",
+   "gesture_on": 0,
+   "talk": 0,
+   "dim": true
+  },
+  {
+   "type": "fan_payoff",
+   "w": 2.466,
+   "moods": [
+    "happy",
+    "proud",
+    "happy"
+   ],
+   "focus": 2,
+   "other": 0,
+   "narration": true,
+   "lamp": true
+  },
+  {
+   "type": "exit_walk",
+   "w": 2.018,
+   "moods": [
+    "happy",
+    "proud",
+    "happy"
+   ],
+   "focus": 2,
+   "other": 0,
+   "gesture": "wave",
+   "gesture_on": 2,
+   "narration": true,
+   "lamp": true
+  },
+  {
+   "type": "two_shot",
+   "w": 1.29,
+   "moods": [
+    "happy",
+    "proud",
+    "happy"
+   ],
+   "focus": 0,
+   "other": 1,
+   "gesture": "thumbs_up",
+   "gesture_on": 1,
+   "talk": 1,
+   "lamp": true,
+   "prop": "fan_out"
+  },
+  {
+   "type": "low_angle",
+   "w": 1.29,
+   "moods": [
+    "happy",
+    "proud",
+    "happy"
+   ],
+   "focus": 0,
+   "other": 1,
+   "talk": 1,
+   "lamp": true,
+   "prop": "fan_out"
+  },
+  {
+   "type": "depth_shot",
+   "w": 2.321,
+   "moods": [
+    "happy",
+    "proud",
+    "happy"
+   ],
+   "focus": 1,
+   "other": 0,
+   "gesture": "hands_hips",
+   "gesture_on": 1,
+   "narration": true,
+   "lamp": true,
+   "prop": "fan_out"
+  },
+  {
+   "type": "prop_wide",
+   "w": 2.253,
+   "moods": [
+    "happy",
+    "happy",
+    "happy"
+   ],
+   "focus": 0,
+   "other": 1,
+   "gesture": "hold",
+   "gesture_on": 0,
+   "narration": true,
+   "lamp": true,
+   "prop": "fan_out"
+  },
+  {
+   "type": "fan_closing",
+   "w": 2.253,
+   "moods": [
+    "happy",
+    "happy",
+    "happy"
+   ],
+   "focus": 0,
+   "other": 1,
+   "gesture": "salute",
+   "gesture_on": 0,
+   "narration": true,
+   "lamp": true
+  }
+ ],
+ "fix": {},
+ "dur": 39.723,
+ "wordsData": [
+  {
+   "start": 0.0,
+   "end": 0.533,
+   "word": "Rani,",
+   "speaker": "Jufri"
+  },
+  {
+   "start": 0.667,
+   "end": 1.05,
+   "word": "kipasnya",
+   "speaker": "Jufri"
+  },
+  {
+   "start": 1.05,
+   "end": 1.217,
+   "word": "jangan",
+   "speaker": "Jufri"
+  },
+  {
+   "start": 1.217,
+   "end": 1.483,
+   "word": "diputar",
+   "speaker": "Jufri"
+  },
+  {
+   "start": 1.483,
+   "end": 1.6,
+   "word": "ke",
+   "speaker": "Jufri"
+  },
+  {
+   "start": 1.6,
+   "end": 1.983,
+   "word": "dalam.",
+   "speaker": "Jufri"
+  },
+  {
+   "start": 2.117,
+   "end": 2.417,
+   "word": "Lho",
+   "speaker": "Rani"
+  },
+  {
+   "start": 2.417,
+   "end": 2.517,
+   "word": "Pak,",
+   "speaker": "Rani"
+  },
+  {
+   "start": 2.65,
+   "end": 2.883,
+   "word": "di pos",
+   "speaker": "Rani"
+  },
+  {
+   "start": 2.883,
+   "end": 3.133,
+   "word": "gerah",
+   "speaker": "Rani"
+  },
+  {
+   "start": 3.133,
+   "end": 3.333,
+   "word": "sekali",
+   "speaker": "Rani"
+  },
+  {
+   "start": 3.333,
+   "end": 3.6,
+   "word": "malam",
+   "speaker": "Rani"
+  },
+  {
+   "start": 3.6,
+   "end": 3.75,
+   "word": "ini.",
+   "speaker": "Rani"
+  },
+  {
+   "start": 3.883,
+   "end": 4.317,
+   "word": "Di"
+  },
+  {
+   "start": 4.317,
+   "end": 4.617,
+   "word": "pos"
+  },
+  {
+   "start": 4.617,
+   "end": 5.15,
+   "word": "perumahan"
+  },
+  {
+   "start": 5.15,
+   "end": 5.85,
+   "word": "Makassar,"
+  },
+  {
+   "start": 5.983,
+   "end": 6.267,
+   "word": "satu"
+  },
+  {
+   "start": 6.267,
+   "end": 6.65,
+   "word": "kipas"
+  },
+  {
+   "start": 6.65,
+   "end": 7.067,
+   "word": "berdiri"
+  },
+  {
+   "start": 7.067,
+   "end": 7.65,
+   "word": "menghadap"
+  },
+  {
+   "start": 7.65,
+   "end": 8.033,
+   "word": "jalan."
+  },
+  {
+   "start": 8.167,
+   "end": 8.583,
+   "word": "Bukan"
+  },
+  {
+   "start": 8.583,
+   "end": 8.817,
+   "word": "karena"
+  },
+  {
+   "start": 8.817,
+   "end": 9.283,
+   "word": "rusak."
+  },
+  {
+   "start": 9.483,
+   "end": 9.867,
+   "word": "Kipas",
+   "speaker": "Jufri"
+  },
+  {
+   "start": 9.867,
+   "end": 10.0,
+   "word": "pos",
+   "speaker": "Jufri"
+  },
+  {
+   "start": 10.0,
+   "end": 10.233,
+   "word": "ini",
+   "speaker": "Jufri"
+  },
+  {
+   "start": 10.233,
+   "end": 10.633,
+   "word": "arahnya",
+   "speaker": "Jufri"
+  },
+  {
+   "start": 10.633,
+   "end": 10.8,
+   "word": "memang",
+   "speaker": "Jufri"
+  },
+  {
+   "start": 10.8,
+   "end": 11.367,
+   "word": "ke jalan.",
+   "speaker": "Jufri"
+  },
+  {
+   "start": 11.5,
+   "end": 11.833,
+   "word": "Buat",
+   "speaker": "Rani"
+  },
+  {
+   "start": 11.833,
+   "end": 12.083,
+   "word": "siapa",
+   "speaker": "Rani"
+  },
+  {
+   "start": 12.083,
+   "end": 12.267,
+   "word": "Pak,",
+   "speaker": "Rani"
+  },
+  {
+   "start": 12.4,
+   "end": 12.817,
+   "word": "jalanannya",
+   "speaker": "Rani"
+  },
+  {
+   "start": 12.817,
+   "end": 13.067,
+   "word": "sepi",
+   "speaker": "Rani"
+  },
+  {
+   "start": 13.067,
+   "end": 13.5,
+   "word": "begini,",
+   "speaker": "Rani"
+  },
+  {
+   "start": 13.633,
+   "end": 13.767,
+   "word": "tidak",
+   "speaker": "Rani"
+  },
+  {
+   "start": 13.767,
+   "end": 13.933,
+   "word": "ada",
+   "speaker": "Rani"
+  },
+  {
+   "start": 13.933,
+   "end": 14.183,
+   "word": "orang.",
+   "speaker": "Rani"
+  },
+  {
+   "start": 14.383,
+   "end": 14.8,
+   "word": "Setiap"
+  },
+  {
+   "start": 14.8,
+   "end": 15.25,
+   "word": "malam,"
+  },
+  {
+   "start": 15.383,
+   "end": 15.717,
+   "word": "pengendara"
+  },
+  {
+   "start": 15.717,
+   "end": 16.067,
+   "word": "ojek"
+  },
+  {
+   "start": 16.067,
+   "end": 16.5,
+   "word": "menunggu"
+  },
+  {
+   "start": 16.5,
+   "end": 16.8,
+   "word": "order"
+  },
+  {
+   "start": 16.8,
+   "end": 17.05,
+   "word": "di"
+  },
+  {
+   "start": 17.05,
+   "end": 17.367,
+   "word": "depan"
+  },
+  {
+   "start": 17.367,
+   "end": 17.683,
+   "word": "pos,"
+  },
+  {
+   "start": 17.817,
+   "end": 18.35,
+   "word": "di bawah"
+  },
+  {
+   "start": 18.35,
+   "end": 18.717,
+   "word": "lampu"
+  },
+  {
+   "start": 18.717,
+   "end": 19.033,
+   "word": "jalan."
+  },
+  {
+   "start": 19.167,
+   "end": 19.683,
+   "word": "Panasnya"
+  },
+  {
+   "start": 19.683,
+   "end": 20.0,
+   "word": "sama,"
+  },
+  {
+   "start": 20.133,
+   "end": 20.617,
+   "word": "lelahnya"
+  },
+  {
+   "start": 20.617,
+   "end": 20.967,
+   "word": "sama."
+  },
+  {
+   "start": 21.167,
+   "end": 21.517,
+   "word": "Buat",
+   "speaker": "Jufri"
+  },
+  {
+   "start": 21.517,
+   "end": 21.6,
+   "word": "yang",
+   "speaker": "Jufri"
+  },
+  {
+   "start": 21.6,
+   "end": 21.917,
+   "word": "menunggu",
+   "speaker": "Jufri"
+  },
+  {
+   "start": 21.917,
+   "end": 22.2,
+   "word": "order",
+   "speaker": "Jufri"
+  },
+  {
+   "start": 22.2,
+   "end": 22.383,
+   "word": "di",
+   "speaker": "Jufri"
+  },
+  {
+   "start": 22.383,
+   "end": 22.6,
+   "word": "depan",
+   "speaker": "Jufri"
+  },
+  {
+   "start": 22.6,
+   "end": 22.917,
+   "word": "pos,",
+   "speaker": "Jufri"
+  },
+  {
+   "start": 23.05,
+   "end": 23.65,
+   "word": "bergantian.",
+   "speaker": "Jufri"
+  },
+  {
+   "start": 23.783,
+   "end": 24.133,
+   "word": "Oh,",
+   "speaker": "Rani"
+  },
+  {
+   "start": 24.267,
+   "end": 24.467,
+   "word": "jadi",
+   "speaker": "Rani"
+  },
+  {
+   "start": 24.467,
+   "end": 24.75,
+   "word": "selama",
+   "speaker": "Rani"
+  },
+  {
+   "start": 24.75,
+   "end": 24.883,
+   "word": "ini",
+   "speaker": "Rani"
+  },
+  {
+   "start": 24.883,
+   "end": 25.067,
+   "word": "bukan",
+   "speaker": "Rani"
+  },
+  {
+   "start": 25.067,
+   "end": 25.35,
+   "word": "kipas",
+   "speaker": "Rani"
+  },
+  {
+   "start": 25.35,
+   "end": 25.7,
+   "word": "rusak?",
+   "speaker": "Rani"
+  },
+  {
+   "start": 25.9,
+   "end": 26.383,
+   "word": "Fajar"
+  },
+  {
+   "start": 26.383,
+   "end": 26.683,
+   "word": "duduk"
+  },
+  {
+   "start": 26.683,
+   "end": 27.1,
+   "word": "sebentar,"
+  },
+  {
+   "start": 27.233,
+   "end": 27.417,
+   "word": "kena"
+  },
+  {
+   "start": 27.417,
+   "end": 27.733,
+   "word": "angin."
+  },
+  {
+   "start": 27.867,
+   "end": 28.25,
+   "word": "Lalu"
+  },
+  {
+   "start": 28.25,
+   "end": 28.833,
+   "word": "ponselnya"
+  },
+  {
+   "start": 28.833,
+   "end": 29.35,
+   "word": "bergetar,"
+  },
+  {
+   "start": 29.483,
+   "end": 29.8,
+   "word": "order"
+  },
+  {
+   "start": 29.8,
+   "end": 30.183,
+   "word": "masuk."
+  },
+  {
+   "start": 30.383,
+   "end": 30.95,
+   "word": "Bukan,",
+   "speaker": "Jufri"
+  },
+  {
+   "start": 31.083,
+   "end": 31.25,
+   "word": "itu",
+   "speaker": "Jufri"
+  },
+  {
+   "start": 31.25,
+   "end": 31.55,
+   "word": "kipas",
+   "speaker": "Jufri"
+  },
+  {
+   "start": 31.55,
+   "end": 31.767,
+   "word": "paling",
+   "speaker": "Jufri"
+  },
+  {
+   "start": 31.767,
+   "end": 32.183,
+   "word": "sibuk",
+   "speaker": "Jufri"
+  },
+  {
+   "start": 32.183,
+   "end": 32.3,
+   "word": "di",
+   "speaker": "Jufri"
+  },
+  {
+   "start": 32.3,
+   "end": 32.7,
+   "word": "Makassar.",
+   "speaker": "Jufri"
+  },
+  {
+   "start": 32.962,
+   "end": 33.479,
+   "word": "Kadang"
+  },
+  {
+   "start": 33.479,
+   "end": 33.613,
+   "word": "yang"
+  },
+  {
+   "start": 33.613,
+   "end": 33.946,
+   "word": "dijaga"
+  },
+  {
+   "start": 33.946,
+   "end": 34.479,
+   "word": "satpam"
+  },
+  {
+   "start": 34.479,
+   "end": 34.829,
+   "word": "bukan"
+  },
+  {
+   "start": 34.829,
+   "end": 35.129,
+   "word": "cuma"
+  },
+  {
+   "start": 35.129,
+   "end": 35.546,
+   "word": "gerbang,"
+  },
+  {
+   "start": 35.679,
+   "end": 36.113,
+   "word": "Tapi"
+  },
+  {
+   "start": 36.113,
+   "end": 36.463,
+   "word": "orang"
+  },
+  {
+   "start": 36.463,
+   "end": 36.679,
+   "word": "yang"
+  },
+  {
+   "start": 36.679,
+   "end": 37.129,
+   "word": "menunggu"
+  },
+  {
+   "start": 37.129,
+   "end": 37.263,
+   "word": "di"
+  },
+  {
+   "start": 37.263,
+   "end": 37.646,
+   "word": "depannya."
+  },
+  {
+   "start": 37.779,
+   "end": 38.362,
+   "word": "Setiap"
+  },
+  {
+   "start": 38.362,
+   "end": 38.796,
+   "word": "pekerja"
+  },
+  {
+   "start": 38.796,
+   "end": 39.129,
+   "word": "punya"
+  },
+  {
+   "start": 39.129,
+   "end": 39.579,
+   "word": "cerita."
+  }
+ ],
+ "speakerColors": {
+  "Rani": "#1e3a5f",
+  "Jufri": "#334155"
+ }
+}
