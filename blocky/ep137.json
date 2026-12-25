@@ -160,7 +160,7 @@
    "focus": 1,
    "other": 0,
    "narration": true,
-   "gesture": "hands_hips",
+   "gesture": "point",
    "gesture_on": 1
   },
   {
@@ -277,7 +277,7 @@
    "focus": 1,
    "other": 0,
    "narration": true,
-   "gesture": "hands_hips",
+   "gesture": "shrug",
    "gesture_on": 1
   },
   {

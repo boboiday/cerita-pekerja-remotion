@@ -1524,16 +1524,16 @@ const danaTex = rows => canvasTex(720, 540, (c, w, h) => {
   });
 });
 const makeBukuDana = rows => mkProp(g => { // buku kecil di sudut toko remang + lampu kecil hangat
-  rbox(g, 0, .95, -.55, 3.1, 2.5, .12, '#2b2118', .05); // dinding sudut remang
-  rbox(g, -.15, .72, -.1, 2.0, 1.45, .12, '#7c2d12', .05);
-  rbox(g, -.15, .72, -.03, 1.9, 1.36, .1, '#fff8e6', .04);
-  panel(g, -.15, .72, .03, 1.84, 1.3, danaTex(rows));
-  tube(g, [.45, .14, .18], [1.0, .3, .18], .04, '#d90429'); // pulpen merah rebah
-  cyl(g, 1.28, .1, .05, .26, .18, '#263238');
-  cyl(g, 1.28, .62, .05, .05, .95, '#263238');
+  rbox(g, .1, .9, -.55, 2.55, 2.05, .12, '#4a3421', .05); // dinding sudut remang
+  rbox(g, .1, .72, -.1, 2.05, 1.5, .12, '#7c2d12', .05);
+  rbox(g, .1, .72, -.03, 1.95, 1.42, .1, '#fff8e6', .04);
+  panel(g, .1, .72, .03, 1.9, 1.36, danaTex(rows));
+  tube(g, [.55, .12, .18], [1.05, .28, .18], .04, '#d90429'); // pulpen merah rebah
+  cyl(g, -1.18, .1, .05, .24, .18, '#263238');
+  cyl(g, -1.18, .62, .05, .05, .95, '#263238');
   const shadeM = new THREE.Mesh(new THREE.ConeGeometry(.34, .34, 24), mat('#7c2d12', .4));
-  shadeM.position.set(1.28, 1.28, .05); shadeM.castShadow = true; g.add(shadeM);
-  const bulb = ball(g, 1.28, 1.1, .1, .18, '#ffd23f');
+  shadeM.position.set(-1.18, 1.28, .05); shadeM.castShadow = true; g.add(shadeM);
+  const bulb = ball(g, -1.18, 1.1, .1, .18, '#ffd23f');
   bulb.material = new THREE.MeshBasicMaterial({ color: '#ffdf6b' });
 });
 const bukuDanaProp = makeBukuDana([['09.10', '+1.000', '#159947'], ['10.25', '+1.000', '#159947'], ['11.05', '+1.000', '#159947']]);
@@ -2177,7 +2177,7 @@ const SHOTS = {
     if (s.narration) listen(B, t, 2); else talk(B, t, 2, 1);
     B.headG.rotation.y = .3;
     const m = STORY_PROPS[s.prop || CFG.story_prop];
-    if (m && !m.large) showStoryProp(s.prop || CFG.story_prop, -1.55, 1.35, .55, (m.wide || .75) * 1.0, .15);
+    if (m && !m.large) showStoryProp(s.prop || CFG.story_prop, -1.32, 1.3, .55, (m.wide || .75) * .88, .15);
     cam(k, [.85, 3.5, 9.0], [-.25, 2.5, 0], [.6, 3.4, 8.4], [-.25, 2.48, 0]);
   },
   track_walk(t, k, lt, s, A, B) { // kamera track mengikuti A jalan melintasi set
