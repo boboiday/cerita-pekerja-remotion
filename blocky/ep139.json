@@ -271,7 +271,7 @@
    "lamp": true,
    "zoom_punch": {
     "at": 0.45,
-    "zoom": 1.6,
+    "zoom": 1.45,
     "mode": "rebound"
    }
   },
