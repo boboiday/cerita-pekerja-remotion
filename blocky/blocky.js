@@ -3193,7 +3193,7 @@ Object.assign(SHOTS, {
   wh_talk_packing(t, k, lt, s) { const [L, W] = whCast(); only([L, W]);
     whShow(box8Closed, 1.15, 1.34, -1.15, .72, -.12);
     place(L, -1.35, .35, .3); talk(L, t, 0, 1); L.headG.rotation.y = .32;
-    place(W, 1.6, -.35, -.42); listen(W, t, 2); W.headG.rotation.y = -.42;
+    place(W, 1.35, -.35, -.42); listen(W, t, 2); W.headG.rotation.y = -.42;
     cam(k, [-1.15, 3.2, 10.3], [-.65, 2.5, 0], [-.55, 3.0, 9.1], [-.5, 2.45, 0]); },
   wh_box_ecu(t, k, lt, s) { only([]);
     whShow(box8Closed, 0, 1.34, -.7, 1.02, .06);
@@ -3206,13 +3206,13 @@ Object.assign(SHOTS, {
     place(W, 2.0, -.35, -.45); listen(W, t, 2); W.headG.rotation.y = -.45;
     cam(k, [-1.0, 3.5, 12.2], [-.3, 2.3, 0], [.55, 3.3, 11.3], [.15, 2.28, 0]); },
   wh_loading_wide(t, k, lt, s) { const [L, W] = whCast(); only([L, W]);
-    whShow(box8Closed, -2.15, 0, 1.5, .98, .18);
+    whShow(box8Closed, -1.8, 0, 1.5, .92, .18);
     place(L, -.85, .45, .35); listen(L, t, 0); L.headG.rotation.y = .35;
     place(W, 1.75, -.15, -.4); idle(W, t, 2);
     W.arms[1].rotation.set(-1.2, 0, .5); W.headG.rotation.y = -.4;
     cam(k, [.9, 3.45, 12.0], [.2, 2.35, 0], [-.35, 3.25, 11.1], [-.15, 2.3, 0]); },
   wh_ots_warto(t, k, lt, s) { const [L, W] = whCast(); only([L, W]);
-    whShow(box8Closed, 1.95, 1.34, -.95, .7, -.15);
+    whShow(box8Closed, 1.65, 1.34, -.95, .7, -.15);
     place(L, -1.55, 2.3, Math.PI - .34); listen(L, t, 0); L.headG.rotation.y = -.22;
     place(W, .85, -.4, -.28); talk(W, t, 2, 0); W.headG.rotation.y = -.3;
     cam(k, [-.7, 3.4, 9.0], [.35, 2.55, 0], [-.4, 3.28, 8.3], [.35, 2.52, 0]); },
@@ -3224,15 +3224,15 @@ Object.assign(SHOTS, {
   wh_rescue_wide(t, k, lt, s) { const [L, W] = whCast(); only([L, W]);
     whShow(box8Closed, -.1, 0, 1.25, 1.1, .08);
     const a = smooth(clamp(lt / 1.7));
-    whShow(heavyBox, lerp(-1.7, -.4, a), lerp(2.5, 1.72, a), .95, 1.02, .14);
+    whShow(heavyBox, lerp(-1.2, -.35, a), lerp(2.5, 1.72, a), .95, 1.02, .14);
     heavyBox.rotation.z = lerp(-.1, .07, a);
-    place(L, -2.5, -.15, .48); recoil(L, t, 0, clamp(lt / .7 + .3)); L.headG.rotation.y = .45;
+    place(L, -2.2, .55, .48); recoil(L, t, 0, clamp(lt / .7 + .3)); L.headG.rotation.y = .45;
     place(W, 2.3, -.6, -.5); idle(W, t, 2); W.headG.rotation.y = -.48;
     cam(k, [-.75, 3.45, 12.4], [-.25, 2.35, 0], [.3, 3.25, 11.5], [-.05, 2.3, 0]); },
   wh_rescue_run(t, k, lt, s) { const [L, W] = whCast(); only([L, W]);
-    whShow(box8Closed, 2.15, 0, 1.35, 1.0, -.15);
-    whShow(heavyBox, 1.35, 1.68, .9, .98, .12); heavyBox.rotation.z = .07;
-    place(L, 2.75, .1, -.55); recoil(L, t, 0, .8); L.headG.rotation.y = -.5;
+    whShow(box8Closed, 1.85, 0, 1.35, .95, -.15);
+    whShow(heavyBox, 1.15, 1.68, .9, .95, .12); heavyBox.rotation.z = .07;
+    place(L, 2.4, 1.05, -.55); recoil(L, t, 0, .8); L.headG.rotation.y = -.5;
     const a = smooth(clamp(lt / 1.55));
     place(W, lerp(-2.7, .15, a), lerp(-.8, .55, a), lerp(1.15, .55, a));
     if (a < 1) walkPose(W, t, 2, 1.15); else idle(W, t, 2);
@@ -3249,12 +3249,12 @@ Object.assign(SHOTS, {
     if (a > .65) burst(-.2, 2.5, 1.6, .55);
     cam(k, [.85, 3.5, 11.6], [-.35, 2.4, 0], [.55, 3.38, 10.8], [-.35, 2.38, 0]); },
   wh_talk_warto_cu(t, k, lt, s) { const [L, W] = whCast(); only([L, W]);
-    whShow(box8Closed, -1.75, .86, -.95, .72, .18);
+    whShow(box8Closed, -1.45, .86, -.95, .72, .18);
     place(W, .55, .25, -.14); talk(W, t, 2, 0); W.headG.rotation.y = -.2;
     place(L, 2.05, -.7, -.5); listen(L, t, 0); L.headG.rotation.y = -.45;
     cam(k, [1.15, 3.2, 9.1], [.35, 2.62, 0], [.8, 3.02, 8.0], [.3, 2.58, 0]); },
   wh_night_arrive(t, k, lt, s) { const [L, W, B] = whCast(); only([L, B]);
-    whShow(box8Closed, 1.7, 0, 1.3, 1.0, -.14);
+    whShow(box8Closed, 1.4, 0, 1.3, .95, -.14);
     const a = smooth(clamp(lt / 1.6));
     place(B, lerp(-2.65, -1.25, a), lerp(1.5, .55, a), lerp(.85, .4, a));
     if (a < 1) walkPose(B, t, 4, 1); else listen(B, t, 4);
@@ -3272,24 +3272,24 @@ Object.assign(SHOTS, {
   wh_share(t, k, lt, s) { const [L, W, B] = whCast(); only([L, W, B]);
     whShow(box8Open, -1.55, 1.34, -1.05, .82, .14);
     place(B, .55, .3, -.25); listen(B, t, 4); B.headG.rotation.x = -.13; B.headG.rotation.y = -.3;
-    place(L, -2.0, -.35, .45); listen(L, t, 0); L.headG.rotation.y = .42;
+    place(L, -1.8, -.35, .45); listen(L, t, 0); L.headG.rotation.y = .42;
     place(W, 2.15, -.3, -.48); idle(W, t, 2);
     W.arms[1].rotation.set(-1.5, 0, .45); W.headG.rotation.y = -.45;
     cam(k, [.85, 3.3, 10.6], [.25, 2.4, 0], [-.35, 3.12, 9.8], [-.1, 2.35, 0]); },
   wh_payoff_talk(t, k, lt, s) { const [L, W, B] = whCast(); only([L, W, B]);
-    whShow(box8Open, 1.15, 0, 1.3, 1.0, -.12);
+    whShow(box8Open, 1.0, 0, 1.3, .95, -.12);
     place(L, -1.55, .3, .35); talk(L, t, 0, 1); L.headG.rotation.y = .35;
-    place(B, 2.2, -.5, -.5); listen(B, t, 4); B.headG.rotation.x = -.14; B.headG.rotation.y = -.45;
+    place(B, 1.95, -.5, -.5); listen(B, t, 4); B.headG.rotation.x = -.14; B.headG.rotation.y = -.45;
     place(W, .35, -1.0, -.08); listen(W, t, 2); W.headG.rotation.y = -.15;
     cam(k, [-.95, 3.25, 10.2], [-.45, 2.45, 0], [-.35, 3.05, 9.3], [-.25, 2.4, 0]); },
   wh_group_laugh(t, k, lt, s) { const [L, W, B] = whCast(); only([L, W, B]);
     whShow(box8Open, 0, 0, 1.55, 1.02, .05);
-    place(L, -2.1, .2, .38); listen(L, t, 0); L.headG.rotation.y = .38;
+    place(L, -1.9, .2, .38); listen(L, t, 0); L.headG.rotation.y = .38;
     place(W, .1, -.55, -.05); talk(W, t, 2, 1);
     place(B, 2.15, .1, -.4); listen(B, t, 4); B.headG.rotation.y = -.4;
     cam(k, [-.45, 3.4, 11.4], [0, 2.4, 0], [.3, 3.22, 10.6], [0, 2.36, 0]); },
   wh_hero_warto(t, k, lt, s) { const [L, W] = whCast(); only([L, W]);
-    whShow(box8Closed, 1.55, 0, 1.35, .85, -.18);
+    whShow(box8Closed, 1.35, 0, 1.35, .8, -.18);
     place(W, -.75, .45, .16); talk(W, t, 2, 1); W.headG.rotation.x = -.07;
     place(L, 1.35, -.5, -.42); listen(L, t, 0); L.headG.rotation.y = -.4;
     cam(k, [-.85, 1.35, 10.4], [-.3, 2.8, 0], [-.5, 1.55, 9.4], [-.2, 2.82, 0]); },
