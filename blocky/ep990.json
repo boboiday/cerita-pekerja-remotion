@@ -1,0 +1,1098 @@
+{
+ "ep": 990,
+ "set": "laundry",
+ "sign": "LAUNDRY BERKAH",
+ "story_prop": "washing_machine",
+ "sky": "#ffd9a0",
+ "wall": "#ffe9c9",
+ "floor": "#e8c39a",
+ "accent": "#d90429",
+ "signCol": "#7f1d1d",
+ "cast": [
+  {
+   "name": "Bu Rani",
+   "skin": "#c98a5a",
+   "shirt": "#ff7a1a",
+   "pants": "#5b3a1e",
+   "shoes": "#263238",
+   "hair": "#141414",
+   "hairStyle": "hijab",
+   "hijabCol": "#d90429",
+   "outfit": "apron",
+   "apronCol": "#fff3d6",
+   "height": 0.94
+  },
+  {
+   "name": "Dimas",
+   "skin": "#a96b3f",
+   "shirt": "#2a9d8f",
+   "pants": "#263238",
+   "shoes": "#141414",
+   "hair": "#141414",
+   "hairStyle": "cap",
+   "capCol": "#d90429",
+   "height": 1.04
+  },
+  {
+   "name": "Bu Tuti",
+   "skin": "#e8a06f",
+   "shirt": "#7c4a12",
+   "pants": "#3b2a1a",
+   "shoes": "#263238",
+   "hair": "#3a3a3a",
+   "hairStyle": "bun",
+   "accessory": "glasses",
+   "height": 0.9
+  }
+ ],
+ "cards": [
+  [
+   "CUCI KOIN 7 RIBU",
+   0.06,
+   0.16,
+   "#ffd166"
+  ],
+  [
+   "KOIN TITIPAN",
+   0.78,
+   0.9,
+   "#7bf1a8"
+  ]
+ ],
+ "shots": [
+  {
+   "type": "establishing",
+   "w": 4.19,
+   "moods": [
+    "tired",
+    "calm",
+    "calm"
+   ],
+   "focus": 0,
+   "other": 1,
+   "narration": true
+  },
+  {
+   "type": "desk_talk",
+   "w": 3.41,
+   "moods": [
+    "tired",
+    "calm",
+    "calm"
+   ],
+   "focus": 0,
+   "other": 1,
+   "narration": true,
+   "gesture": "count_money",
+   "gesture_on": 0
+  },
+  {
+   "type": "walk_in",
+   "w": 4.09,
+   "moods": [
+    "calm",
+    "worried",
+    "calm"
+   ],
+   "focus": 1,
+   "other": 0,
+   "narration": true,
+   "gesture": "carry",
+   "gesture_on": 1
+  },
+  {
+   "type": "two_shot",
+   "w": 4.29,
+   "moods": [
+    "calm",
+    "worried",
+    "calm"
+   ],
+   "focus": 1,
+   "other": 0,
+   "narration": true,
+   "gesture": "hold",
+   "gesture_on": 1
+  },
+  {
+   "type": "prop_cu",
+   "w": 2.07,
+   "moods": [
+    "calm",
+    "worried",
+    "calm"
+   ],
+   "focus": 0,
+   "other": 1,
+   "narration": true,
+   "prop": "washing_machine"
+  },
+  {
+   "type": "reaction_cu",
+   "w": 1.89,
+   "moods": [
+    "worried",
+    "sad",
+    "calm"
+   ],
+   "focus": 1,
+   "other": 0,
+   "narration": true,
+   "gesture": "scratch_head",
+   "gesture_on": 1
+  },
+  {
+   "type": "reaction_cu",
+   "w": 3.05,
+   "moods": [
+    "calm",
+    "sad",
+    "calm"
+   ],
+   "focus": 1,
+   "other": 0,
+   "narration": true,
+   "gesture": "shrug",
+   "gesture_on": 1
+  },
+  {
+   "type": "reaction_cu",
+   "w": 3.81,
+   "moods": [
+    "think",
+    "worried",
+    "calm"
+   ],
+   "focus": 0,
+   "other": 1,
+   "narration": true,
+   "gesture": "hold",
+   "gesture_on": 0
+  },
+  {
+   "type": "depth_shot",
+   "w": 2.53,
+   "moods": [
+    "sad",
+    "worried",
+    "calm"
+   ],
+   "focus": 0,
+   "other": 1,
+   "narration": true
+  },
+  {
+   "type": "desk_talk",
+   "w": 4.11,
+   "moods": [
+    "firm",
+    "worried",
+    "calm"
+   ],
+   "focus": 0,
+   "other": 1,
+   "narration": true,
+   "gesture": "count_money",
+   "gesture_on": 0
+  },
+  {
+   "type": "prop_wide",
+   "w": 3.83,
+   "moods": [
+    "happy",
+    "happy",
+    "calm"
+   ],
+   "focus": 0,
+   "other": 1,
+   "narration": true,
+   "gesture": "point",
+   "gesture_on": 0,
+   "prop": "washing_machine"
+  },
+  {
+   "type": "two_shot",
+   "w": 2.65,
+   "moods": [
+    "happy",
+    "happy",
+    "calm"
+   ],
+   "focus": 1,
+   "other": 0,
+   "narration": true,
+   "gesture": "pray_thanks",
+   "gesture_on": 1
+  },
+  {
+   "type": "reaction_cu",
+   "w": 2.15,
+   "moods": [
+    "happy",
+    "happy",
+    "calm"
+   ],
+   "focus": 0,
+   "other": 1,
+   "narration": true,
+   "gesture": "wave",
+   "gesture_on": 0
+  },
+  {
+   "type": "depth_shot",
+   "w": 2.09,
+   "moods": [
+    "proud",
+    "happy",
+    "calm"
+   ],
+   "focus": 0,
+   "other": 1,
+   "narration": true,
+   "gesture": "thumbs_up",
+   "gesture_on": 0
+  },
+  {
+   "type": "walk_in",
+   "w": 2.65,
+   "moods": [
+    "happy",
+    "happy",
+    "calm"
+   ],
+   "focus": 1,
+   "other": 0,
+   "narration": true,
+   "gesture": "wave",
+   "gesture_on": 1
+  },
+  {
+   "type": "desk_talk",
+   "w": 2.09,
+   "moods": [
+    "happy",
+    "happy",
+    "calm"
+   ],
+   "focus": 1,
+   "other": 0,
+   "narration": true,
+   "gesture": "count_money",
+   "gesture_on": 1
+  },
+  {
+   "type": "two_shot",
+   "w": 3.99,
+   "moods": [
+    "happy",
+    "proud",
+    "calm"
+   ],
+   "focus": 1,
+   "other": 0,
+   "narration": true,
+   "gesture": "point",
+   "gesture_on": 1
+  },
+  {
+   "type": "prop_wide",
+   "w": 5.27,
+   "moods": [
+    "proud",
+    "happy",
+    "happy"
+   ],
+   "focus": 0,
+   "other": 1,
+   "narration": true,
+   "gesture": "hold",
+   "gesture_on": 0,
+   "prop": "washing_machine"
+  },
+  {
+   "type": "group",
+   "w": 2.65,
+   "moods": [
+    "happy",
+    "happy",
+    "happy"
+   ],
+   "focus": 0,
+   "other": 1,
+   "narration": true,
+   "gesture": "arms_up",
+   "gesture_on": 0
+  },
+  {
+   "type": "group_reaction",
+   "w": 2.57,
+   "moods": [
+    "happy",
+    "happy",
+    "happy"
+   ],
+   "focus": 1,
+   "other": 0,
+   "narration": true,
+   "gesture": "clap",
+   "gesture_on": 1
+  },
+  {
+   "type": "closing",
+   "w": 2.25,
+   "moods": [
+    "proud",
+    "happy",
+    "happy"
+   ],
+   "focus": 0,
+   "other": 1,
+   "narration": true,
+   "gesture": "pray_thanks",
+   "gesture_on": 0
+  },
+  {
+   "type": "closing",
+   "w": 1.97,
+   "moods": [
+    "happy",
+    "happy",
+    "happy"
+   ],
+   "focus": 0,
+   "other": 1,
+   "narration": true,
+   "gesture": "wave",
+   "gesture_on": 0
+  }
+ ],
+ "fix": {},
+ "dur": 69.073,
+ "wordsData": [
+  {
+   "start": 0.0,
+   "end": 0.52,
+   "word": "Jam"
+  },
+  {
+   "start": 0.52,
+   "end": 0.94,
+   "word": "sebelas"
+  },
+  {
+   "start": 0.94,
+   "end": 1.6,
+   "word": "malam,"
+  },
+  {
+   "start": 1.9,
+   "end": 2.28,
+   "word": "laundry"
+  },
+  {
+   "start": 2.28,
+   "end": 2.62,
+   "word": "koin"
+  },
+  {
+   "start": 2.62,
+   "end": 2.96,
+   "word": "itu"
+  },
+  {
+   "start": 2.96,
+   "end": 3.34,
+   "word": "hampir"
+  },
+  {
+   "start": 3.34,
+   "end": 3.84,
+   "word": "tutup."
+  },
+  {
+   "start": 3.84,
+   "end": 4.14,
+   "word": "Bu"
+  },
+  {
+   "start": 4.42,
+   "end": 4.96,
+   "word": "Rani"
+  },
+  {
+   "start": 4.96,
+   "end": 5.5,
+   "word": "menghitung"
+  },
+  {
+   "start": 5.5,
+   "end": 5.84,
+   "word": "koin"
+  },
+  {
+   "start": 5.84,
+   "end": 6.38,
+   "word": "terakhir"
+  },
+  {
+   "start": 6.38,
+   "end": 6.56,
+   "word": "di"
+  },
+  {
+   "start": 6.56,
+   "end": 6.9,
+   "word": "laci."
+  },
+  {
+   "start": 7.74,
+   "end": 8.5,
+   "word": "Tiba-tiba"
+  },
+  {
+   "start": 8.94,
+   "end": 9.24,
+   "word": "Dimas"
+  },
+  {
+   "start": 9.24,
+   "end": 9.7,
+   "word": "datang"
+  },
+  {
+   "start": 9.7,
+   "end": 10.1,
+   "word": "membawa"
+  },
+  {
+   "start": 10.1,
+   "end": 10.52,
+   "word": "seragam"
+  },
+  {
+   "start": 10.52,
+   "end": 10.92,
+   "word": "sekolah"
+  },
+  {
+   "start": 10.92,
+   "end": 11.48,
+   "word": "anaknya."
+  },
+  {
+   "start": 12.18,
+   "end": 12.52,
+   "word": "Besok"
+  },
+  {
+   "start": 12.52,
+   "end": 12.9,
+   "word": "pagi"
+  },
+  {
+   "start": 12.9,
+   "end": 13.34,
+   "word": "anaknya"
+  },
+  {
+   "start": 13.34,
+   "end": 13.76,
+   "word": "ujian,"
+  },
+  {
+   "start": 14.28,
+   "end": 14.96,
+   "word": "seragamnya"
+  },
+  {
+   "start": 14.96,
+   "end": 15.38,
+   "word": "basah"
+  },
+  {
+   "start": 15.38,
+   "end": 16.12,
+   "word": "kehujanan."
+  },
+  {
+   "start": 16.86,
+   "end": 17.2,
+   "word": "Mesin"
+  },
+  {
+   "start": 17.2,
+   "end": 17.4,
+   "word": "nomor"
+  },
+  {
+   "start": 17.4,
+   "end": 17.7,
+   "word": "tiga"
+  },
+  {
+   "start": 17.7,
+   "end": 18.08,
+   "word": "butuh"
+  },
+  {
+   "start": 18.08,
+   "end": 18.26,
+   "word": "dua"
+  },
+  {
+   "start": 18.26,
+   "end": 18.58,
+   "word": "koin."
+  },
+  {
+   "start": 19.26,
+   "end": 19.56,
+   "word": "Koin"
+  },
+  {
+   "start": 19.56,
+   "end": 20.04,
+   "word": "Dimas"
+  },
+  {
+   "start": 20.04,
+   "end": 20.42,
+   "word": "tinggal"
+  },
+  {
+   "start": 20.42,
+   "end": 20.8,
+   "word": "satu."
+  },
+  {
+   "start": 21.46,
+   "end": 21.92,
+   "word": "Dompetnya"
+  },
+  {
+   "start": 21.92,
+   "end": 22.42,
+   "word": "kosong,"
+  },
+  {
+   "start": 22.9,
+   "end": 23.2,
+   "word": "gajinya"
+  },
+  {
+   "start": 23.2,
+   "end": 23.42,
+   "word": "baru"
+  },
+  {
+   "start": 23.42,
+   "end": 23.74,
+   "word": "turun"
+  },
+  {
+   "start": 23.74,
+   "end": 24.16,
+   "word": "besok."
+  },
+  {
+   "start": 24.16,
+   "end": 24.46,
+   "word": "Bu"
+  },
+  {
+   "start": 25.0,
+   "end": 25.4,
+   "word": "Rani"
+  },
+  {
+   "start": 25.4,
+   "end": 26.0,
+   "word": "menatap"
+  },
+  {
+   "start": 26.0,
+   "end": 26.42,
+   "word": "celengan"
+  },
+  {
+   "start": 26.42,
+   "end": 26.8,
+   "word": "kecil"
+  },
+  {
+   "start": 26.8,
+   "end": 26.96,
+   "word": "di"
+  },
+  {
+   "start": 26.96,
+   "end": 27.2,
+   "word": "bawah"
+  },
+  {
+   "start": 27.2,
+   "end": 27.62,
+   "word": "meja."
+  },
+  {
+   "start": 28.02,
+   "end": 28.36,
+   "word": "Itu"
+  },
+  {
+   "start": 28.36,
+   "end": 28.9,
+   "word": "tabungan"
+  },
+  {
+   "start": 28.9,
+   "end": 29.1,
+   "word": "buat"
+  },
+  {
+   "start": 29.1,
+   "end": 29.36,
+   "word": "beli"
+  },
+  {
+   "start": 29.36,
+   "end": 29.64,
+   "word": "sepatu"
+  },
+  {
+   "start": 29.64,
+   "end": 30.2,
+   "word": "anaknya."
+  },
+  {
+   "start": 30.7,
+   "end": 31.08,
+   "word": "Tanpa"
+  },
+  {
+   "start": 31.08,
+   "end": 31.34,
+   "word": "banyak"
+  },
+  {
+   "start": 31.34,
+   "end": 31.84,
+   "word": "bicara,"
+  },
+  {
+   "start": 32.28,
+   "end": 32.44,
+   "word": "ia"
+  },
+  {
+   "start": 32.44,
+   "end": 32.94,
+   "word": "mengambil"
+  },
+  {
+   "start": 32.94,
+   "end": 33.2,
+   "word": "satu"
+  },
+  {
+   "start": 33.2,
+   "end": 33.52,
+   "word": "koin"
+  },
+  {
+   "start": 33.52,
+   "end": 33.74,
+   "word": "dari"
+  },
+  {
+   "start": 33.74,
+   "end": 34.16,
+   "word": "celengan"
+  },
+  {
+   "start": 34.16,
+   "end": 34.46,
+   "word": "itu."
+  },
+  {
+   "start": 35.18,
+   "end": 35.56,
+   "word": "Mesin"
+  },
+  {
+   "start": 35.56,
+   "end": 35.76,
+   "word": "nomor"
+  },
+  {
+   "start": 35.76,
+   "end": 35.98,
+   "word": "tiga"
+  },
+  {
+   "start": 35.98,
+   "end": 36.62,
+   "word": "berputar,"
+  },
+  {
+   "start": 37.08,
+   "end": 37.44,
+   "word": "seragam"
+  },
+  {
+   "start": 37.44,
+   "end": 37.72,
+   "word": "itu"
+  },
+  {
+   "start": 37.72,
+   "end": 38.2,
+   "word": "tercuci"
+  },
+  {
+   "start": 38.2,
+   "end": 38.66,
+   "word": "bersih."
+  },
+  {
+   "start": 39.24,
+   "end": 39.68,
+   "word": "Dimas"
+  },
+  {
+   "start": 39.68,
+   "end": 40.28,
+   "word": "berjanji"
+  },
+  {
+   "start": 40.28,
+   "end": 40.62,
+   "word": "besok"
+  },
+  {
+   "start": 40.62,
+   "end": 40.98,
+   "word": "kembali"
+  },
+  {
+   "start": 40.98,
+   "end": 41.54,
+   "word": "membayar."
+  },
+  {
+   "start": 41.54,
+   "end": 41.84,
+   "word": "Bu"
+  },
+  {
+   "start": 42.0,
+   "end": 42.42,
+   "word": "Rani"
+  },
+  {
+   "start": 42.42,
+   "end": 42.7,
+   "word": "hanya"
+  },
+  {
+   "start": 42.7,
+   "end": 43.34,
+   "word": "tersenyum."
+  },
+  {
+   "start": 43.86,
+   "end": 44.3,
+   "word": "Rezeki"
+  },
+  {
+   "start": 44.3,
+   "end": 44.56,
+   "word": "tidak"
+  },
+  {
+   "start": 44.56,
+   "end": 44.84,
+   "word": "pernah"
+  },
+  {
+   "start": 44.84,
+   "end": 45.16,
+   "word": "salah"
+  },
+  {
+   "start": 45.16,
+   "end": 45.6,
+   "word": "alamat."
+  },
+  {
+   "start": 46.32,
+   "end": 46.9,
+   "word": "Besoknya"
+  },
+  {
+   "start": 46.9,
+   "end": 47.2,
+   "word": "Dimas"
+  },
+  {
+   "start": 47.2,
+   "end": 47.62,
+   "word": "datang"
+  },
+  {
+   "start": 47.62,
+   "end": 47.96,
+   "word": "membawa"
+  },
+  {
+   "start": 47.96,
+   "end": 48.22,
+   "word": "tiga"
+  },
+  {
+   "start": 48.22,
+   "end": 48.62,
+   "word": "koin."
+  },
+  {
+   "start": 49.12,
+   "end": 49.52,
+   "word": "Satu"
+  },
+  {
+   "start": 49.52,
+   "end": 49.76,
+   "word": "untuk"
+  },
+  {
+   "start": 49.76,
+   "end": 50.16,
+   "word": "membayar"
+  },
+  {
+   "start": 50.16,
+   "end": 50.42,
+   "word": "utang"
+  },
+  {
+   "start": 50.42,
+   "end": 50.86,
+   "word": "semalam."
+  },
+  {
+   "start": 50.86,
+   "end": 51.56,
+   "word": "Dua"
+  },
+  {
+   "start": 51.56,
+   "end": 51.84,
+   "word": "lagi"
+  },
+  {
+   "start": 51.84,
+   "end": 52.08,
+   "word": "ia"
+  },
+  {
+   "start": 52.08,
+   "end": 52.58,
+   "word": "titipkan"
+  },
+  {
+   "start": 52.58,
+   "end": 52.8,
+   "word": "untuk"
+  },
+  {
+   "start": 52.8,
+   "end": 53.28,
+   "word": "pelanggan"
+  },
+  {
+   "start": 53.28,
+   "end": 53.82,
+   "word": "berikutnya"
+  },
+  {
+   "start": 53.82,
+   "end": 53.98,
+   "word": "yang"
+  },
+  {
+   "start": 53.98,
+   "end": 54.5,
+   "word": "kekurangan."
+  },
+  {
+   "start": 55.14,
+   "end": 55.52,
+   "word": "Sejak"
+  },
+  {
+   "start": 55.52,
+   "end": 55.82,
+   "word": "malam"
+  },
+  {
+   "start": 55.82,
+   "end": 56.08,
+   "word": "itu,"
+  },
+  {
+   "start": 56.38,
+   "end": 56.6,
+   "word": "di"
+  },
+  {
+   "start": 56.6,
+   "end": 56.9,
+   "word": "meja"
+  },
+  {
+   "start": 56.9,
+   "end": 57.3,
+   "word": "kasir"
+  },
+  {
+   "start": 57.3,
+   "end": 57.62,
+   "word": "selalu"
+  },
+  {
+   "start": 57.62,
+   "end": 57.82,
+   "word": "ada"
+  },
+  {
+   "start": 57.82,
+   "end": 58.12,
+   "word": "toples"
+  },
+  {
+   "start": 58.12,
+   "end": 58.56,
+   "word": "kecil"
+  },
+  {
+   "start": 58.56,
+   "end": 59.24,
+   "word": "bertuliskan"
+  },
+  {
+   "start": 59.24,
+   "end": 59.48,
+   "word": "koin"
+  },
+  {
+   "start": 59.48,
+   "end": 60.06,
+   "word": "titipan."
+  },
+  {
+   "start": 60.06,
+   "end": 60.36,
+   "word": "Siapa"
+  },
+  {
+   "start": 60.6,
+   "end": 61.06,
+   "word": "pun"
+  },
+  {
+   "start": 61.06,
+   "end": 61.18,
+   "word": "yang"
+  },
+  {
+   "start": 61.18,
+   "end": 61.58,
+   "word": "kurang"
+  },
+  {
+   "start": 61.58,
+   "end": 61.78,
+   "word": "boleh"
+  },
+  {
+   "start": 61.78,
+   "end": 62.36,
+   "word": "mengambil."
+  },
+  {
+   "start": 62.36,
+   "end": 62.66,
+   "word": "Siapa"
+  },
+  {
+   "start": 62.76,
+   "end": 63.18,
+   "word": "pun"
+  },
+  {
+   "start": 63.18,
+   "end": 63.3,
+   "word": "yang"
+  },
+  {
+   "start": 63.3,
+   "end": 63.54,
+   "word": "lebih"
+  },
+  {
+   "start": 63.54,
+   "end": 63.92,
+   "word": "boleh"
+  },
+  {
+   "start": 63.92,
+   "end": 64.58,
+   "word": "menitipkan."
+  },
+  {
+   "start": 64.96,
+   "end": 65.24,
+   "word": "Karena"
+  },
+  {
+   "start": 65.24,
+   "end": 65.84,
+   "word": "berbagi"
+  },
+  {
+   "start": 65.84,
+   "end": 66.04,
+   "word": "tidak"
+  },
+  {
+   "start": 66.04,
+   "end": 66.52,
+   "word": "menunggu"
+  },
+  {
+   "start": 66.52,
+   "end": 66.86,
+   "word": "kaya."
+  },
+  {
+   "start": 67.2,
+   "end": 67.64,
+   "word": "Setiap"
+  },
+  {
+   "start": 67.64,
+   "end": 68.08,
+   "word": "pekerja"
+  },
+  {
+   "start": 68.08,
+   "end": 68.36,
+   "word": "punya"
+  },
+  {
+   "start": 68.36,
+   "end": 68.82,
+   "word": "cerita."
+  }
+ ]
+}
