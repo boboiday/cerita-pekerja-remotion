@@ -3215,7 +3215,7 @@ function hangPans141(g, xs, z) {
 { // SUDUT CUCI: remang hangat, bak cuci, tumpukan piring, ember busa
   const g = locGroup('sudut_cuci');
   floorTiles(g, '#7a6a58', '#66584a'); backWall(g, '#5b4a3a', '#2a9d8f');
-  board(g, -3.4, 4.6, -3.05, 2.5, .95, 'CUCI PIRING', ['BERSIH KERING'], '#173f67', '#ffffff', '#ffd23f');
+  board(g, -2.65, 4.6, -3.05, 2.5, .95, 'CUCI PIRING', ['BERSIH KERING'], '#173f67', '#ffffff', '#ffd23f');
   const winGlow = rbox(g, 3.6, 3.9, -3.08, 1.9, 2.1, .08, '#1d3557', .04);
   sph(g, 4.05, 4.45, -2.98, .2, '#f5f3ce', 1, 1, .3);
   for (const dx of [-.82, .82]) rbox(g, 3.6 + dx, 3.9, -2.95, .34, 2.1, .08, '#2a9d8f', .04);
@@ -3258,7 +3258,7 @@ function hangPans141(g, xs, z) {
 { // GUDANG BAHAN: pintu, karung beras, krat, kulkas, rak bumbu
   const g = locGroup('gudang');
   floorTiles(g, '#cbb79a', '#bfa888'); backWall(g, '#e8dcc4', '#7c4a12');
-  board(g, -2.9, 5.35, -3.05, 3.4, .9, 'GUDANG BAHAN', ['STOK HARIAN'], '#7c4a12');
+  board(g, -2.3, 5.35, -3.05, 3.4, .9, 'GUDANG BAHAN', ['STOK HARIAN'], '#7c4a12');
   rbox(g, 3.55, 2.05, -2.95, 1.85, 4.1, .16, '#8a5a33', .06); // pintu gudang
   rbox(g, 3.55, 2.9, -2.84, 1.3, 1.7, .07, '#bfe9ff', .04);
   sph(g, 2.85, 1.95, -2.8, .09, '#f2c531');
@@ -3387,11 +3387,11 @@ function fishState141(state) {
         ice.rotation.y = i * .5;
       }
       if (state === 'b') for (let i = 0; i < 5; i++) { // es menutup sebagian: disembunyikan
-        const ice = rbox(g, -.8 + i * .42, .78, .48, .4, .42, .3, '#dff3ff', .07);
+        const ice = rbox(g, -.8 + i * .42, .64, .46, .36, .28, .28, '#dff3ff', .07);
         ice.rotation.y = i * .35;
       }
     }
-    const bodyC = state === 'c' ? '#c97b2d' : '#7fb3d5';
+    const bodyC = state === 'c' ? '#d98a35' : '#7fb3d5';
     const body = sph(g, -.12, state === 'c' ? .52 : .82, 0, .62, bodyC, 1.65, .6, .48);
     const tail = new THREE.Mesh(new THREE.ConeGeometry(.42, .72, 4), mat(state === 'c' ? '#9c5a1e' : '#4361ee', .7));
     tail.position.set(-1.28, state === 'c' ? .56 : .86, 0); tail.rotation.z = Math.PI / 2; tail.scale.z = .35;
@@ -3400,7 +3400,7 @@ function fishState141(state) {
     const fin = new THREE.Mesh(new THREE.ConeGeometry(.25, .48, 4), mat(state === 'c' ? '#9c5a1e' : '#4361ee', .7));
     fin.position.set(-.12, state === 'c' ? .92 : 1.24, 0); fin.scale.z = .3; g.add(fin);
     if (state === 'c') {
-      for (let i = 0; i < 4; i++) { const stripe = box(g, -.62 + i * .36, .78, .18, .09, .3, .3, '#7c4a12'); stripe.rotation.z = .35; }
+      for (let i = 0; i < 4; i++) { const stripe = box(g, -.62 + i * .36, .76, .18, .07, .22, .26, '#7c4a12'); stripe.rotation.z = .35; }
       for (let i = 0; i < 3; i++) {
         const steam = sph(g, -.45 + i * .45, 1.25, .1, .12, '#ffffff', .8, 1.35, .8);
         steam.material = new THREE.MeshBasicMaterial({ color: '#ffffff', transparent: true, opacity: .5 });
@@ -3408,8 +3408,8 @@ function fishState141(state) {
       }
     }
     const tag = state === 'a' ? 'IKAN TERAKHIR' : state === 'b' ? 'JANGAN DIAMBIL' : 'BUAT RINA';
-    board(g, .72, state === 'c' ? .62 : .72, .68, 1.3, .44, tag, [], '#d90429', '#ffffff', '#ffd23f');
-    tube(g, [.72, .35, .6], [.72, .55, .66], .025, mat('#8a5a33', .7));
+    board(g, .40, state === 'c' ? .62 : .72, .68, 1.3, .44, tag, [], '#d90429', '#ffffff', '#ffd23f');
+    tube(g, [.40, .35, .6], [.40, .55, .66], .025, mat('#8a5a33', .7));
   });
 }
 const fishA141 = fishState141('a'), fishB141 = fishState141('b'), fishC141 = fishState141('c');
@@ -3424,8 +3424,8 @@ Object.assign(SHOTS, {
     const R = cast[0], Bm = cast[1], Dt = cast[2];
     only([R, Bm, Dt]);
     place(Bm, -.75, .35, .3); listen(Bm, t, 2);
-    place(R, 2.35, -.55, -.42); listen(R, t, 0); R.headG.rotation.y = -.45;
-    place(Dt, -2.6, -.35, .45); listen(Dt, t, 4); Dt.headG.rotation.y = .45;
+    place(R, 2.1, -.55, -.42); listen(R, t, 0); R.headG.rotation.y = -.45;
+    place(Dt, -2.3, -.35, .45); listen(Dt, t, 4); Dt.headG.rotation.y = .45;
     table.visible = true; table.position.set(-.15, 0, 1.35); table.rotation.y = .05; table.scale.setScalar(1.25);
     showFish141('fish_a', -.15, 1.42, 1.4, .92, .1);
     cam(k, [0, 11.8, 6.2], [0, .6, -.6], [.3, 6.4, 11.6], [0, 1.9, -.4]); // turun dari bird ke wide
@@ -3450,10 +3450,10 @@ Object.assign(SHOTS, {
   ep141_dining_carry(t, k, lt, s) { // Dito bawa nampan di ruang makan, track
     const Dt = cast[2], Bm = cast[1]; only([Dt, Bm]);
     const a = smooth(clamp(lt / 2.2));
-    place(Dt, lerp(-2.7, -.85, a), lerp(.75, .4, a), lerp(.8, .32, a));
+    place(Dt, lerp(-2.15, -.7, a), lerp(.75, .4, a), lerp(.8, .32, a));
     if (a < 1) walkPose(Dt, t, 4, 1); else listen(Dt, t, 4);
     Dt.headG.rotation.y = .35;
-    place(Bm, 2.15, -.65, -.42); listen(Bm, t, 2); Bm.headG.rotation.y = -.45;
+    place(Bm, 1.85, -.65, -.42); listen(Bm, t, 2); Bm.headG.rotation.y = -.45;
     cam(k, [lerp(-1.6, -.4, a), 3.2, 10.7], [lerp(-1.3, -.1, a), 2.35, 0],
       [lerp(-.9, .25, a), 3.0, 9.9], [lerp(-.6, .4, a), 2.32, 0]);
   },
@@ -3475,8 +3475,8 @@ Object.assign(SHOTS, {
   ep141_fish_ecu(t, k, lt, s) { // insert ECU ikan + label state
     only([]);
     table.visible = true; table.position.set(0, 0, .55); table.rotation.y = 0; table.scale.setScalar(1.55);
-    showFish141(s.prop || 'fish_a', 0, 1.72, .6, 1.12, Math.sin(t * .7) * .06);
-    cam(k, [.4, 3.35, 6.6], [0, 2.35, .3], [.15, 3.15, 5.7], [0, 2.3, .3]); // push-in insert
+    showFish141(s.prop || 'fish_a', 0, 1.72, .6, .92, Math.sin(t * .7) * .06);
+    cam(k, [.4, 3.4, 7.6], [0, 2.35, .3], [.15, 3.2, 6.7], [0, 2.3, .3]); // push-in insert
   },
   ep141_pantry(t, k, lt, s) { // Bram simpan ikan di gudang, pintu bahan
     const Bm = cast[1], Dt = cast[2]; only([Bm, Dt]);
@@ -3491,8 +3491,8 @@ Object.assign(SHOTS, {
   },
   ep141_stove_wide(t, k, lt, s) { // dapur mulai sepi: Bram usap keringat, Dito pamit
     const Bm = cast[1], Dt = cast[2]; only([Bm, Dt]);
-    place(Bm, -1.55, .3, .34); listen(Bm, t, 2); Bm.headG.rotation.y = .4;
-    place(Dt, 1.65, .1, -.36); listen(Dt, t, 4); Dt.headG.rotation.y = -.42;
+    place(Bm, -1.9, .3, .34); listen(Bm, t, 2); Bm.headG.rotation.y = .4;
+    place(Dt, 1.9, .1, -.36); listen(Dt, t, 4); Dt.headG.rotation.y = -.42;
     cam(k, [0, 3.1, 8.9], [0, 2.35, -.3], [-.3, 3.6, 11.8], [0, 2.3, -.3]); // pull-back sepi
   },
   ep141_alley(t, k, lt, s) { // Dito pulang lewat gang belakang, Bram di pintu
@@ -3513,17 +3513,17 @@ Object.assign(SHOTS, {
   ep141_grill(t, k, lt, s) { // Bram memanggang ikan, api + asap, low-ish eye-level
     const Bm = cast[1]; only([Bm]); place(Bm, -1.15, .3, .3); listen(Bm, t, 2);
     Bm.headG.rotation.x = .26; Bm.headG.rotation.y = .38;
-    table.visible = true; table.position.set(.75, 0, 1.15); table.rotation.y = -.06; table.scale.setScalar(1.15);
-    showFish141('fish_c', .75, 1.3, 1.2, .92, -.08);
+    table.visible = true; table.position.set(.5, 0, 1.15); table.rotation.y = -.06; table.scale.setScalar(1.15);
+    showFish141('fish_c', .5, 1.3, 1.2, .92, -.08);
     cam(k, [-.55, 2.15, 9.4], [.05, 2.45, 0], [-.25, 2.45, 8.4], [.05, 2.42, 0]); // tilt naik pelan
   },
   ep141_serve(t, k, lt, s) { // Bram bawa piring saji hangat ke meja saji
     const Bm = cast[1], R = cast[0]; only([Bm, R]);
     const a = smooth(clamp(lt / 2.2));
-    place(Bm, lerp(-2.5, -.8, a), lerp(.7, .4, a), lerp(.8, .32, a));
+    place(Bm, lerp(-2.0, -.65, a), lerp(.7, .4, a), lerp(.8, .32, a));
     if (a < 1) walkPose(Bm, t, 2, 1); else listen(Bm, t, 2);
     Bm.headG.rotation.y = .35;
-    place(R, 2.2, -.7, -.45); listen(R, t, 0); R.headG.rotation.y = -.48;
+    place(R, 1.85, -.7, -.45); listen(R, t, 0); R.headG.rotation.y = -.48;
     showFish141('fish_c', Bm.root.position.x + .2, 1.38 + Math.abs(Math.sin(t * 8)) * .04, Bm.root.position.z + .9, .85, .12);
     cam(k, [lerp(-1.6, -.4, a), 3.2, 10.7], [lerp(-1.3, -.1, a), 2.35, 0],
       [lerp(-.9, .25, a), 3.0, 9.9], [lerp(-.6, .4, a), 2.32, 0]); // track
@@ -3539,7 +3539,7 @@ Object.assign(SHOTS, {
   ep141_eat_cu(t, k, lt, s) { // Rina makan lega, Bram bangga di latar
     const R = cast[0], Bm = cast[1]; only([R, Bm]);
     place(R, -.45, .35, .18); listen(R, t, 0); R.headG.rotation.x = .24; R.headG.rotation.y = .28;
-    place(Bm, 2.05, -.8, -.45); listen(Bm, t, 2); Bm.headG.rotation.y = -.48;
+    place(Bm, 1.72, -.8, -.45); listen(Bm, t, 2); Bm.headG.rotation.y = -.48;
     table.visible = true; table.position.set(.45, 0, 1.15); table.rotation.y = -.05; table.scale.setScalar(1.1);
     showFish141('fish_c', .45, 1.24, 1.2, .88, -.06);
     cam(k, [-.95, 3.2, 8.6], [-.3, 2.55, 0], [-.55, 3.02, 7.2], [-.28, 2.5, 0]); // push-in
