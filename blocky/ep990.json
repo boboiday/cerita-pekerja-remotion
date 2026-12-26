@@ -31,12 +31,13 @@
    "hair": "#141414",
    "hairStyle": "cap",
    "capCol": "#d90429",
-   "height": 1.04
+   "height": 1.04,
+   "accessory": "mustache"
   },
   {
    "name": "Bu Tuti",
    "skin": "#e8a06f",
-   "shirt": "#7c4a12",
+   "shirt": "#b5651d",
    "pants": "#3b2a1a",
    "shoes": "#263238",
    "hair": "#3a3a3a",
@@ -61,19 +62,30 @@
  ],
  "shots": [
   {
-   "type": "establishing",
+   "type": "clay_bird",
+   "loc": "gang",
    "w": 4.19,
    "moods": [
-    "tired",
-    "calm",
+    "sleepy",
+    "worried",
     "calm"
    ],
    "focus": 0,
    "other": 1,
-   "narration": true
+   "narration": true,
+   "extras": false,
+   "moods2": [
+    "tired",
+    "worried",
+    "calm"
+   ],
+   "mood_at": 0.45,
+   "gesture": "sweep_floor",
+   "gesture_on": 0
   },
   {
-   "type": "desk_talk",
+   "type": "clay_count_cu",
+   "loc": "kasir",
    "w": 3.41,
    "moods": [
     "tired",
@@ -83,39 +95,63 @@
    "focus": 0,
    "other": 1,
    "narration": true,
+   "extras": true,
+   "moods2": [
+    "think",
+    "calm",
+    "calm"
+   ],
+   "mood_at": 0.55,
    "gesture": "count_money",
    "gesture_on": 0
   },
   {
-   "type": "walk_in",
+   "type": "clay_door_walk",
+   "loc": "pintu",
    "w": 4.09,
    "moods": [
-    "calm",
     "worried",
+    "calm",
     "calm"
    ],
    "focus": 1,
    "other": 0,
    "narration": true,
+   "extras": false,
+   "moods2": [
+    "sad",
+    "shock",
+    "calm"
+   ],
+   "mood_at": 0.7,
    "gesture": "carry",
-   "gesture_on": 1
+   "gesture_on": 0
   },
   {
-   "type": "two_shot",
+   "type": "clay_machine_two",
+   "loc": "mesin",
    "w": 4.29,
    "moods": [
-    "calm",
     "worried",
+    "calm",
     "calm"
    ],
    "focus": 1,
    "other": 0,
    "narration": true,
+   "extras": true,
+   "moods2": [
+    "sad",
+    "worried",
+    "calm"
+   ],
+   "mood_at": 0.5,
    "gesture": "hold",
-   "gesture_on": 1
+   "gesture_on": 0
   },
   {
-   "type": "prop_cu",
+   "type": "clay_machine_ecu",
+   "loc": "mesin",
    "w": 2.07,
    "moods": [
     "calm",
@@ -125,38 +161,53 @@
    "focus": 0,
    "other": 1,
    "narration": true,
-   "prop": "washing_machine"
+   "extras": false
   },
   {
-   "type": "reaction_cu",
+   "type": "clay_reaction_cu",
+   "loc": "mesin",
    "w": 1.89,
    "moods": [
-    "worried",
+    "shock",
     "sad",
     "calm"
    ],
    "focus": 1,
    "other": 0,
    "narration": true,
+   "extras": false,
+   "moods2": [
+    "worried",
+    "sad",
+    "calm"
+   ],
+   "mood_at": 0.4,
    "gesture": "scratch_head",
    "gesture_on": 1
   },
   {
-   "type": "reaction_cu",
+   "type": "clay_phone_show",
+   "loc": "kasir",
    "w": 3.05,
    "moods": [
     "calm",
     "sad",
     "calm"
    ],
-   "focus": 1,
-   "other": 0,
+   "focus": 0,
+   "other": 1,
    "narration": true,
-   "gesture": "shrug",
-   "gesture_on": 1
+   "extras": false,
+   "moods2": [
+    "touched",
+    "worried",
+    "calm"
+   ],
+   "mood_at": 0.62
   },
   {
-   "type": "reaction_cu",
+   "type": "clay_think_cu",
+   "loc": "kasir",
    "w": 3.81,
    "moods": [
     "think",
@@ -166,11 +217,17 @@
    "focus": 0,
    "other": 1,
    "narration": true,
-   "gesture": "hold",
-   "gesture_on": 0
+   "extras": false,
+   "moods2": [
+    "firm",
+    "hopeful",
+    "calm"
+   ],
+   "mood_at": 0.65
   },
   {
-   "type": "depth_shot",
+   "type": "clay_fold_wide",
+   "loc": "lipat",
    "w": 2.53,
    "moods": [
     "sad",
@@ -179,53 +236,86 @@
    ],
    "focus": 0,
    "other": 1,
-   "narration": true
-  },
-  {
-   "type": "desk_talk",
-   "w": 4.11,
-   "moods": [
-    "firm",
-    "worried",
+   "narration": true,
+   "extras": true,
+   "moods2": [
+    "touched",
+    "hopeful",
     "calm"
    ],
-   "focus": 0,
-   "other": 1,
-   "narration": true,
-   "gesture": "count_money",
+   "mood_at": 0.6,
+   "gesture": "fold",
    "gesture_on": 0
   },
   {
-   "type": "prop_wide",
-   "w": 3.83,
+   "type": "clay_coin_insert",
+   "loc": "kasir",
+   "w": 4.11,
    "moods": [
-    "happy",
-    "happy",
+    "firm",
+    "shock",
     "calm"
    ],
    "focus": 0,
    "other": 1,
    "narration": true,
-   "gesture": "point",
-   "gesture_on": 0,
-   "prop": "washing_machine"
+   "extras": false,
+   "moods2": [
+    "relieved",
+    "touched",
+    "calm"
+   ],
+   "mood_at": 0.55,
+   "gesture": "insert_coin",
+   "gesture_on": 0
   },
   {
-   "type": "two_shot",
-   "w": 2.65,
+   "type": "clay_machine_wide",
+   "loc": "mesin",
+   "w": 3.83,
    "moods": [
     "happy",
+    "relieved",
+    "calm"
+   ],
+   "focus": 0,
+   "other": 1,
+   "narration": true,
+   "extras": true,
+   "moods2": [
+    "proud",
+    "happy",
+    "calm"
+   ],
+   "mood_at": 0.5,
+   "gesture": "open_hands",
+   "gesture_on": 0
+  },
+  {
+   "type": "clay_thanks_two",
+   "loc": "pintu",
+   "w": 2.65,
+   "moods": [
+    "touched",
     "happy",
     "calm"
    ],
    "focus": 1,
    "other": 0,
    "narration": true,
+   "extras": false,
+   "moods2": [
+    "happy",
+    "relieved",
+    "calm"
+   ],
+   "mood_at": 0.5,
    "gesture": "pray_thanks",
-   "gesture_on": 1
+   "gesture_on": 0
   },
   {
-   "type": "reaction_cu",
+   "type": "clay_smile_cu",
+   "loc": "lipat",
    "w": 2.15,
    "moods": [
     "happy",
@@ -235,53 +325,83 @@
    "focus": 0,
    "other": 1,
    "narration": true,
+   "extras": false,
+   "moods2": [
+    "touched",
+    "happy",
+    "calm"
+   ],
+   "mood_at": 0.55,
    "gesture": "wave",
    "gesture_on": 0
   },
   {
-   "type": "depth_shot",
+   "type": "clay_hero_low",
+   "loc": "gang",
    "w": 2.09,
    "moods": [
     "proud",
-    "happy",
+    "touched",
     "calm"
    ],
    "focus": 0,
    "other": 1,
    "narration": true,
+   "extras": false,
+   "moods2": [
+    "happy",
+    "relieved",
+    "calm"
+   ],
+   "mood_at": 0.55,
    "gesture": "thumbs_up",
    "gesture_on": 0
   },
   {
-   "type": "walk_in",
+   "type": "clay_morning_walk",
+   "loc": "jalan",
    "w": 2.65,
    "moods": [
-    "happy",
+    "hopeful",
     "happy",
     "calm"
    ],
    "focus": 1,
    "other": 0,
    "narration": true,
-   "gesture": "wave",
-   "gesture_on": 1
+   "extras": false,
+   "moods2": [
+    "happy",
+    "happy",
+    "calm"
+   ],
+   "mood_at": 0.6
   },
   {
-   "type": "desk_talk",
+   "type": "clay_coins_cu",
+   "loc": "kasir",
    "w": 2.09,
    "moods": [
     "happy",
-    "happy",
+    "proud",
     "calm"
    ],
    "focus": 1,
    "other": 0,
    "narration": true,
+   "extras": true,
+   "moods2": [
+    "relieved",
+    "happy",
+    "calm"
+   ],
+   "mood_at": 0.5,
    "gesture": "count_money",
-   "gesture_on": 1
+   "gesture_on": 0
   },
   {
-   "type": "two_shot",
+   "type": "clay_jar_two",
+   "loc": "kasir",
    "w": 3.99,
    "moods": [
     "happy",
@@ -291,11 +411,19 @@
    "focus": 1,
    "other": 0,
    "narration": true,
+   "extras": false,
+   "moods2": [
+    "touched",
+    "happy",
+    "calm"
+   ],
+   "mood_at": 0.55,
    "gesture": "point",
-   "gesture_on": 1
+   "gesture_on": 0
   },
   {
-   "type": "prop_wide",
+   "type": "clay_jar_wide",
+   "loc": "kasir",
    "w": 5.27,
    "moods": [
     "proud",
@@ -305,12 +433,19 @@
    "focus": 0,
    "other": 1,
    "narration": true,
+   "extras": false,
+   "moods2": [
+    "touched",
+    "relieved",
+    "happy"
+   ],
+   "mood_at": 0.55,
    "gesture": "hold",
-   "gesture_on": 0,
-   "prop": "washing_machine"
+   "gesture_on": 1
   },
   {
-   "type": "group",
+   "type": "clay_group_lipat",
+   "loc": "lipat",
    "w": 2.65,
    "moods": [
     "happy",
@@ -320,11 +455,19 @@
    "focus": 0,
    "other": 1,
    "narration": true,
+   "extras": false,
+   "moods2": [
+    "proud",
+    "relieved",
+    "touched"
+   ],
+   "mood_at": 0.5,
    "gesture": "arms_up",
    "gesture_on": 0
   },
   {
-   "type": "group_reaction",
+   "type": "clay_group_kasir",
+   "loc": "kasir",
    "w": 2.57,
    "moods": [
     "happy",
@@ -334,25 +477,41 @@
    "focus": 1,
    "other": 0,
    "narration": true,
+   "extras": false,
+   "moods2": [
+    "relieved",
+    "proud",
+    "happy"
+   ],
+   "mood_at": 0.5,
    "gesture": "clap",
    "gesture_on": 1
   },
   {
-   "type": "closing",
+   "type": "clay_closing_gang",
+   "loc": "gang",
    "w": 2.25,
    "moods": [
     "proud",
-    "happy",
+    "touched",
     "happy"
    ],
    "focus": 0,
    "other": 1,
    "narration": true,
+   "extras": false,
+   "moods2": [
+    "happy",
+    "relieved",
+    "happy"
+   ],
+   "mood_at": 0.5,
    "gesture": "pray_thanks",
    "gesture_on": 0
   },
   {
-   "type": "closing",
+   "type": "clay_closing_pull",
+   "loc": "gang",
    "w": 1.97,
    "moods": [
     "happy",
@@ -362,8 +521,7 @@
    "focus": 0,
    "other": 1,
    "narration": true,
-   "gesture": "wave",
-   "gesture_on": 0
+   "extras": false
   }
  ],
  "fix": {},
