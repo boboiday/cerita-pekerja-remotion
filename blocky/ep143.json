@@ -11,7 +11,7 @@
    "pants": "#263238",
    "shoes": "#ffffff",
    "hair": "#24151d",
-   "hairStyle": "ponytail",
+   "hairStyle": "long",
    "accent": "#ffd23f",
    "boss": false,
    "height": 0.96
@@ -298,7 +298,7 @@
    "focus": 0,
    "other": 1,
    "narration": true,
-   "prop": "id_card",
+   "prop": "id_card_a",
    "extras": false,
    "zoom_punch": {
     "at": 0.5,

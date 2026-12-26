@@ -1539,10 +1539,10 @@ const padlockProp = mkProp(g => { // gembok besar
 
 // EP143: kartu akses 3 state (tertinggal / terkunci / sapa dulu bergiliran)
 const kartuMeja143 = (label, col, readerCol, symbol) => mkProp(g => {
-  rbox(g, 0, .1, 0, 2.6, .2, 1.15, '#8a5a33', .06); // permukaan meja resepsionis
-  rbox(g, 0, .23, 0, 2.6, .06, 1.15, '#c98a4b', .02);
-  const strapL = cyl(g, -.62, 1.55, .1, .04, 1.05, '#d90429'); strapL.rotation.z = .3;
-  const strapR = cyl(g, -.08, 1.55, .1, .04, 1.05, '#d90429'); strapR.rotation.z = -.3;
+  rbox(g, 0, .1, 0, 2.35, .2, 1.15, '#8a5a33', .06); // permukaan meja resepsionis
+  rbox(g, 0, .23, 0, 2.35, .06, 1.15, '#c98a4b', .02);
+  const strapL = cyl(g, -.58, 1.42, .1, .04, .78, '#d90429'); strapL.rotation.z = .3;
+  const strapR = cyl(g, -.12, 1.42, .1, .04, .78, '#d90429'); strapR.rotation.z = -.3;
   const card = rbox(g, -.35, .85, .12, .92, 1.28, .08, '#ffffff', .06); card.rotation.z = -.06;
   rbox(g, -.35, 1.32, .18, .92, .3, .04, '#173f67', .03).rotation.z = -.06;
   const photo = ball(g, -.35, .95, .2, .2, '#f2b183'); photo.scale.z = .35;
@@ -1565,8 +1565,8 @@ const kartuMeja143 = (label, col, readerCol, symbol) => mkProp(g => {
     c.fillStyle = '#ffffff'; c.textAlign = 'center'; c.textBaseline = 'middle';
     fitFont(c, label, W * .9, 84); c.fillText(label, W / 2, H / 2 + 3);
   });
-  rbox(g, 0, 1.95, -.16, 2.27, .64, .1, shade(col, .7), .05);
-  panel(g, 0, 1.95, -.1, 2.15, .54, labTex);
+  rbox(g, 0, 2.08, -.16, 2.02, .64, .1, shade(col, .7), .05);
+  panel(g, 0, 2.08, -.1, 1.9, .54, labTex);
 });
 const idCardA143 = kartuMeja143('TERTINGGAL LAGI', '#b51f2d', '#ff4757', '!');
 const idCardB143 = kartuMeja143('PINTU TERKUNCI', '#7f1d1d', '#ff4757', 'X');
@@ -2850,8 +2850,8 @@ function meja143(g, x, z, w, label, col) {
 }
 function jendela143(g, x, y, z, w, h, lit) {
   rbox(g, x, y, z, w + .16, h + .16, .12, '#ffffff', .05);
-  const p = rbox(g, x, y, z + .05, w, h, .07, lit ? '#ffdf9e' : '#a8d8f0', .03);
-  if (lit) p.material = glowMat('#ffdf9e');
+  const p = rbox(g, x, y, z + .05, w, h, .07, lit ? '#ffd98a' : '#a8d8f0', .03);
+  if (lit) p.material = glowMat('#ffd98a');
   box(g, x, y, z + .1, .06, h, .04, '#5b6b7a');
   box(g, x, y, z + .1, w, .06, .04, '#5b6b7a');
 }
@@ -2887,9 +2887,9 @@ function sofa143(g, x, z, col) {
   const g = locGroup('lobi');
   floorTiles(g, '#c3d9e8', '#aecadd');
   backWall(g, '#dceef7', '#0e7490');
-  board(g, 0, 5.55, -3.05, 4.2, .9, 'LOBI', ['SELAMAT PAGI'], '#173f67', '#ffffff', '#7bf1a8');
+  board(g, 0, 5.2, -3.05, 4.2, .9, 'LOBI', ['SELAMAT PAGI'], '#173f67', '#ffffff', '#7bf1a8');
   jendela143(g, -3.9, 3.6, -3.15, 1.7, 2.6, false); jendela143(g, 3.9, 3.6, -3.15, 1.7, 2.6, false);
-  clockWall(g, 0, 4.25, -3.12, 7);
+  clockWall(g, 2.3, 4.25, -3.12, 7);
   sofa143(g, -3.4, -1.6, '#4361ee'); sofa143(g, 3.4, -1.6, '#2a9d8f');
   meja143(g, 0, -2.35, 2.6, 'RESEPSIONIS', '#173f67');
   plantPot(g, -5.4, -1.8, 1.1); plantPot(g, 5.4, -1.8, 1.1);
@@ -2900,7 +2900,7 @@ function sofa143(g, x, z, col) {
   const g = locGroup('resepsionis');
   floorTiles(g, '#e8c39a', '#dbb183');
   backWall(g, '#ffe9c9', '#d90429');
-  board(g, 0, 5.6, -3.05, 4.8, .95, 'SAPA DULU', ['BARU MASUK'], '#0f766e', '#ffffff', '#ffd23f');
+  board(g, 0, 5.2, -3.05, 4.8, .95, 'SAPA DULU', ['BARU MASUK'], '#0f766e', '#ffffff', '#ffd23f');
   board(g, -4.1, 4.0, -3.05, 2.0, 1.1, 'KARTU', ['DI MEJA INI'], '#b51f2d', '#ffffff', '#ffd23f');
   clockWall(g, 4.2, 4.35, -3.12, 7);
   meja143(g, 0, -2.15, 4.6, 'RESEPSIONIS', '#7f1d1d');
@@ -2914,7 +2914,7 @@ function sofa143(g, x, z, col) {
   const g = locGroup('pintu_akses');
   floorTiles(g, '#b9cdd8', '#a3bccb');
   backWall(g, '#d7e6ee', '#173f67');
-  board(g, 0, 5.6, -3.05, 4.0, .9, 'AKSES KARTU', ['TEMPEL DI SINI'], '#173f67', '#ffffff', '#ffd23f');
+  board(g, 0, 5.2, -3.05, 4.0, .9, 'AKSES KARTU', ['TEMPEL DI SINI'], '#173f67', '#ffffff', '#ffd23f');
   rbox(g, 0, 2.45, -3.05, 3.0, 4.9, .2, '#5b6b7a', .07);
   rbox(g, -.72, 2.45, -2.92, 1.3, 4.5, .08, '#a8d8f0', .03);
   rbox(g, .72, 2.45, -2.92, 1.3, 4.5, .08, '#cdeffb', .03);
@@ -2938,7 +2938,7 @@ function sofa143(g, x, z, col) {
   const g = locGroup('lorong');
   floorTiles(g, '#d9c7a8', '#cbb691');
   backWall(g, '#f7ead2', '#0e7490');
-  board(g, 0, 5.6, -3.05, 4.2, .85, 'RUANG ADMIN', ['LANTAI SATU'], '#0e7490', '#ffffff', '#ffd23f');
+  board(g, 0, 5.25, -3.05, 4.2, .85, 'RUANG ADMIN', ['LANTAI SATU'], '#0e7490', '#ffffff', '#ffd23f');
   for (const [x, c, lab] of [[-3.9, '#0e7490', 'ADMIN'], [-1.35, '#d90429', 'ARSIP'], [1.35, '#2a9d8f', 'RAPAT'], [3.9, '#4361ee', 'GA']]) {
     rbox(g, x, 2.15, -3.12, 1.55, 4.3, .16, c, .06);
     rbox(g, x, 3.25, -3.0, .95, 1.35, .07, '#cdeffb', .03);
@@ -2953,7 +2953,7 @@ function sofa143(g, x, z, col) {
   const g = locGroup('pantry');
   floorTiles(g, '#f0d7ae', '#e3c491');
   backWall(g, '#fff1d6', '#ff7a1a');
-  board(g, 0, 5.6, -3.05, 3.8, .9, 'PANTRY', ['KOPI PAGI'], '#7c4a12', '#ffffff', '#ffd23f');
+  board(g, 0, 5.2, -3.05, 3.8, .9, 'PANTRY', ['KOPI PAGI'], '#7c4a12', '#ffffff', '#ffd23f');
   meja143(g, -1.6, -2.3, 3.4, 'KOPI + TEH', '#7c4a12');
   // dispenser galon
   rbox(g, 2.5, .75, -2.3, .85, 1.5, .8, '#eef3f6', .09);
@@ -2970,7 +2970,7 @@ function sofa143(g, x, z, col) {
   const g = locGroup('ruang_kerja');
   floorTiles(g, '#e3d3b8', '#d5c2a2');
   backWall(g, '#ffedc9', '#d90429');
-  board(g, -3.6, 5.45, -3.05, 3.0, .85, 'TIM ADMIN', ['BANDUNG'], '#173f67', '#ffffff', '#ffd23f');
+  board(g, -3.6, 5.1, -3.05, 3.0, .85, 'TIM ADMIN', ['BANDUNG'], '#173f67', '#ffffff', '#ffd23f');
   jendela143(g, 1.2, 3.9, -3.15, 2.6, 2.9, true);
   const daun = rbox(g, 2.85, 3.9, -2.8, 1.15, 2.9, .08, '#ffe9a8', .03); daun.rotation.y = -.65; // daun jendela terbuka
   clockWall(g, 4.7, 5.2, -3.12, 8);
@@ -3211,7 +3211,7 @@ Object.assign(SHOTS, {
     B.arms[0].rotation.set(-1.28, 0, -.22); // tangan memegang HP ke arah Bu Rani/kamera
     B.arms[1].rotation.set(-.55 - beat(t, 2) * .3, 0, .3);
     phoneLive.visible = true;
-    phoneLive.position.set(.28, 2.32 + Math.sin(t * 2.2) * .025, .78);
+    phoneLive.position.set(.02, 2.16 + Math.sin(t * 2.2) * .025, .78);
     phoneLive.rotation.set(-.06 + Math.sin(t * 1.7) * .025, -.34 + Math.sin(t * 1.3) * .04, .03);
     phoneLive.scale.setScalar(1.28);
     drawPhoneScreen(lt);
@@ -3342,7 +3342,7 @@ Object.assign(SHOTS, {
     B.arms[0].rotation.set(-1.28, 0, -.22);
     B.arms[1].rotation.set(-.55 - beat(t, 2) * .3, 0, .3);
     phoneLive.visible = true;
-    phoneLive.position.set(.28, 2.32 + Math.sin(t * 2.2) * .025, .78);
+    phoneLive.position.set(.02, 2.16 + Math.sin(t * 2.2) * .025, .78);
     phoneLive.rotation.set(-.06 + Math.sin(t * 1.7) * .025, -.34 + Math.sin(t * 1.3) * .04, .03);
     phoneLive.scale.setScalar(1.28);
     drawPhoneScreen(lt * 1.9); // animasi chat selesai dalam shot pace kencang
