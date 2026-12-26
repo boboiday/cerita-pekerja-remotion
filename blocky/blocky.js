@@ -1545,21 +1545,28 @@ const kartuMeja143 = (label, col, readerCol, symbol) => mkProp(g => {
   const strapR = cyl(g, -.08, 1.55, .1, .04, 1.05, '#d90429'); strapR.rotation.z = -.3;
   const card = rbox(g, -.35, .85, .12, .92, 1.28, .08, '#ffffff', .06); card.rotation.z = -.06;
   rbox(g, -.35, 1.32, .18, .92, .3, .04, '#173f67', .03).rotation.z = -.06;
-  const photo = sph(g, -.35, .95, .2, .2, '#f2b183', 1, 1, .35);
+  const photo = ball(g, -.35, .95, .2, .2, '#f2b183'); photo.scale.z = .35;
   rbox(g, -.35, .62, .19, .55, .3, .04, '#0e7490', .04);
   for (let i = 0; i < 2; i++) box(g, -.35, .4 - i * .14, .19, .6 - i * .16, .06, .03, '#52616f');
   // reader akses di kanan kartu: lampu state + simbol
   rbox(g, .78, .72, .05, .62, .95, .3, '#263238', .09);
   rbox(g, .78, 1.02, .22, .44, .34, .04, '#bfe9ff', .03);
-  const lamp = sph(g, .78, .62, .23, .13, readerCol, 1, 1, .45);
-  lamp.material = glowMat(readerCol);
+  const lamp = ball(g, .78, .62, .23, .13, readerCol); lamp.scale.z = .45;
+  lamp.material = new THREE.MeshBasicMaterial({ color: readerCol });
   const symTex = canvasTex(160, 160, (c, W, H) => {
     c.clearRect(0, 0, W, H); c.textAlign = 'center'; c.textBaseline = 'middle';
     c.font = '900 104px Arial'; c.fillStyle = readerCol; c.fillText(symbol, W / 2, H / 2 + 4);
   });
   panel(g, .78, 1.02, .25, .4, .4, symTex);
   cyl(g, 1.18, .38, .32, .11, .24, '#d90429'); // mug kecil meja
-  board(g, 0, 1.95, -.12, 2.15, .52, label, [], col, '#ffffff', '#ffd23f');
+  const labTex = canvasTex(640, 160, (c, W, H) => {
+    c.fillStyle = col; c.beginPath(); c.roundRect(6, 6, W - 12, H - 12, 30); c.fill();
+    c.strokeStyle = '#ffd23f'; c.lineWidth = 9; c.stroke();
+    c.fillStyle = '#ffffff'; c.textAlign = 'center'; c.textBaseline = 'middle';
+    fitFont(c, label, W * .9, 84); c.fillText(label, W / 2, H / 2 + 3);
+  });
+  rbox(g, 0, 1.95, -.16, 2.27, .64, .1, shade(col, .7), .05);
+  panel(g, 0, 1.95, -.1, 2.15, .54, labTex);
 });
 const idCardA143 = kartuMeja143('TERTINGGAL LAGI', '#b51f2d', '#ff4757', '!');
 const idCardB143 = kartuMeja143('PINTU TERKUNCI', '#7f1d1d', '#ff4757', 'X');
