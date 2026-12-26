@@ -730,9 +730,9 @@ function makeCharacter(raw, idx) {
     bun.position.set(0, 1.22, -.3); bun.castShadow = true; headG.add(bun);
   } else if (style === 'cap') {
     const dome = new THREE.Mesh(new THREE.SphereGeometry(.64, 28, 16, 0, Math.PI * 2, 0, Math.PI * .52), mat(o.capCol || COL.accent, .85));
-    dome.position.set(0, .6, -.03); dome.scale.set(1, .92, .96); dome.castShadow = true; headG.add(dome);
+    dome.position.set(0, .66, -.03); dome.scale.set(1, .9, .96); dome.castShadow = true; headG.add(dome);
     const brim = new THREE.Mesh(new THREE.SphereGeometry(.5, 24, 14), mat(shade(o.capCol || COL.accent, .88), .85));
-    brim.position.set(0, .94, .52); brim.scale.set(.95, .14, .78); brim.rotation.x = .16; brim.castShadow = true; headG.add(brim);
+    brim.position.set(0, 1.02, .5); brim.scale.set(.88, .11, .66); brim.rotation.x = .1; brim.castShadow = true; headG.add(brim);
     const btn = new THREE.Mesh(new THREE.SphereGeometry(.09, 12, 9), mat('#ffffff', .8));
     btn.position.set(0, 1.18, -.03); headG.add(btn);
     for (const sx of [-1, 1]) rbox(headG, sx * .56, .72, -.08, .14, .42, .6, hair, .07); // rambut samping
@@ -750,8 +750,8 @@ function makeCharacter(raw, idx) {
     shell.position.set(0, .58, -.17); shell.scale.set(1, 1.1, .98); shell.castShadow = true; headG.add(shell);
     const frame = new THREE.Mesh(new THREE.TorusGeometry(.5, .1, 14, 36), mat(shade(hc, 1.08), .88));
     frame.position.set(0, .55, .4); frame.scale.set(.94, 1.14, 1); headG.add(frame);
-    drape = new THREE.Mesh(new THREE.CylinderGeometry(.44, .72, .92, 26), mat(hc, .88));
-    drape.position.set(0, 2.34, .02); drape.scale.set(1.08, 1, .78); drape.castShadow = true; body.add(drape);
+    drape = new THREE.Mesh(new THREE.CylinderGeometry(.42, .6, .74, 26), mat(hc, .88));
+    drape.position.set(0, 2.44, .02); drape.scale.set(1.05, 1, .76); drape.castShadow = true; body.add(drape);
     const brooch = new THREE.Mesh(new THREE.SphereGeometry(.09, 14, 10), GOLD_ACC);
     brooch.position.set(.3, 2.42, .52); body.add(brooch);
   } else if (style === 'ponytail') {
@@ -2588,7 +2588,7 @@ function locGroup(name) { const g = new THREE.Group(); g.visible = false; scene.
   basket(g, 2.7, .55, '#2a9d8f'); basket(g, -2.85, .9, '#d90429', ['#ffffff', '#74ccec']);
   plantPot(g, -3.15, -1.55, 1.05); plantPot(g, 4.55, -1.5, .9);
   catSit(g, 3.55, .35);
-  clothesLine(g, 6.35, -2.2, [[-2.6, '#ff7a59', .95], [-1.2, '#ffffff', 1.05], [.3, '#74ccec', .95], [1.8, '#ffd23f', 1.0], [3.1, '#7bf1a8', .9]]);
+  clothesLine(g, 6.85, -2.2, [[-2.6, '#ff7a59', .95], [-1.2, '#ffffff', 1.05], [.3, '#74ccec', .95], [1.8, '#ffd23f', 1.0], [3.1, '#7bf1a8', .9]]);
   for (const [x, z, s] of [[-1.8, 1.9, 1.1], [1.6, 2.6, .85], [.2, 4.2, 1.3]]) { // genangan memantulkan lampu
     const pud = cyl(g, x, .025, z, .75 * s, .035, '#5b7fa6'); pud.scale.z = .55;
     pud.material = new THREE.MeshStandardMaterial({ color: '#7fa8c9', roughness: .12, metalness: .35 });
@@ -2831,6 +2831,9 @@ const threeCoins = mkProp(g => {
   }
 });
 
+const jarProp = mkProp(g => { jarCoins(g, 0, 0, 0, 1.18); });
+const piggyProp = mkProp(g => { piggy(g, 0, 0, 0, 1.05); });
+
 // ---------- layar HP BERANIMASI (chat masuk + notifikasi gaji) ----------
 const phoneCanvas = document.createElement('canvas');
 phoneCanvas.width = 420; phoneCanvas.height = 760;
@@ -2844,8 +2847,8 @@ const phoneLive = mkProp(g => {
   screen.position.z = .05; g.add(screen);
   sph(g, 0, .55, .05, .025, '#3d4a57');
   const glow = new THREE.Mesh(new THREE.PlaneGeometry(.95, 1.5),
-    new THREE.MeshBasicMaterial({ color: '#bfe9ff', transparent: true, opacity: .16 }));
-  glow.position.z = .03; g.add(glow);
+    new THREE.MeshBasicMaterial({ color: '#bfe9ff', transparent: true, opacity: .05 }));
+  glow.position.z = .03; glow.scale.set(.72, .82, 1); g.add(glow);
 });
 function drawPhoneScreen(lt) {
   const c = phoneCtx, W = 420, H = 760;
@@ -2899,11 +2902,11 @@ function drawPhoneScreen(lt) {
     c.fillStyle = '#ffd23f'; c.beginPath(); c.arc(66, 152, 28, 0, 7); c.fill();
     c.fillStyle = '#17202a'; c.textAlign = 'center'; c.font = '900 32px Arial'; c.fillText('Rp', 66, 154);
     c.textAlign = 'left'; c.fillStyle = '#fff'; c.font = '900 27px Arial';
-    c.fillText('Saldo e-wallet', 108, 136);
+    c.fillText('Saldo e-wallet', 108, 134);
     c.fillStyle = '#ffd23f'; c.font = '900 34px Arial';
     c.fillText('Rp0', 108, 174);
     c.fillStyle = '#b9c4cc'; c.font = '700 22px Arial'; c.textAlign = 'right';
-    c.fillText('sekarang', W - 38, 136);
+    c.fillText('baru saja', W - 38, 172);
     c.restore();
   }
   // kartu gaji besok berdenyut
@@ -2934,19 +2937,20 @@ Object.assign(SHOTS, {
   clay_bird(t, k, lt, s, A, B) { // BIRD VIEW satu-satunya: establishing gang malam
     only([A, B]);
     const a = smooth(clamp(lt / 3.4));
-    place(A, -1.15, -1.15, .35); // Bu Rani menyapu depan laundry
+    place(A, -.85, -1.05, .35); // Bu Rani menyapu depan laundry
     listen(A, t, 0);
-    place(B, lerp(3.6, 1.9, a), lerp(3.4, 1.15, a), lerp(-2.4, -2.75, a)); // Dimas datang dari gang
+    place(B, lerp(2.9, 1.65, a), lerp(3.2, 1.0, a), lerp(-2.4, -2.75, a)); // Dimas datang dari gang
     if (a < 1) walkPose(B, t, 2, 1); else listen(B, t, 2);
     uniformBundle.visible = true;
     uniformBundle.position.set(B.root.position.x - .15, 1.45 + Math.abs(Math.sin(t * 8.6)) * .06, B.root.position.z + .55);
     uniformBundle.rotation.y = -.4;
-    cam(k, [0, 11.5, 6.4], [0, .8, -.9], [.3, 8.6, 9.2], [.1, 1.5, -.6]); // turun dari bird view ke wide
+    cam(k, [0, 12.6, 5.6], [0, .5, -.9], [.25, 9.4, 10.4], [.1, 1.6, -.6]); // turun dari bird view ke wide
   },
   clay_count_cu(t, k, lt, s, A, B) { // close-up kasir, push-in pelan
     only([A, B]); place(A, -.55, .15, .22); place(B, 2.15, -.75, -.4);
     listen(A, t, 0); listen(B, t, 2); B.headG.rotation.y = -.4;
-    threeCoins.visible = true; threeCoins.position.set(-.1, 1.32, 1.15); threeCoins.rotation.y = .2;
+    table.visible = true; table.position.set(-.05, 0, 1.2); table.rotation.y = .06; table.scale.setScalar(1.18);
+    threeCoins.visible = true; threeCoins.position.set(-.1, 1.3, 1.2); threeCoins.rotation.y = .2;
     cam(k, [-.95, 3.25, 7.6], [-.45, 2.65, 0], [-.55, 3.05, 6.15], [-.45, 2.6, 0]);
   },
   clay_door_walk(t, k, lt, s, A, B) { // Dimas masuk pintu, kamera track pan
@@ -3002,6 +3006,8 @@ Object.assign(SHOTS, {
     idle(A, t, 0); A.headG.rotation.x = .3; A.headG.rotation.y = .42; A.headG.rotation.z = .1;
     A.arms[0].rotation.set(-.95, 0, -.28); A.arms[1].rotation.set(-.7 - beat(t, 1) * .25, 0, .3);
     listen(B, t, 2); B.headG.rotation.y = -.42;
+    table.visible = true; table.position.set(.75, 0, 1.05); table.rotation.y = -.1; table.scale.setScalar(1.05);
+    piggyProp.visible = true; piggyProp.position.set(.75, 1.16, 1.05); piggyProp.rotation.y = -.5;
     cam(k, [1.05, 3.2, 7.2], [-.3, 2.62, 0], [-1.0, 3.05, 6.7], [-.3, 2.6, 0]);
   },
   clay_fold_wide(t, k, lt, s, A, B) { // area lipat eye-level, pan menyusuri meja
@@ -3012,6 +3018,9 @@ Object.assign(SHOTS, {
   clay_coin_insert(t, k, lt, s, A, B) { // medium close aksi ambil koin celengan
     only([A, B]); place(A, -.75, .35, .3); place(B, 1.85, -.65, -.42);
     listen(A, t, 0); listen(B, t, 2); B.headG.rotation.y = -.42;
+    table.visible = true; table.position.set(.35, 0, 1.1); table.rotation.y = .05; table.scale.setScalar(1.12);
+    piggyProp.visible = true; piggyProp.position.set(.1, 1.23, 1.1); piggyProp.rotation.y = -.45;
+    jarProp.visible = true; jarProp.position.set(.72, 1.23, 1.05); jarProp.scale.setScalar(.82);
     cam(k, [-1.15, 3.15, 8.6], [-.45, 2.45, 0], [-.55, 2.95, 7.15], [-.35, 2.4, 0]);
   },
   clay_machine_wide(t, k, lt, s, A, B) { // pull-back reveal mesin berputar + dua tokoh lega
@@ -3040,7 +3049,7 @@ Object.assign(SHOTS, {
   clay_morning_walk(t, k, lt, s, A, B) { // jalan pagi, kamera track mundur
     only([A, B]);
     const a = smooth(clamp(lt / 2.5));
-    place(A, lerp(-3.3, -1.0, a), lerp(-.5, .85, a), lerp(.95, .35, a));
+    place(A, lerp(-2.85, -1.0, a), lerp(-.5, .85, a), lerp(.95, .35, a));
     if (a < 1) walkPose(A, t, 0, 1); else listen(A, t, 0);
     A.headG.rotation.y = .32;
     place(B, 2.65, -1.05, -.45); listen(B, t, 2); B.headG.rotation.y = -.45;
@@ -3053,19 +3062,24 @@ Object.assign(SHOTS, {
   clay_coins_cu(t, k, lt, s, A, B) { // Dimas menghitung tiga koin, tilt-down ringan (bukan bird)
     only([A, B]); place(A, -.7, .3, .28); place(B, 1.75, -.6, -.4);
     listen(A, t, 0); listen(B, t, 2); B.headG.rotation.y = -.42;
-    threeCoins.visible = true; threeCoins.position.set(.05, 1.34, 1.2); threeCoins.rotation.y = -.15;
+    table.visible = true; table.position.set(.05, 0, 1.25); table.rotation.y = -.05; table.scale.setScalar(1.18);
+    threeCoins.visible = true; threeCoins.position.set(.05, 1.3, 1.25); threeCoins.rotation.y = -.15;
     cam(k, [-.85, 3.65, 8.3], [-.3, 2.35, 0], [-.45, 3.25, 7.0], [-.25, 2.3, 0]);
   },
   clay_jar_two(t, k, lt, s, A, B) { // Dimas menunjuk toples, pan ke Bu Rani
     only([A, B]); place(A, -1.45, .35, .32); place(B, 1.45, .05, -.32);
     listen(A, t, 0); listen(B, t, 2);
     A.headG.rotation.y = .38; B.headG.rotation.y = -.38;
+    table.visible = true; table.position.set(0, 0, 1.25); table.rotation.y = 0; table.scale.setScalar(1.15);
+    jarProp.visible = true; jarProp.position.set(0, 1.27, 1.25);
     cam(k, [.8, 3.05, 10.0], [.35, 2.35, 0], [-.7, 2.92, 9.35], [-.3, 2.32, 0]);
   },
   clay_jar_wide(t, k, lt, s, A, B) { // pull-back toples di kasir + tokoh
     only([A, B, cast[2]]); place(A, -1.85, .3, .35); place(B, .15, -.25, -.05); place(cast[2], 1.95, .2, -.35);
     listen(A, t, 0); listen(B, t, 2); listen(cast[2], t, 4);
     A.headG.rotation.y = .4; cast[2].headG.rotation.y = -.4;
+    table.visible = true; table.position.set(.95, 0, 1.35); table.rotation.y = -.08; table.scale.setScalar(1.1);
+    jarProp.visible = true; jarProp.position.set(.95, 1.22, 1.35);
     cam(k, [0, 3.0, 8.7], [0, 2.35, 0], [.2, 3.5, 11.9], [0, 2.3, 0]);
   },
   clay_group_lipat(t, k, lt, s) { // grup area lipat, push-in
@@ -3232,6 +3246,7 @@ function frame(t) {
   cast.forEach(reset);
   PROPS.forEach(g => { g.visible = false; g.scale.setScalar(1); });
   uniformBundle.visible = false; phoneLive.visible = false;
+  jarProp.visible = false; piggyProp.visible = false;
   threeCoins.visible = false; threeCoins.scale.setScalar(1);
   sparks.forEach(m => m.visible = false);
   const shot = TIMELINE.find(s => p >= s.a && p < s.b) || TIMELINE[TIMELINE.length - 1];
