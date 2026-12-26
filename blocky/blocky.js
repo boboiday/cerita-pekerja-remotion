@@ -692,8 +692,9 @@ function makeCharacter(raw, idx) {
     const bun = new THREE.Mesh(new THREE.SphereGeometry(.27, 20, 14), mat(hair, .45));
     bun.position.set(0, 1.22, -.3); bun.castShadow = true; headG.add(bun);
   } else if (style === 'cap') {
-    rbox(headG, 0, 1.0, -.03, 1.06, .32, .92, o.capCol || COL.accent, .13);
-    rbox(headG, 0, .88, .52, .9, .08, .42, o.capCol || COL.accent, .04);
+    const dome = new THREE.Mesh(new THREE.SphereGeometry(.55, 22, 12, 0, Math.PI * 2, 0, Math.PI * .52), mat(o.capCol || COL.accent, .62));
+    dome.position.set(0, .56, -.02); dome.castShadow = true; headG.add(dome);
+    rbox(headG, 0, .9, .56, .88, .07, .44, o.capCol || COL.accent, .035);
   } else { // short
     rbox(headG, 0, 1.04, -.04, 1.05, .28, .92, hair, .12);
     rbox(headG, 0, .95, .36, 1.0, .18, .2, hair, .08);
@@ -703,11 +704,9 @@ function makeCharacter(raw, idx) {
   // ---- variasi karakter tambahan (20 Des 2026) ----
   if (style === 'hijab') {
     const hc = o.hijabCol || o.accent || '#2a9d8f';
-    rbox(headG, 0, .72, -.14, 1.14, 1.3, .98, hc, .2);
-    rbox(headG, 0, 1.06, .3, 1.08, .34, .34, hc, .12);
-    rbox(headG, -.56, .55, .02, .18, 1.05, .8, hc, .07);
-    rbox(headG, .56, .55, .02, .18, 1.05, .8, hc, .07);
-    rbox(body, 0, 2.62, .1, 1.0, .42, .72, hc, .14); // jatuhan dada
+    const shell = new THREE.Mesh(new THREE.SphereGeometry(.58, 22, 16), mat(hc, .62));
+    shell.position.set(0, .55, -.13); shell.scale.set(1, 1.08, .95); shell.castShadow = true; headG.add(shell);
+    rbox(body, 0, 2.58, .08, 1.02, .5, .74, hc, .22); // jatuhan dada
   } else if (style === 'ponytail') {
     rbox(headG, 0, 1.04, -.04, 1.05, .3, .92, hair, .13);
     rbox(headG, 0, .94, .36, 1.0, .2, .22, hair, .09);
