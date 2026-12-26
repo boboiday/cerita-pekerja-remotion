@@ -1,0 +1,1117 @@
+{
+ "ep": 142,
+ "set": "warehouse",
+ "sign": "GUDANG SOLO",
+ "story_prop": "box",
+ "cast": [
+  {
+   "name": "Laras",
+   "skin": "#d9a066",
+   "shirt": "#0f766e",
+   "pants": "#263238",
+   "shoes": "#f4f6f8",
+   "hair": "#1a1210",
+   "hairStyle": "hijab",
+   "hijabCol": "#f2b705",
+   "outfit": "apron",
+   "apronCol": "#fff3d6",
+   "height": 0.94
+  },
+  {
+   "name": "Pak Warto",
+   "skin": "#8a5a33",
+   "shirt": "#ff7a1a",
+   "pants": "#5b3a1e",
+   "shoes": "#263238",
+   "hair": "#c9ced6",
+   "hairStyle": "cap",
+   "capCol": "#173f67",
+   "accessory": "mustache",
+   "outfit": "safety",
+   "height": 1.05
+  },
+  {
+   "name": "Bimo",
+   "skin": "#a96b3f",
+   "shirt": "#4361ee",
+   "pants": "#1f2937",
+   "shoes": "#f4f6f8",
+   "hair": "#141414",
+   "hairStyle": "curly",
+   "accessory": "glasses",
+   "height": 0.98
+  }
+ ],
+ "sky": "#ffb98a",
+ "wall": "#f4a261",
+ "floor": "#8a95a5",
+ "accent": "#ff7a1a",
+ "signCol": "#173f67",
+ "cards": [
+  [
+   "JANGAN DITUMPUK",
+   0.18,
+   0.27,
+   "#ffd166"
+  ],
+  [
+   "KOTAK NOMOR 8",
+   0.55,
+   0.64,
+   "#7dd3fc"
+  ],
+  [
+   "BEKAL BERSAMA",
+   0.8,
+   0.89,
+   "#7bf1a8"
+  ]
+ ],
+ "shots": [
+  {
+   "type": "wh_bird",
+   "loc": "wh_halaman",
+   "w": 1.118,
+   "moods": [
+    "shock",
+    "firm",
+    "calm"
+   ],
+   "moods2": [
+    "worried",
+    "firm",
+    "calm"
+   ],
+   "mood_at": 0.5,
+   "focus": 1,
+   "other": 0,
+   "extras": false,
+   "talk": 1
+  },
+  {
+   "type": "wh_conflict",
+   "loc": "wh_lorong",
+   "w": 1.032,
+   "moods": [
+    "worried",
+    "firm",
+    "calm"
+   ],
+   "moods2": [
+    "confused",
+    "firm",
+    "calm"
+   ],
+   "mood_at": 0.5,
+   "focus": 1,
+   "other": 0,
+   "extras": false,
+   "talk": 1
+  },
+  {
+   "type": "wh_talk_packing",
+   "loc": "wh_packing",
+   "w": 2.167,
+   "moods": [
+    "confused",
+    "firm",
+    "calm"
+   ],
+   "moods2": [
+    "worried",
+    "calm",
+    "calm"
+   ],
+   "mood_at": 0.5,
+   "focus": 0,
+   "other": 1,
+   "extras": false,
+   "gesture": "shrug",
+   "gesture_on": 0,
+   "talk": 0
+  },
+  {
+   "type": "wh_box_ecu",
+   "loc": "wh_meja_cek",
+   "w": 1.665,
+   "moods": [
+    "calm",
+    "calm",
+    "calm"
+   ],
+   "moods2": [
+    "think",
+    "calm",
+    "calm"
+   ],
+   "mood_at": 0.5,
+   "focus": 0,
+   "other": 1,
+   "extras": false,
+   "narration": true,
+   "zoom_punch": {
+    "at": 0.5,
+    "zoom": 1.5,
+    "mode": "impact"
+   }
+  },
+  {
+   "type": "wh_lorong_wide",
+   "loc": "wh_lorong",
+   "w": 1.943,
+   "moods": [
+    "think",
+    "calm",
+    "calm"
+   ],
+   "moods2": [
+    "confused",
+    "firm",
+    "calm"
+   ],
+   "mood_at": 0.5,
+   "focus": 0,
+   "other": 1,
+   "extras": false,
+   "narration": true
+  },
+  {
+   "type": "wh_loading_wide",
+   "loc": "wh_loading",
+   "w": 1.943,
+   "moods": [
+    "confused",
+    "calm",
+    "calm"
+   ],
+   "moods2": [
+    "think",
+    "proud",
+    "calm"
+   ],
+   "mood_at": 0.5,
+   "focus": 0,
+   "other": 1,
+   "extras": false,
+   "gesture": "point",
+   "gesture_on": 1,
+   "narration": true
+  },
+  {
+   "type": "wh_ots_warto",
+   "loc": "wh_meja_cek",
+   "w": 2.25,
+   "moods": [
+    "confused",
+    "firm",
+    "calm"
+   ],
+   "moods2": [
+    "worried",
+    "firm",
+    "calm"
+   ],
+   "mood_at": 0.5,
+   "focus": 1,
+   "other": 0,
+   "extras": false,
+   "talk": 1
+  },
+  {
+   "type": "wh_reaction_laras",
+   "loc": "wh_packing",
+   "w": 2.2,
+   "moods": [
+    "confused",
+    "calm",
+    "calm"
+   ],
+   "moods2": [
+    "shock",
+    "calm",
+    "calm"
+   ],
+   "mood_at": 0.5,
+   "focus": 0,
+   "other": 1,
+   "extras": false,
+   "gesture": "scratch_head",
+   "gesture_on": 0,
+   "talk": 0
+  },
+  {
+   "type": "wh_rescue_wide",
+   "loc": "wh_lorong",
+   "w": 2.027,
+   "moods": [
+    "shock",
+    "worried",
+    "calm"
+   ],
+   "moods2": [
+    "worried",
+    "firm",
+    "calm"
+   ],
+   "mood_at": 0.5,
+   "focus": 0,
+   "other": 1,
+   "extras": false,
+   "gesture": "cover_mouth",
+   "gesture_on": 0,
+   "narration": true
+  },
+  {
+   "type": "wh_rescue_run",
+   "loc": "wh_loading",
+   "w": 1.813,
+   "moods": [
+    "worried",
+    "firm",
+    "calm"
+   ],
+   "moods2": [
+    "shock",
+    "determined",
+    "calm"
+   ],
+   "mood_at": 0.5,
+   "focus": 1,
+   "other": 0,
+   "extras": false,
+   "narration": true
+  },
+  {
+   "type": "wh_rescue_save",
+   "loc": "wh_lorong",
+   "w": 1.493,
+   "moods": [
+    "shock",
+    "determined",
+    "calm"
+   ],
+   "moods2": [
+    "relieved",
+    "proud",
+    "calm"
+   ],
+   "mood_at": 0.5,
+   "focus": 1,
+   "other": 0,
+   "extras": false,
+   "narration": true,
+   "zoom_punch": {
+    "at": 0.45,
+    "zoom": 1.45,
+    "mode": "rebound"
+   }
+  },
+  {
+   "type": "wh_talk_warto_cu",
+   "loc": "wh_loker",
+   "w": 2.033,
+   "moods": [
+    "confused",
+    "firm",
+    "calm"
+   ],
+   "moods2": [
+    "think",
+    "calm",
+    "calm"
+   ],
+   "mood_at": 0.5,
+   "focus": 1,
+   "other": 0,
+   "extras": false,
+   "talk": 1
+  },
+  {
+   "type": "wh_night_arrive",
+   "loc": "wh_loading",
+   "w": 1.604,
+   "moods": [
+    "calm",
+    "calm",
+    "tired"
+   ],
+   "moods2": [
+    "hopeful",
+    "calm",
+    "tired"
+   ],
+   "mood_at": 0.5,
+   "focus": 2,
+   "other": 0,
+   "extras": false,
+   "narration": true
+  },
+  {
+   "type": "wh_open_box",
+   "loc": "wh_istirahat",
+   "w": 1.698,
+   "moods": [
+    "hopeful",
+    "proud",
+    "tired"
+   ],
+   "moods2": [
+    "shock",
+    "proud",
+    "relieved"
+   ],
+   "mood_at": 0.5,
+   "focus": 0,
+   "other": 2,
+   "extras": false,
+   "narration": true
+  },
+  {
+   "type": "wh_share",
+   "loc": "wh_istirahat",
+   "w": 1.415,
+   "moods": [
+    "relieved",
+    "proud",
+    "relieved"
+   ],
+   "moods2": [
+    "happy",
+    "proud",
+    "happy"
+   ],
+   "mood_at": 0.5,
+   "focus": 2,
+   "other": 0,
+   "extras": false,
+   "gesture": "open_hands",
+   "gesture_on": 1,
+   "narration": true
+  },
+  {
+   "type": "wh_payoff_talk",
+   "loc": "wh_istirahat",
+   "w": 2.217,
+   "moods": [
+    "shock",
+    "proud",
+    "happy"
+   ],
+   "moods2": [
+    "happy",
+    "proud",
+    "happy"
+   ],
+   "mood_at": 0.5,
+   "focus": 0,
+   "other": 2,
+   "extras": false,
+   "gesture": "cover_mouth",
+   "gesture_on": 0,
+   "talk": 0
+  },
+  {
+   "type": "wh_group_laugh",
+   "loc": "wh_istirahat",
+   "w": 1.554,
+   "moods": [
+    "happy",
+    "proud",
+    "happy"
+   ],
+   "moods2": [
+    "happy",
+    "happy",
+    "happy"
+   ],
+   "mood_at": 0.5,
+   "focus": 1,
+   "other": 0,
+   "extras": false,
+   "gesture": "clap",
+   "gesture_on": 2,
+   "talk": 1
+  },
+  {
+   "type": "wh_hero_warto",
+   "loc": "wh_jalan",
+   "w": 1.272,
+   "moods": [
+    "happy",
+    "proud",
+    "happy"
+   ],
+   "moods2": [
+    "touched",
+    "proud",
+    "happy"
+   ],
+   "mood_at": 0.5,
+   "focus": 1,
+   "other": 0,
+   "extras": false,
+   "gesture": "thumbs_up",
+   "gesture_on": 0,
+   "talk": 1
+  },
+  {
+   "type": "wh_closing_walk",
+   "loc": "wh_jalan",
+   "w": 2.145,
+   "moods": [
+    "touched",
+    "proud",
+    "happy"
+   ],
+   "moods2": [
+    "happy",
+    "happy",
+    "happy"
+   ],
+   "mood_at": 0.5,
+   "focus": 0,
+   "other": 1,
+   "extras": false,
+   "narration": true
+  },
+  {
+   "type": "wh_group_istirahat",
+   "loc": "wh_istirahat",
+   "w": 2.082,
+   "moods": [
+    "happy",
+    "happy",
+    "happy"
+   ],
+   "moods2": [
+    "touched",
+    "proud",
+    "happy"
+   ],
+   "mood_at": 0.5,
+   "focus": 1,
+   "other": 0,
+   "extras": false,
+   "gesture": "pray_thanks",
+   "gesture_on": 0,
+   "narration": true
+  },
+  {
+   "type": "wh_closing_pull",
+   "loc": "wh_halaman",
+   "w": 2.082,
+   "moods": [
+    "happy",
+    "happy",
+    "happy"
+   ],
+   "moods2": [
+    "proud",
+    "happy",
+    "happy"
+   ],
+   "mood_at": 0.5,
+   "focus": 1,
+   "other": 0,
+   "extras": false,
+   "narration": true
+  }
+ ],
+ "fix": {},
+ "dur": 37.753,
+ "wordsData": [
+  {
+   "start": 0.0,
+   "end": 0.6,
+   "word": "Laras,",
+   "speaker": "Warto"
+  },
+  {
+   "start": 0.733,
+   "end": 1.033,
+   "word": "kotak",
+   "speaker": "Warto"
+  },
+  {
+   "start": 1.033,
+   "end": 1.2,
+   "word": "nomor",
+   "speaker": "Warto"
+  },
+  {
+   "start": 1.2,
+   "end": 1.417,
+   "word": "delapan",
+   "speaker": "Warto"
+  },
+  {
+   "start": 1.417,
+   "end": 1.633,
+   "word": "jangan",
+   "speaker": "Warto"
+  },
+  {
+   "start": 1.633,
+   "end": 2.083,
+   "word": "ditumpuk.",
+   "speaker": "Warto"
+  },
+  {
+   "start": 2.217,
+   "end": 2.467,
+   "word": "Lho,",
+   "speaker": "Laras"
+  },
+  {
+   "start": 2.6,
+   "end": 2.75,
+   "word": "Pak.",
+   "speaker": "Laras"
+  },
+  {
+   "start": 2.883,
+   "end": 3.067,
+   "word": "Semua",
+   "speaker": "Laras"
+  },
+  {
+   "start": 3.067,
+   "end": 3.3,
+   "word": "kotak",
+   "speaker": "Laras"
+  },
+  {
+   "start": 3.3,
+   "end": 3.467,
+   "word": "lain",
+   "speaker": "Laras"
+  },
+  {
+   "start": 3.467,
+   "end": 3.65,
+   "word": "boleh",
+   "speaker": "Laras"
+  },
+  {
+   "start": 3.65,
+   "end": 4.183,
+   "word": "ditumpuk.",
+   "speaker": "Laras"
+  },
+  {
+   "start": 4.317,
+   "end": 4.633,
+   "word": "Di"
+  },
+  {
+   "start": 4.633,
+   "end": 4.9,
+   "word": "gudang"
+  },
+  {
+   "start": 4.9,
+   "end": 5.183,
+   "word": "Solo,"
+  },
+  {
+   "start": 5.317,
+   "end": 5.683,
+   "word": "kotak"
+  },
+  {
+   "start": 5.683,
+   "end": 5.95,
+   "word": "nomor"
+  },
+  {
+   "start": 5.95,
+   "end": 6.25,
+   "word": "delapan"
+  },
+  {
+   "start": 6.25,
+   "end": 6.75,
+   "word": "selalu"
+  },
+  {
+   "start": 6.75,
+   "end": 7.2,
+   "word": "dipisah."
+  },
+  {
+   "start": 7.333,
+   "end": 7.65,
+   "word": "Bukan"
+  },
+  {
+   "start": 7.65,
+   "end": 7.867,
+   "word": "barang"
+  },
+  {
+   "start": 7.867,
+   "end": 8.317,
+   "word": "mahal,"
+  },
+  {
+   "start": 8.45,
+   "end": 8.75,
+   "word": "Bukan"
+  },
+  {
+   "start": 8.75,
+   "end": 9.017,
+   "word": "pula"
+  },
+  {
+   "start": 9.017,
+   "end": 9.333,
+   "word": "kiriman"
+  },
+  {
+   "start": 9.333,
+   "end": 9.733,
+   "word": "pelanggan."
+  },
+  {
+   "start": 9.933,
+   "end": 10.133,
+   "word": "Yang",
+   "speaker": "Warto"
+  },
+  {
+   "start": 10.133,
+   "end": 10.367,
+   "word": "delapan",
+   "speaker": "Warto"
+  },
+  {
+   "start": 10.367,
+   "end": 10.8,
+   "word": "beda.",
+   "speaker": "Warto"
+  },
+  {
+   "start": 10.933,
+   "end": 11.15,
+   "word": "Taruh",
+   "speaker": "Warto"
+  },
+  {
+   "start": 11.15,
+   "end": 11.3,
+   "word": "paling",
+   "speaker": "Warto"
+  },
+  {
+   "start": 11.3,
+   "end": 11.7,
+   "word": "atas,",
+   "speaker": "Warto"
+  },
+  {
+   "start": 11.817,
+   "end": 12.05,
+   "word": "sendiri.",
+   "speaker": "Warto"
+  },
+  {
+   "start": 12.183,
+   "end": 12.55,
+   "word": "Isinya",
+   "speaker": "Laras"
+  },
+  {
+   "start": 12.55,
+   "end": 12.817,
+   "word": "apa,",
+   "speaker": "Laras"
+  },
+  {
+   "start": 12.883,
+   "end": 12.983,
+   "word": "Pak?",
+   "speaker": "Laras"
+  },
+  {
+   "start": 13.117,
+   "end": 13.217,
+   "word": "Kok",
+   "speaker": "Laras"
+  },
+  {
+   "start": 13.217,
+   "end": 13.517,
+   "word": "dijaga",
+   "speaker": "Laras"
+  },
+  {
+   "start": 13.517,
+   "end": 13.717,
+   "word": "seperti",
+   "speaker": "Laras"
+  },
+  {
+   "start": 13.717,
+   "end": 14.183,
+   "word": "emas?",
+   "speaker": "Laras"
+  },
+  {
+   "start": 14.383,
+   "end": 14.65,
+   "word": "Sore"
+  },
+  {
+   "start": 14.65,
+   "end": 15.0,
+   "word": "itu,"
+  },
+  {
+   "start": 15.133,
+   "end": 15.417,
+   "word": "satu"
+  },
+  {
+   "start": 15.417,
+   "end": 15.733,
+   "word": "kotak"
+  },
+  {
+   "start": 15.733,
+   "end": 16.033,
+   "word": "berat"
+  },
+  {
+   "start": 16.033,
+   "end": 16.467,
+   "word": "hampir"
+  },
+  {
+   "start": 16.467,
+   "end": 17.017,
+   "word": "menindihnya."
+  },
+  {
+   "start": 17.15,
+   "end": 17.483,
+   "word": "Laras"
+  },
+  {
+   "start": 17.483,
+   "end": 17.717,
+   "word": "menahan"
+  },
+  {
+   "start": 17.717,
+   "end": 18.217,
+   "word": "napas,"
+  },
+  {
+   "start": 18.35,
+   "end": 18.467,
+   "word": "Pak"
+  },
+  {
+   "start": 18.467,
+   "end": 18.733,
+   "word": "Warto"
+  },
+  {
+   "start": 18.733,
+   "end": 19.2,
+   "word": "berlari"
+  },
+  {
+   "start": 19.2,
+   "end": 19.517,
+   "word": "kecil."
+  },
+  {
+   "start": 19.717,
+   "end": 20.033,
+   "word": "Nanti",
+   "speaker": "Warto"
+  },
+  {
+   "start": 20.033,
+   "end": 20.2,
+   "word": "shift",
+   "speaker": "Warto"
+  },
+  {
+   "start": 20.2,
+   "end": 20.467,
+   "word": "malam",
+   "speaker": "Warto"
+  },
+  {
+   "start": 20.467,
+   "end": 20.55,
+   "word": "yang",
+   "speaker": "Warto"
+  },
+  {
+   "start": 20.55,
+   "end": 20.917,
+   "word": "membuka.",
+   "speaker": "Warto"
+  },
+  {
+   "start": 21.05,
+   "end": 21.35,
+   "word": "Sabar",
+   "speaker": "Warto"
+  },
+  {
+   "start": 21.35,
+   "end": 21.55,
+   "word": "dulu.",
+   "speaker": "Warto"
+  },
+  {
+   "start": 21.75,
+   "end": 22.067,
+   "word": "Saat"
+  },
+  {
+   "start": 22.067,
+   "end": 22.217,
+   "word": "shift"
+  },
+  {
+   "start": 22.217,
+   "end": 22.483,
+   "word": "malam"
+  },
+  {
+   "start": 22.483,
+   "end": 22.95,
+   "word": "datang,"
+  },
+  {
+   "start": 23.083,
+   "end": 23.45,
+   "word": "kotaknya"
+  },
+  {
+   "start": 23.45,
+   "end": 23.767,
+   "word": "dibuka"
+  },
+  {
+   "start": 23.767,
+   "end": 24.1,
+   "word": "pelan."
+  },
+  {
+   "start": 24.233,
+   "end": 24.483,
+   "word": "Kipas"
+  },
+  {
+   "start": 24.483,
+   "end": 24.783,
+   "word": "kecil"
+  },
+  {
+   "start": 24.783,
+   "end": 25.25,
+   "word": "menyala,"
+  },
+  {
+   "start": 25.383,
+   "end": 25.733,
+   "word": "bekal"
+  },
+  {
+   "start": 25.733,
+   "end": 26.0,
+   "word": "dibagi"
+  },
+  {
+   "start": 26.0,
+   "end": 26.267,
+   "word": "rata."
+  },
+  {
+   "start": 26.467,
+   "end": 26.783,
+   "word": "Wah,",
+   "speaker": "Laras"
+  },
+  {
+   "start": 26.917,
+   "end": 27.183,
+   "word": "kipas",
+   "speaker": "Laras"
+  },
+  {
+   "start": 27.183,
+   "end": 27.45,
+   "word": "kecil",
+   "speaker": "Laras"
+  },
+  {
+   "start": 27.45,
+   "end": 27.583,
+   "word": "dan",
+   "speaker": "Laras"
+  },
+  {
+   "start": 27.583,
+   "end": 27.85,
+   "word": "bekal",
+   "speaker": "Laras"
+  },
+  {
+   "start": 27.85,
+   "end": 28.05,
+   "word": "masih",
+   "speaker": "Laras"
+  },
+  {
+   "start": 28.05,
+   "end": 28.55,
+   "word": "hangat.",
+   "speaker": "Laras"
+  },
+  {
+   "start": 28.683,
+   "end": 28.983,
+   "word": "Itu",
+   "speaker": "Warto"
+  },
+  {
+   "start": 28.983,
+   "end": 29.267,
+   "word": "bekal",
+   "speaker": "Warto"
+  },
+  {
+   "start": 29.267,
+   "end": 29.7,
+   "word": "bersama.",
+   "speaker": "Warto"
+  },
+  {
+   "start": 29.833,
+   "end": 29.983,
+   "word": "Yang",
+   "speaker": "Warto"
+  },
+  {
+   "start": 29.983,
+   "end": 30.233,
+   "word": "jaga",
+   "speaker": "Warto"
+  },
+  {
+   "start": 30.233,
+   "end": 30.583,
+   "word": "malam,",
+   "speaker": "Warto"
+  },
+  {
+   "start": 30.717,
+   "end": 30.85,
+   "word": "kita",
+   "speaker": "Warto"
+  },
+  {
+   "start": 30.85,
+   "end": 31.233,
+   "word": "temani.",
+   "speaker": "Warto"
+  },
+  {
+   "start": 31.51,
+   "end": 31.91,
+   "word": "Kadang"
+  },
+  {
+   "start": 31.91,
+   "end": 32.043,
+   "word": "yang"
+  },
+  {
+   "start": 32.043,
+   "end": 32.393,
+   "word": "dijaga"
+  },
+  {
+   "start": 32.393,
+   "end": 32.643,
+   "word": "bukan"
+  },
+  {
+   "start": 32.643,
+   "end": 33.143,
+   "word": "barangnya,"
+  },
+  {
+   "start": 33.277,
+   "end": 33.593,
+   "word": "Tapi"
+  },
+  {
+   "start": 33.593,
+   "end": 33.893,
+   "word": "tenaga"
+  },
+  {
+   "start": 33.893,
+   "end": 34.21,
+   "word": "teman"
+  },
+  {
+   "start": 34.21,
+   "end": 34.343,
+   "word": "yang"
+  },
+  {
+   "start": 34.343,
+   "end": 34.793,
+   "word": "bekerja"
+  },
+  {
+   "start": 34.793,
+   "end": 35.077,
+   "word": "saat"
+  },
+  {
+   "start": 35.077,
+   "end": 35.36,
+   "word": "kota"
+  },
+  {
+   "start": 35.36,
+   "end": 35.66,
+   "word": "tidur."
+  },
+  {
+   "start": 35.66,
+   "end": 36.51,
+   "word": "Setiap"
+  },
+  {
+   "start": 36.51,
+   "end": 36.927,
+   "word": "pekerja"
+  },
+  {
+   "start": 36.927,
+   "end": 37.243,
+   "word": "punya"
+  },
+  {
+   "start": 37.243,
+   "end": 37.61,
+   "word": "cerita."
+  }
+ ],
+ "speakerColors": {
+  "Laras": "#0f766e",
+  "Warto": "#c2410c"
+ }
+}
