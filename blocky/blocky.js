@@ -622,7 +622,7 @@ function makeCharacter(raw, idx) {
   const torso = new THREE.Mesh(new THREE.SphereGeometry(.66, 28, 22), mat(o.shirt, .85));
   torso.position.set(0, 2.02, 0); torso.scale.set(1.02, 1.02, .72); torso.castShadow = true; body.add(torso);
   const belly = new THREE.Mesh(new THREE.SphereGeometry(.5, 24, 18), mat(shade(o.shirt, 1.06), .85));
-  belly.position.set(0, 1.82, .18); belly.scale.set(.92, .95, .72); body.add(belly);
+  belly.position.set(0, 1.84, .1); belly.scale.set(.84, .88, .55); if (o.outfit !== 'apron') body.add(belly);
   const collar = new THREE.Mesh(new THREE.TorusGeometry(.3, .085, 12, 28), mat(shade(o.shirt, .8), .85));
   collar.position.set(0, 2.58, .05); collar.rotation.x = Math.PI / 2 - .25; body.add(collar);
   const tag = (o.name || '').replace(/^Pak |^Bu /, '').split(' ')[0].toUpperCase().slice(0, 8);
@@ -2799,10 +2799,10 @@ function locGroup(name) { const g = new THREE.Group(); g.visible = false; scene.
 const EXTRAS = [
   { c: makeCharacter({ name: 'Mbak Sinta', skin: '#e8a06f', shirt: '#9b5de5', pants: '#2b2d42',
       shoes: '#ffffff', hair: '#3a2415', hairStyle: 'bun', height: .9 }, 5),
-    locs: ['lipat', 'mesin'], x: -3.15, z: -1.15, ry: .35, gesture: 'fold' },
+    locs: ['lipat', 'mesin'], x: -2.8, z: -1.15, ry: .35, gesture: 'fold' },
   { c: makeCharacter({ name: 'Pak Haji', skin: '#a96b3f', shirt: '#ffd23f', pants: '#5b3a1e',
       shoes: '#263238', hair: '#c9ced6', hairStyle: 'short', accessory: 'peci', height: .95 }, 6),
-    locs: ['kasir', 'interior'], x: -3.55, z: -.35, ry: .45, gesture: 'count_money' },
+    locs: ['kasir', 'interior'], x: -3.05, z: -.35, ry: .45, gesture: 'count_money' },
 ];
 
 // bundel seragam sekolah basah yang dibawa Dimas
