@@ -692,10 +692,10 @@ function makeCharacter(raw, idx) {
     const bun = new THREE.Mesh(new THREE.SphereGeometry(.27, 20, 14), mat(hair, .45));
     bun.position.set(0, 1.22, -.3); bun.castShadow = true; headG.add(bun);
   } else if (style === 'cap') {
-    const dome = new THREE.Mesh(new THREE.SphereGeometry(.55, 22, 12, 0, Math.PI * 2, 0, Math.PI * .52), mat(o.capCol || COL.accent, .62));
-    dome.position.set(0, .56, -.02); dome.castShadow = true; headG.add(dome);
-    rbox(headG, 0, .9, .56, .88, .07, .44, o.capCol || COL.accent, .035);
-  } else { // short
+    const dome = new THREE.Mesh(new THREE.SphereGeometry(.54, 22, 12, 0, Math.PI * 2, 0, Math.PI * .45), mat(o.capCol || COL.accent, .62));
+    dome.position.set(0, .62, -.02); dome.castShadow = true; headG.add(dome);
+    rbox(headG, 0, .94, .58, .86, .07, .42, o.capCol || COL.accent, .035);
+  } else if (style !== 'hijab') { // short
     rbox(headG, 0, 1.04, -.04, 1.05, .28, .92, hair, .12);
     rbox(headG, 0, .95, .36, 1.0, .18, .2, hair, .08);
     rbox(headG, -.52, .82, -.02, .13, .45, .8, hair, .06);
