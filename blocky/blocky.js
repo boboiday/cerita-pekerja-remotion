@@ -2893,7 +2893,7 @@ function sofa143(g, x, z, col) {
   sofa143(g, -3.4, -1.6, '#4361ee'); sofa143(g, 3.4, -1.6, '#2a9d8f');
   meja143(g, 0, -2.35, 2.6, 'RESEPSIONIS', '#173f67');
   plantPot(g, -5.4, -1.8, 1.1); plantPot(g, 5.4, -1.8, 1.1);
-  hangLamp(g, -2.3, 4.6, -1.2, .5); hangLamp(g, 2.3, 4.6, -1.2, 2.6);
+  hangLamp(g, -2.3, 4.25, -1.2, .5); hangLamp(g, 2.3, 4.25, -1.2, 2.6);
   poster(g, -5.5, 3.7, -3.08, 'PAGI', 'SEMANGAT', '#0e7490');
 }
 { // MEJA RESEPSIONIS hangat
@@ -2906,7 +2906,7 @@ function sofa143(g, x, z, col) {
   meja143(g, 0, -2.15, 4.6, 'RESEPSIONIS', '#7f1d1d');
   jendela143(g, 3.6, 2.9, -3.15, 1.5, 2.0, true);
   plantPot(g, -5.2, -1.7, 1.15); plantPot(g, 5.3, -1.9, .95);
-  hangLamp(g, -2.4, 4.5, -1.2, 0); hangLamp(g, .2, 4.7, -1.1, 2); hangLamp(g, 2.8, 4.5, -1.2, 4);
+  hangLamp(g, -2.4, 4.12, -1.2, 0); hangLamp(g, .2, 4.28, -1.1, 2); hangLamp(g, 2.8, 4.12, -1.2, 4);
   redChair(g, -3.6, .7, .35); redChair(g, 3.7, .8, -.35);
   poster(g, -5.6, 2.9, -3.08, 'SENYUM', 'DULU YA', '#9b5de5');
 }
