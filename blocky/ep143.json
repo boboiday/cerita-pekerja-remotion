@@ -1,0 +1,1087 @@
+{
+ "ep": 143,
+ "set": "office",
+ "sign": "KANTOR BANDUNG",
+ "story_prop": "id_card",
+ "cast": [
+  {
+   "name": "Nadia",
+   "skin": "#f2b183",
+   "shirt": "#0e7490",
+   "pants": "#263238",
+   "shoes": "#ffffff",
+   "hair": "#24151d",
+   "hairStyle": "ponytail",
+   "accent": "#ffd23f",
+   "boss": false,
+   "height": 0.96
+  },
+  {
+   "name": "Bu Ratna",
+   "skin": "#c98a5a",
+   "shirt": "#ea580c",
+   "pants": "#5b3a1e",
+   "shoes": "#263238",
+   "hair": "#3a3a3a",
+   "hairStyle": "bun",
+   "accessory": "glasses",
+   "outfit": "batik",
+   "accent": "#ffd23f",
+   "boss": false,
+   "height": 0.92
+  },
+  {
+   "name": "Pak Dedi",
+   "skin": "#8a5a33",
+   "shirt": "#173f67",
+   "pants": "#1f2937",
+   "shoes": "#111111",
+   "hair": "#141414",
+   "hairStyle": "cap",
+   "capCol": "#173f67",
+   "accessory": "mustache",
+   "outfit": "safety",
+   "vest": "#c8f542",
+   "boss": false,
+   "height": 1.04
+  }
+ ],
+ "sky": "#aee3ff",
+ "wall": "#ffe9c9",
+ "floor": "#c3d9e8",
+ "accent": "#d90429",
+ "signCol": "#173f67",
+ "cards": [
+  [
+   "Kartu tertinggal lagi",
+   0.16,
+   0.26,
+   "#ffd166"
+  ],
+  [
+   "Ritual pagi kantor",
+   0.48,
+   0.58,
+   "#7bf1a8"
+  ],
+  [
+   "Sapa dulu, baru masuk",
+   0.78,
+   0.88,
+   "#ffd166"
+  ]
+ ],
+ "phone": {
+  "title": "GRUP KANTOR",
+  "lines": [
+   "Kartu di meja resepsionis",
+   "Sapa dulu, baru masuk"
+  ]
+ },
+ "shots": [
+  {
+   "type": "clay143_bird",
+   "loc": "halaman",
+   "w": 1.46,
+   "moods": [
+    "shock",
+    "calm",
+    "firm"
+   ],
+   "moods2": [
+    "worried",
+    "calm",
+    "firm"
+   ],
+   "mood_at": 0.5,
+   "focus": 0,
+   "other": 2,
+   "narration": true,
+   "gesture": "point",
+   "gesture_on": 2,
+   "extras": false
+  },
+  {
+   "type": "foreground_prop",
+   "loc": "resepsionis",
+   "w": 1.46,
+   "moods": [
+    "shock",
+    "calm",
+    "firm"
+   ],
+   "moods2": [
+    "worried",
+    "calm",
+    "calm"
+   ],
+   "mood_at": 0.5,
+   "focus": 0,
+   "other": 2,
+   "narration": true,
+   "gesture": "point",
+   "gesture_on": 0,
+   "prop": "id_card_a",
+   "extras": false
+  },
+  {
+   "type": "prop_cu",
+   "loc": "pintu_akses",
+   "w": 1.152,
+   "moods": [
+    "worried",
+    "calm",
+    "calm"
+   ],
+   "moods2": [
+    "shock",
+    "calm",
+    "calm"
+   ],
+   "mood_at": 0.5,
+   "focus": 0,
+   "other": 2,
+   "narration": true,
+   "prop": "id_card_b",
+   "extras": false,
+   "zoom_punch": {
+    "at": 0.5,
+    "zoom": 1.4,
+    "mode": "impact"
+   }
+  },
+  {
+   "type": "reaction_cu",
+   "loc": "lobi",
+   "w": 0.943,
+   "moods": [
+    "shock",
+    "calm",
+    "calm"
+   ],
+   "moods2": [
+    "sad",
+    "calm",
+    "calm"
+   ],
+   "mood_at": 0.5,
+   "focus": 0,
+   "other": 2,
+   "narration": true,
+   "gesture": "cover_mouth",
+   "gesture_on": 0,
+   "extras": false
+  },
+  {
+   "type": "two_shot",
+   "loc": "lobi",
+   "w": 2.405,
+   "moods": [
+    "worried",
+    "calm",
+    "firm"
+   ],
+   "moods2": [
+    "think",
+    "calm",
+    "calm"
+   ],
+   "mood_at": 0.5,
+   "focus": 0,
+   "other": 2,
+   "narration": true,
+   "gesture": "point",
+   "gesture_on": 2,
+   "extras": false
+  },
+  {
+   "type": "think_cu",
+   "loc": "resepsionis",
+   "w": 2.344,
+   "moods": [
+    "sad",
+    "calm",
+    "calm"
+   ],
+   "moods2": [
+    "think",
+    "calm",
+    "calm"
+   ],
+   "mood_at": 0.5,
+   "focus": 0,
+   "other": 1,
+   "narration": true,
+   "gesture": "scratch_head",
+   "gesture_on": 0,
+   "extras": false
+  },
+  {
+   "type": "walk_in",
+   "loc": "lorong",
+   "w": 1.444,
+   "moods": [
+    "worried",
+    "happy",
+    "calm"
+   ],
+   "moods2": [
+    "think",
+    "happy",
+    "calm"
+   ],
+   "mood_at": 0.5,
+   "focus": 1,
+   "other": 0,
+   "narration": true,
+   "gesture": "wave",
+   "gesture_on": 1,
+   "extras": false
+  },
+  {
+   "type": "two_shot",
+   "loc": "lorong",
+   "w": 1.181,
+   "moods": [
+    "think",
+    "happy",
+    "calm"
+   ],
+   "moods2": [
+    "hopeful",
+    "happy",
+    "calm"
+   ],
+   "mood_at": 0.5,
+   "focus": 0,
+   "other": 1,
+   "narration": true,
+   "gesture": "point",
+   "gesture_on": 1,
+   "extras": false
+  },
+  {
+   "type": "ots_talk",
+   "loc": "resepsionis",
+   "w": 2.048,
+   "moods": [
+    "think",
+    "happy",
+    "calm"
+   ],
+   "moods2": [
+    "hopeful",
+    "happy",
+    "calm"
+   ],
+   "mood_at": 0.5,
+   "focus": 0,
+   "other": 1,
+   "narration": true,
+   "extras": false
+  },
+  {
+   "type": "prop_cu",
+   "loc": "resepsionis",
+   "w": 1.952,
+   "moods": [
+    "hopeful",
+    "calm",
+    "calm"
+   ],
+   "moods2": [
+    "touched",
+    "calm",
+    "calm"
+   ],
+   "mood_at": 0.5,
+   "focus": 0,
+   "other": 1,
+   "narration": true,
+   "prop": "id_card",
+   "extras": false,
+   "zoom_punch": {
+    "at": 0.5,
+    "zoom": 1.4,
+    "mode": "rebound"
+   }
+  },
+  {
+   "type": "clay143_phone",
+   "loc": "pantry",
+   "w": 1.704,
+   "moods": [
+    "think",
+    "happy",
+    "calm"
+   ],
+   "moods2": [
+    "hopeful",
+    "happy",
+    "calm"
+   ],
+   "mood_at": 0.5,
+   "focus": 0,
+   "other": 1,
+   "narration": true,
+   "extras": false
+  },
+  {
+   "type": "track_walk",
+   "loc": "lobi",
+   "w": 1.427,
+   "moods": [
+    "hopeful",
+    "calm",
+    "happy"
+   ],
+   "moods2": [
+    "happy",
+    "calm",
+    "happy"
+   ],
+   "mood_at": 0.5,
+   "focus": 0,
+   "other": 2,
+   "narration": true,
+   "gesture": "wave",
+   "gesture_on": 0,
+   "extras": false
+  },
+  {
+   "type": "low_angle",
+   "loc": "lobi",
+   "w": 1.167,
+   "moods": [
+    "happy",
+    "calm",
+    "happy"
+   ],
+   "moods2": [
+    "relieved",
+    "calm",
+    "happy"
+   ],
+   "mood_at": 0.5,
+   "focus": 0,
+   "other": 2,
+   "narration": true,
+   "gesture": "wave",
+   "gesture_on": 2,
+   "extras": false
+  },
+  {
+   "type": "depth_shot",
+   "loc": "ruang_kerja",
+   "w": 1.952,
+   "moods": [
+    "happy",
+    "happy",
+    "calm"
+   ],
+   "moods2": [
+    "relieved",
+    "happy",
+    "calm"
+   ],
+   "mood_at": 0.5,
+   "focus": 0,
+   "other": 1,
+   "narration": true,
+   "gesture": "open_hands",
+   "gesture_on": 0,
+   "extras": false
+  },
+  {
+   "type": "reverse_shot",
+   "loc": "resepsionis",
+   "w": 1.953,
+   "moods": [
+    "think",
+    "happy",
+    "calm"
+   ],
+   "moods2": [
+    "touched",
+    "happy",
+    "calm"
+   ],
+   "mood_at": 0.5,
+   "focus": 0,
+   "other": 1,
+   "narration": true,
+   "gesture": "point",
+   "gesture_on": 1,
+   "prop": "id_card_c",
+   "extras": false
+  },
+  {
+   "type": "prop_cu",
+   "loc": "resepsionis",
+   "w": 1.075,
+   "moods": [
+    "touched",
+    "calm",
+    "calm"
+   ],
+   "moods2": [
+    "happy",
+    "calm",
+    "calm"
+   ],
+   "mood_at": 0.5,
+   "focus": 0,
+   "other": 1,
+   "narration": true,
+   "prop": "id_card_c",
+   "extras": false
+  },
+  {
+   "type": "reaction_cu",
+   "loc": "resepsionis",
+   "w": 0.879,
+   "moods": [
+    "touched",
+    "happy",
+    "calm"
+   ],
+   "moods2": [
+    "happy",
+    "happy",
+    "calm"
+   ],
+   "mood_at": 0.5,
+   "focus": 0,
+   "other": 1,
+   "narration": true,
+   "gesture": "pray_thanks",
+   "gesture_on": 0,
+   "extras": false
+  },
+  {
+   "type": "walk_in",
+   "loc": "halaman",
+   "w": 1.796,
+   "moods": [
+    "hopeful",
+    "calm",
+    "happy"
+   ],
+   "moods2": [
+    "happy",
+    "calm",
+    "happy"
+   ],
+   "mood_at": 0.5,
+   "focus": 0,
+   "other": 2,
+   "narration": true,
+   "gesture": "wave",
+   "gesture_on": 0,
+   "extras": false
+  },
+  {
+   "type": "two_shot",
+   "loc": "lobi",
+   "w": 1.939,
+   "moods": [
+    "happy",
+    "calm",
+    "happy"
+   ],
+   "moods2": [
+    "relieved",
+    "calm",
+    "happy"
+   ],
+   "mood_at": 0.5,
+   "focus": 0,
+   "other": 2,
+   "narration": true,
+   "gesture": "wave",
+   "gesture_on": 0,
+   "extras": false
+  },
+  {
+   "type": "prop_wide",
+   "loc": "resepsionis",
+   "w": 1.796,
+   "moods": [
+    "happy",
+    "happy",
+    "happy"
+   ],
+   "moods2": [
+    "proud",
+    "touched",
+    "happy"
+   ],
+   "mood_at": 0.5,
+   "focus": 0,
+   "other": 1,
+   "narration": true,
+   "gesture": "hold",
+   "gesture_on": 0,
+   "prop": "id_card_c",
+   "extras": false
+  },
+  {
+   "type": "group_reaction",
+   "loc": "ruang_kerja",
+   "w": 1.969,
+   "moods": [
+    "happy",
+    "happy",
+    "happy"
+   ],
+   "moods2": [
+    "touched",
+    "proud",
+    "happy"
+   ],
+   "mood_at": 0.5,
+   "focus": 0,
+   "other": 1,
+   "narration": true,
+   "gesture": "thumbs_up",
+   "gesture_on": 0,
+   "extras": false
+  },
+  {
+   "type": "closing",
+   "loc": "halte",
+   "w": 1.459,
+   "moods": [
+    "happy",
+    "happy",
+    "happy"
+   ],
+   "moods2": [
+    "happy",
+    "happy",
+    "happy"
+   ],
+   "mood_at": 0.5,
+   "focus": 0,
+   "other": 1,
+   "narration": true,
+   "gesture": "wave",
+   "gesture_on": 0,
+   "extras": false
+  }
+ ],
+ "fix": {},
+ "dur": 35.506,
+ "wordsData": [
+  {
+   "start": 0.0,
+   "end": 0.609,
+   "word": "Kartu"
+  },
+  {
+   "start": 0.609,
+   "end": 0.969,
+   "word": "akses"
+  },
+  {
+   "start": 0.969,
+   "end": 1.391,
+   "word": "Nadia"
+  },
+  {
+   "start": 1.391,
+   "end": 2.141,
+   "word": "tertinggal"
+  },
+  {
+   "start": 2.141,
+   "end": 2.391,
+   "word": "lagi"
+  },
+  {
+   "start": 2.391,
+   "end": 2.531,
+   "word": "di"
+  },
+  {
+   "start": 2.531,
+   "end": 2.859,
+   "word": "meja!"
+  },
+  {
+   "start": 2.984,
+   "end": 3.266,
+   "word": "Pintu"
+  },
+  {
+   "start": 3.266,
+   "end": 3.516,
+   "word": "kantor"
+  },
+  {
+   "start": 3.516,
+   "end": 3.781,
+   "word": "Bandung"
+  },
+  {
+   "start": 3.781,
+   "end": 4.078,
+   "word": "itu"
+  },
+  {
+   "start": 4.078,
+   "end": 4.375,
+   "word": "tidak"
+  },
+  {
+   "start": 4.375,
+   "end": 4.562,
+   "word": "mau"
+  },
+  {
+   "start": 4.562,
+   "end": 4.953,
+   "word": "terbuka."
+  },
+  {
+   "start": 5.078,
+   "end": 5.516,
+   "word": "Satpam"
+  },
+  {
+   "start": 5.516,
+   "end": 5.937,
+   "word": "menunjuk"
+  },
+  {
+   "start": 5.937,
+   "end": 6.422,
+   "word": "kartu"
+  },
+  {
+   "start": 6.422,
+   "end": 6.531,
+   "word": "di"
+  },
+  {
+   "start": 6.531,
+   "end": 6.75,
+   "word": "meja"
+  },
+  {
+   "start": 6.75,
+   "end": 7.359,
+   "word": "resepsionis."
+  },
+  {
+   "start": 7.484,
+   "end": 7.844,
+   "word": "Nadia"
+  },
+  {
+   "start": 7.844,
+   "end": 8.25,
+   "word": "malu,"
+  },
+  {
+   "start": 8.375,
+   "end": 8.578,
+   "word": "Ini"
+  },
+  {
+   "start": 8.578,
+   "end": 8.906,
+   "word": "pagi"
+  },
+  {
+   "start": 8.906,
+   "end": 9.281,
+   "word": "ketiganya"
+  },
+  {
+   "start": 9.281,
+   "end": 9.703,
+   "word": "bekerja."
+  },
+  {
+   "start": 9.828,
+   "end": 10.438,
+   "word": "Seniornya"
+  },
+  {
+   "start": 10.438,
+   "end": 10.953,
+   "word": "Bu Ratna"
+  },
+  {
+   "start": 10.953,
+   "end": 11.641,
+   "word": "datang"
+  },
+  {
+   "start": 11.641,
+   "end": 11.906,
+   "word": "sambil"
+  },
+  {
+   "start": 11.906,
+   "end": 12.328,
+   "word": "tersenyum."
+  },
+  {
+   "start": 12.453,
+   "end": 12.937,
+   "word": "Ternyata"
+  },
+  {
+   "start": 12.937,
+   "end": 13.25,
+   "word": "kartu"
+  },
+  {
+   "start": 13.25,
+   "end": 13.406,
+   "word": "itu"
+  },
+  {
+   "start": 13.406,
+   "end": 13.562,
+   "word": "memang"
+  },
+  {
+   "start": 13.562,
+   "end": 13.953,
+   "word": "sengaja"
+  },
+  {
+   "start": 13.953,
+   "end": 14.375,
+   "word": "ditinggal."
+  },
+  {
+   "start": 14.5,
+   "end": 14.734,
+   "word": "Bukan"
+  },
+  {
+   "start": 14.734,
+   "end": 14.984,
+   "word": "lupa."
+  },
+  {
+   "start": 15.109,
+   "end": 15.359,
+   "word": "Itu"
+  },
+  {
+   "start": 15.359,
+   "end": 15.594,
+   "word": "tanda"
+  },
+  {
+   "start": 15.594,
+   "end": 15.875,
+   "word": "ritual"
+  },
+  {
+   "start": 15.875,
+   "end": 16.172,
+   "word": "pagi"
+  },
+  {
+   "start": 16.172,
+   "end": 16.328,
+   "word": "mereka."
+  },
+  {
+   "start": 16.453,
+   "end": 16.625,
+   "word": "Yang"
+  },
+  {
+   "start": 16.625,
+   "end": 16.859,
+   "word": "datang"
+  },
+  {
+   "start": 16.859,
+   "end": 17.172,
+   "word": "pertama"
+  },
+  {
+   "start": 17.172,
+   "end": 17.641,
+   "word": "mengambil"
+  },
+  {
+   "start": 17.641,
+   "end": 17.891,
+   "word": "kartu"
+  },
+  {
+   "start": 17.891,
+   "end": 18.094,
+   "word": "itu."
+  },
+  {
+   "start": 18.094,
+   "end": 18.969,
+   "word": "Lalu"
+  },
+  {
+   "start": 18.969,
+   "end": 19.453,
+   "word": "menyapa"
+  },
+  {
+   "start": 19.453,
+   "end": 19.641,
+   "word": "satpam"
+  },
+  {
+   "start": 19.641,
+   "end": 19.984,
+   "word": "dan"
+  },
+  {
+   "start": 19.984,
+   "end": 20.281,
+   "word": "membuka"
+  },
+  {
+   "start": 20.281,
+   "end": 20.625,
+   "word": "jendela."
+  },
+  {
+   "start": 20.75,
+   "end": 21.187,
+   "word": "Baru"
+  },
+  {
+   "start": 21.187,
+   "end": 21.5,
+   "word": "sesudah"
+  },
+  {
+   "start": 21.5,
+   "end": 21.703,
+   "word": "itu"
+  },
+  {
+   "start": 21.703,
+   "end": 22.016,
+   "word": "pintu"
+  },
+  {
+   "start": 22.016,
+   "end": 22.281,
+   "word": "akses"
+  },
+  {
+   "start": 22.281,
+   "end": 22.578,
+   "word": "dibuka."
+  },
+  {
+   "start": 22.703,
+   "end": 23.062,
+   "word": "Nadia"
+  },
+  {
+   "start": 23.062,
+   "end": 23.375,
+   "word": "membaca"
+  },
+  {
+   "start": 23.375,
+   "end": 23.641,
+   "word": "tulisan"
+  },
+  {
+   "start": 23.641,
+   "end": 23.953,
+   "word": "kecil"
+  },
+  {
+   "start": 23.953,
+   "end": 24.094,
+   "word": "di"
+  },
+  {
+   "start": 24.094,
+   "end": 24.266,
+   "word": "balik"
+  },
+  {
+   "start": 24.266,
+   "end": 24.531,
+   "word": "kartu."
+  },
+  {
+   "start": 24.656,
+   "end": 24.969,
+   "word": "Sapa"
+  },
+  {
+   "start": 24.969,
+   "end": 25.219,
+   "word": "dulu,"
+  },
+  {
+   "start": 25.219,
+   "end": 25.641,
+   "word": "baru"
+  },
+  {
+   "start": 25.641,
+   "end": 25.969,
+   "word": "masuk,"
+  },
+  {
+   "start": 25.969,
+   "end": 26.484,
+   "word": "bunyinya."
+  },
+  {
+   "start": 26.609,
+   "end": 26.797,
+   "word": "Pagi"
+  },
+  {
+   "start": 26.797,
+   "end": 27.266,
+   "word": "berikutnya"
+  },
+  {
+   "start": 27.266,
+   "end": 27.578,
+   "word": "Nadia"
+  },
+  {
+   "start": 27.578,
+   "end": 27.812,
+   "word": "datang"
+  },
+  {
+   "start": 27.812,
+   "end": 27.984,
+   "word": "paling"
+  },
+  {
+   "start": 27.984,
+   "end": 28.281,
+   "word": "awal."
+  },
+  {
+   "start": 28.406,
+   "end": 28.578,
+   "word": "Dia"
+  },
+  {
+   "start": 28.578,
+   "end": 29.031,
+   "word": "menyapa"
+  },
+  {
+   "start": 29.031,
+   "end": 29.281,
+   "word": "satpam,"
+  },
+  {
+   "start": 29.281,
+   "end": 29.687,
+   "word": "membuka"
+  },
+  {
+   "start": 29.687,
+   "end": 30.016,
+   "word": "jendela"
+  },
+  {
+   "start": 30.016,
+   "end": 30.219,
+   "word": "lobi."
+  },
+  {
+   "start": 30.344,
+   "end": 30.672,
+   "word": "Kartu"
+  },
+  {
+   "start": 30.672,
+   "end": 30.797,
+   "word": "itu"
+  },
+  {
+   "start": 30.797,
+   "end": 31.172,
+   "word": "berpindah"
+  },
+  {
+   "start": 31.172,
+   "end": 31.281,
+   "word": "ke"
+  },
+  {
+   "start": 31.281,
+   "end": 31.562,
+   "word": "tangannya"
+  },
+  {
+   "start": 31.562,
+   "end": 32.016,
+   "word": "bergiliran."
+  },
+  {
+   "start": 32.141,
+   "end": 32.547,
+   "word": "Kantor"
+  },
+  {
+   "start": 32.547,
+   "end": 32.828,
+   "word": "terasa"
+  },
+  {
+   "start": 32.828,
+   "end": 33.141,
+   "word": "hangat"
+  },
+  {
+   "start": 33.141,
+   "end": 33.406,
+   "word": "sebelum"
+  },
+  {
+   "start": 33.406,
+   "end": 33.641,
+   "word": "kerja"
+  },
+  {
+   "start": 33.641,
+   "end": 33.984,
+   "word": "dimulai."
+  },
+  {
+   "start": 34.109,
+   "end": 34.406,
+   "word": "Setiap"
+  },
+  {
+   "start": 34.406,
+   "end": 34.766,
+   "word": "pekerja"
+  },
+  {
+   "start": 34.766,
+   "end": 35.031,
+   "word": "punya"
+  },
+  {
+   "start": 35.031,
+   "end": 35.344,
+   "word": "cerita."
+  }
+ ]
+}
