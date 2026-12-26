@@ -676,7 +676,7 @@ function makeCharacter(raw, idx) {
       g.beginPath(); g.moveTo(256, 80); g.lineTo(256, 512); g.stroke();
     }
   });
-  panel(body, 0, 2.04, .47, .96, 1.0, clothes);
+  panel(body, 0, 2.04, .48, 1.12, 1.05, clothes);
   const arms = [];
   for (const s of [-1, 1]) {
     const sh = new THREE.Group(); sh.position.set(s * .62, 2.42, 0); body.add(sh);
