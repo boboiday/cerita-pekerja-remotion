@@ -3365,15 +3365,15 @@ Object.assign(SHOTS, {
     place(cast[0], -1.35, .35, .3); talk(cast[0], t, 0, 1);
     place(cast[2], .75, -.25, -.15); listen(cast[2], t, 4); cast[2].headG.rotation.y = -.35;
     place(cast[1], 2.25, -.7, -.4); listen(cast[1], t, 2); cast[1].headG.rotation.y = -.4;
-    showStoryProp('clipper_a', -.15, 0, 1.35, .52, .15);
-    cam(k, [0, 11.8, 6.2], [0, .8, -.8], [.25, 6.8, 10.6], [0, 2.0, -.2]);
+    showStoryProp('clipper_a', -.15, 0, 1.5, .72, .15);
+    cam(k, [0, 13.2, 5.4], [0, .6, -.9], [.25, 7.6, 10.8], [0, 1.9, -.2]);
   },
   bs_mirror(t, k, lt, s, A, B) { // reverse cermin: Ipul belang, Asep bicara
     only(cast);
     place(cast[2], .65, .15, -.08); listen(cast[2], t, 4);
     place(cast[1], -1.65, .35, .32); talk(cast[1], t, 2, 1); cast[1].headG.rotation.y = .38;
     place(cast[0], 2.35, -.55, -.42); listen(cast[0], t, 0); cast[0].headG.rotation.y = -.45;
-    cam(k, [.7, 3.35, 9.6], [.2, 2.5, 0], [.45, 3.2, 8.7], [.15, 2.48, 0]);
+    cam(k, [.7, 3.4, 11.4], [.2, 2.5, 0], [.45, 3.25, 10.4], [.15, 2.48, 0]);
   },
 });
 const PLAN = CFG.shots;
