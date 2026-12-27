@@ -1555,7 +1555,7 @@ const clipper145 = (label, labCol, bars, barCol, dock) => mkProp(g => {
   for (let i = 0; i < 4; i++) { // indikator baterai
     const on = i < bars;
     const seg = rbox(g, -.27 + i * .18, by + .42, .31, .13, .24, .04, on ? barCol : '#5b6b7a', .02);
-    if (on) seg.material = glowMat(barCol);
+    if (on) seg.material = new THREE.MeshBasicMaterial({ color: barCol });
   }
   const pct = bars === 1 ? 'LOW!' : bars === 2 ? '50%' : '100%';
   const pctTex = canvasTex(320, 130, (c, W, H) => {
