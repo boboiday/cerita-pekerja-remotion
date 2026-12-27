@@ -1,0 +1,1061 @@
+{
+ "ep": 147,
+ "set": "warung",
+ "sign": "WARUNG BU NARTI",
+ "story_prop": "teapot",
+ "cast": [
+  {
+   "name": "Bu Narti",
+   "skin": "#c68642",
+   "shirt": "#f2b705",
+   "pants": "#5b3a1e",
+   "shoes": "#7c4a12",
+   "hair": "#3a2415",
+   "hairStyle": "bun",
+   "accessory": "earrings",
+   "outfit": "apron",
+   "apronCol": "#b3402a",
+   "height": 0.89
+  },
+  {
+   "name": "Mas Agung",
+   "skin": "#a96b3f",
+   "shirt": "#2a7a3b",
+   "pants": "#374151",
+   "shoes": "#f4f6f8",
+   "hair": "#141414",
+   "hairStyle": "short",
+   "accessory": "headband",
+   "accent": "#173f67",
+   "height": 1.06
+  },
+  {
+   "name": "Mbak Yuni",
+   "skin": "#d9a066",
+   "shirt": "#ff7a59",
+   "pants": "#263238",
+   "shoes": "#1f2937",
+   "hair": "#4a2c17",
+   "hairStyle": "ponytail",
+   "accessory": "earrings",
+   "outfit": "stripes",
+   "height": 0.95
+  }
+ ],
+ "sky": "#bcd9ea",
+ "wall": "#f6ead2",
+ "floor": "#cbb59a",
+ "accent": "#c1443c",
+ "signCol": "#7c2d12",
+ "cards": [
+  [
+   "TEH HABIS",
+   0.1,
+   0.19,
+   "#fca5a5"
+  ],
+  [
+   "SEDUH LAGI",
+   0.46,
+   0.55,
+   "#ffd166"
+  ],
+  [
+   "HANGAT GRATIS",
+   0.74,
+   0.83,
+   "#7bf1a8"
+  ]
+ ],
+ "shots": [
+  {
+   "type": "wr_bird",
+   "loc": "wr_teras",
+   "w": 1.212,
+   "moods": [
+    "calm",
+    "tired",
+    "calm"
+   ],
+   "moods2": [
+    "calm",
+    "confused",
+    "calm"
+   ],
+   "mood_at": 0.5,
+   "focus": 1,
+   "other": 0,
+   "extras": false,
+   "gesture": "point",
+   "gesture_on": 1,
+   "talk": 1
+  },
+  {
+   "type": "wr_teapot_ecu_a",
+   "loc": "wr_teras",
+   "w": 1.037,
+   "moods": [
+    "calm",
+    "confused",
+    "calm"
+   ],
+   "moods2": [
+    "worried",
+    "confused",
+    "calm"
+   ],
+   "mood_at": 0.5,
+   "focus": 1,
+   "other": 0,
+   "extras": false,
+   "narration": true,
+   "zoom_punch": {
+    "at": 0.45,
+    "zoom": 1.45,
+    "mode": "impact"
+   }
+  },
+  {
+   "type": "wr_jalan_wide",
+   "loc": "wr_jalan",
+   "w": 1.793,
+   "moods": [
+    "calm",
+    "tired",
+    "calm"
+   ],
+   "moods2": [
+    "calm",
+    "tired",
+    "calm"
+   ],
+   "mood_at": 0.5,
+   "focus": 1,
+   "other": 2,
+   "extras": false,
+   "narration": true
+  },
+  {
+   "type": "wr_teras_est",
+   "loc": "wr_teras",
+   "w": 1.522,
+   "moods": [
+    "worried",
+    "tired",
+    "calm"
+   ],
+   "moods2": [
+    "calm",
+    "tired",
+    "calm"
+   ],
+   "mood_at": 0.5,
+   "focus": 0,
+   "other": 1,
+   "extras": false,
+   "narration": true
+  },
+  {
+   "type": "wr_ots_narti",
+   "loc": "wr_etalase",
+   "w": 2.297,
+   "moods": [
+    "worried",
+    "tired",
+    "calm"
+   ],
+   "moods2": [
+    "calm",
+    "tired",
+    "calm"
+   ],
+   "mood_at": 0.5,
+   "focus": 0,
+   "other": 1,
+   "extras": false,
+   "gesture": "shrug",
+   "gesture_on": 0,
+   "talk": 0
+  },
+  {
+   "type": "wr_bangku_two",
+   "loc": "wr_bangku",
+   "w": 2.297,
+   "moods": [
+    "calm",
+    "tired",
+    "calm"
+   ],
+   "moods2": [
+    "worried",
+    "sad",
+    "calm"
+   ],
+   "mood_at": 0.5,
+   "focus": 1,
+   "other": 0,
+   "extras": false,
+   "gesture": "wipe_sweat",
+   "gesture_on": 1,
+   "talk": 1
+  },
+  {
+   "type": "wr_low_narti",
+   "loc": "wr_dapur",
+   "w": 1.696,
+   "moods": [
+    "calm",
+    "tired",
+    "calm"
+   ],
+   "moods2": [
+    "happy",
+    "hopeful",
+    "calm"
+   ],
+   "mood_at": 0.5,
+   "focus": 0,
+   "other": 1,
+   "extras": false,
+   "gesture": "wave",
+   "gesture_on": 0,
+   "talk": 0
+  },
+  {
+   "type": "wr_kompor_depth",
+   "loc": "wr_dapur",
+   "w": 2.103,
+   "moods": [
+    "firm",
+    "calm",
+    "calm"
+   ],
+   "moods2": [
+    "hopeful",
+    "calm",
+    "calm"
+   ],
+   "mood_at": 0.5,
+   "focus": 0,
+   "other": 1,
+   "extras": false,
+   "gesture": "push",
+   "gesture_on": 0,
+   "narration": true
+  },
+  {
+   "type": "wr_seduh_wide",
+   "loc": "wr_seduh",
+   "w": 2.006,
+   "moods": [
+    "calm",
+    "calm",
+    "calm"
+   ],
+   "moods2": [
+    "happy",
+    "calm",
+    "calm"
+   ],
+   "mood_at": 0.5,
+   "focus": 0,
+   "other": 1,
+   "extras": false,
+   "gesture": "hold",
+   "gesture_on": 0,
+   "narration": true
+  },
+  {
+   "type": "wr_reaction_agung",
+   "loc": "wr_bangku",
+   "w": 1.793,
+   "moods": [
+    "calm",
+    "worried",
+    "calm"
+   ],
+   "moods2": [
+    "calm",
+    "think",
+    "calm"
+   ],
+   "mood_at": 0.5,
+   "focus": 1,
+   "other": 0,
+   "extras": false,
+   "gesture": "scratch_head",
+   "gesture_on": 1,
+   "talk": 1
+  },
+  {
+   "type": "wr_ots_pour",
+   "loc": "wr_seduh",
+   "w": 1.958,
+   "moods": [
+    "proud",
+    "worried",
+    "calm"
+   ],
+   "moods2": [
+    "happy",
+    "hopeful",
+    "calm"
+   ],
+   "mood_at": 0.5,
+   "focus": 0,
+   "other": 1,
+   "extras": false,
+   "gesture": "thumbs_up",
+   "gesture_on": 0,
+   "talk": 0
+  },
+  {
+   "type": "wr_track_nampan",
+   "loc": "wr_makan",
+   "w": 1.696,
+   "moods": [
+    "happy",
+    "hopeful",
+    "calm"
+   ],
+   "moods2": [
+    "happy",
+    "hopeful",
+    "happy"
+   ],
+   "mood_at": 0.5,
+   "focus": 0,
+   "other": 2,
+   "extras": false,
+   "gesture": "carry",
+   "gesture_on": 0,
+   "narration": true
+  },
+  {
+   "type": "wr_teapot_ecu_c",
+   "loc": "wr_makan",
+   "w": 1.696,
+   "moods": [
+    "happy",
+    "hopeful",
+    "happy"
+   ],
+   "moods2": [
+    "happy",
+    "happy",
+    "happy"
+   ],
+   "mood_at": 0.5,
+   "focus": 0,
+   "other": 1,
+   "extras": false,
+   "narration": true,
+   "zoom_punch": {
+    "at": 0.45,
+    "zoom": 1.45,
+    "mode": "rebound"
+   }
+  },
+  {
+   "type": "wr_two_semangat",
+   "loc": "wr_makan",
+   "w": 2.152,
+   "moods": [
+    "happy",
+    "shock",
+    "happy"
+   ],
+   "moods2": [
+    "happy",
+    "happy",
+    "happy"
+   ],
+   "mood_at": 0.5,
+   "focus": 1,
+   "other": 0,
+   "extras": false,
+   "gesture": "pray_thanks",
+   "gesture_on": 1,
+   "talk": 1
+  },
+  {
+   "type": "wr_ots_yuni",
+   "loc": "wr_gang",
+   "w": 1.842,
+   "moods": [
+    "happy",
+    "happy",
+    "happy"
+   ],
+   "moods2": [
+    "proud",
+    "happy",
+    "happy"
+   ],
+   "mood_at": 0.5,
+   "focus": 0,
+   "other": 2,
+   "extras": false,
+   "gesture": "clap",
+   "gesture_on": 2,
+   "talk": 0
+  },
+  {
+   "type": "wr_group_bangku",
+   "loc": "wr_bangku",
+   "w": 1.793,
+   "moods": [
+    "happy",
+    "happy",
+    "happy"
+   ],
+   "moods2": [
+    "proud",
+    "happy",
+    "happy"
+   ],
+   "mood_at": 0.5,
+   "focus": 1,
+   "other": 0,
+   "extras": false,
+   "gesture": "salute",
+   "gesture_on": 1,
+   "talk": 1
+  },
+  {
+   "type": "wr_high_teras",
+   "loc": "wr_teras",
+   "w": 1.405,
+   "moods": [
+    "happy",
+    "happy",
+    "happy"
+   ],
+   "moods2": [
+    "calm",
+    "happy",
+    "happy"
+   ],
+   "mood_at": 0.5,
+   "focus": 0,
+   "other": 1,
+   "extras": false,
+   "narration": true
+  },
+  {
+   "type": "wr_payoff_reverse",
+   "loc": "wr_makan",
+   "w": 2.375,
+   "moods": [
+    "happy",
+    "happy",
+    "happy"
+   ],
+   "moods2": [
+    "proud",
+    "happy",
+    "happy"
+   ],
+   "mood_at": 0.5,
+   "focus": 1,
+   "other": 0,
+   "extras": false,
+   "narration": true
+  },
+  {
+   "type": "wr_payoff_gang",
+   "loc": "wr_gang",
+   "w": 1.066,
+   "moods": [
+    "proud",
+    "happy",
+    "happy"
+   ],
+   "moods2": [
+    "happy",
+    "happy",
+    "happy"
+   ],
+   "mood_at": 0.5,
+   "focus": 1,
+   "other": 0,
+   "extras": false,
+   "narration": true
+  },
+  {
+   "type": "wr_exit_wave",
+   "loc": "wr_teras",
+   "w": 1.376,
+   "moods": [
+    "happy",
+    "happy",
+    "happy"
+   ],
+   "moods2": [
+    "proud",
+    "happy",
+    "happy"
+   ],
+   "mood_at": 0.5,
+   "focus": 1,
+   "other": 0,
+   "extras": false,
+   "gesture": "wave",
+   "gesture_on": 0,
+   "narration": true
+  }
+ ],
+ "fix": {},
+ "dur": 35.115,
+ "wordsData": [
+  {
+   "start": 0.0,
+   "end": 0.407,
+   "word": "Bu,",
+   "speaker": "Mas Agung"
+  },
+  {
+   "start": 0.5,
+   "end": 0.778,
+   "word": "teko",
+   "speaker": "Mas Agung"
+  },
+  {
+   "start": 0.778,
+   "end": 1.056,
+   "word": "teh",
+   "speaker": "Mas Agung"
+  },
+  {
+   "start": 1.056,
+   "end": 1.37,
+   "word": "paginya",
+   "speaker": "Mas Agung"
+  },
+  {
+   "start": 1.37,
+   "end": 1.5,
+   "word": "kok",
+   "speaker": "Mas Agung"
+  },
+  {
+   "start": 1.5,
+   "end": 1.704,
+   "word": "sudah",
+   "speaker": "Mas Agung"
+  },
+  {
+   "start": 1.704,
+   "end": 2.111,
+   "word": "kosong?",
+   "speaker": "Mas Agung"
+  },
+  {
+   "start": 2.324,
+   "end": 2.972,
+   "word": "Pagi"
+  },
+  {
+   "start": 2.972,
+   "end": 3.528,
+   "word": "sejuk"
+  },
+  {
+   "start": 3.528,
+   "end": 3.713,
+   "word": "di"
+  },
+  {
+   "start": 3.713,
+   "end": 4.028,
+   "word": "warung"
+  },
+  {
+   "start": 4.028,
+   "end": 4.38,
+   "word": "pinggir"
+  },
+  {
+   "start": 4.38,
+   "end": 4.769,
+   "word": "jalan"
+  },
+  {
+   "start": 4.769,
+   "end": 5.065,
+   "word": "kota"
+  },
+  {
+   "start": 5.065,
+   "end": 5.62,
+   "word": "Semarang."
+  },
+  {
+   "start": 5.88,
+   "end": 6.269,
+   "word": "Maaf",
+   "speaker": "Bu Narti"
+  },
+  {
+   "start": 6.269,
+   "end": 6.417,
+   "word": "ya,",
+   "speaker": "Bu Narti"
+  },
+  {
+   "start": 6.472,
+   "end": 6.583,
+   "word": "Mas,",
+   "speaker": "Bu Narti"
+  },
+  {
+   "start": 6.676,
+   "end": 6.88,
+   "word": "tadi",
+   "speaker": "Bu Narti"
+  },
+  {
+   "start": 6.88,
+   "end": 7.157,
+   "word": "habis",
+   "speaker": "Bu Narti"
+  },
+  {
+   "start": 7.157,
+   "end": 7.639,
+   "word": "diserbu",
+   "speaker": "Bu Narti"
+  },
+  {
+   "start": 7.639,
+   "end": 8.324,
+   "word": "rombongan.",
+   "speaker": "Bu Narti"
+  },
+  {
+   "start": 8.417,
+   "end": 8.917,
+   "word": "Padahal",
+   "speaker": "Mas Agung"
+  },
+  {
+   "start": 8.917,
+   "end": 9.231,
+   "word": "badan",
+   "speaker": "Mas Agung"
+  },
+  {
+   "start": 9.231,
+   "end": 9.472,
+   "word": "dingin",
+   "speaker": "Mas Agung"
+  },
+  {
+   "start": 9.472,
+   "end": 9.676,
+   "word": "sekali",
+   "speaker": "Mas Agung"
+  },
+  {
+   "start": 9.676,
+   "end": 10.139,
+   "word": "habis",
+   "speaker": "Mas Agung"
+  },
+  {
+   "start": 10.139,
+   "end": 10.472,
+   "word": "mengantar",
+   "speaker": "Mas Agung"
+  },
+  {
+   "start": 10.472,
+   "end": 10.861,
+   "word": "paket.",
+   "speaker": "Mas Agung"
+  },
+  {
+   "start": 10.954,
+   "end": 11.25,
+   "word": "Duduk",
+   "speaker": "Bu Narti"
+  },
+  {
+   "start": 11.25,
+   "end": 11.62,
+   "word": "sebentar,",
+   "speaker": "Bu Narti"
+  },
+  {
+   "start": 11.713,
+   "end": 11.861,
+   "word": "saya",
+   "speaker": "Bu Narti"
+  },
+  {
+   "start": 11.861,
+   "end": 12.12,
+   "word": "seduh",
+   "speaker": "Bu Narti"
+  },
+  {
+   "start": 12.12,
+   "end": 12.25,
+   "word": "yang",
+   "speaker": "Bu Narti"
+  },
+  {
+   "start": 12.25,
+   "end": 12.472,
+   "word": "baru.",
+   "speaker": "Bu Narti"
+  },
+  {
+   "start": 12.639,
+   "end": 12.907,
+   "word": "Bu"
+  },
+  {
+   "start": 12.907,
+   "end": 13.176,
+   "word": "Narti"
+  },
+  {
+   "start": 13.176,
+   "end": 13.824,
+   "word": "sigap"
+  },
+  {
+   "start": 13.824,
+   "end": 14.324,
+   "word": "menyalakan"
+  },
+  {
+   "start": 14.324,
+   "end": 14.843,
+   "word": "kompor,"
+  },
+  {
+   "start": 14.935,
+   "end": 15.491,
+   "word": "menuang"
+  },
+  {
+   "start": 15.491,
+   "end": 15.694,
+   "word": "air"
+  },
+  {
+   "start": 15.694,
+   "end": 16.157,
+   "word": "panas"
+  },
+  {
+   "start": 16.157,
+   "end": 16.306,
+   "word": "ke"
+  },
+  {
+   "start": 16.306,
+   "end": 16.472,
+   "word": "teko"
+  },
+  {
+   "start": 16.472,
+   "end": 16.991,
+   "word": "blirik."
+  },
+  {
+   "start": 17.157,
+   "end": 17.417,
+   "word": "Tidak",
+   "speaker": "Mas Agung"
+  },
+  {
+   "start": 17.417,
+   "end": 17.657,
+   "word": "repot,",
+   "speaker": "Mas Agung"
+  },
+  {
+   "start": 17.676,
+   "end": 17.787,
+   "word": "Bu?",
+   "speaker": "Mas Agung"
+  },
+  {
+   "start": 17.88,
+   "end": 18.065,
+   "word": "saya",
+   "speaker": "Mas Agung"
+  },
+  {
+   "start": 18.065,
+   "end": 18.269,
+   "word": "cuma",
+   "speaker": "Mas Agung"
+  },
+  {
+   "start": 18.269,
+   "end": 18.491,
+   "word": "beli",
+   "speaker": "Mas Agung"
+  },
+  {
+   "start": 18.491,
+   "end": 18.898,
+   "word": "segelas.",
+   "speaker": "Mas Agung"
+  },
+  {
+   "start": 18.991,
+   "end": 19.269,
+   "word": "Untuk",
+   "speaker": "Bu Narti"
+  },
+  {
+   "start": 19.269,
+   "end": 19.62,
+   "word": "pekerja",
+   "speaker": "Bu Narti"
+  },
+  {
+   "start": 19.62,
+   "end": 20.046,
+   "word": "pagi,",
+   "speaker": "Bu Narti"
+  },
+  {
+   "start": 20.139,
+   "end": 20.287,
+   "word": "tidak",
+   "speaker": "Bu Narti"
+  },
+  {
+   "start": 20.287,
+   "end": 20.509,
+   "word": "pernah",
+   "speaker": "Bu Narti"
+  },
+  {
+   "start": 20.509,
+   "end": 21.009,
+   "word": "repot.",
+   "speaker": "Bu Narti"
+  },
+  {
+   "start": 21.176,
+   "end": 21.417,
+   "word": "Dua"
+  },
+  {
+   "start": 21.417,
+   "end": 21.769,
+   "word": "gelas"
+  },
+  {
+   "start": 21.769,
+   "end": 22.176,
+   "word": "hangat"
+  },
+  {
+   "start": 22.176,
+   "end": 22.713,
+   "word": "mengepul"
+  },
+  {
+   "start": 22.713,
+   "end": 22.861,
+   "word": "di"
+  },
+  {
+   "start": 22.861,
+   "end": 23.102,
+   "word": "meja"
+  },
+  {
+   "start": 23.102,
+   "end": 23.528,
+   "word": "kayu"
+  },
+  {
+   "start": 23.528,
+   "end": 23.917,
+   "word": "bersama"
+  },
+  {
+   "start": 23.917,
+   "end": 24.12,
+   "word": "Mbak"
+  },
+  {
+   "start": 24.12,
+   "end": 24.509,
+   "word": "Yuni."
+  },
+  {
+   "start": 24.676,
+   "end": 25.046,
+   "word": "Wah,",
+   "speaker": "Mas Agung"
+  },
+  {
+   "start": 25.139,
+   "end": 25.343,
+   "word": "wangi",
+   "speaker": "Mas Agung"
+  },
+  {
+   "start": 25.343,
+   "end": 25.565,
+   "word": "teh",
+   "speaker": "Mas Agung"
+  },
+  {
+   "start": 25.565,
+   "end": 25.935,
+   "word": "hangatnya",
+   "speaker": "Mas Agung"
+  },
+  {
+   "start": 25.935,
+   "end": 26.213,
+   "word": "bikin",
+   "speaker": "Mas Agung"
+  },
+  {
+   "start": 26.213,
+   "end": 26.546,
+   "word": "semangat",
+   "speaker": "Mas Agung"
+  },
+  {
+   "start": 26.546,
+   "end": 26.898,
+   "word": "lagi!",
+   "speaker": "Mas Agung"
+  },
+  {
+   "start": 26.991,
+   "end": 27.25,
+   "word": "Minum",
+   "speaker": "Bu Narti"
+  },
+  {
+   "start": 27.25,
+   "end": 27.537,
+   "word": "pelan",
+   "speaker": "Bu Narti"
+  },
+  {
+   "start": 27.537,
+   "end": 27.824,
+   "word": "ya,",
+   "speaker": "Bu Narti"
+  },
+  {
+   "start": 27.917,
+   "end": 28.083,
+   "word": "hari",
+   "speaker": "Bu Narti"
+  },
+  {
+   "start": 28.083,
+   "end": 28.343,
+   "word": "masih",
+   "speaker": "Bu Narti"
+  },
+  {
+   "start": 28.343,
+   "end": 28.769,
+   "word": "panjang.",
+   "speaker": "Bu Narti"
+  },
+  {
+   "start": 28.861,
+   "end": 29.083,
+   "word": "Terima",
+   "speaker": "Mas Agung"
+  },
+  {
+   "start": 29.083,
+   "end": 29.306,
+   "word": "kasih,",
+   "speaker": "Mas Agung"
+  },
+  {
+   "start": 29.398,
+   "end": 29.528,
+   "word": "Bu.",
+   "speaker": "Mas Agung"
+  },
+  {
+   "start": 29.62,
+   "end": 29.806,
+   "word": "nanti",
+   "speaker": "Mas Agung"
+  },
+  {
+   "start": 29.806,
+   "end": 29.954,
+   "word": "saya",
+   "speaker": "Mas Agung"
+  },
+  {
+   "start": 29.954,
+   "end": 30.213,
+   "word": "mampir",
+   "speaker": "Mas Agung"
+  },
+  {
+   "start": 30.213,
+   "end": 30.417,
+   "word": "lagi.",
+   "speaker": "Mas Agung"
+  },
+  {
+   "start": 30.696,
+   "end": 31.122,
+   "word": "Perhatian"
+  },
+  {
+   "start": 31.122,
+   "end": 31.678,
+   "word": "sederhana"
+  },
+  {
+   "start": 31.678,
+   "end": 32.548,
+   "word": "mengembalikan"
+  },
+  {
+   "start": 32.548,
+   "end": 32.993,
+   "word": "tenaga."
+  },
+  {
+   "start": 33.085,
+   "end": 33.511,
+   "word": "Setiap"
+  },
+  {
+   "start": 33.511,
+   "end": 34.03,
+   "word": "pekerja"
+  },
+  {
+   "start": 34.03,
+   "end": 34.493,
+   "word": "punya"
+  },
+  {
+   "start": 34.493,
+   "end": 34.956,
+   "word": "cerita."
+  }
+ ],
+ "speakerColors": {
+  "Bu Narti": "#b3402a",
+  "Mas Agung": "#1f7a3b"
+ }
+}
