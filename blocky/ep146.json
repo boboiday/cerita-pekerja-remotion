@@ -132,7 +132,7 @@
    }
   },
   {
-   "type": "foreground_prop",
+   "type": "clay146_chain_fg",
    "loc": "zona_motor",
    "w": 1.414,
    "moods": [
@@ -322,6 +322,7 @@
    "narration": true,
    "gesture": "hold",
    "gesture_on": 0,
+   "prop": "chain_a",
    "extras": false
   },
   {
@@ -370,7 +371,7 @@
    "extras": false
   },
   {
-   "type": "establishing",
+   "type": "clay146_sunyi",
    "loc": "gerbang_parkir",
    "w": 2.64,
    "moods": [
@@ -458,7 +459,7 @@
    "extras": false
   },
   {
-   "type": "reverse_shot",
+   "type": "clay146_reverse",
    "loc": "sudut_tunggu",
    "w": 1.227,
    "moods": [
@@ -475,7 +476,7 @@
    "focus": 0,
    "other": 2,
    "narration": true,
-   "gesture": "salute",
+   "gesture": "wave",
    "gesture_on": 0,
    "extras": false,
    "zoom_punch": {
@@ -520,8 +521,8 @@
     "happy"
    ],
    "mood_at": 0.5,
-   "focus": 0,
-   "other": 1,
+   "focus": 1,
+   "other": 0,
    "narration": true,
    "gesture": "thumbs_up",
    "gesture_on": 1,
@@ -593,7 +594,7 @@
    "extras": false
   },
   {
-   "type": "closing",
+   "type": "clay146_closing",
    "loc": "gerbang_parkir",
    "w": 0.753,
    "moods": [
