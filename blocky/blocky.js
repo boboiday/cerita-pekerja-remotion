@@ -1550,10 +1550,10 @@ function chain146(label, col, lampCol, state) {
       hook.rotation.y = .5;
     }
     // lampu state di tiang kanan
-    cyl(g, 1.25, 2.85, 0, .05, .85, '#263238');
-    const lamp = ball(g, 1.25, 3.42, .05, .17, lampCol); lamp.scale.z = .6;
+    cyl(g, 1.25, 3.05, 0, .05, 1.25, '#263238');
+    const lamp = ball(g, 1.25, 3.85, .05, .16, lampCol); lamp.scale.z = .6;
     lamp.material = new THREE.MeshBasicMaterial({ color: lampCol });
-    const halo = ball(g, 1.25, 3.42, .02, .21, lampCol); halo.scale.z = .35;
+    const halo = ball(g, 1.25, 3.85, .02, .17, lampCol); halo.scale.z = .35;
     halo.material = new THREE.MeshBasicMaterial({ color: lampCol, transparent: true, opacity: .16 });
     // mata rantai besi kuning-hitam bergantian
     const link = (x, y, z, i, rz = 0) => {
@@ -2936,8 +2936,8 @@ function marka146(g, z = 1.9) {
 { // LAPANGAN BARAT sepi gerimis
   const g = locGroup('lapangan_barat');
   floorTiles(g, '#2c3946', '#24303c', 7); sky146(g); rain146(g, 32);
-  board(g, 2.65, 3.7, -3.3, 2.6, 1.05, 'TUTUP 22:00', ['JANGAN MOLAR'], '#b51f2d', '#ffffff', '#ffd23f');
-  board(g, -2.65, 4.55, -3.3, 2.9, .95, 'LAPANGAN BARAT', [], '#173f67', '#ffffff', '#7bf1a8');
+  board(g, 2.15, 3.7, -3.3, 2.3, 1.05, 'TUTUP 22:00', ['JANGAN MOLOR'], '#b51f2d', '#ffffff', '#ffd23f');
+  board(g, -2.15, 4.55, -3.3, 2.3, .95, 'LAPANGAN BARAT', [], '#173f67', '#ffffff', '#7bf1a8');
   for (let i = 0; i < 4; i++) box(g, -4.5 + i * 3, .04, -1.2, .14, .03, 3.2, '#aebfd0');
   lamp146(g, -5.0, -1.4, '#ffd98a', 4.6); lamp146(g, 5.2, -1.0, '#ffd98a', 4.6);
   plantPot(g, -4.7, -2.3, 1.2); plantPot(g, 4.4, -2.5, 1.05);
@@ -2951,16 +2951,16 @@ function marka146(g, z = 1.9) {
   const winP = rbox(g, -3.9, 3.5, -3.02, 1.75, 2.25, .07, '#1d3557', .03);
   winP.material = glowMat('#24425f');
   for (let i = 0; i < 7; i++) sph(g, -4.55 + (i % 3) * .6, 2.7 + Math.floor(i / 3) * .75, -2.96, .035, '#9fd4f2', .6, 1.7, .3);
-  clockWall(g, 3.15, 4.05, -3.1, 10);
-  board(g, 3.15, 2.9, -3.05, 1.55, .62, '21:58', [], '#b51f2d', '#ffffff', '#ffd23f');
+  clockWall(g, 2.75, 4.05, -3.1, 10);
+  board(g, 2.75, 2.9, -3.05, 1.45, .62, '21:58', [], '#b51f2d', '#ffffff', '#ffd23f');
   rbox(g, .4, .62, -2.25, 3.4, 1.24, 1.0, '#7c5228', .08); // meja pos
   rbox(g, .4, 1.3, -2.25, 3.6, .14, 1.15, '#c98a4b', .05);
   cyl(g, -.75, 1.53, -2.2, .15, .32, '#d90429');
   const steam = sph(g, -.75, 1.86, -2.2, .09, '#ffffff', .7, 1.4, .7);
   steam.material = new THREE.MeshBasicMaterial({ color: '#ffffff', transparent: true, opacity: .5 });
   envAnim(t => { steam.position.y = 1.84 + (t % 1.6) * .2; });
-  const ph = rbox(g, 2.05, 1.43, -2.05, .42, .07, .72, '#14181f', .03); ph.rotation.y = -.3;
-  const scr = rbox(g, 2.05, 1.48, -2.05, .36, .03, .64, '#bfe9ff', .02); scr.rotation.y = -.3;
+  const ph = rbox(g, 2.05, 1.78, -2.18, .44, .78, .07, '#14181f', .03); ph.rotation.set(-.14, -.25, 0);
+  const scr = rbox(g, 2.05, 1.78, -2.13, .37, .68, .03, '#bfe9ff', .02); scr.rotation.set(-.14, -.25, 0);
   scr.material = glowMat('#cdeffb');
   for (let i = 0; i < 3; i++) rbox(g, 1.65, 1.42 + i * .05, -2.3, .62, .045, .45, '#ffffff', .02).rotation.y = (i - 1) * .14;
   hangLamp(g, -2.2, 4.35, -1.2, .4); hangLamp(g, 2.2, 4.35, -1.2, 2.8);
@@ -2975,7 +2975,7 @@ function marka146(g, z = 1.9) {
   rbox(g, 0, .03, 2.9, 15, .09, 3.6, '#1f2937', .04); // aspal jalan foreground
   for (let i = 0; i < 7; i++) box(g, -6 + i * 2, .1, 2.9, 1.1, .03, .18, '#ffd23f');
   for (let i = 0; i < 6; i++) { // barisan lampu kendaraan macet
-    const lx = -4.6 + i * 1.75, ly = 1.38 + (i % 2) * .3;
+    const lx = -4.6 + i * 1.75, ly = 1.78 + (i % 2) * .3;
     const a = sph(g, lx - .28, ly, -2.75, .17, '#ffe9a8', 1, 1, .4); a.material = glowMat('#ffe9a8');
     const b = sph(g, lx + .28, ly, -2.75, .17, i % 2 ? '#ff4757' : '#ffe9a8', 1, 1, .4);
     b.material = glowMat(i % 2 ? '#ff4757' : '#ffe9a8');
@@ -3342,10 +3342,10 @@ Object.assign(SHOTS, {
 Object.assign(SHOTS, {
   clay146_bird(t, k, lt, s, A, B) { // BIRD pembuka gerbang, kamera turun cepat
     only([A, B]);
-    place(A, -1.7, .55, .35); listen(A, t, 0); A.headG.rotation.y = .4;
-    place(B, 1.8, -.55, -.4); listen(B, t, 2); B.headG.rotation.y = -.42;
+    place(A, -1.35, .45, .35); listen(A, t, 0); A.headG.rotation.y = .4;
+    place(B, 1.55, -.55, -.4); listen(B, t, 2); B.headG.rotation.y = -.42;
     showStoryProp('chain_a', .15, 0, 1.15, .92, .06);
-    cam(k, [0, 11.6, 6.4], [0, .5, -.9], [.2, 7.4, 11.9], [.05, 1.6, -.6]);
+    cam(k, [0, 11.6, 7.6], [0, .5, -.9], [.2, 7.4, 11.9], [.05, 1.6, -.6]);
   },
   clay146_phone(t, k, lt, s, A, B) { // OTS bahu Yogi -> insert HP beranimasi
     only([A]);
@@ -3379,7 +3379,7 @@ Object.assign(SHOTS, {
 Object.assign(SHOTS, {
   clay146_chain_fg(t, k, lt, s, A, B) { // rantai foreground kiri, Yogi + motor kanan
     only([A]);
-    place(A, 1.3, .3, -.38); listen(A, t, 0); A.headG.rotation.y = -.45;
+    place(A, 1.05, .3, -.38); listen(A, t, 0); A.headG.rotation.y = -.45;
     showStoryProp('chain_a', -1.35, 0, 1.35, .95, .14);
     cam(k, [.65, 3.3, 10.6], [-.2, 2.3, 0], [.35, 3.15, 9.9], [-.25, 2.28, 0]);
   },
@@ -3392,8 +3392,8 @@ Object.assign(SHOTS, {
   },
   clay146_reverse(t, k, lt, s, A, B) { // reverse reveal lega, kamera lebih jauh
     only([A, B]);
-    place(A, 1.15, 2.25, Math.PI + .3); listen(A, t, 0);
-    place(B, -.85, -.4, .22); listen(B, t, 2); B.headG.rotation.y = .3;
+    place(A, 1.5, 2.4, Math.PI + .3); listen(A, t, 0);
+    place(B, -.95, -.4, .22); listen(B, t, 2); B.headG.rotation.y = .3;
     cam(k, [.9, 3.55, 10.6], [-.25, 2.5, 0], [.7, 3.45, 9.9], [-.25, 2.48, 0]);
   },
   clay146_closing(t, k, lt, s) { // closing grup utuh tidak kepotong tepi
