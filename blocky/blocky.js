@@ -3162,11 +3162,11 @@ Object.assign(SHOTS, {
     place(N, -1.7, -1.15, .42); listen(N, t, 0); N.headG.rotation.y = .4;
     cam(k, [0, 12.6, 6.4], [0, .5, -.5], [.3, 8.6, 10.8], [.1, 1.8, -.4]); },
   wr_teapot_ecu_a(t, k, lt, s) { only([]);
-    wrShow(teapotA, 0, 1.34, -.7, 1.15, .06, .16);
+    wrShow(teapotA, -.18, 1.34, -.7, .92, .06, .16);
     cam(k, [.55, 3.2, 7.6], [0, 2.15, -.6], [.2, 3.0, 6.7], [0, 2.1, -.6]); },
   wr_jalan_wide(t, k, lt, s) { const [N, A, Y] = wrCast(); only([A, Y]);
     const a = smooth(clamp(lt / 1.7));
-    place(A, lerp(-2.9, -1.6, a), lerp(.9, .45, a), lerp(.75, .35, a));
+    place(A, lerp(-2.45, -1.45, a), lerp(.9, .45, a), lerp(.75, .35, a));
     if (a < 1) walkPose(A, t, 2, 1); else listen(A, t, 2);
     place(Y, 2.2, -.5, -.42); listen(Y, t, 4); Y.headG.rotation.y = -.4;
     cam(k, [-1.1, 3.5, 12.2], [-.3, 2.35, 0], [.6, 3.3, 11.3], [.15, 2.3, 0]); },
@@ -3178,7 +3178,7 @@ Object.assign(SHOTS, {
     cam(k, [.9, 3.45, 12.0], [.2, 2.4, 0], [-.4, 3.25, 11.0], [-.15, 2.35, 0]); },
   wr_ots_narti(t, k, lt, s) { const [N, A] = wrCast(); only([N, A]);
     wrShow(teapotA, 1.7, 1.34, -1.15, .68, -.12, .16);
-    place(A, -1.6, 2.35, Math.PI - .32); listen(A, t, 2); A.headG.rotation.y = -.2;
+    place(A, -1.32, 2.35, Math.PI - .32); listen(A, t, 2); A.headG.rotation.y = -.2;
     place(N, .8, -.55, -.26); talk(N, t, 0, 1); N.headG.rotation.y = -.28;
     cam(k, [-.7, 3.35, 9.2], [.35, 2.55, 0], [-.4, 3.22, 8.4], [.35, 2.52, 0]); },
   wr_bangku_two(t, k, lt, s) { const [N, A] = wrCast(); only([N, A]);
@@ -3202,12 +3202,12 @@ Object.assign(SHOTS, {
     cam(k, [.85, 3.3, 10.8], [.1, 2.4, -.2], [.25, 3.12, 9.9], [0, 2.36, -.2]); },
   wr_reaction_agung(t, k, lt, s) { const [N, A] = wrCast(); only([N, A]);
     place(A, -.7, .35, .2); talk(A, t, 2, 1); A.headG.rotation.y = .25;
-    place(N, 1.9, -.7, -.48); listen(N, t, 0); N.headG.rotation.y = -.45;
+    place(N, 1.5, -.7, -.48); listen(N, t, 0); N.headG.rotation.y = -.45;
     cam(k, [-1.3, 3.2, 8.4], [-.55, 2.6, 0], [-.9, 3.02, 7.3], [-.45, 2.55, 0]); },
   wr_ots_pour(t, k, lt, s) { const [N, A] = wrCast(); only([N, A]);
-    wrShow(teapotB, 1.55, 1.34, -1.05, .72, -.12);
-    place(A, -1.6, 2.35, Math.PI - .32); listen(A, t, 2);
-    place(N, .75, -.5, -.26); talk(N, t, 0, 1); N.headG.rotation.y = -.28;
+    wrShow(teapotB, 1.95, 1.34, -1.05, .64, -.12);
+    place(A, -1.32, 2.35, Math.PI - .32); listen(A, t, 2);
+    place(N, .55, -.5, -.26); talk(N, t, 0, 1); N.headG.rotation.y = -.28;
     cam(k, [.75, 3.35, 9.4], [.3, 2.55, 0], [.35, 3.2, 8.5], [.3, 2.52, 0]); },
   wr_track_nampan(t, k, lt, s) { const [N, A, Y] = wrCast(); only([N, A, Y]);
     const a = smooth(clamp(lt / 1.8));
@@ -3216,24 +3216,24 @@ Object.assign(SHOTS, {
     place(N, nx, .55, lerp(.65, .25, a));
     if (a < 1) walkPose(N, t, 0, .85); else listen(N, t, 0);
     N.arms[0].rotation.set(-1.15, 0, -.5); N.arms[1].rotation.set(-1.15, 0, .5);
-    place(Y, 1.65, -.45, -.4); listen(Y, t, 4);
-    place(A, 2.75, .35, -.55); listen(A, t, 2);
+    place(Y, 1.3, -.45, -.4); listen(Y, t, 4);
+    place(A, 2.35, .35, -.55); listen(A, t, 2);
     cam(k, [lerp(-1.7, -.5, a), 3.3, 11.2], [lerp(-1.2, .1, a), 2.4, 0],
       [lerp(-1.0, -.1, a), 3.12, 10.4], [lerp(-.7, .3, a), 2.36, 0]); },
   wr_teapot_ecu_c(t, k, lt, s) { only([]);
-    wrShow(teapotC, 0, 1.34, -.7, 1.12, .05);
+    wrShow(teapotC, 0, 1.34, -.7, .86, .05);
     cam(k, [.5, 3.2, 7.8], [0, 2.2, -.6], [.18, 3.0, 6.9], [0, 2.15, -.6]); },
   wr_two_semangat(t, k, lt, s) { const [N, A, Y] = wrCast(); only([N, A, Y]);
     wrShow(teapotC, .15, 1.34, -.95, .78, .05);
     place(A, -1.55, .4, .35); talk(A, t, 2, 1); A.headG.rotation.y = .32;
     place(N, 1.35, -.5, -.4); listen(N, t, 0); N.headG.rotation.y = -.4;
-    place(Y, 2.7, .45, -.55); listen(Y, t, 4);
+    place(Y, 2.35, .45, -.55); listen(Y, t, 4);
     cam(k, [-.95, 3.3, 10.8], [-.35, 2.45, 0], [-.4, 3.12, 9.9], [-.2, 2.42, 0]); },
   wr_ots_yuni(t, k, lt, s) { const [N, A, Y] = wrCast(); only([N, A, Y]);
-    wrShow(teapotC, -1.9, 1.34, -1.0, .66, .12);
+    wrShow(teapotC, -1.55, 1.34, -1.0, .62, .12);
     place(N, -.85, -.25, .28); talk(N, t, 0, 1); N.headG.rotation.y = .3;
     place(Y, 1.35, .3, -.35); listen(Y, t, 4); Y.headG.rotation.y = -.35;
-    place(A, 2.75, -.75, -.55); listen(A, t, 2);
+    place(A, 2.4, -.75, -.55); listen(A, t, 2);
     cam(k, [-1.15, 3.3, 10.2], [-.3, 2.5, 0], [-.6, 3.12, 9.3], [-.15, 2.46, 0]); },
   wr_group_bangku(t, k, lt, s) { const [N, A, Y] = wrCast(); only([N, A, Y]);
     wrShow(teapotC, 0, 1.34, -.55, .8, .04);
@@ -3248,7 +3248,7 @@ Object.assign(SHOTS, {
     place(Y, 2.05, .1, -.38); listen(Y, t, 4);
     cam(k, [0, 6.4, 10.6], [0, 1.9, -.3], [.35, 5.6, 11.2], [.1, 2.0, -.3]); },
   wr_payoff_reverse(t, k, lt, s) { const [N, A, Y] = wrCast(); only([N, A, Y]);
-    wrShow(teapotC, 0, 1.34, .55, 1.0, .03);
+    wrShow(teapotC, 0, 1.34, .3, .84, .03);
     place(N, -2.05, -.75, .4); idle(N, t, 0);
     N.arms[0].rotation.set(-.8, 0, -.5); N.arms[1].rotation.set(-.8, 0, .5);
     place(A, 0, -1.05, -.05); listen(A, t, 2);
@@ -3258,13 +3258,13 @@ Object.assign(SHOTS, {
     if (lt > .5) burst(0, 3.1, 1.2, .4);
     cam(k, [0, 3.05, 9.4], [0, 2.3, .2], [.25, 3.5, 12.2], [0, 2.35, -.2]); },
   wr_payoff_gang(t, k, lt, s) { const [N, A, Y] = wrCast(); only([N, A, Y]);
-    wrShow(teapotC, -1.15, 1.34, -.75, .78, .1);
-    place(N, -2.3, .25, .42); idle(N, t, 0);
+    wrShow(teapotC, -.85, 1.34, -.75, .72, .1);
+    place(N, -1.95, .25, .42); idle(N, t, 0);
     place(A, -.25, -.45, -.08); listen(A, t, 2);
     place(Y, 1.85, .15, -.4); listen(Y, t, 4);
     cam(k, [.8, 3.3, 10.8], [.1, 2.42, 0], [-.3, 3.15, 10.0], [-.1, 2.38, 0]); },
   wr_exit_wave(t, k, lt, s) { const [N, A, Y] = wrCast(); only([N, A, Y]);
-    wrShow(teapotC, -2.6, 1.34, -1.15, .7, .12);
+    wrShow(teapotC, -3.05, 1.34, -.55, .62, .12);
     const a = smooth(clamp(lt / 1.5));
     place(A, lerp(.6, 2.5, a), lerp(.7, 1.35, a), lerp(-.5, -.95, a));
     if (a < 1) walkPose(A, t, 2, 1); else wave(A, t, 2);
