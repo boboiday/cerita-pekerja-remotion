@@ -71,7 +71,7 @@
   {
    "type": "ep144_bird",
    "loc": "ujung_dermaga",
-   "w": 1.01,
+   "w": 0.978,
    "moods": [
     "shock",
     "calm",
@@ -94,7 +94,7 @@
   {
    "type": "ep144_prop_ecu",
    "loc": "ujung_dermaga",
-   "w": 1.285,
+   "w": 1.244,
    "moods": [
     "calm",
     "calm",
@@ -120,7 +120,7 @@
   {
    "type": "ep144_wind",
    "loc": "tangga_tambat",
-   "w": 1.829,
+   "w": 1.771,
    "moods": [
     "worried",
     "calm",
@@ -142,7 +142,7 @@
   {
    "type": "ep144_fg_prop",
    "loc": "ujung_dermaga",
-   "w": 1.053,
+   "w": 1.02,
    "moods": [
     "worried",
     "calm",
@@ -165,7 +165,7 @@
   {
    "type": "ep144_reaction_cu",
    "loc": "ujung_dermaga",
-   "w": 1.49,
+   "w": 1.443,
    "moods": [
     "worried",
     "calm",
@@ -188,7 +188,7 @@
   {
    "type": "ep144_two_back",
    "loc": "area_kontainer",
-   "w": 2.248,
+   "w": 2.177,
    "moods": [
     "worried",
     "calm",
@@ -210,7 +210,7 @@
   {
    "type": "ep144_ots_shrug",
    "loc": "area_kontainer",
-   "w": 2.403,
+   "w": 2.327,
    "moods": [
     "worried",
     "calm",
@@ -232,7 +232,7 @@
   {
    "type": "ep144_examine",
    "loc": "ujung_dermaga",
-   "w": 1.317,
+   "w": 1.275,
    "moods": [
     "firm",
     "calm",
@@ -255,7 +255,7 @@
   {
    "type": "ep144_examine_cu",
    "loc": "ujung_dermaga",
-   "w": 1.35,
+   "w": 1.307,
    "moods": [
     "firm",
     "calm",
@@ -278,7 +278,7 @@
   {
    "type": "ep144_prop_ecu",
    "loc": "ujung_dermaga",
-   "w": 2.372,
+   "w": 2.297,
    "moods": [
     "calm",
     "calm",
@@ -305,7 +305,7 @@
   {
    "type": "ep144_pos_high",
    "loc": "pos_jaga",
-   "w": 2.139,
+   "w": 2.071,
    "moods": [
     "worried",
     "calm",
@@ -327,7 +327,7 @@
   {
    "type": "ep144_gudang_depth",
    "loc": "gudang_tali",
-   "w": 1.736,
+   "w": 1.681,
    "moods": [
     "worried",
     "calm",
@@ -349,7 +349,7 @@
   {
    "type": "ep144_muis_cu",
    "loc": "gudang_tali",
-   "w": 0.977,
+   "w": 0.946,
    "moods": [
     "calm",
     "calm",
@@ -371,7 +371,7 @@
   {
    "type": "ep144_track_carry",
    "loc": "jalur_crane",
-   "w": 2.109,
+   "w": 2.042,
    "moods": [
     "worried",
     "firm",
@@ -393,7 +393,7 @@
   {
    "type": "ep144_low_hero",
    "loc": "jalur_crane",
-   "w": 2.418,
+   "w": 2.341,
    "moods": [
     "calm",
     "proud",
@@ -415,7 +415,7 @@
   {
    "type": "ep144_tie_wide",
    "loc": "meja_kerja_dermaga",
-   "w": 1.178,
+   "w": 1.141,
    "moods": [
     "think",
     "firm",
@@ -438,7 +438,7 @@
   {
    "type": "ep144_tie_two",
    "loc": "meja_kerja_dermaga",
-   "w": 1.226,
+   "w": 1.187,
    "moods": [
     "firm",
     "firm",
@@ -461,7 +461,7 @@
   {
    "type": "ep144_reverse",
    "loc": "ujung_dermaga",
-   "w": 2.263,
+   "w": 2.191,
    "moods": [
     "shock",
     "proud",
@@ -484,7 +484,7 @@
   {
    "type": "ep144_ots_muis",
    "loc": "ujung_dermaga",
-   "w": 1.752,
+   "w": 1.696,
    "moods": [
     "happy",
     "proud",
@@ -507,7 +507,7 @@
   {
    "type": "ep144_group",
    "loc": "ujung_dermaga",
-   "w": 2.372,
+   "w": 2.297,
    "moods": [
     "happy",
     "happy",
@@ -530,7 +530,7 @@
   {
    "type": "ep144_payoff",
    "loc": "ujung_dermaga",
-   "w": 2.6,
+   "w": 2.518,
    "moods": [
     "happy",
     "happy",
@@ -551,7 +551,7 @@
   {
    "type": "ep144_exit",
    "loc": "jalan_pelabuhan",
-   "w": 1.805,
+   "w": 1.748,
    "moods": [
     "happy",
     "happy",
@@ -571,7 +571,7 @@
   {
    "type": "ep144_closing",
    "loc": "ujung_dermaga",
-   "w": 2.077,
+   "w": 2.011,
    "moods": [
     "happy",
     "happy",

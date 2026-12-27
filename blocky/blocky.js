@@ -757,7 +757,7 @@ function makeCharacter(raw, idx) {
   } else if (style === 'ponytail') {
     rbox(headG, 0, 1.04, -.04, 1.05, .3, .92, hair, .13);
     rbox(headG, 0, .94, .36, 1.0, .2, .22, hair, .09);
-    const pony = rbox(headG, 0, .42, -.62, .34, 1.15, .34, hair, .15); pony.rotation.x = .22;
+    const pony = rbox(headG, .4, .42, -.55, .34, 1.2, .34, hair, .15); pony.rotation.x = .22; pony.rotation.z = -.14;
     const band = new THREE.Mesh(new THREE.TorusGeometry(.19, .06, 10, 24), mat(o.accent || '#ff4757'));
     band.position.set(0, .98, -.5); band.rotation.x = 1.15; headG.add(band);
   } else if (style === 'curly') {
@@ -3235,7 +3235,7 @@ function crane144(g, x, z, c = '#ffb703', s = 1) {
   box(g, -3.55, 2.25, -1.84, .07, 1.3, .04, '#263238'); box(g, -3.55, 2.25, -1.84, 1.55, .07, .04, '#263238');
   rbox(g, -1.95, 1.15, -1.9, .95, 2.3, .08, '#8a5a33', .04);
   sph(g, -2.3, 1.15, -1.82, .07, '#f2c531');
-  board(g, -2.9, 4.72, -2.95, 3.5, .8, 'POS KESELAMATAN', ['SIAGA 24 JAM'], '#173f67', '#ffffff', '#ffd23f');
+  board(g, -2.35, 4.72, -2.95, 3.1, .8, 'POS KESELAMATAN', ['SIAGA 24 JAM'], '#173f67', '#ffffff', '#ffd23f');
   rbox(g, 3.35, .78, -1.9, .85, 1.56, .85, '#ffd23f', .09);
   const bar = new THREE.Group(); bar.position.set(3.35, 1.5, -1.9); bar.rotation.z = .42; g.add(bar);
   for (let i = 0; i < 6; i++) rbox(bar, -.55 - i * .72, 0, 0, .72, .24, .14, i % 2 ? '#ffffff' : '#d90429', .04);
@@ -3283,7 +3283,7 @@ function crane144(g, x, z, c = '#ffb703', s = 1) {
   const sun = sph(g, 4.9, 5.9, -4.0, .6, '#ffd98a', 1, 1, .25); sun.material = glowMat('#ffd98a');
   container144(g, -4.5, .85, -3.0, '#4361ee'); container144(g, 4.6, .85, -3.05, '#d90429');
   crane144(g, -1.4, -2.9, '#ffb703', 1.08);
-  boardPost144(g, 2.35, 4.55, -3.05, 3.4, .85, 'JALUR PEKERJA', ['PAKAI HELM + ROMPI'], '#173f67');
+  boardPost144(g, 1.95, 4.55, -3.05, 3.4, .85, 'JALUR PEKERJA', ['PAKAI HELM + ROMPI'], '#173f67');
   for (let i = 0; i < 8; i++) {
     const stripe = box(g, -4.9 + i * 1.4, .025, 2.05, .95, .045, .5, i % 2 ? '#ffd23f' : '#263238');
     stripe.rotation.y = .5;
@@ -3333,7 +3333,7 @@ function crane144(g, x, z, c = '#ffb703', s = 1) {
   const g = locGroup('tangga_tambat');
   floorTiles(g, '#8a7a68', '#796a5a', 7);
   skySea144(g, '#f7b267', '#17617d', -4.2, 5.6);
-  boardPost144(g, 3.15, 4.65, -3.05, 2.9, .85, 'AWAS LICIN', ['TANGGA TAMBAT'], '#b51f2d');
+  boardPost144(g, 2.55, 4.65, -3.05, 2.9, .85, 'AWAS LICIN', ['TANGGA TAMBAT'], '#b51f2d');
   for (let i = 0; i < 5; i++)
     rbox(g, -.55, .78 - i * .19, -1.15 - i * .48, 2.5, .2, .62, i % 2 ? '#9fb3c4' : '#8fa8b8', .04);
   for (const sx of [-1.95, .85]) {
@@ -3452,11 +3452,11 @@ Object.assign(SHOTS, {
   ep144_prop_ecu(t, k, lt, s) { // insert ECU pelampung / serabut tali (variant)
     only([]);
     if (s.variant === 'rope') {
-      showBuoy144('lifebuoy_a', -.15, -.55, .7, 1.12, Math.sin(t * .7) * .05);
-      cam(k, [.45, 2.5, 6.9], [0, 1.55, .3], [.18, 2.35, 6.0], [0, 1.5, .3]);
+      showBuoy144('lifebuoy_a', -.15, -.45, .7, 1.05, Math.sin(t * .7) * .05);
+      cam(k, [.45, 2.7, 8.1], [0, 1.8, .3], [.18, 2.55, 7.3], [0, 1.75, .3]);
     } else {
-      showBuoy144('lifebuoy_a', 0, -.35, .65, 1.05, Math.sin(t * .7) * .05);
-      cam(k, [.5, 3.15, 7.5], [0, 2.15, .3], [.2, 2.95, 6.6], [0, 2.1, .3]);
+      showBuoy144('lifebuoy_a', 0, -.25, .65, 1.0, Math.sin(t * .7) * .05);
+      cam(k, [.5, 3.3, 8.1], [0, 2.3, .3], [.2, 3.1, 7.2], [0, 2.25, .3]);
     }
   },
   ep144_wind(t, k, lt, s) { // tangga tambat berangin: Hasna menahan rompi, ombak
@@ -3473,7 +3473,7 @@ Object.assign(SHOTS, {
   ep144_reaction_cu(t, k, lt, s) { // CU ekspresi Hasna, pelampung utuh di sisi frame
     const H = cast[0]; only([H]); place(H, -.75, .3, .24); listen(H, t, 1);
     H.headG.rotation.y = .34;
-    showBuoy144('lifebuoy_a', 1.55, 0, .55, .82, -.1);
+    showBuoy144('lifebuoy_a', 1.28, 0, .55, .8, -.1);
     cam(k, [-.1, 3.25, 7.9], [-.55, 2.7, 0], [-.45, 3.05, 6.7], [-.55, 2.66, 0]);
   },
   ep144_two_back(t, k, lt, s) { // Tegar mundur mengajak pulang di area kontainer
@@ -3482,14 +3482,14 @@ Object.assign(SHOTS, {
     place(Tg, lerp(.75, 1.65, a), lerp(.45, .95, a), lerp(-.3, -.62, a));
     if (a < 1) walkPose(Tg, t, 4, .8); else listen(Tg, t, 4);
     Tg.headG.rotation.y = -.45;
-    place(H, -1.55, .1, .4); listen(H, t, 0); H.headG.rotation.y = .48;
+    place(H, -1.38, .1, .4); listen(H, t, 0); H.headG.rotation.y = .48;
     cam(k, [-.65, 3.2, 10.8], [0, 2.35, -.2], [.35, 3.0, 9.9], [.25, 2.32, -.2]);
   },
   ep144_ots_shrug(t, k, lt, s) { // dari bahu Hasna ke Tegar angkat bahu
     const H = cast[0], Tg = cast[2]; only([H, Tg]);
-    place(H, -1.7, 2.35, Math.PI - .3); listen(H, t, 0); H.headG.rotation.y = -.18;
+    place(H, -1.3, 2.45, Math.PI - .3); listen(H, t, 0); H.headG.rotation.y = -.18;
     place(Tg, .95, -.25, -.34); listen(Tg, t, 4); Tg.headG.rotation.y = -.4;
-    cam(k, [-.85, 3.5, 9.4], [.35, 2.45, 0], [-.4, 3.28, 8.2], [.35, 2.4, 0]);
+    cam(k, [-1.05, 3.5, 9.6], [.35, 2.45, 0], [-.6, 3.28, 8.4], [.35, 2.4, 0]);
   },
   ep144_examine(t, k, lt, s) { // Hasna condong memeriksa ujung tali putus
     const H = cast[0]; only([H]); place(H, -1.05, .3, .46); listen(H, t, 0);
@@ -3500,7 +3500,7 @@ Object.assign(SHOTS, {
   ep144_examine_cu(t, k, lt, s) { // medium-close Hasna mikir, serabut di sisi
     const H = cast[0]; only([H]); place(H, -1.0, .35, .3); listen(H, t, 1);
     H.headG.rotation.x = .34; H.headG.rotation.y = .44;
-    showBuoy144('lifebuoy_a', 1.35, 0, .6, .85, -.12);
+    showBuoy144('lifebuoy_a', 1.12, 0, .6, .82, -.12);
     cam(k, [-1.5, 3.3, 8.8], [-.6, 2.55, 0], [-.95, 3.08, 7.5], [-.6, 2.5, 0]);
   },
   ep144_pos_high(t, k, lt, s) { // high angle pos jaga, lampu kuning, Hasna sendirian
@@ -3563,43 +3563,43 @@ Object.assign(SHOTS, {
   },
   ep144_tie_two(t, k, lt, s) { // Hasna+Tegar menarik simpul, Muis mengarahkan
     const H = cast[0], M = cast[1], Tg = cast[2]; only([H, M, Tg]);
-    place(H, -1.55, .05, .46); listen(H, t, 0); H.headG.rotation.x = .28; H.headG.rotation.y = .46;
-    place(Tg, 1.65, 0, -.46); listen(Tg, t, 4); Tg.headG.rotation.x = .28; Tg.headG.rotation.y = -.46;
+    place(H, -1.78, .05, .46); listen(H, t, 0); H.headG.rotation.x = .28; H.headG.rotation.y = .46;
+    place(Tg, 1.88, 0, -.46); listen(Tg, t, 4); Tg.headG.rotation.x = .28; Tg.headG.rotation.y = -.46;
     holdSide(Tg, t, 4, 0);
-    place(M, .1, -1.7, .06); listen(M, t, 2); point(M, t, 2, 1);
-    showBuoy144('lifebuoy_b', .05, 1.18, -.6, .92, -.04);
-    cam(k, [.65, 3.3, 10.6], [0, 2.42, -.3], [.2, 3.08, 9.3], [0, 2.38, -.3]);
+    place(M, .62, -1.8, .06); listen(M, t, 2); point(M, t, 2, 1);
+    showBuoy144('lifebuoy_b', -.3, 1.18, -.5, .92, -.04);
+    cam(k, [.65, 3.65, 11.3], [0, 2.42, -.3], [.2, 3.4, 10.2], [0, 2.38, -.3]);
   },
   ep144_reverse(t, k, lt, s) { // reverse reveal lifebuoy_c kokoh SIAP JAGA
     const H = cast[0], M = cast[1], Tg = cast[2]; only([H, M, Tg]);
     place(H, -1.85, -.25, .44); listen(H, t, 0); H.headG.rotation.y = .48;
-    place(M, 2.05, -.65, -.42); listen(M, t, 2); M.headG.rotation.y = -.46;
-    place(Tg, 2.9, .55, -.55); listen(Tg, t, 4); Tg.headG.rotation.y = -.55;
+    place(M, 1.9, -.65, -.42); listen(M, t, 2); M.headG.rotation.y = -.46;
+    place(Tg, 2.5, .55, -.55); listen(Tg, t, 4); Tg.headG.rotation.y = -.55;
     showBuoy144('lifebuoy_c', .25, 0, .85, .98, .06);
     cam(k, [.3, 3.05, 8.7], [.15, 2.45, 0], [.1, 3.3, 11.6], [.1, 2.42, -.3]);
   },
   ep144_ots_muis(t, k, lt, s) { // over-shoulder Hasna ke Pak Muis tersenyum bangga
     const H = cast[0], M = cast[1]; only([H, M]);
-    place(H, -1.75, 2.3, Math.PI - .32); listen(H, t, 0); H.headG.rotation.y = -.2;
+    place(H, -1.28, 2.4, Math.PI - .32); listen(H, t, 0); H.headG.rotation.y = -.2;
     place(M, .95, -.3, -.34); listen(M, t, 2); M.headG.rotation.y = -.42;
-    showBuoy144('lifebuoy_c', 2.65, 0, -.9, .8, -.15);
-    cam(k, [-.8, 3.5, 9.5], [.4, 2.5, 0], [-.35, 3.3, 8.3], [.4, 2.45, 0]);
+    showBuoy144('lifebuoy_c', 2.45, 0, -.9, .8, -.15);
+    cam(k, [-1.0, 3.5, 9.7], [.4, 2.5, 0], [-.55, 3.3, 8.5], [.4, 2.45, 0]);
   },
   ep144_group(t, k, lt, s) { // tiga tokoh tapal kuda di ujung dermaga
     const H = cast[0], M = cast[1], Tg = cast[2]; only([H, M, Tg]);
     place(H, -2.05, .15, .3); listen(H, t, 0); H.headG.rotation.y = .34;
     place(M, 0, -.45, .05); listen(M, t, 2);
     place(Tg, 2.05, .1, -.3); listen(Tg, t, 4); Tg.headG.rotation.y = -.34;
-    showBuoy144('lifebuoy_c', 0, 0, -1.85, .78, 0);
-    cam(k, [-.85, 3.45, 12.2], [-.2, 2.45, -.3], [.7, 3.22, 11.3], [.2, 2.42, -.3]);
+    showBuoy144('lifebuoy_c', -2.95, 0, -1.15, .82, .12);
+    cam(k, [-.85, 3.4, 11.4], [-.2, 2.45, -.3], [.7, 3.18, 10.6], [.2, 2.42, -.3]);
   },
   ep144_payoff(t, k, lt, s) { // beat sunyi: wide senja, bertiga menatap laut lega
     const H = cast[0], M = cast[1], Tg = cast[2]; only([H, M, Tg]);
     place(H, -1.9, .05, .52); idle(H, t, 0); H.headG.rotation.y = .5;
     place(M, -.15, -.5, .3); idle(M, t, 2); M.headG.rotation.y = .42;
     place(Tg, 1.75, 0, -.18); idle(Tg, t, 4); Tg.headG.rotation.y = .3;
-    showBuoy144('lifebuoy_c', 2.95, 0, -.75, .88, -.12);
-    cam(k, [0, 3.3, 11.2], [0, 2.45, -.4], [.25, 3.75, 13.6], [0, 2.5, -.6]);
+    showBuoy144('lifebuoy_c', 2.55, 0, -.75, .88, -.12);
+    cam(k, [0, 3.3, 11.2], [0, 2.45, -.4], [.25, 4.2, 14.6], [0, 2.5, -.6]);
   },
   ep144_exit(t, k, lt, s) { // bertiga berjalan pulang lewat gerbang pelabuhan
     const a = smooth(clamp(lt / 2.4));
@@ -3615,8 +3615,8 @@ Object.assign(SHOTS, {
     place(H, -1.9, .1, .26); listen(H, t, 0); H.headG.rotation.y = .3;
     place(M, 0, -.35, .04); listen(M, t, 2);
     place(Tg, 1.95, .05, -.26); listen(Tg, t, 4); Tg.headG.rotation.y = -.3;
-    showBuoy144('lifebuoy_c', 3.05, 0, -.7, .85, -.12);
-    cam(k, [0, 3.2, 10.8], [0, 2.5, -.4], [.3, 4.05, 14.1], [0, 2.6, -.7]);
+    showBuoy144('lifebuoy_c', 2.6, 0, -.7, .85, -.12);
+    cam(k, [0, 3.2, 10.8], [0, 2.5, -.4], [.3, 4.5, 15.2], [0, 2.6, -.7]);
   },
 });
 
