@@ -1,0 +1,1124 @@
+{
+ "ep": 149,
+ "set": "workshop",
+ "sign": "BENGKEL MULIA",
+ "story_prop": "wrench",
+ "cast": [
+  {
+   "name": "Tari",
+   "skin": "#e8a06f",
+   "shirt": "#4b5563",
+   "pants": "#1f2937",
+   "shoes": "#5b3a1e",
+   "hair": "#141414",
+   "hairStyle": "ponytail",
+   "accessory": "headband",
+   "outfit": "safety",
+   "accent": "#d90429",
+   "boss": false,
+   "height": 0.91
+  },
+  {
+   "name": "Pak Hendra",
+   "skin": "#a96b3f",
+   "shirt": "#14586e",
+   "pants": "#3d4a57",
+   "shoes": "#263238",
+   "hair": "#9aa3ab",
+   "hairStyle": "bald",
+   "accessory": "glasses",
+   "accent": "#ffd23f",
+   "boss": false,
+   "height": 1.07
+  },
+  {
+   "name": "Riko",
+   "skin": "#c98a5a",
+   "shirt": "#f2c531",
+   "pants": "#263238",
+   "shoes": "#8a5a33",
+   "hair": "#3a2415",
+   "hairStyle": "curly",
+   "accessory": "mask",
+   "outfit": "stripes",
+   "accent": "#f2c531",
+   "boss": false,
+   "height": 1.01
+  }
+ ],
+ "sky": "#ffe3b3",
+ "wall": "#f4e3c2",
+ "floor": "#d8c8ae",
+ "accent": "#d95f06",
+ "signCol": "#263238",
+ "cards": [
+  [
+   "KUNCI SELIP TERUS",
+   0.16,
+   0.25,
+   "#ffd166"
+  ],
+  [
+   "KLIK! LANGSUNG ENTENG",
+   0.78,
+   0.87,
+   "#7bf1a8"
+  ]
+ ],
+ "shots": [
+  {
+   "type": "ws_bird",
+   "loc": "area_bongkar",
+   "w": 1.127,
+   "moods": [
+    "shock",
+    "firm",
+    "worried"
+   ],
+   "moods2": [
+    "confused",
+    "firm",
+    "worried"
+   ],
+   "mood_at": 0.5,
+   "focus": 0,
+   "other": 2,
+   "extras": false,
+   "gesture": "arms_up",
+   "gesture_on": 0,
+   "talk": 0
+  },
+  {
+   "type": "prop_cu",
+   "loc": "meja_roda",
+   "w": 0.922,
+   "moods": [
+    "shock",
+    "firm",
+    "worried"
+   ],
+   "moods2": [
+    "confused",
+    "firm",
+    "worried"
+   ],
+   "mood_at": 0.5,
+   "focus": 0,
+   "other": 2,
+   "extras": false,
+   "talk": 0,
+   "prop": "wrench_a",
+   "zoom_punch": {
+    "at": 0.4,
+    "zoom": 1.5,
+    "mode": "impact"
+   }
+  },
+  {
+   "type": "establishing",
+   "loc": "area_bongkar",
+   "w": 2.25,
+   "moods": [
+    "worried",
+    "firm",
+    "tired"
+   ],
+   "moods2": [
+    "worried",
+    "firm",
+    "worried"
+   ],
+   "mood_at": 0.5,
+   "focus": 0,
+   "other": 2,
+   "extras": false,
+   "gesture": "hold",
+   "gesture_on": 2,
+   "narration": true,
+   "prop": "wrench_a"
+  },
+  {
+   "type": "reverse_shot",
+   "loc": "meja_roda",
+   "w": 1.375,
+   "moods": [
+    "angry",
+    "firm",
+    "worried"
+   ],
+   "moods2": [
+    "worried",
+    "firm",
+    "worried"
+   ],
+   "mood_at": 0.5,
+   "focus": 2,
+   "other": 0,
+   "extras": false,
+   "gesture": "wipe_sweat",
+   "gesture_on": 0,
+   "narration": true,
+   "prop": "wrench_a"
+  },
+  {
+   "type": "reaction_cu",
+   "loc": "duduk_tunggu",
+   "w": 1.375,
+   "moods": [
+    "worried",
+    "firm",
+    "worried"
+   ],
+   "moods2": [
+    "worried",
+    "calm",
+    "shock"
+   ],
+   "mood_at": 0.5,
+   "focus": 2,
+   "other": 0,
+   "extras": false,
+   "gesture": "hold",
+   "gesture_on": 2,
+   "narration": true
+  },
+  {
+   "type": "ots_talk",
+   "loc": "rak_kunci",
+   "w": 1.967,
+   "moods": [
+    "worried",
+    "firm",
+    "worried"
+   ],
+   "moods2": [
+    "confused",
+    "calm",
+    "worried"
+   ],
+   "mood_at": 0.5,
+   "focus": 0,
+   "other": 1,
+   "extras": false,
+   "gesture": "point",
+   "gesture_on": 1,
+   "talk": 1
+  },
+  {
+   "type": "two_shot",
+   "loc": "meja_kasir",
+   "w": 2.166,
+   "moods": [
+    "worried",
+    "firm",
+    "worried"
+   ],
+   "moods2": [
+    "shock",
+    "firm",
+    "shock"
+   ],
+   "mood_at": 0.5,
+   "focus": 0,
+   "other": 1,
+   "extras": false,
+   "gesture": "shrug",
+   "gesture_on": 0,
+   "talk": 0
+  },
+  {
+   "type": "low_angle",
+   "loc": "gudang_oli",
+   "w": 2.35,
+   "moods": [
+    "confused",
+    "firm",
+    "worried"
+   ],
+   "moods2": [
+    "think",
+    "proud",
+    "calm"
+   ],
+   "mood_at": 0.5,
+   "focus": 0,
+   "other": 1,
+   "extras": false,
+   "gesture": "thumbs_up",
+   "gesture_on": 1,
+   "talk": 1
+  },
+  {
+   "type": "prop_wide",
+   "loc": "meja_roda",
+   "w": 2.384,
+   "moods": [
+    "confused",
+    "calm",
+    "worried"
+   ],
+   "moods2": [
+    "think",
+    "calm",
+    "calm"
+   ],
+   "mood_at": 0.5,
+   "focus": 0,
+   "other": 1,
+   "extras": false,
+   "gesture": "scratch_head",
+   "gesture_on": 0,
+   "talk": 0,
+   "prop": "wrench_b"
+  },
+  {
+   "type": "reaction_cu",
+   "loc": "kompresor_angin",
+   "w": 2.233,
+   "moods": [
+    "think",
+    "firm",
+    "calm"
+   ],
+   "moods2": [
+    "firm",
+    "calm",
+    "calm"
+   ],
+   "mood_at": 0.5,
+   "focus": 0,
+   "other": 1,
+   "extras": false,
+   "gesture": "hold",
+   "gesture_on": 0,
+   "talk": 1
+  },
+  {
+   "type": "foreground_prop",
+   "loc": "meja_roda",
+   "w": 2.2,
+   "moods": [
+    "shock",
+    "calm",
+    "worried"
+   ],
+   "moods2": [
+    "calm",
+    "proud",
+    "calm"
+   ],
+   "mood_at": 0.5,
+   "focus": 1,
+   "other": 2,
+   "extras": false,
+   "gesture": "point",
+   "gesture_on": 1,
+   "narration": true,
+   "prop": "wrench_b"
+  },
+  {
+   "type": "ots_talk",
+   "loc": "rak_kunci",
+   "w": 1.402,
+   "moods": [
+    "calm",
+    "calm",
+    "worried"
+   ],
+   "moods2": [
+    "proud",
+    "proud",
+    "calm"
+   ],
+   "mood_at": 0.5,
+   "focus": 2,
+   "other": 1,
+   "extras": false,
+   "gesture": "push",
+   "gesture_on": 1,
+   "narration": true
+  },
+  {
+   "type": "prop_wide",
+   "loc": "meja_roda",
+   "w": 1.147,
+   "moods": [
+    "calm",
+    "proud",
+    "calm"
+   ],
+   "moods2": [
+    "proud",
+    "proud",
+    "happy"
+   ],
+   "mood_at": 0.5,
+   "focus": 0,
+   "other": 1,
+   "extras": false,
+   "gesture": "hold",
+   "gesture_on": 0,
+   "narration": true,
+   "prop": "wrench_b"
+  },
+  {
+   "type": "prop_cu",
+   "loc": "meja_roda",
+   "w": 1.9,
+   "moods": [
+    "shock",
+    "proud",
+    "happy"
+   ],
+   "moods2": [
+    "happy",
+    "proud",
+    "happy"
+   ],
+   "mood_at": 0.5,
+   "focus": 0,
+   "other": 1,
+   "extras": false,
+   "talk": 0,
+   "prop": "wrench_c"
+  },
+  {
+   "type": "two_shot",
+   "loc": "kompresor_angin",
+   "w": 2.117,
+   "moods": [
+    "happy",
+    "proud",
+    "happy"
+   ],
+   "moods2": [
+    "happy",
+    "happy",
+    "happy"
+   ],
+   "mood_at": 0.5,
+   "focus": 1,
+   "other": 0,
+   "extras": false,
+   "gesture": "thumbs_up",
+   "gesture_on": 1,
+   "talk": 1
+  },
+  {
+   "type": "depth_shot",
+   "loc": "rak_kunci",
+   "w": 2.226,
+   "moods": [
+    "happy",
+    "proud",
+    "happy"
+   ],
+   "moods2": [
+    "proud",
+    "happy",
+    "happy"
+   ],
+   "mood_at": 0.5,
+   "focus": 0,
+   "other": 1,
+   "extras": false,
+   "gesture": "salute",
+   "gesture_on": 0,
+   "talk": 0
+  },
+  {
+   "type": "group_reaction",
+   "loc": "area_bongkar",
+   "w": 1.392,
+   "moods": [
+    "happy",
+    "proud",
+    "happy"
+   ],
+   "moods2": [
+    "happy",
+    "happy",
+    "happy"
+   ],
+   "mood_at": 0.5,
+   "focus": 0,
+   "other": 1,
+   "extras": false,
+   "gesture": "clap",
+   "gesture_on": 2,
+   "narration": true
+  },
+  {
+   "type": "track_walk",
+   "loc": "gang_bengkel",
+   "w": 1.392,
+   "moods": [
+    "happy",
+    "happy",
+    "happy"
+   ],
+   "moods2": [
+    "proud",
+    "happy",
+    "calm"
+   ],
+   "mood_at": 0.5,
+   "focus": 2,
+   "other": 0,
+   "extras": false,
+   "gesture": "wave",
+   "gesture_on": 2,
+   "narration": true
+  },
+  {
+   "type": "reverse_shot",
+   "loc": "meja_roda",
+   "w": 1.23,
+   "moods": [
+    "shock",
+    "proud",
+    "happy"
+   ],
+   "moods2": [
+    "happy",
+    "happy",
+    "happy"
+   ],
+   "mood_at": 0.5,
+   "focus": 0,
+   "other": 2,
+   "extras": false,
+   "gesture": "thumbs_up",
+   "gesture_on": 2,
+   "narration": true,
+   "prop": "wrench_c",
+   "zoom_punch": {
+    "at": 0.45,
+    "zoom": 1.65,
+    "mode": "rebound"
+   }
+  },
+  {
+   "type": "group",
+   "loc": "area_bongkar",
+   "w": 1.503,
+   "moods": [
+    "happy",
+    "happy",
+    "happy"
+   ],
+   "moods2": [
+    "proud",
+    "happy",
+    "happy"
+   ],
+   "mood_at": 0.5,
+   "focus": 0,
+   "other": 1,
+   "extras": false,
+   "gesture": "clap",
+   "gesture_on": 1,
+   "narration": true
+  },
+  {
+   "type": "exit_walk",
+   "loc": "gang_bengkel",
+   "w": 1.023,
+   "moods": [
+    "happy",
+    "happy",
+    "happy"
+   ],
+   "moods2": [
+    "happy",
+    "calm",
+    "calm"
+   ],
+   "mood_at": 0.5,
+   "focus": 2,
+   "other": 0,
+   "extras": false,
+   "gesture": "wave",
+   "gesture_on": 2,
+   "narration": true
+  },
+  {
+   "type": "closing",
+   "loc": "area_bongkar",
+   "w": 0.837,
+   "moods": [
+    "happy",
+    "happy",
+    "happy"
+   ],
+   "moods2": [
+    "happy",
+    "happy",
+    "happy"
+   ],
+   "mood_at": 0.5,
+   "focus": 0,
+   "other": 1,
+   "extras": false,
+   "gesture": "wave",
+   "gesture_on": 0,
+   "narration": true
+  }
+ ],
+ "fix": {},
+ "dur": 36.52,
+ "wordsData": [
+  {
+   "start": 0.0,
+   "end": 0.367,
+   "word": "Pak,",
+   "speaker": "Tari"
+  },
+  {
+   "start": 0.5,
+   "end": 0.7,
+   "word": "kunci",
+   "speaker": "Tari"
+  },
+  {
+   "start": 0.7,
+   "end": 1.1,
+   "word": "inggrisnya",
+   "speaker": "Tari"
+  },
+  {
+   "start": 1.1,
+   "end": 1.35,
+   "word": "malah",
+   "speaker": "Tari"
+  },
+  {
+   "start": 1.35,
+   "end": 1.583,
+   "word": "selip",
+   "speaker": "Tari"
+  },
+  {
+   "start": 1.583,
+   "end": 1.917,
+   "word": "terus!",
+   "speaker": "Tari"
+  },
+  {
+   "start": 2.05,
+   "end": 2.683,
+   "word": "Pagi"
+  },
+  {
+   "start": 2.683,
+   "end": 3.217,
+   "word": "ramai"
+  },
+  {
+   "start": 3.217,
+   "end": 3.383,
+   "word": "di"
+  },
+  {
+   "start": 3.383,
+   "end": 3.733,
+   "word": "bengkel"
+  },
+  {
+   "start": 3.733,
+   "end": 4.233,
+   "word": "Malang,"
+  },
+  {
+   "start": 4.367,
+   "end": 4.767,
+   "word": "Tari"
+  },
+  {
+   "start": 4.767,
+   "end": 5.183,
+   "word": "panik"
+  },
+  {
+   "start": 5.183,
+   "end": 5.767,
+   "word": "menghadapi"
+  },
+  {
+   "start": 5.767,
+   "end": 6.05,
+   "word": "baut"
+  },
+  {
+   "start": 6.05,
+   "end": 6.433,
+   "word": "roda"
+  },
+  {
+   "start": 6.433,
+   "end": 6.917,
+   "word": "belakang."
+  },
+  {
+   "start": 7.117,
+   "end": 7.45,
+   "word": "Tahan",
+   "speaker": "PakHendra"
+  },
+  {
+   "start": 7.45,
+   "end": 7.633,
+   "word": "dulu,",
+   "speaker": "PakHendra"
+  },
+  {
+   "start": 7.767,
+   "end": 7.933,
+   "word": "baut",
+   "speaker": "PakHendra"
+  },
+  {
+   "start": 7.933,
+   "end": 8.333,
+   "word": "berkaratnya",
+   "speaker": "PakHendra"
+  },
+  {
+   "start": 8.333,
+   "end": 8.483,
+   "word": "jangan",
+   "speaker": "PakHendra"
+  },
+  {
+   "start": 8.483,
+   "end": 8.95,
+   "word": "dipaksa.",
+   "speaker": "PakHendra"
+  },
+  {
+   "start": 9.083,
+   "end": 9.3,
+   "word": "Tapi",
+   "speaker": "Tari"
+  },
+  {
+   "start": 9.3,
+   "end": 9.683,
+   "word": "pelanggan",
+   "speaker": "Tari"
+  },
+  {
+   "start": 9.683,
+   "end": 9.85,
+   "word": "sudah",
+   "speaker": "Tari"
+  },
+  {
+   "start": 9.85,
+   "end": 10.233,
+   "word": "buru-buru",
+   "speaker": "Tari"
+  },
+  {
+   "start": 10.233,
+   "end": 10.4,
+   "word": "mau",
+   "speaker": "Tari"
+  },
+  {
+   "start": 10.4,
+   "end": 10.7,
+   "word": "antar",
+   "speaker": "Tari"
+  },
+  {
+   "start": 10.7,
+   "end": 11.117,
+   "word": "kue!",
+   "speaker": "Tari"
+  },
+  {
+   "start": 11.25,
+   "end": 11.65,
+   "word": "Justru",
+   "speaker": "PakHendra"
+  },
+  {
+   "start": 11.65,
+   "end": 11.917,
+   "word": "itu,",
+   "speaker": "PakHendra"
+  },
+  {
+   "start": 12.05,
+   "end": 12.283,
+   "word": "rahang",
+   "speaker": "PakHendra"
+  },
+  {
+   "start": 12.283,
+   "end": 12.65,
+   "word": "kuncinya",
+   "speaker": "PakHendra"
+  },
+  {
+   "start": 12.65,
+   "end": 12.767,
+   "word": "harus",
+   "speaker": "PakHendra"
+  },
+  {
+   "start": 12.767,
+   "end": 13.117,
+   "word": "disetel",
+   "speaker": "PakHendra"
+  },
+  {
+   "start": 13.117,
+   "end": 13.467,
+   "word": "rapat.",
+   "speaker": "PakHendra"
+  },
+  {
+   "start": 13.6,
+   "end": 13.933,
+   "word": "Oh,",
+   "speaker": "Tari"
+  },
+  {
+   "start": 14.067,
+   "end": 14.383,
+   "word": "bagian",
+   "speaker": "Tari"
+  },
+  {
+   "start": 14.383,
+   "end": 14.633,
+   "word": "gigi",
+   "speaker": "Tari"
+  },
+  {
+   "start": 14.633,
+   "end": 15.05,
+   "word": "bawahnya",
+   "speaker": "Tari"
+  },
+  {
+   "start": 15.05,
+   "end": 15.167,
+   "word": "yang",
+   "speaker": "Tari"
+  },
+  {
+   "start": 15.167,
+   "end": 15.6,
+   "word": "kebesaran",
+   "speaker": "Tari"
+  },
+  {
+   "start": 15.6,
+   "end": 15.85,
+   "word": "ya?",
+   "speaker": "Tari"
+  },
+  {
+   "start": 15.983,
+   "end": 16.483,
+   "word": "Betul,",
+   "speaker": "PakHendra"
+  },
+  {
+   "start": 16.617,
+   "end": 16.883,
+   "word": "putar",
+   "speaker": "PakHendra"
+  },
+  {
+   "start": 16.883,
+   "end": 17.283,
+   "word": "perlahan",
+   "speaker": "PakHendra"
+  },
+  {
+   "start": 17.283,
+   "end": 17.5,
+   "word": "sampai",
+   "speaker": "PakHendra"
+  },
+  {
+   "start": 17.5,
+   "end": 17.817,
+   "word": "mengunci",
+   "speaker": "PakHendra"
+  },
+  {
+   "start": 17.817,
+   "end": 18.017,
+   "word": "pas.",
+   "speaker": "PakHendra"
+  },
+  {
+   "start": 18.217,
+   "end": 18.467,
+   "word": "Pak"
+  },
+  {
+   "start": 18.467,
+   "end": 18.867,
+   "word": "Hendra"
+  },
+  {
+   "start": 18.867,
+   "end": 19.317,
+   "word": "mengambil"
+  },
+  {
+   "start": 19.317,
+   "end": 19.65,
+   "word": "alih"
+  },
+  {
+   "start": 19.65,
+   "end": 19.867,
+   "word": "dengan"
+  },
+  {
+   "start": 19.867,
+   "end": 20.35,
+   "word": "tenang"
+  },
+  {
+   "start": 20.35,
+   "end": 20.817,
+   "word": "dan"
+  },
+  {
+   "start": 20.817,
+   "end": 21.6,
+   "word": "memperlihatkan"
+  },
+  {
+   "start": 21.6,
+   "end": 22.0,
+   "word": "sudut"
+  },
+  {
+   "start": 22.0,
+   "end": 22.35,
+   "word": "pegangan"
+  },
+  {
+   "start": 22.35,
+   "end": 22.767,
+   "word": "benar."
+  },
+  {
+   "start": 22.967,
+   "end": 23.3,
+   "word": "Bunyi",
+   "speaker": "Tari"
+  },
+  {
+   "start": 23.3,
+   "end": 23.617,
+   "word": "klik!",
+   "speaker": "Tari"
+  },
+  {
+   "start": 23.75,
+   "end": 24.0,
+   "word": "Langsung",
+   "speaker": "Tari"
+  },
+  {
+   "start": 24.0,
+   "end": 24.2,
+   "word": "mutar",
+   "speaker": "Tari"
+  },
+  {
+   "start": 24.2,
+   "end": 24.4,
+   "word": "enteng",
+   "speaker": "Tari"
+  },
+  {
+   "start": 24.4,
+   "end": 24.733,
+   "word": "banget!",
+   "speaker": "Tari"
+  },
+  {
+   "start": 24.867,
+   "end": 25.083,
+   "word": "Nah,",
+   "speaker": "PakHendra"
+  },
+  {
+   "start": 25.217,
+   "end": 25.417,
+   "word": "tenaga",
+   "speaker": "PakHendra"
+  },
+  {
+   "start": 25.417,
+   "end": 25.683,
+   "word": "besar",
+   "speaker": "PakHendra"
+  },
+  {
+   "start": 25.683,
+   "end": 26.133,
+   "word": "kalah",
+   "speaker": "PakHendra"
+  },
+  {
+   "start": 26.133,
+   "end": 26.25,
+   "word": "sama",
+   "speaker": "PakHendra"
+  },
+  {
+   "start": 26.25,
+   "end": 26.567,
+   "word": "teknik",
+   "speaker": "PakHendra"
+  },
+  {
+   "start": 26.567,
+   "end": 26.85,
+   "word": "rapi.",
+   "speaker": "PakHendra"
+  },
+  {
+   "start": 26.983,
+   "end": 27.242,
+   "word": "Siap,",
+   "speaker": "Tari"
+  },
+  {
+   "start": 27.242,
+   "end": 27.5,
+   "word": "Pak,",
+   "speaker": "Tari"
+  },
+  {
+   "start": 27.633,
+   "end": 28.083,
+   "word": "ilmunya",
+   "speaker": "Tari"
+  },
+  {
+   "start": 28.083,
+   "end": 28.367,
+   "word": "langsung",
+   "speaker": "Tari"
+  },
+  {
+   "start": 28.367,
+   "end": 28.533,
+   "word": "saya",
+   "speaker": "Tari"
+  },
+  {
+   "start": 28.533,
+   "end": 28.933,
+   "word": "catat!",
+   "speaker": "Tari"
+  },
+  {
+   "start": 29.21,
+   "end": 29.51,
+   "word": "Motor"
+  },
+  {
+   "start": 29.51,
+   "end": 29.877,
+   "word": "Riko"
+  },
+  {
+   "start": 29.877,
+   "end": 30.377,
+   "word": "kembali"
+  },
+  {
+   "start": 30.377,
+   "end": 30.76,
+   "word": "melaju"
+  },
+  {
+   "start": 30.76,
+   "end": 31.093,
+   "word": "aman"
+  },
+  {
+   "start": 31.093,
+   "end": 31.61,
+   "word": "tepat"
+  },
+  {
+   "start": 31.61,
+   "end": 31.86,
+   "word": "waktu."
+  },
+  {
+   "start": 31.993,
+   "end": 32.277,
+   "word": "Skill"
+  },
+  {
+   "start": 32.277,
+   "end": 32.743,
+   "word": "kecil"
+  },
+  {
+   "start": 32.743,
+   "end": 33.26,
+   "word": "bikin"
+  },
+  {
+   "start": 33.26,
+   "end": 33.577,
+   "word": "kerja"
+  },
+  {
+   "start": 33.577,
+   "end": 33.86,
+   "word": "berat"
+  },
+  {
+   "start": 33.86,
+   "end": 34.277,
+   "word": "jadi"
+  },
+  {
+   "start": 34.277,
+   "end": 34.593,
+   "word": "ringan."
+  },
+  {
+   "start": 34.727,
+   "end": 35.143,
+   "word": "Setiap"
+  },
+  {
+   "start": 35.143,
+   "end": 35.593,
+   "word": "pekerja"
+  },
+  {
+   "start": 35.593,
+   "end": 35.977,
+   "word": "punya"
+  },
+  {
+   "start": 35.977,
+   "end": 36.377,
+   "word": "cerita."
+  }
+ ],
+ "speakerColors": {
+  "Tari": "#b51f2d",
+  "PakHendra": "#173f67"
+ }
+}
