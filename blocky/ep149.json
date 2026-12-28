@@ -293,7 +293,7 @@
    "talk": 1
   },
   {
-   "type": "foreground_prop",
+   "type": "ws_fg",
    "loc": "meja_roda",
    "w": 2.2,
    "moods": [
@@ -470,7 +470,7 @@
    "narration": true
   },
   {
-   "type": "foreground_prop",
+   "type": "ws_fg",
    "loc": "meja_roda",
    "w": 1.23,
    "moods": [

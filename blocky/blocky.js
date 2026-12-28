@@ -3311,6 +3311,17 @@ Object.assign(SHOTS, {
 // ===== EP149 SHOTS =====
 
 Object.assign(SHOTS, {
+  ws_fg(t, k, lt, s, A, B) { // foreground prop kiri, A tengah, B kanan utuh (anti kepotong)
+    only([A, B]); place(A, .75, .1, -.22); place(B, 2.55, -1.15, -.4);
+    listen(A, t, 0); A.headG.rotation.y = -.35; A.headG.rotation.x = .1;
+    listen(B, t, 2); B.headG.rotation.y = -.45;
+    const name = s.prop || CFG.story_prop;
+    const m = STORY_PROPS[name];
+    table.visible = true; table.position.set(-1.45, 0, 1.3);
+    table.rotation.y = .1; table.scale.setScalar(1.2);
+    showStoryProp(name, -1.45, 1.36, 1.35, (m.wide || .75) * 1.1, .12);
+    cam(k, [.35, 3.35, 11.6], [-.1, 2.3, 0], [.15, 3.22, 10.9], [-.1, 2.28, 0]);
+  },
   ws_bird(t, k, lt, s, A, B) { // BIRD pembuka saja: turun ke area bongkar
     only(cast);
     place(cast[0], -1.35, .35, .3); talk(cast[0], t, 0, 1);
