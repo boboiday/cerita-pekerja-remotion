@@ -3192,7 +3192,7 @@ function shelf148(g, x, z, w = 2.6) {
   const g = locGroup('lantai_basah');
   floorTiles(g, '#6f87a0', '#5d748c', 7);
   backWall(g, '#93a9bf', '#2a9d8f');
-  board(g, -1.9, 5.3, -3.05, 3.4, .9, 'CUCI BERSIH', ['WANGI + RAPI'], '#0f766e', '#ffffff', '#ffd23f');
+  board(g, -1.5, 5.3, -3.05, 3.4, .9, 'CUCI BERSIH', ['WANGI + RAPI'], '#0f766e', '#ffffff', '#ffd23f');
   machineUnit(g, 3.85, -2.2, 5, 2.6); machineUnit(g, 1.95, -2.35, 6, 0);
   shelfUnit(g, -4.55, -2.0, 2.3);
   for (const [x, z, r] of [[-1.6, 1.55, 1.05], [1.9, 2.05, .8], [.1, .55, .62]]) {
@@ -3284,7 +3284,7 @@ function shelf148(g, x, z, w = 2.6) {
   const sun = sph(g, 4.55, 5.9, -4.0, .68, '#ffe9a8', 1, 1, .25); sun.material = glowMat('#ffe9a8');
   glowBall148(g, 4.55, 5.9, -3.95, 1.35, '#ffd98a', .3);
   rbox(g, -3.4, 3.1, -3.3, 5.6, 6.2, .3, '#e8dcc8', .08);
-  board(g, -2.55, 5.65, -3.05, 4.3, .95, 'SERAGAM RAPI', ['SIAP AMBIL PAGI'], '#0f766e', '#ffffff', '#ffd23f');
+  board(g, -1.85, 5.65, -3.05, 4.3, .95, 'SERAGAM RAPI', ['SIAP AMBIL PAGI'], '#0f766e', '#ffffff', '#ffd23f');
   for (const dx of [1.55, 3.55]) rbox(g, dx, 2.35, -3.25, .22, 4.7, .22, '#5b6b7a', .05);
   rbox(g, 2.55, 4.78, -3.25, 2.25, .24, .22, '#5b6b7a', .05);
   const glass = rbox(g, 2.55, 2.35, -3.32, 1.95, 4.55, .06, '#ffe9c9', .03);
@@ -3519,7 +3519,7 @@ Object.assign(SHOTS, {
     place(W, -2.1, .1, .32); listen(W, t, 0); W.headG.rotation.y = .36;
     place(J, -.15, -.5, .05); listen(J, t, 2);
     place(S, 1.95, .05, -.32); listen(S, t, 4); S.headG.rotation.y = -.36;
-    showBasket148('basket_c', .3, 1.38, -1.25, .8, -.06);
+    showBasket148('basket_c', -.62, 1.38, -1.25, .8, -.06);
     cam(k, [-.9, 3.42, 11.5], [-.15, 2.45, -.35], [.75, 3.2, 10.7], [.2, 2.42, -.35]);
   },
   ep148_two2(t, k, lt, s) { // Salsa memeluk basket_c, menangkup tangan ke Wulan
@@ -3583,7 +3583,7 @@ Object.assign(SHOTS, {
   ep148_salsa_cu(t, k, lt, s) { // CU Salsa berbinar menatap basket_c
     const S = cast[2]; only([S]); place(S, -.7, .3, .28); listen(S, t, 4);
     S.headG.rotation.y = .4; S.headG.rotation.x = .18;
-    showBasket148('basket_c', .78, 1.38, -.85, .78, -.08);
+    showBasket148('basket_c', .6, 1.38, -.85, .76, -.08);
     cam(k, [-.1, 3.25, 8.1], [-.5, 2.66, 0], [-.48, 3.05, 6.9], [-.5, 2.62, 0]);
   },
   ep148_group2(t, k, lt, s) { // bertiga hangat sisi lain lorong (arc berlawanan)
