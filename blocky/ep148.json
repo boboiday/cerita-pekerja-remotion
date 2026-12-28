@@ -1,0 +1,1184 @@
+{
+ "ep": 148,
+ "set": "laundry",
+ "sign": "LAUNDRY SRIWIJAYA",
+ "story_prop": "basket",
+ "cast": [
+  {
+   "name": "Wulan",
+   "skin": "#d99a68",
+   "shirt": "#f4e8d0",
+   "pants": "#263238",
+   "shoes": "#ffffff",
+   "hair": "#24151d",
+   "hairStyle": "hijab",
+   "hijabCol": "#7c6aae",
+   "outfit": "apron",
+   "apronCol": "#128091",
+   "accent": "#ffd23f",
+   "boss": false,
+   "height": 0.89
+  },
+  {
+   "name": "Pak Joni",
+   "skin": "#a06a3b",
+   "shirt": "#f4f1de",
+   "pants": "#3d4a57",
+   "shoes": "#111111",
+   "hair": "#4a4a4a",
+   "hairStyle": "short",
+   "accessory": "glasses",
+   "accessory2": "mustache",
+   "outfit": "stripes",
+   "accent": "#8a5a33",
+   "boss": false,
+   "height": 1.06
+  },
+  {
+   "name": "Salsa",
+   "skin": "#e8b48c",
+   "shirt": "#8fae94",
+   "pants": "#1c1c1c",
+   "shoes": "#f4e8d0",
+   "hair": "#2b1a12",
+   "hairStyle": "ponytail",
+   "accessory": "earrings",
+   "accent": "#ffd23f",
+   "boss": false,
+   "height": 0.93
+  }
+ ],
+ "sky": "#f7c98b",
+ "wall": "#a8bdd0",
+ "floor": "#7d8fa3",
+ "accent": "#128091",
+ "signCol": "#173f67",
+ "cards": [
+  [
+   "SOBEK!",
+   0.09,
+   0.16,
+   "#ffd166"
+  ],
+  [
+   "SIAP AMBIL",
+   0.8,
+   0.88,
+   "#7bf1a8"
+  ]
+ ],
+ "shots": [
+  {
+   "type": "ep148_bird",
+   "loc": "ruang_cuci",
+   "w": 1.386,
+   "moods": [
+    "shock",
+    "calm",
+    "calm"
+   ],
+   "moods2": [
+    "worried",
+    "calm",
+    "calm"
+   ],
+   "mood_at": 0.5,
+   "focus": 0,
+   "other": 1,
+   "narration": true,
+   "extras": false,
+   "gesture": "arms_up",
+   "gesture_on": 0,
+   "prop": "basket_a"
+  },
+  {
+   "type": "ep148_prop_ecu",
+   "loc": "ruang_cuci",
+   "w": 1.819,
+   "moods": [
+    "calm",
+    "calm",
+    "calm"
+   ],
+   "moods2": [
+    "calm",
+    "calm",
+    "calm"
+   ],
+   "mood_at": 0.5,
+   "focus": 0,
+   "other": 1,
+   "narration": true,
+   "extras": false,
+   "prop": "basket_a",
+   "zoom_punch": {
+    "at": 0.45,
+    "zoom": 1.45,
+    "mode": "impact"
+   }
+  },
+  {
+   "type": "ep148_fg_prop",
+   "loc": "area_setrika",
+   "w": 1.519,
+   "moods": [
+    "worried",
+    "calm",
+    "calm"
+   ],
+   "moods2": [
+    "firm",
+    "calm",
+    "calm"
+   ],
+   "mood_at": 0.5,
+   "focus": 0,
+   "other": 1,
+   "narration": true,
+   "extras": false,
+   "gesture": "hold",
+   "gesture_on": 0,
+   "prop": "basket_a"
+  },
+  {
+   "type": "ep148_close_wulan",
+   "loc": "area_setrika",
+   "w": 1.378,
+   "moods": [
+    "firm",
+    "calm",
+    "calm"
+   ],
+   "moods2": [
+    "worried",
+    "calm",
+    "calm"
+   ],
+   "mood_at": 0.5,
+   "focus": 0,
+   "other": 1,
+   "narration": true,
+   "extras": false,
+   "gesture": "hold",
+   "gesture_on": 0,
+   "prop": "basket_a"
+  },
+  {
+   "type": "ep148_high",
+   "loc": "jemuran_indoor",
+   "w": 1.536,
+   "moods": [
+    "tired",
+    "calm",
+    "calm"
+   ],
+   "moods2": [
+    "sad",
+    "calm",
+    "calm"
+   ],
+   "mood_at": 0.5,
+   "focus": 0,
+   "other": 1,
+   "narration": true,
+   "extras": false,
+   "gesture": "wipe_sweat",
+   "gesture_on": 0
+  },
+  {
+   "type": "ep148_tired_cu",
+   "loc": "jemuran_indoor",
+   "w": 1.614,
+   "moods": [
+    "sad",
+    "calm",
+    "calm"
+   ],
+   "moods2": [
+    "tired",
+    "calm",
+    "calm"
+   ],
+   "mood_at": 0.5,
+   "focus": 0,
+   "other": 1,
+   "narration": true,
+   "extras": false,
+   "gesture": "wipe_sweat",
+   "gesture_on": 0
+  },
+  {
+   "type": "ep148_reaction",
+   "loc": "lantai_basah",
+   "w": 2.197,
+   "moods": [
+    "shock",
+    "calm",
+    "calm"
+   ],
+   "moods2": [
+    "worried",
+    "calm",
+    "calm"
+   ],
+   "mood_at": 0.5,
+   "focus": 0,
+   "other": 1,
+   "narration": true,
+   "extras": false,
+   "gesture": "cover_mouth",
+   "gesture_on": 0,
+   "prop": "basket_a"
+  },
+  {
+   "type": "ep148_depth",
+   "loc": "lantai_basah",
+   "w": 1.858,
+   "moods": [
+    "worried",
+    "calm",
+    "calm"
+   ],
+   "moods2": [
+    "firm",
+    "calm",
+    "calm"
+   ],
+   "mood_at": 0.5,
+   "focus": 0,
+   "other": 1,
+   "narration": true,
+   "extras": false,
+   "gesture": "hold",
+   "gesture_on": 0,
+   "prop": "basket_a"
+  },
+  {
+   "type": "ep148_kneel_cu",
+   "loc": "lantai_basah",
+   "w": 1.299,
+   "moods": [
+    "firm",
+    "calm",
+    "calm"
+   ],
+   "moods2": [
+    "worried",
+    "calm",
+    "calm"
+   ],
+   "mood_at": 0.5,
+   "focus": 0,
+   "other": 1,
+   "narration": true,
+   "extras": false,
+   "gesture": "hold",
+   "gesture_on": 0,
+   "prop": "basket_a"
+  },
+  {
+   "type": "ep148_track",
+   "loc": "rak_handuk",
+   "w": 1.551,
+   "moods": [
+    "worried",
+    "calm",
+    "calm"
+   ],
+   "moods2": [
+    "happy",
+    "firm",
+    "calm"
+   ],
+   "mood_at": 0.5,
+   "focus": 1,
+   "other": 0,
+   "narration": true,
+   "extras": false,
+   "gesture": "carry",
+   "gesture_on": 1,
+   "prop": "basket_b"
+  },
+  {
+   "type": "ep148_joni_cu",
+   "loc": "rak_handuk",
+   "w": 1.268,
+   "moods": [
+    "happy",
+    "calm",
+    "calm"
+   ],
+   "moods2": [
+    "happy",
+    "proud",
+    "calm"
+   ],
+   "mood_at": 0.5,
+   "focus": 1,
+   "other": 0,
+   "narration": true,
+   "extras": false,
+   "gesture": "carry",
+   "gesture_on": 1,
+   "prop": "basket_b"
+  },
+  {
+   "type": "ep148_prop_wide",
+   "loc": "meja_lipat",
+   "w": 1.898,
+   "moods": [
+    "think",
+    "think",
+    "calm"
+   ],
+   "moods2": [
+    "calm",
+    "calm",
+    "calm"
+   ],
+   "mood_at": 0.5,
+   "focus": 0,
+   "other": 1,
+   "narration": true,
+   "extras": false,
+   "gesture": "fold",
+   "gesture_on": 0,
+   "prop": "basket_b"
+  },
+  {
+   "type": "ep148_two",
+   "loc": "meja_lipat",
+   "w": 1.236,
+   "moods": [
+    "firm",
+    "firm",
+    "calm"
+   ],
+   "moods2": [
+    "happy",
+    "happy",
+    "calm"
+   ],
+   "mood_at": 0.5,
+   "focus": 0,
+   "other": 1,
+   "narration": true,
+   "extras": false,
+   "gesture": "push",
+   "gesture_on": 1,
+   "prop": "basket_b"
+  },
+  {
+   "type": "ep148_ots",
+   "loc": "area_setrika",
+   "w": 2.126,
+   "moods": [
+    "calm",
+    "calm",
+    "calm"
+   ],
+   "moods2": [
+    "happy",
+    "proud",
+    "calm"
+   ],
+   "mood_at": 0.5,
+   "focus": 1,
+   "other": 0,
+   "narration": true,
+   "extras": false,
+   "gesture": "thumbs_up",
+   "gesture_on": 1,
+   "prop": "basket_b"
+  },
+  {
+   "type": "ep148_establishing",
+   "loc": "lorong_pengambilan",
+   "w": 1.535,
+   "moods": [
+    "happy",
+    "calm",
+    "worried"
+   ],
+   "moods2": [
+    "calm",
+    "calm",
+    "confused"
+   ],
+   "mood_at": 0.5,
+   "focus": 2,
+   "other": 0,
+   "narration": true,
+   "extras": false,
+   "gesture": "scratch_head",
+   "gesture_on": 2,
+   "prop": "basket_c"
+  },
+  {
+   "type": "ep148_depth2",
+   "loc": "lorong_pengambilan",
+   "w": 1.694,
+   "moods": [
+    "calm",
+    "calm",
+    "worried"
+   ],
+   "moods2": [
+    "happy",
+    "calm",
+    "shock"
+   ],
+   "mood_at": 0.5,
+   "focus": 2,
+   "other": 0,
+   "narration": true,
+   "extras": false,
+   "gesture": "point",
+   "gesture_on": 2,
+   "prop": "basket_c"
+  },
+  {
+   "type": "ep148_reverse",
+   "loc": "lorong_pengambilan",
+   "w": 2.071,
+   "moods": [
+    "happy",
+    "proud",
+    "shock"
+   ],
+   "moods2": [
+    "happy",
+    "proud",
+    "happy"
+   ],
+   "mood_at": 0.5,
+   "focus": 2,
+   "other": 0,
+   "narration": true,
+   "extras": false,
+   "gesture": "cover_mouth",
+   "gesture_on": 2,
+   "prop": "basket_c"
+  },
+  {
+   "type": "ep148_salsa_cu",
+   "loc": "lorong_pengambilan",
+   "w": 1.299,
+   "moods": [
+    "happy",
+    "calm",
+    "happy"
+   ],
+   "moods2": [
+    "proud",
+    "calm",
+    "happy"
+   ],
+   "mood_at": 0.5,
+   "focus": 2,
+   "other": 0,
+   "narration": true,
+   "extras": false,
+   "gesture": "cover_mouth",
+   "gesture_on": 2,
+   "prop": "basket_c"
+  },
+  {
+   "type": "ep148_prop_ecu",
+   "loc": "lorong_pengambilan",
+   "w": 1.701,
+   "moods": [
+    "calm",
+    "calm",
+    "calm"
+   ],
+   "moods2": [
+    "calm",
+    "calm",
+    "calm"
+   ],
+   "mood_at": 0.5,
+   "focus": 0,
+   "other": 2,
+   "narration": true,
+   "extras": false,
+   "prop": "basket_c",
+   "variant": "c",
+   "zoom_punch": {
+    "at": 0.45,
+    "zoom": 1.4,
+    "mode": "rebound"
+   }
+  },
+  {
+   "type": "ep148_group",
+   "loc": "lorong_pengambilan",
+   "w": 1.449,
+   "moods": [
+    "happy",
+    "happy",
+    "happy"
+   ],
+   "moods2": [
+    "proud",
+    "proud",
+    "proud"
+   ],
+   "mood_at": 0.5,
+   "focus": 0,
+   "other": 2,
+   "narration": true,
+   "extras": false,
+   "gesture": "clap",
+   "gesture_on": 1,
+   "prop": "basket_c"
+  },
+  {
+   "type": "ep148_two2",
+   "loc": "lorong_pengambilan",
+   "w": 1.646,
+   "moods": [
+    "happy",
+    "calm",
+    "happy"
+   ],
+   "moods2": [
+    "calm",
+    "calm",
+    "happy"
+   ],
+   "mood_at": 0.5,
+   "focus": 2,
+   "other": 0,
+   "narration": true,
+   "extras": false,
+   "gesture": "pray_thanks",
+   "gesture_on": 2,
+   "prop": "basket_c"
+  },
+  {
+   "type": "ep148_group2",
+   "loc": "lorong_pengambilan",
+   "w": 1.464,
+   "moods": [
+    "happy",
+    "happy",
+    "happy"
+   ],
+   "moods2": [
+    "proud",
+    "proud",
+    "proud"
+   ],
+   "mood_at": 0.5,
+   "focus": 0,
+   "other": 2,
+   "narration": true,
+   "extras": false,
+   "gesture": "wave",
+   "gesture_on": 0,
+   "prop": "basket_c"
+  },
+  {
+   "type": "ep148_payoff",
+   "loc": "lorong_pengambilan",
+   "w": 2.6,
+   "moods": [
+    "happy",
+    "happy",
+    "happy"
+   ],
+   "moods2": [
+    "calm",
+    "calm",
+    "calm"
+   ],
+   "mood_at": 0.5,
+   "focus": 0,
+   "other": 2,
+   "narration": true,
+   "extras": false,
+   "prop": "basket_c"
+  },
+  {
+   "type": "ep148_exit",
+   "loc": "gang_pagi",
+   "w": 1.544,
+   "moods": [
+    "calm",
+    "calm",
+    "happy"
+   ],
+   "moods2": [
+    "calm",
+    "calm",
+    "calm"
+   ],
+   "mood_at": 0.5,
+   "focus": 2,
+   "other": 0,
+   "narration": true,
+   "extras": false,
+   "gesture": "carry",
+   "gesture_on": 2,
+   "prop": "basket_c"
+  },
+  {
+   "type": "ep148_closing",
+   "loc": "gang_pagi",
+   "w": 1.338,
+   "moods": [
+    "happy",
+    "happy",
+    "calm"
+   ],
+   "moods2": [
+    "happy",
+    "happy",
+    "calm"
+   ],
+   "mood_at": 0.5,
+   "focus": 0,
+   "other": 1,
+   "narration": true,
+   "extras": false,
+   "gesture": "wave",
+   "gesture_on": 0,
+   "prop": "basket_b"
+  }
+ ],
+ "fix": {},
+ "dur": 41.025,
+ "wordsData": [
+  {
+   "start": 0.0,
+   "end": 0.567,
+   "word": "Keranjang"
+  },
+  {
+   "start": 0.567,
+   "end": 0.992,
+   "word": "cucian"
+  },
+  {
+   "start": 0.992,
+   "end": 1.386,
+   "word": "terakhir"
+  },
+  {
+   "start": 1.386,
+   "end": 1.669,
+   "word": "ini"
+  },
+  {
+   "start": 1.669,
+   "end": 2.11,
+   "word": "malah"
+  },
+  {
+   "start": 2.11,
+   "end": 2.488,
+   "word": "sobek"
+  },
+  {
+   "start": 2.488,
+   "end": 2.661,
+   "word": "di"
+  },
+  {
+   "start": 2.661,
+   "end": 3.15,
+   "word": "pegangannya!"
+  },
+  {
+   "start": 3.26,
+   "end": 3.795,
+   "word": "Padahal"
+  },
+  {
+   "start": 3.906,
+   "end": 4.189,
+   "word": "seragam"
+  },
+  {
+   "start": 4.189,
+   "end": 4.425,
+   "word": "jaga"
+  },
+  {
+   "start": 4.425,
+   "end": 4.724,
+   "word": "perawat"
+  },
+  {
+   "start": 4.724,
+   "end": 4.976,
+   "word": "harus"
+  },
+  {
+   "start": 4.976,
+   "end": 5.37,
+   "word": "selesai"
+  },
+  {
+   "start": 5.37,
+   "end": 5.654,
+   "word": "sebelum"
+  },
+  {
+   "start": 5.654,
+   "end": 6.047,
+   "word": "subuh."
+  },
+  {
+   "start": 6.157,
+   "end": 6.488,
+   "word": "Wulan"
+  },
+  {
+   "start": 6.488,
+   "end": 6.74,
+   "word": "sudah"
+  },
+  {
+   "start": 6.74,
+   "end": 7.307,
+   "word": "kelelahan"
+  },
+  {
+   "start": 7.307,
+   "end": 7.638,
+   "word": "setelah"
+  },
+  {
+   "start": 7.638,
+   "end": 7.827,
+   "word": "shift"
+  },
+  {
+   "start": 7.827,
+   "end": 8.236,
+   "word": "panjang"
+  },
+  {
+   "start": 8.236,
+   "end": 8.457,
+   "word": "di"
+  },
+  {
+   "start": 8.457,
+   "end": 8.787,
+   "word": "laundry"
+  },
+  {
+   "start": 8.787,
+   "end": 9.197,
+   "word": "Palembang."
+  },
+  {
+   "start": 9.307,
+   "end": 9.685,
+   "word": "Baju"
+  },
+  {
+   "start": 9.685,
+   "end": 9.984,
+   "word": "bersih"
+  },
+  {
+   "start": 9.984,
+   "end": 10.299,
+   "word": "hampir"
+  },
+  {
+   "start": 10.299,
+   "end": 10.709,
+   "word": "tumpah"
+  },
+  {
+   "start": 10.709,
+   "end": 11.087,
+   "word": "menyentuh"
+  },
+  {
+   "start": 11.087,
+   "end": 11.449,
+   "word": "lantai"
+  },
+  {
+   "start": 11.449,
+   "end": 11.559,
+   "word": "yang"
+  },
+  {
+   "start": 11.559,
+   "end": 11.953,
+   "word": "basah."
+  },
+  {
+   "start": 12.063,
+   "end": 12.299,
+   "word": "Ia"
+  },
+  {
+   "start": 12.299,
+   "end": 12.614,
+   "word": "buru-buru"
+  },
+  {
+   "start": 12.614,
+   "end": 12.961,
+   "word": "menahan"
+  },
+  {
+   "start": 12.961,
+   "end": 13.307,
+   "word": "dasar"
+  },
+  {
+   "start": 13.307,
+   "end": 13.717,
+   "word": "keranjang"
+  },
+  {
+   "start": 13.717,
+   "end": 13.969,
+   "word": "dengan"
+  },
+  {
+   "start": 13.969,
+   "end": 14.252,
+   "word": "kedua"
+  },
+  {
+   "start": 14.252,
+   "end": 14.551,
+   "word": "lutut."
+  },
+  {
+   "start": 14.661,
+   "end": 15.165,
+   "word": "Tiba-tiba"
+  },
+  {
+   "start": 15.165,
+   "end": 15.543,
+   "word": "Pak"
+  },
+  {
+   "start": 15.543,
+   "end": 15.764,
+   "word": "Joni"
+  },
+  {
+   "start": 15.764,
+   "end": 16.157,
+   "word": "datang"
+  },
+  {
+   "start": 16.157,
+   "end": 16.457,
+   "word": "membawa"
+  },
+  {
+   "start": 16.457,
+   "end": 16.819,
+   "word": "keranjang"
+  },
+  {
+   "start": 16.819,
+   "end": 17.055,
+   "word": "biru"
+  },
+  {
+   "start": 17.055,
+   "end": 17.37,
+   "word": "cadangan."
+  },
+  {
+   "start": 17.48,
+   "end": 17.858,
+   "word": "Tanpa"
+  },
+  {
+   "start": 17.858,
+   "end": 18.079,
+   "word": "banyak"
+  },
+  {
+   "start": 18.079,
+   "end": 18.457,
+   "word": "bicara,"
+  },
+  {
+   "start": 18.567,
+   "end": 18.756,
+   "word": "mereka"
+  },
+  {
+   "start": 18.756,
+   "end": 19.323,
+   "word": "memindahkan"
+  },
+  {
+   "start": 19.323,
+   "end": 19.685,
+   "word": "lipatan"
+  },
+  {
+   "start": 19.685,
+   "end": 20.063,
+   "word": "satu"
+  },
+  {
+   "start": 20.063,
+   "end": 20.248,
+   "word": "per"
+  },
+  {
+   "start": 20.248,
+   "end": 20.504,
+   "word": "satu."
+  },
+  {
+   "start": 20.614,
+   "end": 20.882,
+   "word": "Aroma"
+  },
+  {
+   "start": 20.882,
+   "end": 21.181,
+   "word": "sabun"
+  },
+  {
+   "start": 21.181,
+   "end": 21.496,
+   "word": "hangat"
+  },
+  {
+   "start": 21.496,
+   "end": 21.921,
+   "word": "memenuhi"
+  },
+  {
+   "start": 21.921,
+   "end": 22.173,
+   "word": "ruang"
+  },
+  {
+   "start": 22.173,
+   "end": 22.441,
+   "word": "kecil"
+  },
+  {
+   "start": 22.441,
+   "end": 22.63,
+   "word": "itu."
+  },
+  {
+   "start": 22.74,
+   "end": 23.118,
+   "word": "Menjelang"
+  },
+  {
+   "start": 23.118,
+   "end": 23.496,
+   "word": "pagi,"
+  },
+  {
+   "start": 23.606,
+   "end": 23.811,
+   "word": "Salsa"
+  },
+  {
+   "start": 23.811,
+   "end": 24.22,
+   "word": "datang"
+  },
+  {
+   "start": 24.22,
+   "end": 24.362,
+   "word": "dengan"
+  },
+  {
+   "start": 24.362,
+   "end": 24.661,
+   "word": "wajah"
+  },
+  {
+   "start": 24.661,
+   "end": 24.945,
+   "word": "cemas"
+  },
+  {
+   "start": 24.945,
+   "end": 25.339,
+   "word": "mencari"
+  },
+  {
+   "start": 25.339,
+   "end": 25.858,
+   "word": "seragamnya."
+  },
+  {
+   "start": 25.969,
+   "end": 26.457,
+   "word": "Matanya"
+  },
+  {
+   "start": 26.457,
+   "end": 26.913,
+   "word": "berbinar"
+  },
+  {
+   "start": 26.913,
+   "end": 27.276,
+   "word": "melihat"
+  },
+  {
+   "start": 27.276,
+   "end": 27.638,
+   "word": "keranjang"
+  },
+  {
+   "start": 27.638,
+   "end": 27.984,
+   "word": "biru"
+  },
+  {
+   "start": 27.984,
+   "end": 28.299,
+   "word": "terikat"
+  },
+  {
+   "start": 28.299,
+   "end": 28.661,
+   "word": "rapi"
+  },
+  {
+   "start": 28.661,
+   "end": 28.913,
+   "word": "pita"
+  },
+  {
+   "start": 28.913,
+   "end": 29.228,
+   "word": "kecil."
+  },
+  {
+   "start": 29.339,
+   "end": 29.685,
+   "word": "Terselip"
+  },
+  {
+   "start": 29.685,
+   "end": 30.031,
+   "word": "catatan"
+  },
+  {
+   "start": 30.031,
+   "end": 30.378,
+   "word": "pendek"
+  },
+  {
+   "start": 30.378,
+   "end": 30.929,
+   "word": "bertuliskan"
+  },
+  {
+   "start": 31.039,
+   "end": 31.291,
+   "word": "semoga"
+  },
+  {
+   "start": 31.291,
+   "end": 31.701,
+   "word": "lancar"
+  },
+  {
+   "start": 31.701,
+   "end": 31.984,
+   "word": "jaga"
+  },
+  {
+   "start": 31.984,
+   "end": 32.142,
+   "word": "hari"
+  },
+  {
+   "start": 32.142,
+   "end": 32.378,
+   "word": "ini."
+  },
+  {
+   "start": 32.488,
+   "end": 32.85,
+   "word": "Kebaikan"
+  },
+  {
+   "start": 32.85,
+   "end": 33.244,
+   "word": "kecil"
+  },
+  {
+   "start": 33.244,
+   "end": 33.528,
+   "word": "sering"
+  },
+  {
+   "start": 33.528,
+   "end": 33.78,
+   "word": "menjadi"
+  },
+  {
+   "start": 33.78,
+   "end": 34.079,
+   "word": "tenaga"
+  },
+  {
+   "start": 34.079,
+   "end": 34.551,
+   "word": "terbesar"
+  },
+  {
+   "start": 34.551,
+   "end": 34.835,
+   "word": "bagi"
+  },
+  {
+   "start": 34.835,
+   "end": 35.118,
+   "word": "sesama"
+  },
+  {
+   "start": 35.118,
+   "end": 35.543,
+   "word": "pekerja."
+  },
+  {
+   "start": 38.143,
+   "end": 38.868,
+   "word": "Karena"
+  },
+  {
+   "start": 38.868,
+   "end": 39.356,
+   "word": "setiap"
+  },
+  {
+   "start": 39.356,
+   "end": 39.687,
+   "word": "pekerja"
+  },
+  {
+   "start": 39.687,
+   "end": 39.907,
+   "word": "punya"
+  },
+  {
+   "start": 39.907,
+   "end": 40.269,
+   "word": "cerita."
+  }
+ ]
+}
