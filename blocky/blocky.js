@@ -3192,7 +3192,7 @@ function shelf148(g, x, z, w = 2.6) {
   const g = locGroup('lantai_basah');
   floorTiles(g, '#6f87a0', '#5d748c', 7);
   backWall(g, '#93a9bf', '#2a9d8f');
-  board(g, -2.6, 5.3, -3.05, 3.4, .9, 'CUCI BERSIH', ['WANGI + RAPI'], '#0f766e', '#ffffff', '#ffd23f');
+  board(g, -1.9, 5.3, -3.05, 3.4, .9, 'CUCI BERSIH', ['WANGI + RAPI'], '#0f766e', '#ffffff', '#ffd23f');
   machineUnit(g, 3.85, -2.2, 5, 2.6); machineUnit(g, 1.95, -2.35, 6, 0);
   shelfUnit(g, -4.55, -2.0, 2.3);
   for (const [x, z, r] of [[-1.6, 1.55, 1.05], [1.9, 2.05, .8], [.1, .55, .62]]) {
@@ -3216,7 +3216,7 @@ function shelf148(g, x, z, w = 2.6) {
   const g = locGroup('area_setrika');
   floorTiles(g, '#a08b74', '#8d7a64', 7);
   backWall(g, '#b9c9d9', '#ff7a59');
-  board(g, 2.7, 5.35, -3.05, 3.5, .9, 'AREA SETRIKA', ['HATI-HATI PANAS'], '#b45309', '#ffffff', '#ffd23f');
+  board(g, 2.0, 5.35, -3.05, 3.5, .9, 'AREA SETRIKA', ['HATI-HATI PANAS'], '#b45309', '#ffffff', '#ffd23f');
   const win = rbox(g, -3.5, 3.55, -3.18, 2.5, 2.7, .1, '#355070', .05); win.material = glowMat('#355070');
   for (let i = 0; i < 6; i++) rbox(g, -4.55 + i * .42, 3.55, -3.1, .2, 2.7, .06, i % 2 ? '#5b8dd9' : '#4361ee', .03);
   sph(g, -4.15, 4.45, -3.05, .26, '#f5f3ce', 1, 1, .3);
@@ -3246,7 +3246,7 @@ function shelf148(g, x, z, w = 2.6) {
   const g = locGroup('meja_lipat');
   floorTiles(g, '#9a8468', '#87735a', 7);
   backWall(g, '#c3b299', '#0f766e');
-  board(g, -2.85, 5.45, -3.05, 3.3, .9, 'MEJA LIPAT', ['CEK SEBELUM AMBIL'], '#0f766e', '#ffffff', '#ffd23f');
+  board(g, -2.1, 5.45, -3.05, 3.3, .9, 'MEJA LIPAT', ['CEK SEBELUM AMBIL'], '#0f766e', '#ffffff', '#ffd23f');
   clockWall(g, 2.95, 4.65, -3.12, 5);
   rbox(g, 0, 1.0, -.85, 5.2, .18, 1.9, '#8a5a33', .06);
   rbox(g, 0, 1.12, -.85, 5.35, .07, 2.02, '#b07a45', .03);
@@ -3284,7 +3284,7 @@ function shelf148(g, x, z, w = 2.6) {
   const sun = sph(g, 4.55, 5.9, -4.0, .68, '#ffe9a8', 1, 1, .25); sun.material = glowMat('#ffe9a8');
   glowBall148(g, 4.55, 5.9, -3.95, 1.35, '#ffd98a', .3);
   rbox(g, -3.4, 3.1, -3.3, 5.6, 6.2, .3, '#e8dcc8', .08);
-  board(g, -3.4, 5.65, -3.05, 4.3, .95, 'SERAGAM RAPI', ['SIAP AMBIL PAGI'], '#0f766e', '#ffffff', '#ffd23f');
+  board(g, -2.55, 5.65, -3.05, 4.3, .95, 'SERAGAM RAPI', ['SIAP AMBIL PAGI'], '#0f766e', '#ffffff', '#ffd23f');
   for (const dx of [1.55, 3.55]) rbox(g, dx, 2.35, -3.25, .22, 4.7, .22, '#5b6b7a', .05);
   rbox(g, 2.55, 4.78, -3.25, 2.25, .24, .22, '#5b6b7a', .05);
   const glass = rbox(g, 2.55, 2.35, -3.32, 1.95, 4.55, .06, '#ffe9c9', .03);
@@ -3382,8 +3382,8 @@ function laundryBasket148(state) {
       foldStack148(inner, .42, .9, 0, ['#ffffff', '#ffffff', '#dbeafe'], .82);
     }
     if (state === 'c') { // pita krem + kartu catatan kecil
-      const bowL = sph(inner, -.16, 1.02, .66, .17, '#f4e3c1', 1.35, .62, .45); bowL.rotation.z = .5;
-      const bowR = sph(inner, .16, 1.02, .66, .17, '#f4e3c1', 1.35, .62, .45); bowR.rotation.z = -.5;
+      const bowL = sph(inner, -.16, 1.02, .66, .15, '#f7d774', 1.35, .62, .45); bowL.rotation.z = .5;
+      const bowR = sph(inner, .16, 1.02, .66, .15, '#f7d774', 1.35, .62, .45); bowR.rotation.z = -.5;
       sph(inner, 0, 1.02, .68, .1, '#e8cf9f');
       tube(inner, [0, .96, .66], [-.14, .68, .64], .04, mat('#f4e3c1', .85));
       tube(inner, [0, .96, .66], [.14, .68, .64], .04, mat('#f4e3c1', .85));
@@ -3415,7 +3415,7 @@ Object.assign(SHOTS, {
       showBasket148('basket_c', 0, .55, .55, 1.02, Math.sin(t * .6) * .04);
       cam(k, [.45, 2.55, 8.0], [0, 1.75, .3], [.18, 2.4, 7.2], [0, 1.7, .3]);
     } else {
-      showBasket148('basket_a', 0, .15, .6, 1.05, Math.sin(t * .6) * .04);
+      showBasket148('basket_a', -.18, .15, .6, 1.0, Math.sin(t * .6) * .04);
       cam(k, [.5, 2.7, 8.2], [0, 1.55, .3], [.2, 2.5, 7.3], [0, 1.5, .3]);
     }
   },
@@ -3434,7 +3434,7 @@ Object.assign(SHOTS, {
   ep148_reaction(t, k, lt, s) { // MCU cemas Wulan menunduk ke basket di lantai basah
     const W = cast[0]; only([W]); place(W, -.95, .3, .34); listen(W, t, 1);
     W.headG.rotation.x = .42; W.headG.rotation.y = .42; W.body.rotation.x = .16;
-    showBasket148('basket_a', .95, 0, .95, .92, -.08);
+    showBasket148('basket_a', .72, 0, .95, .9, -.08);
     cam(k, [-.15, 3.6, 8.6], [-.5, 2.45, 0], [-.5, 2.95, 7.4], [-.45, 2.3, 0]);
   },
   ep148_depth(t, k, lt, s) { // Wulan menopang dasar basket_a miring (condong, sol tetap lantai)
@@ -3447,7 +3447,7 @@ Object.assign(SHOTS, {
   ep148_track(t, k, lt, s) { // track Pak Joni masuk rak handuk membawa basket_b
     const W = cast[0], J = cast[1]; only([W, J]);
     const a = smooth(clamp(lt / 2.2));
-    place(J, lerp(2.5, .55, a), lerp(-.9, .3, a), lerp(-.72, -.4, a));
+    place(J, lerp(2.1, .15, a), lerp(-.9, .3, a), lerp(-.72, -.4, a));
     if (a < 1) walkPose(J, t, 2, 1); else listen(J, t, 2);
     J.headG.rotation.y = -.42;
     showBasket148('basket_b', J.root.position.x - .15, 1.02 + Math.abs(Math.sin(t * 8)) * .035,
@@ -3459,23 +3459,23 @@ Object.assign(SHOTS, {
   },
   ep148_prop_wide(t, k, lt, s) { // meja lipat: basket_a + basket_b berdampingan
     const W = cast[0], J = cast[1]; only([W, J]);
-    place(W, -2.55, -.15, .42); listen(W, t, 0); W.headG.rotation.x = .3; W.headG.rotation.y = .46;
-    place(J, 2.6, -.25, -.42); listen(J, t, 2); J.headG.rotation.x = .3; J.headG.rotation.y = -.46;
+    place(W, -2.2, -.15, .42); listen(W, t, 0); W.headG.rotation.x = .3; W.headG.rotation.y = .46;
+    place(J, 2.25, -.25, -.42); listen(J, t, 2); J.headG.rotation.x = .3; J.headG.rotation.y = -.46;
     showBasket148('basket_a', -1.05, 1.16, -.8, .88, .08);
     showBasket148('basket_b', 1.05, 1.16, -.8, .88, -.06);
-    cam(k, [-1.25, 3.5, 11.5], [0, 2.35, -.4], [.85, 3.25, 10.8], [.15, 2.3, -.4]);
+    cam(k, [-1.25, 3.5, 12.9], [0, 2.35, -.4], [.85, 3.25, 12.1], [.15, 2.3, -.4]);
   },
   ep148_two(t, k, lt, s) { // berdua memindahkan lipatan di meja lipat
     const W = cast[0], J = cast[1]; only([W, J]);
-    place(W, -1.95, .1, .46); listen(W, t, 0); W.headG.rotation.x = .32; W.headG.rotation.y = .46;
-    place(J, 1.95, 0, -.46); listen(J, t, 2); J.headG.rotation.x = .3; J.headG.rotation.y = -.46;
+    place(W, -1.7, .1, .46); listen(W, t, 0); W.headG.rotation.x = .32; W.headG.rotation.y = .46;
+    place(J, 1.7, 0, -.46); listen(J, t, 2); J.headG.rotation.x = .3; J.headG.rotation.y = -.46;
     showBasket148('basket_b', 0, 1.16, -.75, .95, .02);
     showBasket148('basket_a', -2.95, 0, .75, .8, .16);
-    cam(k, [.75, 3.55, 11.2], [0, 2.4, -.35], [.2, 3.32, 10.1], [0, 2.36, -.35]);
+    cam(k, [.75, 3.55, 12.4], [0, 2.4, -.35], [.2, 3.32, 11.3], [0, 2.36, -.35]);
   },
   ep148_ots(t, k, lt, s) { // OTS bahu Wulan ke Pak Joni tersenyum, lampu menguning
     const W = cast[0], J = cast[1]; only([W, J]);
-    place(W, -1.32, 2.45, Math.PI - .3); listen(W, t, 0); W.headG.rotation.y = -.18;
+    place(W, -1.58, 2.45, Math.PI - .3); listen(W, t, 0); W.headG.rotation.y = -.18;
     place(J, .95, -.3, -.36); listen(J, t, 2); J.headG.rotation.y = -.42;
     showBasket148('basket_b', 2.5, 0, -.85, .82, -.14);
     cam(k, [-1.05, 3.5, 9.7], [.4, 2.5, 0], [-.55, 3.3, 8.5], [.4, 2.45, 0]);
@@ -3494,7 +3494,7 @@ Object.assign(SHOTS, {
     S.headG.rotation.y = -.4;
     place(W, -2.3, -.45, .48); listen(W, t, 0); W.headG.rotation.y = .5;
     showBasket148('basket_c', -1.15, 1.38, -1.15, .82, .08);
-    cam(k, [-1.15, 3.45, 11.6], [.1, 2.4, -.5], [.75, 3.22, 10.9], [.3, 2.36, -.5]);
+    cam(k, [-1.15, 3.45, 12.8], [.1, 2.4, -.5], [.75, 3.22, 12.0], [.3, 2.36, -.5]);
   },
   ep148_depth2(t, k, lt, s) { // Salsa mendekat ke meja penyerahan
     const W = cast[0], S = cast[2]; only([W, S]);
@@ -3509,8 +3509,8 @@ Object.assign(SHOTS, {
   ep148_reverse(t, k, lt, s) { // reverse reveal: wajah Salsa cerah menatap basket_c
     const W = cast[0], J = cast[1], S = cast[2]; only([W, J, S]);
     place(S, 1.55, -.15, -.42); listen(S, t, 4); S.headG.rotation.y = -.46; S.headG.rotation.x = .2;
-    place(W, -2.15, -.4, .46); listen(W, t, 0); W.headG.rotation.y = .48;
-    place(J, -3.05, .35, .3); listen(J, t, 2); J.headG.rotation.y = .4;
+    place(W, -1.9, -.4, .46); listen(W, t, 0); W.headG.rotation.y = .48;
+    place(J, -3.25, -.95, .3); listen(J, t, 2); J.headG.rotation.y = .4;
     showBasket148('basket_c', .15, 1.38, -1.0, .92, .04);
     cam(k, [.35, 3.0, 8.8], [.2, 2.5, -.3], [.1, 3.3, 11.7], [.05, 2.42, -.45]);
   },
@@ -3519,7 +3519,7 @@ Object.assign(SHOTS, {
     place(W, -2.1, .1, .32); listen(W, t, 0); W.headG.rotation.y = .36;
     place(J, -.15, -.5, .05); listen(J, t, 2);
     place(S, 1.95, .05, -.32); listen(S, t, 4); S.headG.rotation.y = -.36;
-    showBasket148('basket_c', .95, 1.38, -1.25, .8, -.06);
+    showBasket148('basket_c', .3, 1.38, -1.25, .8, -.06);
     cam(k, [-.9, 3.42, 11.5], [-.15, 2.45, -.35], [.75, 3.2, 10.7], [.2, 2.42, -.35]);
   },
   ep148_two2(t, k, lt, s) { // Salsa memeluk basket_c, menangkup tangan ke Wulan
@@ -3542,15 +3542,15 @@ Object.assign(SHOTS, {
     const a = smooth(clamp(lt / 2.4));
     place(S, lerp(-.5, .65, a), lerp(1.15, -.75, a), Math.PI + .12);
     if (a < 1) walkPose(S, t, 4, 1); else idle(S, t, 4);
-    showBasket148('basket_c', S.root.position.x + .1, 1.0 + Math.abs(Math.sin(t * 8)) * .035,
-      S.root.position.z - .95, .88, Math.PI);
+    showBasket148('basket_c', S.root.position.x + 1.12, .98 + Math.abs(Math.sin(t * 8)) * .035,
+      S.root.position.z - .25, .88, .35);
     cam(k, [-.3, 3.3, 11.5], [0, 2.45, -.4], [.25, 3.05, 10.3], [.1, 2.42, -.6]);
   },
   ep148_closing(t, k, lt, s) { // hold penutup teras laundry pagi, Wulan+Joni melambai
     const W = cast[0], J = cast[1]; only([W, J]);
     place(W, -1.55, .1, .28); listen(W, t, 0); W.headG.rotation.y = .32;
     place(J, .75, -.3, -.14); listen(J, t, 2); J.headG.rotation.y = -.28;
-    showBasket148('basket_b', 2.45, 0, -.55, .82, -.12);
+    showBasket148('basket_b', 2.15, 0, -.55, .82, -.12);
     cam(k, [0, 3.2, 10.9], [0, 2.5, -.4], [.3, 4.5, 15.3], [0, 2.6, -.7]);
   },
 });
@@ -3583,7 +3583,7 @@ Object.assign(SHOTS, {
   ep148_salsa_cu(t, k, lt, s) { // CU Salsa berbinar menatap basket_c
     const S = cast[2]; only([S]); place(S, -.7, .3, .28); listen(S, t, 4);
     S.headG.rotation.y = .4; S.headG.rotation.x = .18;
-    showBasket148('basket_c', 1.0, 1.38, -.85, .8, -.08);
+    showBasket148('basket_c', .78, 1.38, -.85, .78, -.08);
     cam(k, [-.1, 3.25, 8.1], [-.5, 2.66, 0], [-.48, 3.05, 6.9], [-.5, 2.62, 0]);
   },
   ep148_group2(t, k, lt, s) { // bertiga hangat sisi lain lorong (arc berlawanan)
