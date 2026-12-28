@@ -3195,7 +3195,7 @@ function schoolBldg151(g){
   const g=locGroup('halaman_upacara');
   floorTiles(g,'#b7c9b8','#a3b8a6',7); sky151(g,'#bfe3f2',-4.6,6.6,'#ffe9a8');
   schoolBldg151(g);
-  boardPost151(g,0,6.15,-2.9,5.4,.95,'SD HARAPAN DENPASAR',['SELAMAT PAGI'],'#14532d');
+  boardPost151(g,.45,6.15,-2.9,4.9,.95,'SD HARAPAN DENPASAR',['SELAMAT PAGI'],'#14532d');
   cyl(g,-2.9,3.1,-1.2,.07,6.2,'#9fb3c4');
   const flag=rbox(g,-2.25,5.75,-1.2,1.25,.42,.05,'#d90429',.02);
   const flag2=rbox(g,-2.25,5.33,-1.2,1.25,.42,.05,'#ffffff',.02);
@@ -3307,7 +3307,7 @@ function lunchbox151(state){
     const tiers=['#f4ead5','#dbeafe','#f4ead5'];
     for(let i=0;i<3;i++){
       const y=.34+i*.56;
-      const tier=cyl(g,0,y,0,.68,.52,tiers[i]); tier.material=metal(tiers[i]);
+      const tier=cyl(g,0,y,0,.68,.52,tiers[i]); tier.material=mat(tiers[i],.32);
       const rim=new THREE.Mesh(new THREE.TorusGeometry(.68,.055,10,36),STEEL);
       rim.position.set(0,y+.27,0); rim.rotation.x=Math.PI/2; g.add(rim);
       const band=cyl(g,0,y-.08,0,.695,.13,i===1?'#4361ee':'#74ccec');
@@ -3319,13 +3319,13 @@ function lunchbox151(state){
     handle.position.y=1.98; handle.castShadow=true; g.add(handle);
     for(const sx of [-1,1]) tube(g,[sx*.68,.12,.28],[sx*.68,1.95,.28],.035,STEEL);
     if(state==='a'){ // tertutup rapat, pelat nama KOSONG
-      const lid=cyl(g,0,1.82,0,.7,.16,'#c7d2dc'); lid.material=STEEL;
+      const lid=cyl(g,0,1.82,0,.7,.16,'#eef3f6'); lid.material=mat('#eef3f6',.3);
       sph(g,0,1.95,0,.13,'#4361ee');
       rbox(g,0,1.18,.7,.72,.34,.05,'#ffffff',.03); // pelat tanpa nama
       box(g,0,1.18,.735,.5,.045,.02,'#c7d2dc');
     }
     if(state==='b'){ // tingkat atas terbuka: lauk hangat + uap + buku latihan
-      const lid=cyl(g,.88,1.62,.18,.68,.14,'#c7d2dc'); lid.material=STEEL; lid.rotation.z=.5;
+      const lid=cyl(g,.88,1.62,.18,.68,.14,'#eef3f6'); lid.material=mat('#eef3f6',.3); lid.rotation.z=.5;
       cyl(g,0,1.78,0,.6,.1,'#fff8e7'); // nasi
       sph(g,-.28,1.88,.12,.24,'#e76f51',1,.65,1); sph(g,.3,1.88,-.08,.22,'#25c05e',1,.65,1);
       sph(g,.02,1.94,.3,.17,'#ffd23f',1,.6,1); sph(g,-.05,1.86,-.34,.15,'#d90429',1,.6,1);
@@ -3339,7 +3339,7 @@ function lunchbox151(state){
       board(g,-1.18,.95,.63,.62,.34,'LATIHAN',[],'#1d3557','#ffffff','#ffd23f');
     }
     if(state==='c'){ // bersih mengilap, pita hijau, siap dibagikan ulang
-      const lid=cyl(g,0,1.82,0,.7,.16,'#eef3f6'); lid.material=STEEL;
+      const lid=cyl(g,0,1.82,0,.7,.16,'#ffffff'); lid.material=mat('#ffffff',.28);
       sph(g,0,1.95,0,.13,'#25c05e');
       const glow=sph(g,0,1.05,-.32,1.35,'#ffd98a',1,1,.25);
       glow.material=new THREE.MeshBasicMaterial({color:'#ffd98a',transparent:true,opacity:.17});
@@ -3372,13 +3372,13 @@ function showLB151(name,x,y,z,mul=1,ry=.08){return showStoryProp(name,x,y,z,mul,
 Object.assign(SHOTS,{
   ep151_bird(t,k,lt,s){ // BIRD satu-satunya: drone-dive halaman -> meja piket (gsap power3)
     const Kd=cast[0]; only([Kd]); place(Kd,-1.55,-.15,.5); listen(Kd,t,0); Kd.headG.rotation.y=.5;
-    showLB151('lunchbox_a',.75,1.18,-1.1,.82,.1);
+    showLB151('lunchbox_a',.5,1.18,-1.05,.95,.1);
     const e=GSAP151[Math.min(10,Math.floor(k*11))];
-    camera.position.set(lerp(-1.5,.4,e),lerp(12.2,6.4,e),lerp(7.2,11.2,e));
+    camera.position.set(lerp(-1.5,.3,e),lerp(12.2,5.7,e),lerp(7.2,10.4,e));
     camera.lookAt(lerp(0,.2,e),lerp(.6,2.1,e),-.6);
   },
   ep151_prop_ecu(t,k,lt,s){ only([]);
-    showLB151(s.prop||'lunchbox_a',0,.55,.55,.98,Math.sin(t*.7)*.05);
+    showLB151(s.prop||'lunchbox_a',0,.82,.55,.95,Math.sin(t*.7)*.05);
     cam(k,[.55,3.15,8.2],[0,2.25,.2],[.2,2.95,7.2],[0,2.2,.2]);
   },
   ep151_reaction(t,k,lt,s){ const Kd=cast[0]; only([Kd]); place(Kd,-.85,.3,.34); listen(Kd,t,0);
@@ -3402,7 +3402,7 @@ Object.assign(SHOTS,{
     place(Kd,lerp(-2.4,-.5,a),lerp(.65,.35,a),lerp(.72,.4,a));
     if(a<1) walkPose(Kd,t,0,.95); else listen(Kd,t,0);
     Kd.headG.rotation.y=.48;
-    bookProp151.visible=true; bookProp151.position.set(Kd.root.position.x+.55,1.15,Kd.root.position.z+.62);
+    bookProp151.visible=true; bookProp151.scale.setScalar(.72); bookProp151.position.set(Kd.root.position.x+.82,.95,Kd.root.position.z+.55);
     bookProp151.rotation.y=.3;
     cam(k,[lerp(-2.4,-.6,a),3.3,10.8],[lerp(-2.0,-.2,a),2.4,0],
       [lerp(-1.7,.15,a),3.05,10.0],[lerp(-1.3,.5,a),2.36,0]);
@@ -3416,7 +3416,7 @@ Object.assign(SHOTS,{
     const a=smooth(clamp(lt/2.1));
     place(Kd,lerp(-.4,.75,a),lerp(-1.7,.15,a),lerp(.15,.42,a));
     if(a<1) walkPose(Kd,t,0,.9); else listen(Kd,t,0);
-    Kd.headG.rotation.y=.44; showLB151('lunchbox_b',-1.55,1.18,-1.15,.8,.12);
+    Kd.headG.rotation.y=.44; showLB151('lunchbox_b',-1.55,1.18,-.72,.8,.12);
     cam(k,[.5,3.35,11.4],[0,2.4,-.6],[.05,3.08,10.0],[-.15,2.36,-.3]);
   },
   ep151_prop_wide(t,k,lt,s){ const Kd=cast[0]; only([Kd]); place(Kd,1.95,-.1,-.42); listen(Kd,t,0);
@@ -3469,11 +3469,11 @@ Object.assign(SHOTS,{
   ep151_fg_circle(t,k,lt,s){ const Kd=cast[0]; only([Kd]); place(Kd,2.15,-.5,-.5); listen(Kd,t,0);
     Kd.headG.rotation.y=-.52;
     // circle-match: tutup bundar besar foreground -> jam bundar tata usaha
-    showLB151('lunchbox_b',-.85,.35,1.65,1.05,.1);
+    showLB151('lunchbox_b',-.7,.62,1.55,1.0,.1);
     cam(k,[-.4,3.0,10.4],[-.3,2.5,0],[.15,3.35,11.6],[0,2.75,-.6]);
   },
   ep151_prop_c(t,k,lt,s){ only([]);
-    showLB151('lunchbox_c',0,.55,.55,.98,Math.sin(t*.7)*.05);
+    showLB151('lunchbox_c',0,.82,.55,.95,Math.sin(t*.7)*.05);
     cam(k,[-.55,3.2,8.3],[0,2.3,.2],[-.2,3.0,7.3],[0,2.25,.2]);
   },
   ep151_group(t,k,lt,s){ const Kd=cast[0],Ay=cast[1],Ny=cast[2]; only([Kd,Ay,Ny]);
@@ -3509,8 +3509,8 @@ Object.assign(SHOTS,{
     cam(k,[0,3.3,11.7],[0,2.48,-.4],[.2,3.05,10.5],[0,2.45,-.6]);
   },
   ep151_closing(t,k,lt,s){ const Kd=cast[0],Ay=cast[1],Ny=cast[2]; only([Kd,Ay,Ny]);
-    place(Kd,-1.9,.1,.28); listen(Kd,t,0); Kd.headG.rotation.y=.32;
-    place(Ay,0,-.4,.04); listen(Ay,t,2);
+    place(Kd,-2.15,.1,.28); listen(Kd,t,0); Kd.headG.rotation.y=.32;
+    place(Ay,.2,-.4,.04); listen(Ay,t,2);
     place(Ny,1.95,0,-.28); listen(Ny,t,4); Ny.headG.rotation.y=-.32;
     showLB151('lunchbox_c',2.6,1.18,-1.25,.66,-.12);
     cam(k,[0,3.2,10.9],[0,2.52,-.4],[.3,4.55,15.4],[0,2.62,-.7]);
