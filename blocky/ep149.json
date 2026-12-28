@@ -138,7 +138,7 @@
    "prop": "wrench_a"
   },
   {
-   "type": "reverse_shot",
+   "type": "high_angle",
    "loc": "meja_roda",
    "w": 1.375,
    "moods": [
@@ -152,13 +152,12 @@
     "worried"
    ],
    "mood_at": 0.5,
-   "focus": 2,
-   "other": 0,
+   "focus": 0,
+   "other": 2,
    "extras": false,
    "gesture": "wipe_sweat",
    "gesture_on": 0,
-   "narration": true,
-   "prop": "wrench_a"
+   "narration": true
   },
   {
    "type": "reaction_cu",
@@ -309,7 +308,7 @@
    ],
    "mood_at": 0.5,
    "focus": 1,
-   "other": 2,
+   "other": 0,
    "extras": false,
    "gesture": "point",
    "gesture_on": 1,
@@ -471,7 +470,7 @@
    "narration": true
   },
   {
-   "type": "reverse_shot",
+   "type": "foreground_prop",
    "loc": "meja_roda",
    "w": 1.23,
    "moods": [
@@ -485,8 +484,8 @@
     "happy"
    ],
    "mood_at": 0.5,
-   "focus": 0,
-   "other": 2,
+   "focus": 2,
+   "other": 1,
    "extras": false,
    "gesture": "thumbs_up",
    "gesture_on": 2,

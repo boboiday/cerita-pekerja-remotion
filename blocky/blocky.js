@@ -2890,7 +2890,7 @@ function cakeBox149(g, x, y, z) {
   const g = locGroup('area_bongkar');
   floorTiles(g, '#d8c8ae', '#c9b696', 7);
   backWall(g, '#f4e3c2', '#d95f06');
-  board(g, 0, 5.35, -3.12, 5.2, .95, 'BENGKEL MULIA', ['MALANG'], '#263238', '#ffffff', '#ffd23f');
+  board(g, 0, 5.35, -3.12, 5.2, .95, 'BENGKEL MULIA', [], '#263238', '#ffffff', '#ffd23f');
   for (let i = 0; i < 5; i++) rbox(g, -4.6, 1.1 + i * .62, -3.18, 2.4, .5, .1, i % 2 ? '#9fb3c4' : '#b8c7d4', .03); // pintu gulung
   motorbike(g, 3.1, -2.0, -.25, '#4361ee'); motorbike(g, -3.2, -2.2, .2, '#d90429');
   cone149(g, -4.7, .5); cone149(g, 4.8, .3); tireStack149(g, 4.6, -1.4, 3);
@@ -3314,8 +3314,8 @@ Object.assign(SHOTS, {
   ws_bird(t, k, lt, s, A, B) { // BIRD pembuka saja: turun ke area bongkar
     only(cast);
     place(cast[0], -1.35, .35, .3); talk(cast[0], t, 0, 1);
-    place(cast[2], .85, -.3, -.18); listen(cast[2], t, 4); cast[2].headG.rotation.y = -.35;
-    place(cast[1], 2.35, -.75, -.42); listen(cast[1], t, 2); cast[1].headG.rotation.y = -.4;
+    place(cast[2], .7, -.3, -.18); listen(cast[2], t, 4); cast[2].headG.rotation.y = -.35;
+    place(cast[1], 1.95, -.75, -.42); listen(cast[1], t, 2); cast[1].headG.rotation.y = -.4;
     showStoryProp('wrench_a', -.1, 0, 1.55, .72, .15);
     cam(k, [0, 13.2, 5.4], [0, .6, -.9], [.25, 7.6, 10.8], [0, 1.9, -.2]);
   },
