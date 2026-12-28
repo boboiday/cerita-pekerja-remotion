@@ -831,7 +831,7 @@ function makeCharacter(raw, idx) {
   }
   if (o.accessory2 === 'tie') { // EP151 Pak Nyoman: dasi cokelat muda
     rbox(headG, 0, -.62, .5, .17, .72, .07, o.tie || '#c98a4b', .04);
-    sph(headG, 0, -.28, .52, .09, o.tie || '#c98a4b');
+    rbox(headG, 0, -.28, .52, .18, .18, .07, o.tie || '#c98a4b', .05);
   }
   if (o.boss) root.scale.setScalar(1.05);
   if (o.height) root.scale.multiplyScalar(o.height);
