@@ -3205,7 +3205,7 @@ function sky150(g, sky, sunX = 4.2, sunY = 5.6) {
   const g = locGroup('selasar_basah');
   floorTiles(g, '#8d99a3', '#79868f', 7);
   sky150(g, '#a8c8e8', -4.4, 5.9);
-  boardPost150(g, 0, 5.55, -3.15, 4.4, .95, 'PASAR PETISAH', ['MEDAN PAGI'], '#7f1d1d');
+  boardPost150(g, 0, 5.55, -3.15, 4.4, .95, 'PASAR PETISAH', [], '#7f1d1d');
   tent150(g, -4.3, -2.2, '#e63946', .95); tent150(g, 4.4, -2.3, '#ffb703', .95);
   tent150(g, .1, -3.1, '#2a9d8f', .8);
   crateBox150(g, -3.6, 0, .4, '#e63946', .2); crateBox150(g, -3.5, .92, .35, '#ffb703', -.12);
@@ -3214,8 +3214,8 @@ function sky150(g, sky, sunX = 4.2, sunY = 5.6) {
   shards150(g, .9, 1.35, 10);
   const bk = new THREE.Mesh(new THREE.CylinderGeometry(.5, .39, .78, 20, 1, true),
     new THREE.MeshStandardMaterial({ color: '#4361ee', roughness: .85, side: THREE.DoubleSide }));
-  bk.position.set(-2.4, .4, 1.5); bk.castShadow = true; g.add(bk);
-  cyl(g, -2.4, .72, 1.5, .42, .08, '#74ccec');
+  bk.position.set(-4.6, .4, 1.6); bk.castShadow = true; g.add(bk);
+  cyl(g, -4.6, .72, 1.6, .42, .08, '#74ccec');
   vegBasket150(g, 2.9, 1.35, '#2a9d8f');
   hangLamp(g, -2.2, 4.1, -1.2, .5); hangLamp(g, 2.4, 4.25, -1.3, 2.1);
 }
@@ -3223,7 +3223,7 @@ function sky150(g, sky, sunX = 4.2, sunY = 5.6) {
   const g = locGroup('kios_minuman');
   floorTiles(g, '#c9a87c', '#b89468', 7);
   backWall(g, '#f2d5a0', '#e63946');
-  board(g, 0, 5.5, -3.05, 4.0, .9, 'KIOS MINUMAN', ['DINGIN SEGAR'], '#7f1d1d', '#ffffff', '#ffd23f');
+  board(g, 0, 5.5, -3.05, 4.0, .9, 'KIOS MINUMAN', [], '#7f1d1d', '#ffffff', '#ffd23f');
   for (const sx of [-3.9, 3.9]) {
     for (const s of [-1, 1]) rbox(g, sx + s * 1.1, 1.8, -2.6, .15, 3.6, .65, '#5b3a29', .05);
     [0.35, 1.5, 2.65].forEach((y, r) => {
@@ -3245,7 +3245,7 @@ function sky150(g, sky, sunX = 4.2, sunY = 5.6) {
   const g = locGroup('gudang_krat');
   floorTiles(g, '#9a8a74', '#87765f', 7);
   backWall(g, '#d9c39a', '#ffb703');
-  board(g, 0, 5.5, -3.05, 4.0, .9, 'GUDANG KRAT', ['STOK BOTOL'], '#7c4a12', '#ffffff', '#ffd23f');
+  board(g, 0, 5.5, -3.05, 4.0, .9, 'GUDANG KRAT', [], '#7c4a12', '#ffffff', '#ffd23f');
   for (let i = 0; i < 3; i++) {
     crateBox150(g, -4.2, i * .92, -2.2, i % 2 ? '#ffb703' : '#e63946', .05 * i);
     crateBox150(g, 4.2, i * .92, -2.2, i % 2 ? '#e63946' : '#ffb703', -.05 * i);
@@ -3263,8 +3263,8 @@ function sky150(g, sky, sunX = 4.2, sunY = 5.6) {
   const g = locGroup('meja_kas');
   floorTiles(g, '#b8a284', '#a38d6d', 7);
   backWall(g, '#f4e3c0', '#2a9d8f');
-  board(g, 0, 5.5, -3.05, 3.6, .9, 'MEJA KAS', ['CATAT STOK'], '#0f766e', '#ffffff', '#ffd23f');
-  board(g, -3.6, 3.9, -3.1, 2.5, 1.15, 'BAYAR SORE', ['CEK DULU'], '#7f1d1d', '#ffffff', '#ffd23f');
+  board(g, 0, 5.5, -3.05, 3.6, .9, 'MEJA KAS', [], '#0f766e', '#ffffff', '#ffd23f');
+  board(g, -3.6, 3.9, -3.1, 2.5, 1.15, 'BAYAR SORE', [], '#7f1d1d', '#ffffff', '#ffd23f');
   clockWall(g, 3.7, 4.15, -3.1, 7);
   rbox(g, 0, 1.02, -.95, 4.6, .18, 1.55, '#8a5a33', .06);
   for (const dx of [-2.05, 2.05]) rbox(g, dx, .48, -.95, .24, .96, 1.3, '#5b3a29', .05);
@@ -3281,7 +3281,7 @@ function sky150(g, sky, sunX = 4.2, sunY = 5.6) {
   const g = locGroup('lorong_sayur');
   floorTiles(g, '#a3b18a', '#8fa876', 7);
   sky150(g, '#bfe3f2', 4.6, 6.0);
-  boardPost150(g, 0, 5.55, -3.15, 4.0, .95, 'LORONG SAYUR', ['PASAR PAGI'], '#0f766e');
+  boardPost150(g, 0, 5.55, -3.15, 4.0, .95, 'LORONG SAYUR', [], '#0f766e');
   tent150(g, -4.4, -2.1, '#2a9d8f', .95); tent150(g, 4.5, -2.2, '#e63946', .95);
   vegBasket150(g, -3.7, .5, '#4361ee'); vegBasket150(g, -2.7, 1.15, '#e63946');
   vegBasket150(g, 3.8, .45, '#ffb703'); vegBasket150(g, 2.85, 1.2, '#2a9d8f');
@@ -3297,7 +3297,7 @@ function sky150(g, sky, sunX = 4.2, sunY = 5.6) {
   const g = locGroup('parkir_muat');
   floorTiles(g, '#8d99a3', '#7a868f', 7);
   sky150(g, '#f7c98b', -4.6, 5.7);
-  boardPost150(g, 0, 5.55, -3.15, 4.0, .95, 'PARKIR MUAT', ['BONGKAR KRAT'], '#173f67');
+  boardPost150(g, 0, 5.55, -3.15, 4.0, .95, 'PARKIR MUAT', [], '#173f67');
   for (const [x, h, c] of [[-4.9, 3.4, '#d9a05b'], [-2.6, 2.7, '#c97b4a'], [2.7, 3.1, '#e0b878'], [5.0, 2.6, '#c97b4a']]) {
     rbox(g, x, h / 2, -3.55, 2.0, h, .8, c, .06);
     const roof = new THREE.Mesh(new THREE.ConeGeometry(1.55, .8, 4), mat('#7f1d1d', .65));
@@ -3314,7 +3314,7 @@ function sky150(g, sky, sunX = 4.2, sunY = 5.6) {
   const g = locGroup('timbang_cek');
   floorTiles(g, '#c2b299', '#ab9a7f', 7);
   backWall(g, '#f7e8c8', '#e63946');
-  board(g, 0, 5.5, -3.05, 4.0, .9, 'TIMBANG & CEK', ['PILAH BOTOL'], '#7c4a12', '#ffffff', '#ffd23f');
+  board(g, 0, 5.5, -3.05, 4.0, .9, 'TIMBANG & CEK', [], '#7c4a12', '#ffffff', '#ffd23f');
   rbox(g, 0, .07, .55, 4.6, .14, 2.6, '#263238', .04); // bantalan karet tebal
   rbox(g, 0, .16, .55, 4.3, .05, 2.3, '#3d4a57', .02);
   cardboard150(g, -3.6, 0, .6, .2); cardboard150(g, 3.65, 0, .55, -.18);
@@ -3333,7 +3333,7 @@ function sky150(g, sky, sunX = 4.2, sunY = 5.6) {
     sph(g, sx, 4.78, -2.85, .3, '#ffd23f');
   }
   rbox(g, 0, 4.45, -2.85, 5.7, .5, .45, '#6b4423', .06);
-  board(g, 0, 5.45, -2.8, 3.4, .9, 'MEDAN', ['PASAR PETISAH'], '#7f1d1d', '#ffffff', '#ffd23f');
+  board(g, 0, 5.45, -2.8, 3.4, .9, 'MEDAN', [], '#7f1d1d', '#ffffff', '#ffd23f');
   tent150(g, -4.9, -1.9, '#e63946', .85); tent150(g, 5.0, -1.9, '#ffb703', .85);
   crateBox150(g, -4.2, 0, .6, '#e63946', .2); crateBox150(g, 4.3, 0, .55, '#ffb703', -.2);
   vegBasket150(g, -3.2, 1.3, '#2a9d8f'); vegBasket150(g, 3.3, 1.25, '#4361ee');
@@ -3377,7 +3377,7 @@ function crate150(state) {
     }
     const tag = state === 'a' ? 'PECAH!' : state === 'b' ? 'CEK ULANG' : 'AMAN RAPI';
     const tagBg = state === 'a' ? '#d90429' : state === 'b' ? '#b45309' : '#0f766e';
-    board(g, 0, state === 'a' ? .32 : .48, .78, 1.5, .48, tag, [], tagBg, '#ffffff', '#ffd23f');
+    board(g, 0, state === 'a' ? .3 : .44, .72, 1.28, .42, tag, [], tagBg, '#ffffff', '#ffd23f');
   });
 }
 const crateA150 = crate150('a'), crateB150 = crate150('b'), crateC150 = crate150('c');
@@ -3421,8 +3421,8 @@ drawPhoneScreen = function (lt) {
   if (k > 0) {
     c.save(); c.translate(0, (1 - k) * 26); c.globalAlpha = k;
     bubble(118, 300, 278, 84, '#d9fdd3');
-    c.fillStyle = '#17202a'; c.textAlign = 'left'; c.font = '700 28px Arial';
-    c.fillText('Sebentar dicek ulang', 138, 336);
+    c.fillStyle = '#17202a'; c.textAlign = 'left'; c.font = '700 24px Arial';
+    c.fillText('Sebentar dicek ulang', 132, 336);
     c.fillStyle = '#53bdeb'; c.font = '900 23px Arial'; c.textAlign = 'right';
     c.fillText('✓✓', 382, 368);
     c.restore();
@@ -3446,7 +3446,7 @@ Object.assign(SHOTS, {
   ep150_prop_ecu(t, k, lt, s) { // insert ECU krat (a miring / c rapi)
     only([]);
     showCrate150(s.prop || 'crate_a', 0, 0, .65, 1.05, Math.sin(t * .7) * .05);
-    cam(k, [.5, 3.1, 8.2], [0, 1.35, .3], [.18, 2.85, 7.2], [0, 1.3, .3]);
+    cam(k, [.55, 3.7, 9.4], [0, 1.3, .3], [.2, 3.35, 8.4], [0, 1.28, .3]);
   },
   ep150_fg_prop(t, k, lt, s) { // krat besar foreground, Poltak cemas belakang
     const P = cast[0]; only([P]); place(P, 1.55, -.4, -.42); listen(P, t, 0);
@@ -3480,10 +3480,10 @@ Object.assign(SHOTS, {
   },
   ep150_ots_phone(t, k, lt, s) { // OTS bahu Poltak di meja kas ambil HP (hidden-cut tepi krat fg)
     const P = cast[0]; only([P]);
-    place(P, -1.28, 2.35, Math.PI - .32); listen(P, t, 0);
+    place(P, -1.02, 2.35, Math.PI - .32); listen(P, t, 0);
     P.headG.rotation.y = -.2; P.headG.rotation.x = .3;
     showCrate150('crate_a', 2.55, 0, 1.9, .95, -.3);
-    cam(k, [-1.05, 3.55, 9.8], [.35, 2.35, 0], [-.55, 3.3, 8.5], [.35, 2.3, 0]);
+    cam(k, [-.7, 3.55, 9.8], [.35, 2.35, 0], [-.3, 3.3, 8.5], [.35, 2.3, 0]);
   },
   ep150_phone(t, k, lt, s) { // insert HP beranimasi pesan Gilang
     only([]);
@@ -3503,8 +3503,8 @@ Object.assign(SHOTS, {
     L.headG.rotation.y = .42;
     place(P, 1.75, -.35, -.45); listen(P, t, 0); P.headG.rotation.y = -.5;
     showCrate150('crate_a', .55, 0, .85, .9, .1);
-    cam(k, [lerp(-1.9, -.6, a), 3.25, 10.8], [lerp(-1.2, .1, a), 2.3, 0],
-      [lerp(-1.3, 0, a), 3.02, 10.0], [lerp(-.6, .4, a), 2.28, 0]);
+    cam(k, [lerp(-1.5, -.2, a), 3.25, 11.2], [lerp(-.8, .3, a), 2.3, 0],
+      [lerp(-.9, .3, a), 3.02, 10.4], [lerp(-.3, .55, a), 2.28, 0]);
   },
   ep150_examine_two(t, k, lt, s) { // Lilis periksa botol utuh bersama Poltak
     const P = cast[0], L = cast[1]; only([P, L]);
@@ -3528,7 +3528,7 @@ Object.assign(SHOTS, {
     const L = cast[1]; only([L]); place(L, -2.15, -.3, .48); listen(L, t, 2);
     L.headG.rotation.x = .3; L.headG.rotation.y = .5;
     showCrate150('crate_b', .35, .19, .55, 1.02, .06);
-    cam(k, [-.65, 3.6, 11.2], [.1, 2.0, -.3], [.55, 3.3, 10.3], [.2, 1.95, -.3]);
+    cam(k, [-.65, 4.1, 11.2], [.1, 1.9, -.3], [.55, 3.75, 10.3], [.2, 1.88, -.3]);
   },
   ep150_low_cardboard(t, k, lt, s) { // low angle kardus menahan botol utuh
     const P = cast[0]; only([P]); place(P, 1.95, -.55, -.5); listen(P, t, 0);
@@ -3541,11 +3541,11 @@ Object.assign(SHOTS, {
     place(P, -1.6, -.15, .44); listen(P, t, 0); P.headG.rotation.y = .48;
     place(L, 2.05, -.6, -.44); listen(L, t, 2); L.headG.rotation.y = -.46;
     showCrate150('crate_b', .35, 0, .85, .98, .06);
-    cam(k, [.3, 3.05, 8.8], [.1, 2.3, 0], [.1, 3.35, 11.6], [.1, 2.3, -.3]);
+    cam(k, [.3, 3.2, 10.4], [.1, 2.3, 0], [.1, 3.45, 12.4], [.1, 2.3, -.3]);
   },
   ep150_ots_gilang(t, k, lt, s) { // OTS bahu Gilang lihat Poltak susun alas karet
     const P = cast[0], G = cast[2]; only([P, G]);
-    place(G, -1.3, 2.4, Math.PI - .3); listen(G, t, 4); G.headG.rotation.y = -.18;
+    place(G, -1.12, 2.4, Math.PI - .3); listen(G, t, 4); G.headG.rotation.y = -.18;
     place(P, .95, -.25, -.36); listen(P, t, 0);
     P.headG.rotation.x = .3; P.headG.rotation.y = -.42;
     showCrate150('crate_c', .15, 0, .95, .95, .08);

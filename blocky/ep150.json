@@ -58,20 +58,7 @@
    "Sebentar dicek ulang"
   ]
  },
- "cards": [
-  [
-   "CEK ULANG",
-   0.6,
-   0.7,
-   "#ffd166"
-  ],
-  [
-   "AMAN RAPI",
-   0.8,
-   0.9,
-   "#7bf1a8"
-  ]
- ],
+ "cards": [],
  "shots": [
   {
    "type": "ep150_bird",
