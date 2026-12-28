@@ -3445,7 +3445,7 @@ Object.assign(SHOTS, {
   },
   ep150_prop_ecu(t, k, lt, s) { // insert ECU krat (a miring / c rapi)
     only([]);
-    showCrate150(s.prop || 'crate_a', 0, 0, .65, 1.05, Math.sin(t * .7) * .05);
+    showCrate150(s.prop || 'crate_a', .18, 0, .65, 1.0, Math.sin(t * .7) * .05);
     cam(k, [.55, 3.7, 9.4], [0, 1.3, .3], [.2, 3.35, 8.4], [0, 1.28, .3]);
   },
   ep150_fg_prop(t, k, lt, s) { // krat besar foreground, Poltak cemas belakang
@@ -3538,8 +3538,8 @@ Object.assign(SHOTS, {
   },
   ep150_reverse(t, k, lt, s) { // reverse reveal wajah lega Poltak + botol selamat
     const P = cast[0], L = cast[1]; only([P, L]);
-    place(P, -1.6, -.15, .44); listen(P, t, 0); P.headG.rotation.y = .48;
-    place(L, 2.05, -.6, -.44); listen(L, t, 2); L.headG.rotation.y = -.46;
+    place(P, -1.32, -.15, .44); listen(P, t, 0); P.headG.rotation.y = .48;
+    place(L, 1.72, -.6, -.44); listen(L, t, 2); L.headG.rotation.y = -.46;
     showCrate150('crate_b', .35, 0, .85, .98, .06);
     cam(k, [.3, 3.2, 10.4], [.1, 2.3, 0], [.1, 3.45, 12.4], [.1, 2.3, -.3]);
   },
