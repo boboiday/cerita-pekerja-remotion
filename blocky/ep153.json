@@ -1,0 +1,1143 @@
+{
+ "ep": 153,
+ "set": "warehouse",
+ "sign": "GUDANG NUSANTARA",
+ "story_prop": "trolley",
+ "cast": [
+  {
+   "name": "Mona",
+   "skin": "#e8a06f",
+   "shirt": "#374151",
+   "pants": "#1f2937",
+   "shoes": "#5b3a1e",
+   "hair": "#b7793c",
+   "hairStyle": "hijab",
+   "hijabCol": "#b7793c",
+   "accessory": "safety_helmet",
+   "helmetCol": "#ffd23f",
+   "outfit": "safety",
+   "vest": "#ff7a1a",
+   "accent": "#ff7a1a",
+   "boss": false,
+   "height": 0.9
+  },
+  {
+   "name": "Pak Ridwan",
+   "skin": "#a96b3f",
+   "shirt": "#f2e3c2",
+   "pants": "#3d4a57",
+   "shoes": "#263238",
+   "hair": "#6b7280",
+   "hairStyle": "bald",
+   "accessory": "glasses",
+   "outfit": "safety",
+   "vest": "#1e3a5f",
+   "accent": "#ffd23f",
+   "boss": false,
+   "height": 1.08
+  },
+  {
+   "name": "Oki",
+   "skin": "#c98a5a",
+   "shirt": "#1f5c3d",
+   "pants": "#263238",
+   "shoes": "#8a5a33",
+   "hair": "#24151d",
+   "hairStyle": "cap",
+   "capCol": "#7f1d2d",
+   "outfit": "stripes",
+   "accent": "#f7ead2",
+   "boss": false,
+   "height": 1.02
+  }
+ ],
+ "sky": "#16213a",
+ "wall": "#2e3440",
+ "floor": "#453c33",
+ "accent": "#f59e0b",
+ "signCol": "#7f1d1d",
+ "cards": [
+  [
+   "TROLI MACET TOTAL",
+   0.16,
+   0.25,
+   "#ffd166"
+  ],
+  [
+   "LANCAR LAGI!",
+   0.78,
+   0.87,
+   "#7bf1a8"
+  ]
+ ],
+ "shots": [
+  {
+   "type": "ws_bird153",
+   "loc": "tikungan_b",
+   "w": 1.329,
+   "moods": [
+    "shock",
+    "firm",
+    "worried"
+   ],
+   "moods2": [
+    "worried",
+    "firm",
+    "worried"
+   ],
+   "mood_at": 0.5,
+   "focus": 0,
+   "other": 2,
+   "extras": false,
+   "gesture": "arms_up",
+   "gesture_on": 0,
+   "talk": 0
+  },
+  {
+   "type": "ws_fg153",
+   "loc": "tikungan_b",
+   "w": 1.088,
+   "moods": [
+    "worried",
+    "firm",
+    "worried"
+   ],
+   "moods2": [
+    "tired",
+    "firm",
+    "worried"
+   ],
+   "mood_at": 0.5,
+   "focus": 0,
+   "other": 1,
+   "extras": false,
+   "gesture": "push",
+   "gesture_on": 0,
+   "talk": 0,
+   "prop": "trolley_a"
+  },
+  {
+   "type": "prop_cu",
+   "loc": "tikungan_b",
+   "w": 2.166,
+   "moods": [
+    "worried",
+    "firm",
+    "worried"
+   ],
+   "moods2": [
+    "worried",
+    "firm",
+    "worried"
+   ],
+   "mood_at": 0.5,
+   "focus": 0,
+   "other": 2,
+   "extras": false,
+   "narration": true,
+   "prop": "trolley_a",
+   "zoom_punch": {
+    "at": 0.4,
+    "zoom": 1.45,
+    "mode": "impact"
+   }
+  },
+  {
+   "type": "establishing",
+   "loc": "zona_kardus",
+   "w": 1.201,
+   "moods": [
+    "worried",
+    "firm",
+    "worried"
+   ],
+   "moods2": [
+    "confused",
+    "firm",
+    "worried"
+   ],
+   "mood_at": 0.5,
+   "focus": 0,
+   "other": 2,
+   "extras": false,
+   "gesture": "wipe_sweat",
+   "gesture_on": 0,
+   "narration": true,
+   "prop": "trolley_a"
+  },
+  {
+   "type": "two_shot",
+   "loc": "zona_kardus",
+   "w": 0.983,
+   "moods": [
+    "worried",
+    "firm",
+    "shock"
+   ],
+   "moods2": [
+    "worried",
+    "firm",
+    "worried"
+   ],
+   "mood_at": 0.5,
+   "focus": 0,
+   "other": 2,
+   "extras": false,
+   "gesture": "hold",
+   "gesture_on": 2,
+   "narration": true
+  },
+  {
+   "type": "ots_talk",
+   "loc": "lorong_rak",
+   "w": 2.25,
+   "moods": [
+    "worried",
+    "firm",
+    "worried"
+   ],
+   "moods2": [
+    "confused",
+    "calm",
+    "worried"
+   ],
+   "mood_at": 0.5,
+   "focus": 0,
+   "other": 1,
+   "extras": false,
+   "gesture": "point",
+   "gesture_on": 1,
+   "talk": 1
+  },
+  {
+   "type": "two_shot",
+   "loc": "zona_kardus",
+   "w": 2.2,
+   "moods": [
+    "worried",
+    "firm",
+    "worried"
+   ],
+   "moods2": [
+    "shock",
+    "firm",
+    "shock"
+   ],
+   "mood_at": 0.5,
+   "focus": 0,
+   "other": 2,
+   "extras": false,
+   "gesture": "point",
+   "gesture_on": 0,
+   "talk": 0
+  },
+  {
+   "type": "low_angle",
+   "loc": "meja_alat",
+   "w": 2.183,
+   "moods": [
+    "worried",
+    "calm",
+    "worried"
+   ],
+   "moods2": [
+    "confused",
+    "firm",
+    "calm"
+   ],
+   "mood_at": 0.5,
+   "focus": 0,
+   "other": 1,
+   "extras": false,
+   "gesture": "carry",
+   "gesture_on": 1,
+   "narration": true
+  },
+  {
+   "type": "depth_shot",
+   "loc": "lorong_rak",
+   "w": 2.183,
+   "moods": [
+    "confused",
+    "firm",
+    "calm"
+   ],
+   "moods2": [
+    "think",
+    "firm",
+    "calm"
+   ],
+   "mood_at": 0.5,
+   "focus": 1,
+   "other": 0,
+   "extras": false,
+   "gesture": "hold",
+   "gesture_on": 0,
+   "narration": true,
+   "prop": "trolley_b"
+  },
+  {
+   "type": "prop_wide",
+   "loc": "lantai_poros",
+   "w": 2.1,
+   "moods": [
+    "think",
+    "think",
+    "calm"
+   ],
+   "moods2": [
+    "confused",
+    "firm",
+    "calm"
+   ],
+   "mood_at": 0.5,
+   "focus": 0,
+   "other": 1,
+   "extras": false,
+   "gesture": "hold",
+   "gesture_on": 0,
+   "talk": 1,
+   "prop": "trolley_b"
+  },
+  {
+   "type": "reaction_cu",
+   "loc": "lantai_poros",
+   "w": 2.167,
+   "moods": [
+    "confused",
+    "firm",
+    "calm"
+   ],
+   "moods2": [
+    "shock",
+    "proud",
+    "calm"
+   ],
+   "mood_at": 0.5,
+   "focus": 0,
+   "other": 1,
+   "extras": false,
+   "gesture": "cover_mouth",
+   "gesture_on": 0,
+   "talk": 0
+  },
+  {
+   "type": "ws_pull153",
+   "loc": "lantai_poros",
+   "w": 1.302,
+   "moods": [
+    "shock",
+    "firm",
+    "calm"
+   ],
+   "moods2": [
+    "happy",
+    "proud",
+    "calm"
+   ],
+   "mood_at": 0.5,
+   "focus": 0,
+   "other": 1,
+   "extras": false,
+   "gesture": "hold",
+   "gesture_on": 0,
+   "talk": 1
+  },
+  {
+   "type": "ots_talk",
+   "loc": "lantai_poros",
+   "w": 1.065,
+   "moods": [
+    "think",
+    "firm",
+    "calm"
+   ],
+   "moods2": [
+    "happy",
+    "happy",
+    "calm"
+   ],
+   "mood_at": 0.5,
+   "focus": 0,
+   "other": 1,
+   "extras": false,
+   "gesture": "thumbs_up",
+   "gesture_on": 1,
+   "talk": 1
+  },
+  {
+   "type": "ws_reverse153",
+   "loc": "koridor_timbang",
+   "w": 2.0,
+   "moods": [
+    "shock",
+    "proud",
+    "calm"
+   ],
+   "moods2": [
+    "happy",
+    "happy",
+    "happy"
+   ],
+   "mood_at": 0.5,
+   "focus": 1,
+   "other": 0,
+   "extras": false,
+   "gesture": "pray_thanks",
+   "gesture_on": 0,
+   "narration": true,
+   "prop": "trolley_c",
+   "zoom_punch": {
+    "at": 0.45,
+    "zoom": 1.6,
+    "mode": "rebound"
+   }
+  },
+  {
+   "type": "track_walk",
+   "loc": "koridor_timbang",
+   "w": 1.155,
+   "moods": [
+    "happy",
+    "proud",
+    "happy"
+   ],
+   "moods2": [
+    "proud",
+    "happy",
+    "happy"
+   ],
+   "mood_at": 0.5,
+   "focus": 0,
+   "other": 1,
+   "extras": false,
+   "gesture": "push",
+   "gesture_on": 0,
+   "talk": 0,
+   "prop": "trolley_c"
+  },
+  {
+   "type": "prop_cu",
+   "loc": "koridor_timbang",
+   "w": 0.945,
+   "moods": [
+    "happy",
+    "proud",
+    "happy"
+   ],
+   "moods2": [
+    "happy",
+    "happy",
+    "happy"
+   ],
+   "mood_at": 0.5,
+   "focus": 0,
+   "other": 1,
+   "extras": false,
+   "talk": 0,
+   "prop": "trolley_c"
+  },
+  {
+   "type": "two_shot",
+   "loc": "koridor_timbang",
+   "w": 1.609,
+   "moods": [
+    "happy",
+    "proud",
+    "happy"
+   ],
+   "moods2": [
+    "proud",
+    "happy",
+    "happy"
+   ],
+   "mood_at": 0.5,
+   "focus": 0,
+   "other": 1,
+   "extras": false,
+   "gesture": "thumbs_up",
+   "gesture_on": 1,
+   "talk": 1,
+   "prop": "trolley_c"
+  },
+  {
+   "type": "reaction_cu",
+   "loc": "koridor_timbang",
+   "w": 1.317,
+   "moods": [
+    "proud",
+    "happy",
+    "happy"
+   ],
+   "moods2": [
+    "happy",
+    "happy",
+    "happy"
+   ],
+   "mood_at": 0.5,
+   "focus": 1,
+   "other": 0,
+   "extras": false,
+   "gesture": "thumbs_up",
+   "gesture_on": 1,
+   "talk": 1
+  },
+  {
+   "type": "group_reaction",
+   "loc": "dock_muat",
+   "w": 1.914,
+   "moods": [
+    "happy",
+    "proud",
+    "happy"
+   ],
+   "moods2": [
+    "happy",
+    "happy",
+    "happy"
+   ],
+   "mood_at": 0.5,
+   "focus": 0,
+   "other": 1,
+   "extras": false,
+   "gesture": "clap",
+   "gesture_on": 2,
+   "narration": true
+  },
+  {
+   "type": "establishing",
+   "loc": "dock_muat",
+   "w": 2.87,
+   "moods": [
+    "happy",
+    "happy",
+    "happy"
+   ],
+   "moods2": [
+    "proud",
+    "proud",
+    "happy"
+   ],
+   "mood_at": 0.5,
+   "focus": 0,
+   "other": 2,
+   "extras": false,
+   "gesture": "thumbs_up",
+   "gesture_on": 2,
+   "narration": true,
+   "prop": "trolley_c"
+  },
+  {
+   "type": "ots_talk",
+   "loc": "dock_muat",
+   "w": 1.509,
+   "moods": [
+    "happy",
+    "happy",
+    "happy"
+   ],
+   "moods2": [
+    "happy",
+    "calm",
+    "happy"
+   ],
+   "mood_at": 0.5,
+   "focus": 1,
+   "other": 0,
+   "extras": false,
+   "gesture": "salute",
+   "gesture_on": 0,
+   "narration": true
+  },
+  {
+   "type": "closing",
+   "loc": "halaman_gudang",
+   "w": 1.234,
+   "moods": [
+    "happy",
+    "happy",
+    "happy"
+   ],
+   "moods2": [
+    "happy",
+    "happy",
+    "happy"
+   ],
+   "mood_at": 0.5,
+   "focus": 0,
+   "other": 1,
+   "extras": false,
+   "gesture": "wave",
+   "gesture_on": 0,
+   "narration": true,
+   "prop": "trolley_c"
+  }
+ ],
+ "fix": {},
+ "dur": 36.77,
+ "wordsData": [
+  {
+   "start": 0.0,
+   "end": 0.267,
+   "word": "Pak,",
+   "speaker": "Mona"
+  },
+  {
+   "start": 0.4,
+   "end": 0.589,
+   "word": "troli",
+   "speaker": "Mona"
+  },
+  {
+   "start": 0.589,
+   "end": 0.85,
+   "word": "muatan",
+   "speaker": "Mona"
+  },
+  {
+   "start": 0.85,
+   "end": 1.05,
+   "word": "ini",
+   "speaker": "Mona"
+  },
+  {
+   "start": 1.05,
+   "end": 1.217,
+   "word": "macet",
+   "speaker": "Mona"
+  },
+  {
+   "start": 1.217,
+   "end": 1.567,
+   "word": "total",
+   "speaker": "Mona"
+  },
+  {
+   "start": 1.567,
+   "end": 1.746,
+   "word": "di",
+   "speaker": "Mona"
+  },
+  {
+   "start": 1.746,
+   "end": 2.283,
+   "word": "tikungan!",
+   "speaker": "Mona"
+  },
+  {
+   "start": 2.417,
+   "end": 3.167,
+   "word": "Malam"
+  },
+  {
+   "start": 3.167,
+   "end": 3.567,
+   "word": "sibuk"
+  },
+  {
+   "start": 3.567,
+   "end": 3.717,
+   "word": "di"
+  },
+  {
+   "start": 3.717,
+   "end": 4.0,
+   "word": "gudang"
+  },
+  {
+   "start": 4.0,
+   "end": 4.517,
+   "word": "Batam,"
+  },
+  {
+   "start": 4.65,
+   "end": 4.85,
+   "word": "Mona"
+  },
+  {
+   "start": 4.85,
+   "end": 5.35,
+   "word": "panik"
+  },
+  {
+   "start": 5.35,
+   "end": 5.817,
+   "word": "mengejar"
+  },
+  {
+   "start": 5.817,
+   "end": 6.217,
+   "word": "jadwal"
+  },
+  {
+   "start": 6.217,
+   "end": 6.633,
+   "word": "muat."
+  },
+  {
+   "start": 6.833,
+   "end": 7.217,
+   "word": "Jangan",
+   "speaker": "PakRidwan"
+  },
+  {
+   "start": 7.217,
+   "end": 7.55,
+   "word": "didorong",
+   "speaker": "PakRidwan"
+  },
+  {
+   "start": 7.55,
+   "end": 7.933,
+   "word": "paksa,",
+   "speaker": "PakRidwan"
+  },
+  {
+   "start": 8.067,
+   "end": 8.3,
+   "word": "nanti",
+   "speaker": "PakRidwan"
+  },
+  {
+   "start": 8.3,
+   "end": 8.683,
+   "word": "kardusnya",
+   "speaker": "PakRidwan"
+  },
+  {
+   "start": 8.683,
+   "end": 8.95,
+   "word": "ambruk.",
+   "speaker": "PakRidwan"
+  },
+  {
+   "start": 9.083,
+   "end": 9.45,
+   "word": "Tapi",
+   "speaker": "Mona"
+  },
+  {
+   "start": 9.583,
+   "end": 9.75,
+   "word": "truk",
+   "speaker": "Mona"
+  },
+  {
+   "start": 9.75,
+   "end": 9.833,
+   "word": "Pak",
+   "speaker": "Mona"
+  },
+  {
+   "start": 9.833,
+   "end": 10.05,
+   "word": "Oki",
+   "speaker": "Mona"
+  },
+  {
+   "start": 10.05,
+   "end": 10.217,
+   "word": "sudah",
+   "speaker": "Mona"
+  },
+  {
+   "start": 10.217,
+   "end": 10.567,
+   "word": "menunggu",
+   "speaker": "Mona"
+  },
+  {
+   "start": 10.567,
+   "end": 10.65,
+   "word": "di",
+   "speaker": "Mona"
+  },
+  {
+   "start": 10.65,
+   "end": 11.083,
+   "word": "pintu!",
+   "speaker": "Mona"
+  },
+  {
+   "start": 11.283,
+   "end": 11.533,
+   "word": "Pak"
+  },
+  {
+   "start": 11.533,
+   "end": 11.967,
+   "word": "Ridwan"
+  },
+  {
+   "start": 11.967,
+   "end": 12.467,
+   "word": "tenang"
+  },
+  {
+   "start": 12.467,
+   "end": 13.033,
+   "word": "memeriksa"
+  },
+  {
+   "start": 13.033,
+   "end": 13.533,
+   "word": "lantai"
+  },
+  {
+   "start": 13.533,
+   "end": 14.133,
+   "word": "sebelum"
+  },
+  {
+   "start": 14.133,
+   "end": 14.567,
+   "word": "menyentuh"
+  },
+  {
+   "start": 14.567,
+   "end": 14.917,
+   "word": "beban"
+  },
+  {
+   "start": 14.917,
+   "end": 15.45,
+   "word": "kardus."
+  },
+  {
+   "start": 15.65,
+   "end": 15.933,
+   "word": "Coba",
+   "speaker": "PakRidwan"
+  },
+  {
+   "start": 15.933,
+   "end": 16.133,
+   "word": "kita",
+   "speaker": "PakRidwan"
+  },
+  {
+   "start": 16.133,
+   "end": 16.533,
+   "word": "miringkan",
+   "speaker": "PakRidwan"
+  },
+  {
+   "start": 16.533,
+   "end": 16.883,
+   "word": "sedikit,",
+   "speaker": "PakRidwan"
+  },
+  {
+   "start": 17.017,
+   "end": 17.167,
+   "word": "cek",
+   "speaker": "PakRidwan"
+  },
+  {
+   "start": 17.167,
+   "end": 17.317,
+   "word": "roda",
+   "speaker": "PakRidwan"
+  },
+  {
+   "start": 17.317,
+   "end": 17.617,
+   "word": "depannya.",
+   "speaker": "PakRidwan"
+  },
+  {
+   "start": 17.75,
+   "end": 18.017,
+   "word": "Oh,",
+   "speaker": "Mona"
+  },
+  {
+   "start": 18.15,
+   "end": 18.283,
+   "word": "ada",
+   "speaker": "Mona"
+  },
+  {
+   "start": 18.283,
+   "end": 18.6,
+   "word": "gulungan",
+   "speaker": "Mona"
+  },
+  {
+   "start": 18.6,
+   "end": 18.917,
+   "word": "kawat",
+   "speaker": "Mona"
+  },
+  {
+   "start": 18.917,
+   "end": 19.2,
+   "word": "nyangkut",
+   "speaker": "Mona"
+  },
+  {
+   "start": 19.2,
+   "end": 19.267,
+   "word": "di",
+   "speaker": "Mona"
+  },
+  {
+   "start": 19.267,
+   "end": 19.783,
+   "word": "porosnya!",
+   "speaker": "Mona"
+  },
+  {
+   "start": 19.917,
+   "end": 20.183,
+   "word": "Nah,",
+   "speaker": "PakRidwan"
+  },
+  {
+   "start": 20.317,
+   "end": 20.567,
+   "word": "tarik",
+   "speaker": "PakRidwan"
+  },
+  {
+   "start": 20.567,
+   "end": 20.767,
+   "word": "pelan",
+   "speaker": "PakRidwan"
+  },
+  {
+   "start": 20.767,
+   "end": 20.9,
+   "word": "pakai",
+   "speaker": "PakRidwan"
+  },
+  {
+   "start": 20.9,
+   "end": 21.183,
+   "word": "tang,",
+   "speaker": "PakRidwan"
+  },
+  {
+   "start": 21.317,
+   "end": 21.533,
+   "word": "baru",
+   "speaker": "PakRidwan"
+  },
+  {
+   "start": 21.533,
+   "end": 21.75,
+   "word": "dorong",
+   "speaker": "PakRidwan"
+  },
+  {
+   "start": 21.75,
+   "end": 22.083,
+   "word": "lurus.",
+   "speaker": "PakRidwan"
+  },
+  {
+   "start": 22.283,
+   "end": 22.717,
+   "word": "Troli"
+  },
+  {
+   "start": 22.717,
+   "end": 23.133,
+   "word": "kembali"
+  },
+  {
+   "start": 23.133,
+   "end": 23.617,
+   "word": "meluncur"
+  },
+  {
+   "start": 23.617,
+   "end": 24.15,
+   "word": "mulus"
+  },
+  {
+   "start": 24.283,
+   "end": 24.6,
+   "word": "Lancar",
+   "speaker": "Mona"
+  },
+  {
+   "start": 24.6,
+   "end": 24.867,
+   "word": "lagi,",
+   "speaker": "Mona"
+  },
+  {
+   "start": 24.867,
+   "end": 25.133,
+   "word": "Pak!",
+   "speaker": "Mona"
+  },
+  {
+   "start": 25.267,
+   "end": 25.617,
+   "word": "Rasanya",
+   "speaker": "Mona"
+  },
+  {
+   "start": 25.617,
+   "end": 25.867,
+   "word": "enteng",
+   "speaker": "Mona"
+  },
+  {
+   "start": 25.867,
+   "end": 26.25,
+   "word": "banget!",
+   "speaker": "Mona"
+  },
+  {
+   "start": 26.383,
+   "end": 26.75,
+   "word": "Masalah",
+   "speaker": "PakRidwan"
+  },
+  {
+   "start": 26.75,
+   "end": 26.967,
+   "word": "berat",
+   "speaker": "PakRidwan"
+  },
+  {
+   "start": 26.967,
+   "end": 27.217,
+   "word": "itu",
+   "speaker": "PakRidwan"
+  },
+  {
+   "start": 27.217,
+   "end": 27.55,
+   "word": "butuh",
+   "speaker": "PakRidwan"
+  },
+  {
+   "start": 27.55,
+   "end": 27.683,
+   "word": "mata",
+   "speaker": "PakRidwan"
+  },
+  {
+   "start": 27.683,
+   "end": 28.05,
+   "word": "teliti,",
+   "speaker": "PakRidwan"
+  },
+  {
+   "start": 28.183,
+   "end": 28.45,
+   "word": "bukan",
+   "speaker": "PakRidwan"
+  },
+  {
+   "start": 28.45,
+   "end": 28.717,
+   "word": "otot",
+   "speaker": "PakRidwan"
+  },
+  {
+   "start": 28.717,
+   "end": 29.033,
+   "word": "doang.",
+   "speaker": "PakRidwan"
+  },
+  {
+   "start": 29.243,
+   "end": 29.793,
+   "word": "tepat"
+  },
+  {
+   "start": 29.793,
+   "end": 29.927,
+   "word": "ke"
+  },
+  {
+   "start": 29.927,
+   "end": 30.227,
+   "word": "pintu"
+  },
+  {
+   "start": 30.227,
+   "end": 30.393,
+   "word": "truk"
+  },
+  {
+   "start": 30.393,
+   "end": 30.626,
+   "word": "Pak"
+  },
+  {
+   "start": 30.626,
+   "end": 30.91,
+   "word": "Oki."
+  },
+  {
+   "start": 31.043,
+   "end": 31.427,
+   "word": "Skill"
+  },
+  {
+   "start": 31.427,
+   "end": 31.877,
+   "word": "kecil"
+  },
+  {
+   "start": 31.877,
+   "end": 32.377,
+   "word": "bikin"
+  },
+  {
+   "start": 32.377,
+   "end": 32.693,
+   "word": "kerja"
+  },
+  {
+   "start": 32.693,
+   "end": 33.093,
+   "word": "malam"
+  },
+  {
+   "start": 33.093,
+   "end": 33.56,
+   "word": "selesai"
+  },
+  {
+   "start": 33.56,
+   "end": 33.96,
+   "word": "rapi."
+  },
+  {
+   "start": 34.093,
+   "end": 34.543,
+   "word": "Karena"
+  },
+  {
+   "start": 34.543,
+   "end": 35.16,
+   "word": "setiap"
+  },
+  {
+   "start": 35.16,
+   "end": 35.66,
+   "word": "pekerja"
+  },
+  {
+   "start": 35.66,
+   "end": 36.16,
+   "word": "punya"
+  },
+  {
+   "start": 36.16,
+   "end": 36.627,
+   "word": "cerita."
+  }
+ ],
+ "speakerColors": {
+  "Mona": "#b45309",
+  "PakRidwan": "#173f67"
+ }
+}
