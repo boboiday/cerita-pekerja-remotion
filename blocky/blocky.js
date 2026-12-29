@@ -3333,8 +3333,8 @@ function shelfFabric154(g, x, z, w = 2.8) {
     sph(g, 2.55 + c * .7, 3.42 - r * .72, -2.7, .05, r === 0 && c === 0 ? '#7bf1a8' : '#8a9ba8');
   }
   // pipa vertikal fg kiri + keranjang kain sisa
-  cyl(g, -2.35, 2.6, 1.9, .13, 5.2, '#7d93a8');
-  cyl(g, -2.35, 3.4, 1.9, .19, .22, '#ffb703');
+  cyl(g, -2.1, 2.6, 1.9, .13, 5.2, '#7d93a8');
+  cyl(g, -2.1, 3.4, 1.9, .19, .22, '#ffb703');
   basket(g, -1.35, 1.15, '#7c4a12', ['#74ccec', '#f4e8d0', '#ffffff']);
   sewTable154(g, -.9, -1.35, 3.6, true); // satu meja amber menyala di lorong
   hangLamp(g, 1.2, 4.5, -.5, 1.7);
@@ -3411,8 +3411,8 @@ function shelfFabric154(g, x, z, w = 2.8) {
   for (let i = 0; i < 5; i++) cyl(gateR, -.35 - i * .36, 1.55, 0, .045, 3.1, '#7d93a8');
   rbox(gateR, -1.05, 2.95, 0, 2.1, .14, .08, '#5b6b7a', .03);
   rbox(gateR, -1.05, .35, 0, 2.1, .14, .08, '#5b6b7a', .03);
-  board(g, 2.95, 2.2, -2.7, 1.7, .85, 'CIREBON', [], '#0f766e', '#ffffff', '#ffd23f');
-  rbox(g, 2.95, 1.05, -2.78, .16, 1.5, .16, '#3d2b1f', .04);
+  board(g, 2.55, 2.2, -2.45, 1.55, .8, 'CIREBON', [], '#0f766e', '#ffffff', '#ffd23f');
+  rbox(g, 2.55, 1.05, -2.53, .16, 1.5, .16, '#3d2b1f', .04);
   // lampu tiang hangat dua sisi
   for (const x of [-3.4, 2.6]) {
     cyl(g, x, 2.2, -.7, .08, 4.4, '#263238');
@@ -3423,7 +3423,7 @@ function shelfFabric154(g, x, z, w = 2.8) {
   }
   // marka jalan fg
   for (let i = 0; i < 5; i++) box(g, -3.6 + i * 1.85, .03, 2.55, 1.05, .045, .24, '#e8dcc0');
-  plantPot(g, -2.9, .75, 1.0); plantPot(g, 2.35, .55, .9);
+  plantPot(g, -2.9, .75, 1.0); plantPot(g, 3.35, .55, .9);
   spoolCrate154(g, -2.05, 2.55);
   basket(g, 2.1, 2.35, '#7c4a12', ['#ffffff', '#dbeafe', '#f4e8d0']);
 }
@@ -3494,6 +3494,13 @@ function sewingMachine154(state) {
     const tag = state === 'a' ? 'PATAH!' : state === 'b' ? 'GANTI JARUM' : 'SELESAI';
     const tagBg = state === 'a' ? '#d90429' : state === 'b' ? '#b45309' : '#0f766e';
     board(inner, .1, .62, .56, 1.35, .44, tag, [], tagBg, '#ffffff', '#ffd23f');
+    const tagTex = canvasTex(640, 210, (c, W, H) => {
+      c.fillStyle = tagBg; c.beginPath(); c.roundRect(6, 6, W - 12, H - 12, 36); c.fill();
+      c.strokeStyle = '#ffd23f'; c.lineWidth = 10; c.stroke();
+      c.fillStyle = '#ffffff'; c.textAlign = 'center'; c.textBaseline = 'middle';
+      fitFont(c, tag, W * .9, 110); c.fillText(tag, W / 2, H / 2);
+    });
+    panel(inner, .1, .62, .8, 1.32, .43, tagTex); // panel depan anti z-fight label
   });
 }
 const sewingA154 = sewingMachine154('a'), sewingB154 = sewingMachine154('b'), sewingC154 = sewingMachine154('c');
@@ -3577,7 +3584,7 @@ Object.assign(SHOTS, {
   },
   ep154_ots(t, k, lt, s) { // OTS bahu Vina ke Murni merogoh saku celemek (baca insert-OTS)
     const M = cast[0], V = cast[1]; only([M, V]);
-    place(V, -1.32, 2.4, Math.PI - .3); listen(V, t, 1); V.headG.rotation.y = -.16;
+    place(V, -1.14, 2.35, Math.PI - .3); listen(V, t, 1); V.headG.rotation.y = -.16;
     place(M, .95, -.35, -.38); listen(M, t, 0); M.headG.rotation.y = -.42; M.headG.rotation.x = .26;
     showSewing154('sewing_a', 2.35, 1.22, -1.1, .72, -.14);
     camRoll(k, [-1.0, 3.5, 9.5], [.45, 2.45, 0], [-.5, 3.28, 8.4], [.42, 2.4, 0], .04);
@@ -3609,11 +3616,10 @@ Object.assign(SHOTS, {
     camRoll(k, [.95, 1.55, 9.5], [-.4, 2.7, -.2], [.45, 2.0, 8.6], [-.42, 2.76, -.2], -.04);
   },
   ep154_reverse(t, k, lt, s) { // reverse reveal wajah Murni+Vina tenang + zoom rebound
-    const M = cast[0], V = cast[1], T = cast[2]; only([M, V, T]);
+    const M = cast[0], V = cast[1]; only([M, V]);
     place(V, 1.38, -.1, -.42); listen(V, t, 1); V.headG.rotation.y = -.46; V.headG.rotation.x = .16;
     place(M, -1.38, -.3, .46); listen(M, t, 0); M.headG.rotation.y = .48;
-    place(T, -2.75, -1.15, .3); listen(T, t, 2); T.headG.rotation.y = .42;
-    showSewing154('sewing_b', .05, 1.22, -1.05, .8, .04);
+    showSewing154('sewing_b', -.18, 1.22, -1.05, .8, .04);
     camRoll(k, [.4, 3.05, 10.6], [.1, 2.5, -.3], [.15, 3.35, 13.2], [0, 2.44, -.45], .04);
   },
   ep154_two3(t, k, lt, s) { // meja inspeksi: Taufik mengangguk, lima kerah di meja
@@ -3634,7 +3640,7 @@ Object.assign(SHOTS, {
   },
   ep154_ots2(t, k, lt, s) { // OTS bahu Murni ke Vina tersenyum percaya diri
     const M = cast[0], V = cast[1]; only([M, V]);
-    place(M, -1.3, 2.4, Math.PI - .32); listen(M, t, 0); M.headG.rotation.y = -.16;
+    place(M, -1.12, 2.35, Math.PI - .32); listen(M, t, 0); M.headG.rotation.y = -.16;
     place(V, .95, -.3, -.38); listen(V, t, 1); V.headG.rotation.y = -.44; V.headG.rotation.x = .12;
     showSewing154('sewing_c', 2.4, 1.22, -1.15, .7, -.14);
     camRoll(k, [-1.0, 3.5, 9.6], [.45, 2.48, 0], [-.45, 3.3, 8.6], [.42, 2.44, 0], .04);
