@@ -651,11 +651,11 @@ function makeCharacter(raw, idx) {
         }
       } else if (o.outfit === 'apron') { // celemek warung/dapur
         g.fillStyle = o.apronCol || '#f4f1de';
-        g.beginPath(); g.moveTo(150, 40); g.lineTo(362, 40); g.lineTo(402, 512);
-        g.lineTo(110, 512); g.closePath(); g.fill();
+        g.beginPath(); g.moveTo(86, 40); g.lineTo(426, 40); g.lineTo(466, 512);
+        g.lineTo(46, 512); g.closePath(); g.fill();
         g.fillStyle = shade(o.apronCol || '#f4f1de', .85); g.fillRect(186, 330, 140, 110);
         g.strokeStyle = o.accent || '#d90429'; g.lineWidth = 12;
-        g.beginPath(); g.moveTo(150, 40); g.lineTo(362, 40); g.stroke();
+        g.beginPath(); g.moveTo(86, 40); g.lineTo(426, 40); g.stroke();
       } else if (o.outfit === 'safety') { // rompi safety menyala
         g.fillStyle = o.vest || '#c8f542'; g.fillRect(18, 30, 150, 482); g.fillRect(344, 30, 150, 482);
         g.fillStyle = '#e8edf2'; g.fillRect(18, 250, 150, 44); g.fillRect(344, 250, 150, 44);
@@ -3137,10 +3137,10 @@ function light152(mode, lt = 0) { // mood lighting per shot (flip = aurora-bloom
     sun.intensity = lerp(5.2, 1.9, u); fill.intensity = lerp(1.4, .4, u);
   } else if (mode === 'dark') { // flip ke bayangan dapur dramatis +-0,36 dtk
     const u = clamp(lt / .36);
-    sun.intensity = lerp(1.9, .55, u); fill.intensity = lerp(.4, .14, u);
+    sun.intensity = lerp(1.9, .3, u); fill.intensity = lerp(.4, .08, u);
   } else if (mode === 'return') { // flip balik ke emas tenang
     const u = clamp(lt / .36);
-    sun.intensity = lerp(.55, 2.5, u); fill.intensity = lerp(.14, .65, u);
+    sun.intensity = lerp(.3, 2.5, u); fill.intensity = lerp(.08, .65, u);
   } else if (mode === 'golden') { sun.intensity = 2.6; fill.intensity = .7; }
   else if (mode === 'morning') { sun.intensity = 2.9; fill.intensity = .8; }
   else { sun.intensity = 1.9; fill.intensity = .4; } // dawn remang amber
@@ -3223,10 +3223,10 @@ function counter152(g, x, z, w = 5.6, topY = 1.18, col = '#8a5a33') { // meja ba
   hangLamp(g, .2, 4.45, .3, .4); glow152(g, .2, 4.4, .35, 1.15, '#ffd98a', .15);
   hangLamp(g, 3.4, 4.3, -.7, 2.2);
   // foreground rendah: botol minyak amber + panci kecil + mangkuk (tidak menutup wajah)
-  cyl(g, -3.35, .5, 2.05, .3, 1.0, '#ffb703'); cyl(g, -3.35, 1.12, 2.05, .12, .28, '#c7512c');
-  cyl(g, -2.55, .34, 2.25, .46, .55, '#9fb3c4'); cyl(g, -2.55, .66, 2.25, .48, .08, '#c7d2dc');
-  tube(g, [-2.1, .55, 2.25], [-1.55, .8, 2.35], .05, mat('#263238', .6));
-  bowlStack152(g, 3.55, .02, 2.1, 3);
+  cyl(g, -2.05, .5, 2.05, .3, 1.0, '#ffb703'); cyl(g, -2.05, 1.12, 2.05, .12, .28, '#c7512c');
+  cyl(g, -1.3, .34, 2.3, .46, .55, '#9fb3c4'); cyl(g, -1.3, .66, 2.3, .48, .08, '#c7d2dc');
+  tube(g, [-.85, .55, 2.3], [-.3, .8, 2.4], .05, mat('#263238', .6));
+  bowlStack152(g, 2.15, .02, 2.1, 3);
   plantPot(g, 4.85, .9, .95);
 }
 { // BAK CUCI: fg spons+keranjang tiris, mg wastafel baja uap tipis, bg rak piring
@@ -3252,19 +3252,19 @@ function counter152(g, x, z, w = 5.6, topY = 1.18, col = '#8a5a33') { // meja ba
   jarRow152(g, 2.9, 1.3, -1.85, 4);
   hangLamp(g, -.6, 4.4, .2, 1.2); glow152(g, -.6, 4.35, .25, 1.05, '#ffd98a', .14);
   // foreground: spons busa + keranjang tiris + ember
-  rbox(g, -3.3, .22, 2.1, .85, .4, .6, '#ffd23f', .1);
-  for (let i = 0; i < 6; i++) sph(g, -3.55 + (i % 3) * .28, .5, 1.95 + Math.floor(i / 3) * .3, .11, '#ffffff');
+  rbox(g, -2.05, .22, 2.1, .85, .4, .6, '#ffd23f', .1);
+  for (let i = 0; i < 6; i++) sph(g, -2.3 + (i % 3) * .28, .5, 1.95 + Math.floor(i / 3) * .3, .11, '#ffffff');
   const bk = new THREE.Mesh(new THREE.CylinderGeometry(.62, .48, .8, 20, 1, true),
     new THREE.MeshStandardMaterial({ color: '#2a9d8f', roughness: .85, side: THREE.DoubleSide }));
-  bk.position.set(3.45, .42, 2.05); bk.castShadow = true; g.add(bk);
-  bowlStack152(g, 3.45, .55, 2.05, 2);
-  cyl(g, 4.55, .42, 1.15, .42, .82, '#4361ee'); cyl(g, 4.55, .8, 1.15, .38, .07, '#a9d2f2');
+  bk.position.set(2.15, .42, 2.05); bk.castShadow = true; g.add(bk);
+  bowlStack152(g, 2.15, .55, 2.05, 2);
+  cyl(g, 3.0, .42, 1.15, .42, .82, '#4361ee'); cyl(g, 3.0, .8, 1.15, .38, .07, '#a9d2f2');
 }
 { // RAK BUMBU: fg toples garam+cabai, mg rak kayu botol, bg jam 05:20
   const g = locGroup('rak_bumbu');
   floorTiles(g, '#6b4a36', '#5d4030', 7);
   backWall(g, '#8a5a3b', '#ffb703');
-  board(g, -2.2, 5.55, -3.05, 3.5, .9, 'RAK BUMBU', ['KECAP + SAMBAL'], '#7f4f24', '#ffffff', '#ffd23f');
+  board(g, -1.15, 5.55, -3.05, 3.5, .9, 'RAK BUMBU', ['KECAP + SAMBAL'], '#7f4f24', '#ffffff', '#ffd23f');
   clock0520(g, 3.35, 4.55, -3.1);
   for (const s of [-1, 1]) rbox(g, -1.15 + s * 2.15, 2.0, -2.35, .16, 4.0, .7, '#5b3a29', .05);
   [0.55, 1.65, 2.75, 3.85].forEach((y, r) => {
@@ -3275,14 +3275,14 @@ function counter152(g, x, z, w = 5.6, topY = 1.18, col = '#8a5a33') { // meja ba
   counter152(g, 2.85, -1.25, 3.1, .82, '#7a4a2b'); // meja rendah kanan (prop fg bertumpu)
   hangLamp(g, -.9, 4.5, .35, .8); glow152(g, -.9, 4.45, .4, 1.1, '#ffd98a', .15);
   // foreground: toples garam + cabai kering + lesung
-  cyl(g, -3.5, .42, 2.15, .36, .82, '#ffffff'); cyl(g, -3.5, .9, 2.15, .38, .14, '#d90429');
-  cyl(g, -2.6, .36, 2.3, .32, .7, '#d90429');
+  cyl(g, -2.1, .42, 2.15, .36, .82, '#ffffff'); cyl(g, -2.1, .9, 2.15, .38, .14, '#d90429');
+  cyl(g, -1.4, .36, 2.3, .32, .7, '#d90429');
   for (let i = 0; i < 5; i++) {
-    const ch = sph(g, -2.75 + i * .09, .78, 2.3, .07, '#e63946', .7, 1.7, .7);
+    const ch = sph(g, -1.55 + i * .09, .78, 2.3, .07, '#e63946', .7, 1.7, .7);
     ch.rotation.z = (i - 2) * .3;
   }
-  cyl(g, 3.7, .3, 2.2, .48, .58, '#5b3a29'); sph(g, 3.7, .62, 2.2, .3, '#ffb703', 1, .5, 1);
-  bowlStack152(g, 4.65, .02, 1.5, 2);
+  cyl(g, 2.2, .3, 2.2, .48, .58, '#5b3a29'); sph(g, 2.2, .62, 2.2, .3, '#ffb703', 1, .5, 1);
+  bowlStack152(g, 3.05, .02, 1.5, 2);
 }
 { // TIRAI DAPUR: fg tirai garis merah-krem, mg Tika mengintip, bg ruang makan amber
   const g = locGroup('tirai_dapur');
@@ -3301,14 +3301,14 @@ function counter152(g, x, z, w = 5.6, topY = 1.18, col = '#8a5a33') { // meja ba
   // tirai foreground kiri-kanan (celah tengah buat wajah, tidak menutup tokoh)
   for (const s of [-1, 1]) {
     for (let i = 0; i < 6; i++) {
-      const strip = rbox(g, s * (2.55 + i * .34), 3.1, 1.65 - i * .06, .3, 6.2, .07,
+      const strip = rbox(g, s * (1.88 + i * .3), 3.1, 1.65 - i * .06, .28, 6.2, .07,
         i % 2 ? '#f4e3c1' : '#c7512c', .03);
       strip.rotation.y = s * -.16;
       envAnim(t => { strip.rotation.x = Math.sin(t * 1.7 + i * .8 + (s > 0 ? 2 : 0)) * .035; });
     }
-    cyl(g, s * 3.35, 6.28, 1.5, .06, 2.3, '#5b3a29').rotation.z = Math.PI / 2;
+    cyl(g, s * 2.65, 6.28, 1.5, .06, 2.0, '#5b3a29').rotation.z = Math.PI / 2;
   }
-  plantPot(g, -4.7, 1.0, .9); plantPot(g, 4.7, 1.0, .9);
+  plantPot(g, -2.75, 1.0, .85); plantPot(g, 2.75, 1.0, .85);
   rbox(g, 0, .035, 2.35, 3.4, .06, 1.0, '#8a5a33', .03); // keset fg bawah
 }
 { // MEJA PERSIAPAN: fg sendok kayu+lap kotak, mg talenan+mangkuk, bg gelas kopi kopitiam
@@ -3329,11 +3329,11 @@ function counter152(g, x, z, w = 5.6, topY = 1.18, col = '#8a5a33') { // meja ba
   jarRow152(g, 3.85, 2.0, -2.7, 3);
   hangLamp(g, .1, 4.45, .3, 1.7); glow152(g, .1, 4.4, .35, 1.15, '#ffd98a', .15);
   // foreground: lap kotak + mangkuk + sumpit di meja rendah fg
-  counter152(g, -3.55, 2.15, 2.2, .72, '#6b4a36');
+  counter152(g, -2.55, 2.15, 2.2, .72, '#6b4a36');
   for (let i = 0; i < 4; i++) for (let j = 0; j < 3; j++)
-    rbox(g, -4.05 + i * .34, .9, 1.92 + j * .3, .3, .045, .26, (i + j) % 2 ? '#ffffff' : '#c7512c', .02);
-  bowlStack152(g, 3.65, .02, 2.15, 3);
-  plantPot(g, 4.85, .85, .9);
+    rbox(g, -3.05 + i * .34, .9, 1.92 + j * .3, .3, .045, .26, (i + j) % 2 ? '#ffffff' : '#c7512c', .02);
+  bowlStack152(g, 2.25, .02, 2.15, 3);
+  plantPot(g, 3.1, .85, .85);
 }
 { // LORONG KULKAS: fg ember es+kotak tisu, mg kulkas pintu ganda, bg lampu ember
   const g = locGroup('lorong_kulkas');
@@ -3360,12 +3360,12 @@ function counter152(g, x, z, w = 5.6, topY = 1.18, col = '#8a5a33') { // meja ba
   hangLamp(g, -.4, 4.45, .25, .2); glow152(g, -.4, 4.4, .3, 1.1, '#ffd98a', .15);
   hangLamp(g, 3.3, 4.3, -.8, 3.1);
   // foreground: ember es + kotak tisu + krat telur
-  cyl(g, -3.45, .45, 2.1, .5, .9, '#4361ee');
-  for (let i = 0; i < 6; i++) sph(g, -3.7 + (i % 3) * .26, .95, 1.95 + Math.floor(i / 3) * .3, .13, '#eaf6ff');
-  rbox(g, 3.6, .35, 2.15, 1.0, .68, .65, '#f4e3c1', .06);
-  sph(g, 3.6, .82, 2.15, .22, '#ffffff', 1.2, .7, .8);
-  rbox(g, 4.7, .32, 1.2, 1.05, .62, .8, '#c98a4b', .05);
-  for (let i = 0; i < 6; i++) sph(g, 4.42 + (i % 3) * .28, .72, 1.05 + Math.floor(i / 3) * .3, .11, '#fff3e0', .9, 1.1, .9);
+  cyl(g, -2.1, .45, 2.1, .5, .9, '#4361ee');
+  for (let i = 0; i < 6; i++) sph(g, -2.35 + (i % 3) * .26, .95, 1.95 + Math.floor(i / 3) * .3, .13, '#eaf6ff');
+  rbox(g, 2.2, .35, 2.15, 1.0, .68, .65, '#f4e3c1', .06);
+  sph(g, 2.2, .82, 2.15, .22, '#ffffff', 1.2, .7, .8);
+  rbox(g, 3.1, .32, 1.2, 1.05, .62, .8, '#c98a4b', .05);
+  for (let i = 0; i < 6; i++) sph(g, 2.82 + (i % 3) * .28, .72, 1.05 + Math.floor(i / 3) * .3, .11, '#fff3e0', .9, 1.1, .9);
 }
 { // ETALASE SAJI (payoff): fg mangkuk+sumpit, mg meja saji cooker_c, bg pintu kaca pagi
   const g = locGroup('etalase_saji');
@@ -3385,12 +3385,12 @@ function counter152(g, x, z, w = 5.6, topY = 1.18, col = '#8a5a33') { // meja ba
   rbox(g, -4.15, 2.55, -2.8, 1.7, .1, .55, '#5b3a29', .03);
   hangLamp(g, -.5, 4.5, .2, .9); glow152(g, -.5, 4.45, .25, 1.2, '#ffd98a', .16);
   // foreground: mangkuk keramik + sumpit + gelas kopi di meja fg rendah
-  counter152(g, 3.55, 2.2, 2.3, .7, '#7a4a2b');
-  bowlStack152(g, 3.2, .82, 2.15, 2);
-  tube(g, [3.75, .95, 2.0], [4.35, 1.05, 2.45], .03, mat('#5b3a29', .7));
-  tube(g, [3.8, .95, 2.12], [4.4, 1.05, 2.55], .03, mat('#5b3a29', .7));
-  cyl(g, -3.6, .42, 2.2, .3, .82, '#6f4e37'); cyl(g, -3.6, .88, 2.2, .32, .09, '#fff8e7');
-  plantPot(g, -4.8, .9, .95);
+  counter152(g, 2.65, 2.2, 2.3, .7, '#7a4a2b');
+  bowlStack152(g, 2.4, .82, 2.15, 2);
+  tube(g, [2.85, .95, 2.0], [3.4, 1.05, 2.45], .03, mat('#5b3a29', .7));
+  tube(g, [2.9, .95, 2.12], [3.45, 1.05, 2.55], .03, mat('#5b3a29', .7));
+  cyl(g, -2.2, .42, 2.2, .3, .82, '#6f4e37'); cyl(g, -2.2, .88, 2.2, .32, .09, '#fff8e7');
+  plantPot(g, -3.05, .9, .9);
 }
 { // TERAS KEDAI (closing): fg pot daun+keset, mg fasad kayu lampu amber, bg jalan pagi Pontianak
   const g = locGroup('teras_kedai');
@@ -3414,8 +3414,8 @@ function counter152(g, x, z, w = 5.6, topY = 1.18, col = '#8a5a33') { // meja ba
   hangLamp(g, -2.9, 3.9, -1.9, .6); hangLamp(g, 1.9, 3.9, -1.9, 2.4);
   for (let i = 0; i < 6; i++) box(g, -4.6 + i * 1.85, .03, 2.65, 1.05, .045, .22, '#f4f1de');
   rbox(g, .4, .04, 1.7, 2.6, .07, 1.1, '#8a5a33', .03); // keset cokelat fg
-  plantPot(g, -3.8, .6, 1.05); plantPot(g, 3.1, .35, .95); plantPot(g, 4.6, 1.5, .85);
-  bowlStack152(g, -4.65, .02, 2.15, 2);
+  plantPot(g, -2.75, .6, 1.0); plantPot(g, 2.45, .35, .95); plantPot(g, 3.4, 1.5, .85);
+  bowlStack152(g, -3.15, .02, 2.15, 2);
 }
 // ---- prop rice_cooker 3 state: penanak nasi listrik baja-krem bentuk nyata ----
 function riceCooker152(state) {
@@ -3449,14 +3449,14 @@ function riceCooker152(state) {
     cyl(lidPivot, .42, .38, .45, .11, .18, steel); // lubang uap
     if (state === 'a') { // tutup memantul-getar (fisika pantulan dianimasikan primitif)
       envAnim(t => {
-        lidPivot.rotation.x = -.32 - Math.abs(Math.sin(t * 13)) * .42;
+        lidPivot.rotation.x = -.16 - Math.abs(Math.sin(t * 13)) * .26;
         inner.position.x = Math.sin(t * 39) * .022;
         inner.position.y = Math.abs(Math.sin(t * 26)) * .035;
         inner.rotation.z = .045 + Math.sin(t * 31) * .02;
       });
       steam152(inner, 0, 1.55, .25, 9, '#ffffff', 1.25);
       for (let i = 0; i < 6; i++) // percikan embun air
-        sph(inner, -.55 + i * .22, 1.32 + (i % 2) * .14, .72, .055, '#a9d2f2');
+        sph(inner, -.6 + i * .24, 1.18 + (i % 2) * .1, .68, .045, '#a9d2f2');
     } else if (state === 'b') { // tutup terbuka lebar, nasi berair diaduk
       lidPivot.rotation.x = -1.95;
       const rice = cyl(inner, 0, 1.24, 0, .68, .14, '#fff8e7'); rice.scale.z = .94;
@@ -3517,9 +3517,9 @@ Object.assign(SHOTS, {
   },
   ep152_fg_prop(t, k, lt, s) { // cooker_a besar foreground meja rendah, rak bumbu + jam bg
     light152('dawn');
-    const C = cast[0]; only([C]); place(C, 1.35, -.5, -.42); listen(C, t, 0);
+    const C = cast[0]; only([C]); place(C, .95, -.5, -.42); listen(C, t, 0);
     C.headG.rotation.y = -.5; C.headG.rotation.x = .2;
-    showCooker152('rice_cooker_a', 2.85, .95, -1.05, .95, .1);
+    showCooker152('rice_cooker_a', 2.3, .95, -1.05, .95, .1);
     cam(k, [-1.15, 3.1, 10.8], [.2, 2.25, -.3], [.55, 2.9, 10.0], [.3, 2.2, -.3]);
   },
   ep152_close_cici(t, k, lt, s) { // MCU Cici cemas melirik jam 05:20 rak bumbu
@@ -3567,9 +3567,9 @@ Object.assign(SHOTS, {
     place(K, lerp(2.3, .35, a), lerp(-.9, .25, a), lerp(-.72, -.4, a));
     if (a < 1) walkPose(K, t, 2, 1); else listen(K, t, 2);
     K.headG.rotation.y = -.42;
-    showSpoon152(K.root.position.x + .95, 2.15 + Math.abs(Math.sin(t * 8)) * .04,
-      K.root.position.z + .55, -.55);
-    place(C, -2.2, -.3, .5); listen(C, t, 0); C.headG.rotation.y = .52; C.headG.rotation.z = .18;
+    showSpoon152(K.root.position.x + .62, 2.15 + Math.abs(Math.sin(t * 8)) * .04,
+      K.root.position.z + .8, -.55);
+    place(C, -1.95, -.3, .5); listen(C, t, 0); C.headG.rotation.y = .52; C.headG.rotation.z = .18;
     cam(k, [lerp(1.35, .25, a), 3.3, 11.0], [lerp(.65, -.25, a), 2.35, -.2],
       [lerp(.7, -.5, a), 3.05, 10.2], [lerp(.1, -.55, a), 2.32, -.2]);
   },
@@ -3597,9 +3597,9 @@ Object.assign(SHOTS, {
     light152('dark', lt);
     const C = cast[0], K = cast[1]; only([C, K]);
     place(C, -1.62, 2.5, Math.PI - .32); listen(C, t, 0); C.headG.rotation.y = -.2;
-    place(K, 1.05, -.35, -.4); listen(K, t, 2);
+    place(K, 1.3, -.35, -.4); listen(K, t, 2);
     K.headG.rotation.y = -.44; K.headG.rotation.x = .38;
-    showCooker152('rice_cooker_a', .05, 1.24, -1.0, .92, .32); // sisi tutup ke kamera-OTS
+    showCooker152('rice_cooker_a', -.2, 1.24, -1.0, .92, .32); // sisi tutup ke kamera-OTS
     cam(k, [-1.0, 3.85, 9.9], [.35, 2.45, -.4], [-.5, 3.55, 8.8], [.35, 2.4, -.4]);
   },
   ep152_prop_wide(t, k, lt, s) { // prop_wide cooker_b terbuka diaduk sendok, meja persiapan
@@ -3611,7 +3611,7 @@ Object.assign(SHOTS, {
     K.headG.rotation.x = .32; K.headG.rotation.y = -.46;
     showCooker152('rice_cooker_b', -.1, 1.24, -.9, 1.0, .04);
     showSpoon152(.5, 3.15, -.8, 2.35 + Math.sin(t * 3.2) * .1);
-    cam(k, [-1.2, 3.6, 12.6], [0, 2.4, -.4], [.8, 3.35, 11.8], [.1, 2.36, -.4]);
+    cam(k, [-1.1, 3.55, 11.6], [0, 2.42, -.4], [.7, 3.32, 10.9], [.1, 2.38, -.4]);
   },
   ep152_low(t, k, lt, s) { // low angle tirai: Tika menyembul menahan tawa
     light152('dawn');
@@ -3622,8 +3622,8 @@ Object.assign(SHOTS, {
   ep152_reverse(t, k, lt, s) { // reverse reveal wajah lega Cici+Tika tertawa di tirai
     light152('dawn');
     const C = cast[0], T = cast[2]; only([C, T]);
-    place(T, 1.5, -.15, -.42); listen(T, t, 4); T.headG.rotation.y = -.44;
-    place(C, -1.55, -.25, .46); listen(C, t, 0);
+    place(T, 1.08, -.15, -.42); listen(T, t, 4); T.headG.rotation.y = -.44;
+    place(C, -1.08, -.25, .46); listen(C, t, 0);
     C.headG.rotation.y = .48; C.headG.rotation.z = .08;
     cam(k, [.3, 3.05, 9.2], [.1, 2.55, -.3], [.05, 3.3, 11.4], [0, 2.48, -.45]);
     roll152(2);
@@ -3654,7 +3654,7 @@ Object.assign(SHOTS, {
     place(C, -2.05, .1, .34); listen(C, t, 0); C.headG.rotation.y = .38;
     place(K, -.1, -.55, .04); listen(K, t, 2);
     place(T, 1.9, .05, -.34); listen(T, t, 4); T.headG.rotation.y = -.38;
-    showCooker152('rice_cooker_c', -.55, 1.34, -1.2, .82, -.05);
+    showCooker152('rice_cooker_c', .95, 1.34, -.62, .8, -.05);
     cam(k, [-.9, 3.45, 11.6], [-.1, 2.48, -.35], [.75, 3.22, 10.8], [.15, 2.44, -.35]);
   },
   ep152_two2(t, k, lt, s) { // Cici luruskan topi + tangkup tangan ke Ko, etalase
@@ -3663,7 +3663,7 @@ Object.assign(SHOTS, {
     place(C, -.95, .2, .42); listen(C, t, 0);
     C.headG.rotation.y = .46; C.headG.rotation.z = lerp(.16, 0, smooth(clamp(lt / 1.6)));
     place(K, 1.45, -.2, -.44); listen(K, t, 2); K.headG.rotation.y = -.44;
-    showCooker152('rice_cooker_c', .35, 1.34, -1.2, .86, .04);
+    showCooker152('rice_cooker_c', .3, 1.34, -.62, .84, .04);
     cam(k, [.9, 3.35, 11.0], [-.05, 2.45, -.3], [.25, 3.12, 10.0], [-.2, 2.42, -.3]);
   },
   ep152_payoff(t, k, lt, s) { // beat sunyi: pull-back etalase pagi emas cooker_c tenang
@@ -3672,17 +3672,17 @@ Object.assign(SHOTS, {
     place(C, -1.8, -.2, .44); idle(C, t, 0); C.headG.rotation.y = .46;
     place(K, -.3, -.8, .12); idle(K, t, 2); K.headG.rotation.y = .28;
     place(T, 1.45, -.1, -.38); idle(T, t, 4); T.headG.rotation.y = -.42;
-    showCooker152('rice_cooker_c', .7, 1.34, -1.15, .9, -.04);
+    showCooker152('rice_cooker_c', .55, 1.34, -.6, .88, -.04);
     cam(k, [0, 3.3, 11.0], [0, 2.48, -.45], [.3, 4.2, 14.9], [0, 2.56, -.65]);
   },
   ep152_exit(t, k, lt, s) { // Tika buka pintu + Cici melangkah keluar teras pagi
     light152('morning');
     const C = cast[0], T = cast[2]; only([C, T]);
     const a = smooth(clamp(lt / 2.2));
-    place(T, lerp(-2.15, -1.35, a), lerp(-1.15, -.35, a), lerp(.1, .42, a));
+    place(T, lerp(-2.15, -1.6, a), lerp(-1.15, -.35, a), lerp(.1, .42, a));
     if (a < 1) walkPose(T, t, 4, .9); else listen(T, t, 4);
     T.headG.rotation.y = .4;
-    place(C, lerp(-.45, .75, a), lerp(.95, .05, a), lerp(.15, -.3, a));
+    place(C, lerp(-.45, 1.0, a), lerp(.95, .05, a), lerp(.15, -.3, a));
     if (a < 1) walkPose(C, t, 0, .95); else listen(C, t, 0);
     C.headG.rotation.y = -.34;
     cam(k, [-.7, 3.35, 11.8], [-.2, 2.5, -.5], [.45, 3.1, 10.9], [.1, 2.46, -.55]);
