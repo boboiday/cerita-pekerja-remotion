@@ -3062,7 +3062,7 @@ function darkFloor153(g, c1 = '#4b4238', c2 = '#3e372f') { floorTiles(g, c1, c2,
   rbox(g, 0, 2.95, -3.15, 11.5, 5.9, .55, '#4a3b2e', .1); // fasad gudang
   rbox(g, 0, 6.05, -3.05, 12.0, .45, .9, '#7c4a12', .08);
   board(g, 0, 5.15, -2.82, 5.6, .95, 'GUDANG NUSANTARA', [], '#7f1d1d', '#ffffff', '#ffd23f');
-  board(g, 2.7, 3.9, -2.82, 1.9, .75, 'BATAM', [], '#173f67', '#ffffff', '#ffd23f');
+  board(g, 3.0, 4.32, -2.82, 1.7, .7, 'BATAM', [], '#173f67', '#ffffff', '#ffd23f');
   for (const x of [-4.1, -2.5, 2.5, 4.1]) { // jendela amber menyala
     const win = rbox(g, x, 3.55, -2.84, 1.15, 1.5, .08, '#ffd98a', .04);
     win.material = glowMat('#ffd98a');
@@ -3397,7 +3397,7 @@ Object.assign(SHOTS, {
     camera.rotation.z += .035 * (1 - k); // roll kecil meluncur
   },
   ws_fg153(t, k, lt, s, A, B) { // troli foreground lantai, Mona mendorong tersendat, roll 3 derajat
-    only([A, B]); place(A, .88, .05, -.28); place(B, 1.88, -.95, -.42);
+    only([A, B]); place(A, .88, .05, -.28); place(B, 1.7, -.95, -.42);
     listen(A, t, 0); A.headG.rotation.y = -.42; A.headG.rotation.x = .14;
     listen(B, t, 2); B.headG.rotation.y = -.45;
     showStoryProp(s.prop || 'trolley_a', -1.3, 0, 1.5, .95, .16);
@@ -3420,7 +3420,7 @@ Object.assign(SHOTS, {
     listen(A, t, 0);
     listen(B, t, 2); B.headG.rotation.y = .38;
     showStoryProp('trolley_c', -.1, 0, 1.05, .88, .12);
-    cam(k, [.7, 3.5, 11.2], [-.3, 2.35, 0], [.45, 3.38, 10.5], [-.3, 2.32, 0]);
+    cam(k, [.7, 3.55, 12.6], [-.25, 2.35, 0], [.45, 3.42, 11.9], [-.25, 2.32, 0]);
     camera.rotation.z += -.035 * (1 - k * .5);
   },
   ws_low153(t, k, lt, s, A, B) { // low angle hero Ridwan bawa tang, Mona utuh di kiri
