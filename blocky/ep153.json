@@ -232,7 +232,7 @@
    "talk": 0
   },
   {
-   "type": "low_angle",
+   "type": "ws_low153",
    "loc": "meja_alat",
    "w": 2.183,
    "moods": [
@@ -254,7 +254,7 @@
    "narration": true
   },
   {
-   "type": "depth_shot",
+   "type": "ws_depth153",
    "loc": "lorong_rak",
    "w": 2.183,
    "moods": [
@@ -394,7 +394,7 @@
    }
   },
   {
-   "type": "track_walk",
+   "type": "ws_track153",
    "loc": "koridor_timbang",
    "w": 1.155,
    "moods": [
@@ -505,7 +505,7 @@
    "narration": true
   },
   {
-   "type": "establishing",
+   "type": "ws_payoff153",
    "loc": "dock_muat",
    "w": 2.87,
    "moods": [

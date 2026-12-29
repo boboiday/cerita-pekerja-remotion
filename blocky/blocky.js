@@ -2962,7 +2962,7 @@ function darkFloor153(g, c1 = '#4b4238', c2 = '#3e372f') { floorTiles(g, c1, c2,
   tape.position.set(-2.35, .32, 1.85); tape.rotation.x = Math.PI / 2.3; tape.castShadow = true; g.add(tape);
   cyl(g, 2.4, .3, 1.9, .3, .6, '#4361ee'); // gulungan pengikat foreground
   lane153(g, 1.0);
-  amberLamp153(g, 0, 4.55, -.9, 1.2); amberLamp153(g, -2.6, 4.35, -1.6, 3);
+  amberLamp153(g, 2.45, 4.55, -.9, 1.2); amberLamp153(g, -2.6, 4.35, -1.6, 3);
 }
 { // ZONA_KARDUS: palet + jam 21:40
   const g = locGroup('zona_kardus');
@@ -2971,7 +2971,7 @@ function darkFloor153(g, c1 = '#4b4238', c2 = '#3e372f') { floorTiles(g, c1, c2,
   pallet153(g, -3.15, -2.1, 3, .1); pallet153(g, 3.2, -2.15, 2, -.12);
   pallet153(g, -2.9, -.55, 2, .3); pallet153(g, 3.05, -.7, 3, -.25);
   clockWall(g, 2.15, 4.15, -3.12, 9);
-  poster(g, -2.3, 3.9, -3.14, 'MUAT', 'TEPAT WAKTU', '#0f766e');
+  poster(g, -2.0, 3.9, -3.14, 'MUAT', 'TEPAT WAKTU', '#0f766e');
   const dented = rbox(g, -2.4, .38, 1.95, 1.05, .72, .8, '#a67c52', .06); dented.rotation.z = .1;
   for (let i = 0; i < 5; i++) { // pita peringatan foreground
     const s = box(g, 1.55 + i * .34, .12 + (i % 2) * .12, 2.05, .3, .16, .05, i % 2 ? '#f2b705' : '#263238');
@@ -3000,7 +3000,7 @@ function darkFloor153(g, c1 = '#4b4238', c2 = '#3e372f') { floorTiles(g, c1, c2,
   cone153(g, -2.5, 1.9);
   const glove = rbox(g, 2.45, .22, 2.0, .72, .4, .5, '#d97706', .1); glove.rotation.y = -.4;
   lane153(g, 1.1);
-  amberLamp153(g, 0, 4.55, -.9, 1.8);
+  amberLamp153(g, 2.6, 4.55, -.9, 1.8); amberLamp153(g, -2.7, 4.4, -1.5, .5);
 }
 { // LANTAI_POROS: inspeksi roda dari bawah/samping
   const g = locGroup('lantai_poros');
@@ -3062,7 +3062,7 @@ function darkFloor153(g, c1 = '#4b4238', c2 = '#3e372f') { floorTiles(g, c1, c2,
   rbox(g, 0, 2.95, -3.15, 11.5, 5.9, .55, '#4a3b2e', .1); // fasad gudang
   rbox(g, 0, 6.05, -3.05, 12.0, .45, .9, '#7c4a12', .08);
   board(g, 0, 5.15, -2.82, 5.6, .95, 'GUDANG NUSANTARA', [], '#7f1d1d', '#ffffff', '#ffd23f');
-  board(g, 3.55, 3.9, -2.82, 2.2, .75, 'BATAM', [], '#173f67', '#ffffff', '#ffd23f');
+  board(g, 2.7, 3.9, -2.82, 1.9, .75, 'BATAM', [], '#173f67', '#ffffff', '#ffd23f');
   for (const x of [-4.1, -2.5, 2.5, 4.1]) { // jendela amber menyala
     const win = rbox(g, x, 3.55, -2.84, 1.15, 1.5, .08, '#ffd98a', .04);
     win.material = glowMat('#ffd98a');
@@ -3397,7 +3397,7 @@ Object.assign(SHOTS, {
     camera.rotation.z += .035 * (1 - k); // roll kecil meluncur
   },
   ws_fg153(t, k, lt, s, A, B) { // troli foreground lantai, Mona mendorong tersendat, roll 3 derajat
-    only([A, B]); place(A, 1.0, .05, -.28); place(B, 2.15, -.95, -.42);
+    only([A, B]); place(A, .88, .05, -.28); place(B, 1.88, -.95, -.42);
     listen(A, t, 0); A.headG.rotation.y = -.42; A.headG.rotation.x = .14;
     listen(B, t, 2); B.headG.rotation.y = -.45;
     showStoryProp(s.prop || 'trolley_a', -1.3, 0, 1.5, .95, .16);
@@ -3416,12 +3416,47 @@ Object.assign(SHOTS, {
     camera.rotation.z += -.04 * (1 - k * .5);
   },
   ws_reverse153(t, k, lt, s, A, B) { // reverse reveal poros bersih + troli_c mulai meluncur
-    only([A, B]); place(A, 1.3, 2.35, Math.PI + .3); place(B, -1.55, -.35, .3);
+    only([A, B]); place(A, 1.5, 2.5, Math.PI + .3); place(B, -1.35, -.35, .3);
     listen(A, t, 0);
     listen(B, t, 2); B.headG.rotation.y = .38;
-    showStoryProp('trolley_c', .05, 0, 1.05, .9, .12);
-    cam(k, [.8, 3.45, 9.4], [-.3, 2.35, 0], [.55, 3.32, 8.7], [-.3, 2.32, 0]);
+    showStoryProp('trolley_c', -.1, 0, 1.05, .88, .12);
+    cam(k, [.7, 3.5, 11.2], [-.3, 2.35, 0], [.45, 3.38, 10.5], [-.3, 2.32, 0]);
     camera.rotation.z += -.035 * (1 - k * .5);
+  },
+  ws_low153(t, k, lt, s, A, B) { // low angle hero Ridwan bawa tang, Mona utuh di kiri
+    only([A, B]); place(A, -1.5, .55, .3); place(B, .85, -.1, -.18);
+    listen(A, t, 0); A.headG.rotation.x = -.12; A.headG.rotation.y = .35;
+    listen(B, t, 2); B.headG.rotation.y = -.25;
+    cam(k, [-.55, 1.3, 11.6], [.05, 2.6, 0], [-.3, 1.22, 10.9], [.05, 2.62, 0]);
+    camera.rotation.z += .03 * (1 - k * .5);
+  },
+  ws_depth153(t, k, lt, s, A, B) { // Ridwan jalan dari kedalaman rak ke troli_b, Mona menunggu
+    only([A, B]);
+    const a = smooth(clamp(lt / 2.2));
+    place(A, lerp(-2.15, -1.3, a), lerp(-1.05, 1.15, a), lerp(.5, .18, a));
+    if (a < 1) walkPose(A, t, 0, 1); else listen(A, t, 0);
+    place(B, 1.6, -.5, -.32); listen(B, t, 2); B.headG.rotation.y = -.38;
+    showStoryProp('trolley_b', .15, 0, 1.0, .9, .1);
+    cam(k, [.35, 3.5, 12.0], [-.15, 2.3, 0], [.05, 3.35, 11.2], [-.15, 2.28, 0]);
+  },
+  ws_track153(t, k, lt, s, A, B) { // Mona dorong troli_c meluncur fluid, kamera track lateral
+    only([A, B]);
+    const a = smooth(clamp(lt / 1.6));
+    const mx = lerp(-1.75, -.35, a);
+    place(A, mx, .5, .55); walkPose(A, t, 0, .9);
+    place(B, 1.85, -.75, -.4); listen(B, t, 2); B.headG.rotation.y = -.45;
+    showStoryProp('trolley_c', lerp(-.5, .9, a), 0, 1.25, .92, .08);
+    cam(k, [mx * .45 - .3, 3.15, 11.2], [mx * .6 + .2, 2.3, 0],
+      [mx * .45 + .25, 3.02, 10.6], [mx * .6 + .45, 2.28, 0]);
+    camera.rotation.z += -.028 * (1 - k * .5);
+  },
+  ws_payoff153(t, k, lt, s) { // payoff dock: bertiga + troli_c di depan pintu truk
+    only(cast);
+    place(cast[0], -1.9, .05, .22); listen(cast[0], t, 0); cast[0].headG.rotation.y = .3;
+    place(cast[1], -.1, -.85, -.05); listen(cast[1], t, 2);
+    place(cast[2], 1.95, .05, -.25); listen(cast[2], t, 4); cast[2].headG.rotation.y = -.3;
+    showStoryProp('trolley_c', .1, 0, 1.4, .92, .08);
+    cam(k, [-.4, 3.45, 12.4], [0, 2.4, 0], [0, 3.35, 11.7], [0, 2.38, 0]);
   },
 });
 const PLAN = CFG.shots;
