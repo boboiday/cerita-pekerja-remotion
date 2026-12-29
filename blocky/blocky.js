@@ -3551,7 +3551,7 @@ function makeBlinds155() {
 }
 const blindsRapat155 = makeBlinds155(), blindsJendela155 = makeBlinds155();
 function showBlinds155(g, k) { // bilah berputar membuka cahaya amber (wipe-slice)
-  g.visible = true; g.position.set(0, 0, 4.0); g.rotation.set(0, 0, 0);
+  g.visible = true; g.position.set(0, -.12, 4.0); g.rotation.set(0, 0, 0);
   const open = smooth(clamp(k / .34));
   g.children.forEach(sl => {
     if (sl.userData.i == null) return;
@@ -3678,7 +3678,7 @@ Object.assign(SHOTS, {
   },
   ep155_phone(t, k, lt, s) { // OTS bahu Rama -> insert HP beranimasi (baca OTS)
     const R = cast[0]; only([R]);
-    place(R, -1.42, 2.45, Math.PI - .3); listen(R, t, 0);
+    place(R, -1.28, 2.45, Math.PI - .3); listen(R, t, 0);
     R.headG.rotation.y = -.26; R.headG.rotation.x = .24;
     R.arms[1].rotation.set(-1.15, 0, .3);
     phoneLive.visible = true;
@@ -3762,13 +3762,13 @@ Object.assign(SHOTS, {
     place(R, -1.95, .1, .34); listen(R, t, 0); R.headG.rotation.y = .38;
     place(K, .05, -.55, .04); listen(K, t, 2);
     place(A, 1.95, .05, -.34); listen(A, t, 4); A.headG.rotation.y = -.38;
-    showEnv155('envelope_c', -1.05, 1.25, -1.45, .82, .06);
+    showEnv155('envelope_c', -.95, 1.25, -1.12, .82, .06);
     cam(k, [-.9, 3.45, 11.6], [-.1, 2.45, -.35], [.75, 3.24, 10.8], [.15, 2.42, -.35]);
   },
   ep155_rama_happy(t, k, lt, s) { // CU Rama mata berbinar, envelope_c sisi frame
     const R = cast[0]; only([R]); place(R, -.72, .3, .28); listen(R, t, 0);
     R.headG.rotation.y = .4; R.headG.rotation.x = .08;
-    showEnv155('envelope_c', 1.28, 1.25, -1.15, .86, -.08);
+    showEnv155('envelope_c', 1.02, 1.25, -1.12, .86, -.08);
     cam(k, [-1.3, 3.32, 8.8], [-.5, 2.64, 0], [-.9, 3.12, 7.6], [-.5, 2.6, 0]);
   },
   ep155_two_blinds(t, k, lt, s) { // wipe blinds kedua: Rama + Aldi cahaya emas penuh
@@ -3784,7 +3784,7 @@ Object.assign(SHOTS, {
     place(R, -1.95, -.15, .4); listen(R, t, 0); R.headG.rotation.y = .42;
     place(K, .1, -.65, .08); listen(K, t, 2); K.headG.rotation.y = .2;
     place(A, 1.95, -.1, -.4); listen(A, t, 4); A.headG.rotation.y = -.42;
-    showEnv155('envelope_c', .58, 1.25, -1.5, .82, -.05);
+    showEnv155('envelope_c', 1.0, 1.25, -1.12, .82, -.05);
     cam(k, [.9, 3.45, 11.5], [.15, 2.45, -.35], [-.7, 3.24, 10.7], [-.15, 2.42, -.35]);
   },
   ep155_payoff(t, k, lt, s) { // beat sunyi: pull-back senja emas, envelope_c berkilau
@@ -3811,7 +3811,7 @@ Object.assign(SHOTS, {
     place(R, -1.55, .1, .3); listen(R, t, 0); R.headG.rotation.y = .34;
     place(K, .15, -.4, .02); listen(K, t, 2);
     place(A, 1.75, -.05, -.3); listen(A, t, 4); A.headG.rotation.y = -.34;
-    showEnv155('envelope_c', 2.2, 0, .95, .8, -.14);
+    showEnv155('envelope_c', 1.95, 0, 1.15, .8, -.14);
     cam(k, [0, 3.25, 11.0], [0, 2.52, -.4], [.3, 4.4, 15.2], [0, 2.65, -.7]);
   },
 });
