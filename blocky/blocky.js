@@ -3131,19 +3131,23 @@ function glow152(g, x, y, z, r, col, op = .18) {
   envAnim(t => { const s = 1 + Math.sin(t * 2.8 + x) * .07; h.scale.set(s, s, .45); });
   return h;
 }
+const hemi152 = scene.children.find(o => o.isHemisphereLight);
 function light152(mode, lt = 0) { // mood lighting per shot (flip = aurora-bloom-bg-flip adaptasi clay)
   if (mode === 'flash') { // magician-card-flourish: kilat amber 0,3 dtk membuka prop
     const u = clamp(lt / .32);
     sun.intensity = lerp(5.2, 1.9, u); fill.intensity = lerp(1.4, .4, u);
+    if (hemi152) hemi152.intensity = lerp(2.3, 1.7, u);
   } else if (mode === 'dark') { // flip ke bayangan dapur dramatis +-0,36 dtk
     const u = clamp(lt / .36);
     sun.intensity = lerp(1.9, .3, u); fill.intensity = lerp(.4, .08, u);
+    if (hemi152) hemi152.intensity = lerp(1.7, .5, u);
   } else if (mode === 'return') { // flip balik ke emas tenang
     const u = clamp(lt / .36);
     sun.intensity = lerp(.3, 2.5, u); fill.intensity = lerp(.08, .65, u);
-  } else if (mode === 'golden') { sun.intensity = 2.6; fill.intensity = .7; }
-  else if (mode === 'morning') { sun.intensity = 2.9; fill.intensity = .8; }
-  else { sun.intensity = 1.9; fill.intensity = .4; } // dawn remang amber
+    if (hemi152) hemi152.intensity = lerp(.5, 1.7, u);
+  } else if (mode === 'golden') { sun.intensity = 2.6; fill.intensity = .7; if (hemi152) hemi152.intensity = 1.7; }
+  else if (mode === 'morning') { sun.intensity = 2.9; fill.intensity = .8; if (hemi152) hemi152.intensity = 1.8; }
+  else { sun.intensity = 1.9; fill.intensity = .4; if (hemi152) hemi152.intensity = 1.7; } // dawn remang amber
 }
 function roll152(deg) { camera.rotation.z += deg * Math.PI / 180; }
 function amberWindow152(g, x, y, z, w = 2.2, h = 2.6) { // jendela kisi amber menyala
@@ -3220,7 +3224,7 @@ function counter152(g, x, z, w = 5.6, topY = 1.18, col = '#8a5a33') { // meja ba
   }
   jarRow152(g, -3.6, 2.15, -2.75, 4);
   rbox(g, -3.6, 2.1, -2.75, 2.0, .1, .55, '#5b3a29', .03);
-  hangLamp(g, .2, 4.45, .3, .4); glow152(g, .2, 4.4, .35, 1.15, '#ffd98a', .15);
+  hangLamp(g, 2.0, 4.55, -.5, .4); glow152(g, 2.0, 4.5, -.45, 1.15, '#ffd98a', .15);
   hangLamp(g, 3.4, 4.3, -.7, 2.2);
   // foreground rendah: botol minyak amber + panci kecil + mangkuk (tidak menutup wajah)
   cyl(g, -2.05, .5, 2.05, .3, 1.0, '#ffb703'); cyl(g, -2.05, 1.12, 2.05, .12, .28, '#c7512c');
@@ -3301,7 +3305,7 @@ function counter152(g, x, z, w = 5.6, topY = 1.18, col = '#8a5a33') { // meja ba
   // tirai foreground kiri-kanan (celah tengah buat wajah, tidak menutup tokoh)
   for (const s of [-1, 1]) {
     for (let i = 0; i < 6; i++) {
-      const strip = rbox(g, s * (1.88 + i * .3), 3.1, 1.65 - i * .06, .28, 6.2, .07,
+      const strip = rbox(g, s * (1.62 + i * .3), 3.1, 1.65 - i * .06, .28, 6.2, .07,
         i % 2 ? '#f4e3c1' : '#c7512c', .03);
       strip.rotation.y = s * -.16;
       envAnim(t => { strip.rotation.x = Math.sin(t * 1.7 + i * .8 + (s > 0 ? 2 : 0)) * .035; });
@@ -3519,8 +3523,8 @@ Object.assign(SHOTS, {
     light152('dawn');
     const C = cast[0]; only([C]); place(C, .95, -.5, -.42); listen(C, t, 0);
     C.headG.rotation.y = -.5; C.headG.rotation.x = .2;
-    showCooker152('rice_cooker_a', 2.3, .95, -1.05, .95, .1);
-    cam(k, [-1.15, 3.1, 10.8], [.2, 2.25, -.3], [.55, 2.9, 10.0], [.3, 2.2, -.3]);
+    showCooker152('rice_cooker_a', 2.12, .95, -1.05, .92, .1);
+    cam(k, [-.85, 3.1, 11.0], [.45, 2.25, -.3], [.7, 2.9, 10.2], [.5, 2.2, -.3]);
   },
   ep152_close_cici(t, k, lt, s) { // MCU Cici cemas melirik jam 05:20 rak bumbu
     light152('dawn');
@@ -3564,11 +3568,11 @@ Object.assign(SHOTS, {
     light152('dawn');
     const C = cast[0], K = cast[1]; only([C, K]);
     const a = smooth(clamp(lt / 2.2));
-    place(K, lerp(2.3, .35, a), lerp(-.9, .25, a), lerp(-.72, -.4, a));
+    place(K, lerp(1.9, .35, a), lerp(-.9, .25, a), lerp(-.72, -.4, a));
     if (a < 1) walkPose(K, t, 2, 1); else listen(K, t, 2);
     K.headG.rotation.y = -.42;
-    showSpoon152(K.root.position.x + .62, 2.15 + Math.abs(Math.sin(t * 8)) * .04,
-      K.root.position.z + .8, -.55);
+    showSpoon152(K.root.position.x + .38, 2.0 + Math.abs(Math.sin(t * 8)) * .04,
+      K.root.position.z + .85, -.35);
     place(C, -1.95, -.3, .5); listen(C, t, 0); C.headG.rotation.y = .52; C.headG.rotation.z = .18;
     cam(k, [lerp(1.35, .25, a), 3.3, 11.0], [lerp(.65, -.25, a), 2.35, -.2],
       [lerp(.7, -.5, a), 3.05, 10.2], [lerp(.1, -.55, a), 2.32, -.2]);
