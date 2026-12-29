@@ -3281,7 +3281,7 @@ function mailBasket155(g, x, y, z) {
   const g = locGroup('meja_manajer');
   floorTiles(g, '#6b5138', '#59422e', 7);
   backWall(g, '#8a6a4f', '#7f1d2d');
-  board(g, -1.35, 5.55, -3.05, 4.7, .92, 'KANTOR MAJU BALIKPAPAN', [], '#173f67', '#ffffff', '#ffd23f');
+  board(g, -.85, 5.55, -3.05, 4.35, .92, 'KANTOR MAJU BALIKPAPAN', [], '#173f67', '#ffffff', '#ffd23f');
   amberWindow155(g, 3.55, 3.35, -3.12, 3.1, 3.7);
   const d = officeDesk155(g, -3.35, -1.55, 3.3, .1);
   monitor155(g, -3.75, 1.25, -1.85, .22);
@@ -3302,7 +3302,7 @@ function mailBasket155(g, x, y, z) {
   const g = locGroup('kubikel_rama');
   floorTiles(g, '#5d5a52', '#4c4a44', 7);
   backWall(g, '#7d8a99', '#b45309');
-  board(g, .2, 5.6, -3.05, 4.4, .9, 'DIVISI OPERASIONAL', [], '#173f67', '#ffffff', '#ffd23f');
+  board(g, -.25, 5.6, -3.05, 3.95, .9, 'DIVISI OPERASIONAL', [], '#173f67', '#ffffff', '#ffd23f');
   glassPanel155(g, -3.7, 2.35, -1.2, 2.6, 4.3, .5);
   glassPanel155(g, 3.85, 2.35, -1.35, 2.5, 4.3, -.5);
   const d = officeDesk155(g, -2.75, -1.5, 3.4, .14, '#5f4b3a');
@@ -3351,7 +3351,7 @@ function mailBasket155(g, x, y, z) {
   const g = locGroup('ruang_rapat');
   floorTiles(g, '#6b4a33', '#5a3e2b', 7);
   backWall(g, '#a67c52', '#7f1d2d');
-  board(g, 1.55, 5.6, -3.05, 3.5, .9, 'RUANG RAPAT', [], '#7f1d2d', '#ffffff', '#ffd23f');
+  board(g, 1.05, 5.6, -3.05, 3.15, .9, 'RUANG RAPAT', [], '#7f1d2d', '#ffffff', '#ffd23f');
   amberWindow155(g, -3.6, 3.3, -3.12, 3.0, 3.7);
   clockWall(g, 4.35, 4.45, -3.08, 4);
   const t = officeDesk155(g, 0, -1.75, 5.6, 0, '#7c5228');
@@ -3377,7 +3377,7 @@ function mailBasket155(g, x, y, z) {
   const g = locGroup('pantry_sore');
   floorTiles(g, '#5f4b3a', '#4f3e30', 7);
   backWall(g, '#8f9aa3', '#b45309');
-  board(g, -1.7, 5.6, -3.05, 3.3, .9, 'AREA REHAT', [], '#0f766e', '#ffffff', '#ffd23f');
+  board(g, -1.25, 5.6, -3.05, 3.05, .9, 'AREA REHAT', [], '#0f766e', '#ffffff', '#ffd23f');
   amberWindow155(g, 3.35, 3.35, -3.12, 3.0, 3.6, false);
   const counter = officeDesk155(g, -3.1, -1.6, 3.6, .08, '#6b5138');
   const thermos = cyl(g, -3.85, 1.62, -1.7, .24, .78, '#c7d2dc');
@@ -3400,7 +3400,7 @@ function mailBasket155(g, x, y, z) {
   const g = locGroup('sekat_aldi');
   floorTiles(g, '#5a4a3d', '#4a3d32', 7);
   backWall(g, '#7c8b96', '#155e75');
-  board(g, -1.9, 5.6, -3.05, 3.3, .9, 'MEJA REKAN', [], '#155e75', '#ffffff', '#ffd23f');
+  board(g, -1.45, 5.6, -3.05, 2.95, .9, 'MEJA REKAN', [], '#155e75', '#ffffff', '#ffd23f');
   binderShelf155(g, -4.55, -2.05, 2.5);
   binderShelf155(g, 4.75, -2.05, 2.3);
   const d = officeDesk155(g, 1.55, -2.15, 3.4, 0, '#5f4b3a');
@@ -3421,14 +3421,14 @@ function mailBasket155(g, x, y, z) {
   const g = locGroup('sudut_jendela');
   floorTiles(g, '#6b4a33', '#59402c', 7);
   backWall(g, '#9a6b45', '#7f1d2d');
-  board(g, 2.75, 5.65, -3.05, 2.9, .88, 'TIM BARU', [], '#0f766e', '#ffffff', '#ffd23f');
+  board(g, 2.25, 5.65, -3.05, 2.55, .88, 'TIM BARU', [], '#0f766e', '#ffffff', '#ffd23f');
   amberWindow155(g, -1.55, 3.35, -3.12, 4.6, 3.9);
   const d = officeDesk155(g, -.35, -1.85, 3.9, 0, '#7c5228');
   monitor155(g, -1.55, 1.25, -2.1, .2);
   fileStack155(g, 1.05, 1.25, -1.95, ['#0f766e', '#f2c531', '#e8dcc8']);
   deskLamp155(g, -2.35, 1.25, -1.75, .2);
   mug155(g, .35, 1.25, -1.55, '#d90429');
-  officeChair155(g, -.5, -.55, .18, '#374151');
+  officeChair155(g, 2.35, -.7, -.3, '#374151');
   binderShelf155(g, 4.95, -2.05, 2.2);
   snakePlant155(g, -2.45, 2.75, 1.05); // fg tanaman
   rbox(g, 2.55, .9, 3.05, 1.65, .14, .95, '#8a5a33', .05); // fg tepi meja
@@ -3452,7 +3452,7 @@ function mailBasket155(g, x, y, z) {
     }
   }
   rbox(g, 0, 2.75, -3.2, 6.4, 5.5, .35, '#e8dcc8', .08); // fasad kantor
-  board(g, 0, 5.85, -2.98, 5.2, .95, 'KANTOR MAJU', ['BALIKPAPAN'], '#173f67', '#ffffff', '#ffd23f');
+  board(g, 0, 5.95, -2.98, 5.4, 1.35, 'KANTOR MAJU', ['BALIKPAPAN'], '#173f67', '#ffffff', '#ffd23f');
   for (const dx of [-1.35, 1.35]) { // pintu kaca utama
     rbox(g, dx, 2.15, -3.0, 2.15, 4.3, .14, '#4e3d2f', .05);
     const gl = rbox(g, dx, 2.15, -2.92, 1.9, 4.05, .06, '#ffe9c9', .03);
@@ -3480,17 +3480,17 @@ function envelope155(state) {
     rbox(inner, 0, .68, .105, 1.8, 1.16, .035, light, .03);
     // lipatan samping diagonal (garis lipat fisik)
     for (const s of [-1, 1]) {
-      const fold = rbox(inner, s * .62, .62, .135, 1.05, .07, .03, dark, .02);
+      const fold = rbox(inner, s * .66, .58, .135, .82, .06, .03, dark, .02);
       fold.rotation.z = s * .62;
-      const fold2 = rbox(inner, s * .68, 1.02, .135, .78, .06, .03, dark, .02);
+      const fold2 = rbox(inner, s * .72, .98, .135, .58, .05, .03, dark, .02);
       fold2.rotation.z = -s * .5;
     }
     rbox(inner, 0, .1, .13, 1.84, .07, .03, dark, .02); // lipatan bawah
     if (state === 'a') { // tertutup rapat: flap V turun + segel merah utuh
-      const flapL = rbox(inner, -.47, 1.08, .14, 1.08, .5, .045, shade(kraft, .92), .03);
-      flapL.rotation.z = -.42;
-      const flapR = rbox(inner, .47, 1.08, .14, 1.08, .5, .045, shade(kraft, .92), .03);
-      flapR.rotation.z = .42;
+      const flapL = rbox(inner, -.47, .99, .14, 1.02, .34, .045, shade(kraft, .92), .03);
+      flapL.rotation.z = -.36;
+      const flapR = rbox(inner, .47, .99, .14, 1.02, .34, .045, shade(kraft, .92), .03);
+      flapR.rotation.z = .36;
       const seal = cyl(inner, 0, .82, .17, .27, .09, '#c1121f'); seal.rotation.x = Math.PI / 2;
       const sealIn = cyl(inner, 0, .82, .22, .18, .05, '#e63946'); sealIn.rotation.x = Math.PI / 2;
       const ring = new THREE.Mesh(new THREE.TorusGeometry(.2, .028, 8, 26), mat('#f2c531', .4));
@@ -3515,10 +3515,10 @@ function envelope155(state) {
       card.rotation.z = -.06;
       rbox(inner, .34, 1.72, -.1, 1.0, .14, .02, '#fff3c4', .01).rotation.z = -.06;
       sph(inner, .34, 1.42, -.09, .15, '#b45309', 1, 1, .4);
-      const flapL = rbox(inner, -.47, 1.08, .14, 1.08, .5, .045, shade(kraft, .96), .03);
-      flapL.rotation.z = -.42;
-      const flapR = rbox(inner, .47, 1.08, .14, 1.08, .5, .045, shade(kraft, .96), .03);
-      flapR.rotation.z = .42;
+      const flapL = rbox(inner, -.47, .99, .14, 1.02, .34, .045, shade(kraft, .96), .03);
+      flapL.rotation.z = -.36;
+      const flapR = rbox(inner, .47, .99, .14, 1.02, .34, .045, shade(kraft, .96), .03);
+      flapR.rotation.z = .36;
       const seal = cyl(inner, 0, .84, .17, .22, .09, '#c1121f'); seal.rotation.x = Math.PI / 2;
       const ring = new THREE.Mesh(new THREE.TorusGeometry(.16, .026, 8, 26), mat('#f2c531', .4));
       ring.position.set(0, .84, .23); inner.add(ring);
@@ -3540,7 +3540,7 @@ function showEnv155(name, x, y, z, mul = 1, ry = .06) { return showStoryProp(nam
 function makeBlinds155() {
   const g = mkProp(gr => {
     for (let i = 0; i < 12; i++) {
-      const sl = rbox(gr, 0, 4.55 - i * .38, 0, 3.9, .3, .045,
+      const sl = rbox(gr, 0, 4.55 - i * .38, 0, 3.9, .2, .045,
         i % 2 ? '#e8dcc8' : '#d9c9a8', .02);
       sl.userData.i = i;
     }
@@ -3551,12 +3551,12 @@ function makeBlinds155() {
 }
 const blindsRapat155 = makeBlinds155(), blindsJendela155 = makeBlinds155();
 function showBlinds155(g, k) { // bilah berputar membuka cahaya amber (wipe-slice)
-  g.visible = true; g.position.set(0, 0, 4.6); g.rotation.set(0, 0, 0);
-  const open = smooth(clamp(k / .55));
+  g.visible = true; g.position.set(0, 0, 4.0); g.rotation.set(0, 0, 0);
+  const open = smooth(clamp(k / .34));
   g.children.forEach(sl => {
     if (sl.userData.i == null) return;
     const u = smooth(clamp(open * 1.5 - sl.userData.i * .045));
-    sl.rotation.x = lerp(.12, 1.35, u); // tertutup -> terbuka miring
+    sl.rotation.x = lerp(.12, 1.5, u); // tertutup -> terbuka miring
     sl.position.z = u * .12;
   });
 }
@@ -3627,12 +3627,12 @@ Object.assign(SHOTS, {
   ep155_bird(t, k, lt, s) { // BIRD satu-satunya: cold open 1, envelope_a bawah kursi
     const R = cast[0]; only([R]); place(R, -1.55, .1, .48); listen(R, t, 0);
     R.headG.rotation.y = .52; R.headG.rotation.x = .34;
-    showEnv155('envelope_a', .62, 0, 1.28, .92, .14);
+    showEnv155('envelope_a', .55, 0, .98, .92, .14);
     cam(k, [0, 11.6, 6.4], [0, .5, -.3], [.3, 6.4, 11.2], [.05, 1.85, -.2]);
   },
   ep155_ots_floor(t, k, lt, s) { // cold open 2: OTS bahu Rama menunduk ke lantai, roll 3°
     const R = cast[0]; only([R]);
-    place(R, -1.62, 2.35, Math.PI - .34); listen(R, t, 0);
+    place(R, -1.36, 2.35, Math.PI - .34); listen(R, t, 0);
     R.headG.rotation.y = -.3; R.headG.rotation.x = .4;
     showEnv155('envelope_a', .55, 0, .95, .95, .1);
     cam(k, [-.55, 3.9, 9.6], [.35, 1.75, .2], [-.25, 3.55, 8.3], [.4, 1.65, .2]);
@@ -3654,7 +3654,7 @@ Object.assign(SHOTS, {
   ep155_fg_prop(t, k, lt, s) { // envelope_a besar foreground, Rama pucat latar kubikel
     const R = cast[0]; only([R]); place(R, 1.5, -.5, -.42); listen(R, t, 0);
     R.headG.rotation.y = -.48; R.headG.rotation.x = .2;
-    showEnv155('envelope_a', -1.28, 0, 1.55, 1.08, .16);
+    showEnv155('envelope_a', -1.08, 0, 1.55, 1.08, .16);
     cam(k, [1.15, 3.05, 10.5], [-.1, 2.15, 0], [-.75, 2.85, 9.7], [-.3, 2.1, 0]);
     camera.rotation.z += .07; // roll 4°
   },
@@ -3678,18 +3678,18 @@ Object.assign(SHOTS, {
   },
   ep155_phone(t, k, lt, s) { // OTS bahu Rama -> insert HP beranimasi (baca OTS)
     const R = cast[0]; only([R]);
-    place(R, -1.72, 2.45, Math.PI - .3); listen(R, t, 0);
+    place(R, -1.42, 2.45, Math.PI - .3); listen(R, t, 0);
     R.headG.rotation.y = -.26; R.headG.rotation.x = .24;
     R.arms[1].rotation.set(-1.15, 0, .3);
     phoneLive.visible = true;
-    phoneLive.position.set(.42, 2.52 + Math.sin(t * 2.2) * .02, .95);
+    phoneLive.position.set(.28, 2.52 + Math.sin(t * 2.2) * .02, .95);
     phoneLive.rotation.set(-.05, -.16, .02);
-    phoneLive.scale.setScalar(1.42);
+    phoneLive.scale.setScalar(1.78);
     drawPhone155(lt);
     const a = smooth(clamp((lt - .4) / 1.5));
     cam(k, [-.7, 3.5, 9.2], [.3, 2.45, .2],
-      [lerp(-.35, .05, a), lerp(3.35, 3.05, a), lerp(8.5, 5.9, a)],
-      [lerp(.3, .4, a), lerp(2.45, 2.5, a), .5]);
+      [lerp(-.35, .0, a), lerp(3.35, 3.02, a), lerp(8.5, 4.85, a)],
+      [lerp(.25, .28, a), lerp(2.45, 2.5, a), .5]);
     camera.rotation.z += .03;
   },
   ep155_reaction(t, k, lt, s) { // MCU Rama menarik napas di pantry, roll 2°
@@ -3727,7 +3727,7 @@ Object.assign(SHOTS, {
   ep155_two_glass(t, k, lt, s) { // Aldi jempol dari balik sekat kaca, Rama di depan
     const R = cast[0], A = cast[2]; only([R, A]);
     place(R, -1.65, .45, .44); listen(R, t, 0); R.headG.rotation.y = .48;
-    place(A, 1.35, -1.75, -.34); listen(A, t, 4); A.headG.rotation.y = -.4;
+    place(A, 1.82, -1.75, -.34); listen(A, t, 4); A.headG.rotation.y = -.4;
     showEnv155('envelope_a', -.55, 0, 1.25, .8, .12);
     cam(k, [.75, 3.4, 11.8], [0, 2.42, -.4], [.15, 3.2, 10.7], [-.05, 2.38, -.4]);
   },
@@ -3747,12 +3747,12 @@ Object.assign(SHOTS, {
     R.headG.rotation.y = .4; R.headG.rotation.x = .1;
     place(K, 1.85, -.65, -.42); listen(K, t, 2); K.headG.rotation.y = -.44;
     showEnv155('envelope_b', .72, 1.25, -1.5, .84, -.06);
-    cam(k, [-1.25, 3.3, 8.9], [-.5, 2.62, 0], [-.85, 3.1, 7.7], [-.5, 2.58, 0]);
+    cam(k, [-1.25, 3.38, 9.7], [-.5, 2.7, 0], [-.85, 3.18, 8.5], [-.5, 2.66, 0]);
     camera.rotation.z -= .04;
   },
   ep155_ots_kartika(t, k, lt, s) { // OTS bahu Rama ke Bu Kartika tersenyum tulus
     const R = cast[0], K = cast[1]; only([R, K]);
-    place(R, -1.62, 2.45, Math.PI - .3); listen(R, t, 0); R.headG.rotation.y = -.2;
+    place(R, -1.4, 2.45, Math.PI - .3); listen(R, t, 0); R.headG.rotation.y = -.2;
     place(K, .95, -.35, -.36); listen(K, t, 2); K.headG.rotation.y = -.42;
     showEnv155('envelope_b', 2.35, 1.25, -1.6, .8, -.14);
     cam(k, [-1.0, 3.5, 9.7], [.4, 2.5, 0], [-.5, 3.32, 8.5], [.4, 2.46, 0]);
@@ -3762,13 +3762,13 @@ Object.assign(SHOTS, {
     place(R, -1.95, .1, .34); listen(R, t, 0); R.headG.rotation.y = .38;
     place(K, .05, -.55, .04); listen(K, t, 2);
     place(A, 1.95, .05, -.34); listen(A, t, 4); A.headG.rotation.y = -.38;
-    showEnv155('envelope_c', -.72, 1.25, -1.7, .82, .06);
+    showEnv155('envelope_c', -1.05, 1.25, -1.45, .82, .06);
     cam(k, [-.9, 3.45, 11.6], [-.1, 2.45, -.35], [.75, 3.24, 10.8], [.15, 2.42, -.35]);
   },
   ep155_rama_happy(t, k, lt, s) { // CU Rama mata berbinar, envelope_c sisi frame
     const R = cast[0]; only([R]); place(R, -.72, .3, .28); listen(R, t, 0);
     R.headG.rotation.y = .4; R.headG.rotation.x = .08;
-    showEnv155('envelope_c', .95, 1.25, -1.35, .86, -.08);
+    showEnv155('envelope_c', 1.28, 1.25, -1.15, .86, -.08);
     cam(k, [-1.3, 3.32, 8.8], [-.5, 2.64, 0], [-.9, 3.12, 7.6], [-.5, 2.6, 0]);
   },
   ep155_two_blinds(t, k, lt, s) { // wipe blinds kedua: Rama + Aldi cahaya emas penuh
@@ -3784,7 +3784,7 @@ Object.assign(SHOTS, {
     place(R, -1.95, -.15, .4); listen(R, t, 0); R.headG.rotation.y = .42;
     place(K, .1, -.65, .08); listen(K, t, 2); K.headG.rotation.y = .2;
     place(A, 1.95, -.1, -.4); listen(A, t, 4); A.headG.rotation.y = -.42;
-    showEnv155('envelope_c', 1.0, 1.25, -1.65, .82, -.05);
+    showEnv155('envelope_c', .58, 1.25, -1.5, .82, -.05);
     cam(k, [.9, 3.45, 11.5], [.15, 2.45, -.35], [-.7, 3.24, 10.7], [-.15, 2.42, -.35]);
   },
   ep155_payoff(t, k, lt, s) { // beat sunyi: pull-back senja emas, envelope_c berkilau
@@ -3811,7 +3811,7 @@ Object.assign(SHOTS, {
     place(R, -1.55, .1, .3); listen(R, t, 0); R.headG.rotation.y = .34;
     place(K, .15, -.4, .02); listen(K, t, 2);
     place(A, 1.75, -.05, -.3); listen(A, t, 4); A.headG.rotation.y = -.34;
-    showEnv155('envelope_c', 2.55, 0, .75, .8, -.14);
+    showEnv155('envelope_c', 2.2, 0, .95, .8, -.14);
     cam(k, [0, 3.25, 11.0], [0, 2.52, -.4], [.3, 4.4, 15.2], [0, 2.65, -.7]);
   },
 });
