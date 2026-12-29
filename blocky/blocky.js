@@ -3116,15 +3116,15 @@ function glow154(g, x, y, z, r, col, op = .18) {
 }
 function beam154(g, x, y, z, sweep = 0) {
   const beam = new THREE.Mesh(new THREE.ConeGeometry(1.35, 3.1, 26, 1, true),
-    new THREE.MeshBasicMaterial({ color: '#ffe9a8', transparent: true, opacity: .13, side: THREE.DoubleSide }));
+    new THREE.MeshBasicMaterial({ color: '#ffe9a8', transparent: true, opacity: .055, side: THREE.DoubleSide }));
   beam.position.set(x, y, z); g.add(beam);
   // spotlight-sweep wake-sleep: berkas menyapu pelan lalu berpusat (shotcraft effects/)
-  envAnim(t => { beam.rotation.z = Math.sin(t * .9 + sweep) * .16; beam.material.opacity = .11 + Math.sin(t * 1.7 + sweep) * .035; });
+  envAnim(t => { beam.rotation.z = Math.sin(t * .9 + sweep) * .16; beam.material.opacity = .05 + Math.sin(t * 1.7 + sweep) * .018; });
   return beam;
 }
 function dust154(g, x, y, z, n = 9) { // serat/debu benang berkilau di berkas amber (primitif three.js)
   for (let i = 0; i < n; i++) {
-    const s = sph(g, x, y, z, .035 + (i % 3) * .012, '#ffe9a8');
+    const s = sph(g, x, y, z, .02 + (i % 3) * .008, '#ffe9a8');
     s.material = new THREE.MeshBasicMaterial({ color: '#ffe9a8', transparent: true, opacity: .75 });
     envAnim(t => {
       s.position.set(x + Math.sin(t * .7 + i * 2.1) * .85,
@@ -3186,11 +3186,6 @@ function sewTable154(g, x, z, w = 4.6, lit = true) { // meja jahit industri + ku
     rbox(grp, dx, .52, dz, .16, 1.04, .16, '#3d4a57', .04);
   rbox(grp, 0, .18, .62, w - .5, .1, .12, '#3d4a57', .03); // pedal bar
   const pedal = rbox(grp, .7, .3, .55, .55, .07, .3, '#5b6b7a', .03); pedal.rotation.x = -.35;
-  // kursi rendah di depan meja (sisi kamera, digeser agar tidak oklusi tokoh)
-  const stool = new THREE.Group(); stool.position.set(-w / 2 + .75, 0, 1.05); grp.add(stool);
-  cyl(stool, 0, .68, 0, .42, .12, '#7c4a12');
-  cyl(stool, 0, .34, 0, .07, .62, '#3d4a57');
-  cyl(stool, 0, .05, 0, .34, .08, '#263238');
   if (lit) deskLamp154(grp, w / 2 - .55, 1.22, -.45, -1);
   spool154(grp, -w / 2 + .45, 1.22, -.5, '#d90429', .9);
   spool154(grp, -w / 2 + .85, 1.22, -.42, '#ffd23f', .8);
@@ -3234,17 +3229,17 @@ function shelfFabric154(g, x, z, w = 2.8) {
 }
 // kantong jarum cadangan di celemek Murni (ikut badan, beat 11)
 {
-  const pkt = rbox(cast[0].body, .34, 1.52, .54, .34, .42, .07, '#fff8e7', .03);
+  const pkt = rbox(cast[0].body, .4, 1.48, .52, .24, .3, .06, '#f4e8d0', .03);
   pkt.rotation.z = -.08;
-  rbox(cast[0].body, .34, 1.68, .58, .3, .12, .03, '#d90429', .02);
-  tube(cast[0].body, [.28, 1.72, .58], [.24, 1.94, .58], .016, mat('#e8edf2', .3));
-  tube(cast[0].body, [.4, 1.72, .58], [.44, 1.92, .58], .016, mat('#e8edf2', .3));
+  rbox(cast[0].body, .4, 1.6, .56, .22, .09, .03, '#d90429', .02);
+  tube(cast[0].body, [.35, 1.63, .56], [.32, 1.82, .56], .014, mat('#e8edf2', .3));
+  tube(cast[0].body, [.45, 1.63, .56], [.48, 1.8, .56], .014, mat('#e8edf2', .3));
 }
 { // LINI JAHIT: deret mesin padam, dua meja amber, papan KONVEKSI PANTURA
   const g = locGroup('lini_jahit');
   floorTiles(g, '#4a4038', '#3d352e', 7); // beton cokelat-slate gelap, bukan salju
   backWall(g, '#46586b', '#ffb703');
-  board(g, 0, 5.6, -3.05, 4.8, .95, 'KONVEKSI PANTURA', ['CIREBON'], '#173f67', '#ffffff', '#ffd23f');
+  board(g, 0, 5.6, -3.05, 4.8, .95, 'KONVEKSI PANTURA', [], '#173f67', '#ffffff', '#ffd23f');
   windowAmber154(g, -4.55, 3.7, -3.18, 1.9, 2.5);
   windowAmber154(g, 4.55, 3.7, -3.18, 1.9, 2.5);
   // deret mesin padam memanjang (bg)
@@ -3260,12 +3255,15 @@ function shelfFabric154(g, x, z, w = 2.8) {
   spoolCrate154(g, -1.55, 2.35); // fg kiri
   fabricRoll154(g, 1.6, .3, 2.4, '#f2a541', 1.35, -.35); // fg kanan
   basket(g, 3.1, .9, '#7c4a12', ['#dbeafe', '#ffffff', '#74ccec']);
+  cyl(g, -3.35, .68, .55, .42, .12, '#7c4a12'); // kursi rendah sisi lini
+  cyl(g, -3.35, .34, .55, .07, .62, '#3d4a57');
+  cyl(g, -3.35, .05, .55, .34, .08, '#263238');
 }
 { // MEJA JARUM: ECU jarum, bantalan jarum, papan LINI JAHIT 3
   const g = locGroup('meja_jarum');
   floorTiles(g, '#453b33', '#382f29', 7);
   backWall(g, '#4d5d70', '#d90429');
-  board(g, -1.9, 5.45, -3.05, 3.5, .9, 'LINI JAHIT 3', ['CEK JARUM'], '#7f1d1d', '#ffffff', '#ffd23f');
+  board(g, -0.7, 5.45, -3.05, 3.5, .9, 'LINI JAHIT 3', [], '#7f1d1d', '#ffffff', '#ffd23f');
   windowAmber154(g, 3.9, 3.8, -3.18, 2.0, 2.6);
   sewTable154(g, 0, -1.05, 5.2, true);
   // bantalan jarum + serpihan di meja (mg, sisi kiri)
@@ -3285,7 +3283,7 @@ function shelfFabric154(g, x, z, w = 2.8) {
   const g = locGroup('gudang_kain');
   floorTiles(g, '#4a4038', '#3a322b', 7);
   backWall(g, '#55636f', '#2a9d8f');
-  board(g, 0, 5.65, -3.05, 3.4, .9, 'STOK KAIN', ['KATUN BIRU'], '#0f766e', '#ffffff', '#ffd23f');
+  board(g, 0, 5.65, -3.05, 3.4, .9, 'STOK KAIN', [], '#0f766e', '#ffffff', '#ffd23f');
   windowAmber154(g, 0, 3.55, -3.2, 2.4, 1.7);
   shelfFabric154(g, -3.7, -2.25, 2.9);
   shelfFabric154(g, 3.7, -2.25, 2.9);
@@ -3293,8 +3291,8 @@ function shelfFabric154(g, x, z, w = 2.8) {
   fabricRoll154(g, -2.1, .82, -.75, '#dbeafe', 1.8, .18);
   fabricRoll154(g, 2.35, .3, -.6, '#f4e8d0', 1.85, -.2);
   // pita ukur kuning menjuntai (fg/mg)
-  const tape = rbox(g, 1.35, 1.15, .9, .16, 2.1, .04, '#ffd23f', .02); tape.rotation.z = .12;
-  for (let i = 0; i < 6; i++) box(g, 1.28 + i * .028, .45 + i * .3, .93, .09, .03, .02, '#263238');
+  const tape = rbox(g, 2.75, 1.15, .7, .16, 2.1, .04, '#ffd23f', .02); tape.rotation.z = .12;
+  for (let i = 0; i < 6; i++) box(g, 2.68 + i * .028, .45 + i * .3, .73, .09, .03, .02, '#263238');
   hangLamp(g, -1.8, 4.5, -.3, .8); hangLamp(g, 1.9, 4.5, -.3, 2.9);
   spoolCrate154(g, -1.6, 2.4);
   basket(g, 1.7, 2.15, '#4361ee', ['#ffffff', '#dbeafe', '#f4e8d0']);
@@ -3303,7 +3301,7 @@ function shelfFabric154(g, x, z, w = 2.8) {
   const g = locGroup('meja_sebelah');
   floorTiles(g, '#4a4038', '#3d352e', 7);
   backWall(g, '#4d5d70', '#ffb703');
-  board(g, 2.0, 5.45, -3.05, 3.4, .9, 'MEJA REKAN', ['SALING BANTU'], '#7c4a12', '#ffffff', '#ffd23f');
+  board(g, 0.9, 5.45, -3.05, 3.4, .9, 'MEJA REKAN', [], '#7c4a12', '#ffffff', '#ffd23f');
   clockWall(g, -3.4, 4.7, -3.12, 9);
   windowAmber154(g, -4.6, 3.4, -3.18, 1.7, 2.3);
   sewTable154(g, -.4, -1.05, 4.8, true);
@@ -3323,7 +3321,7 @@ function shelfFabric154(g, x, z, w = 2.8) {
   const g = locGroup('lorong_lampu');
   floorTiles(g, '#3f3831', '#332c26', 7);
   backWall(g, '#3e4c5e', '#4361ee');
-  board(g, 0, 5.6, -3.05, 3.8, .92, 'HEMAT ENERGI', ['LAMPU MEJA SAJA'], '#173f67', '#ffffff', '#ffd23f');
+  board(g, 0, 5.6, -3.05, 3.8, .92, 'HEMAT ENERGI', [], '#173f67', '#ffffff', '#ffd23f');
   // kisi ventilasi langit gelap
   rbox(g, -3.9, 4.0, -3.16, 2.0, 1.7, .12, '#1d2a3a', .05);
   for (let i = 0; i < 5; i++) box(g, -3.9, 3.45 + i * .28, -3.08, 1.8, .13, .05, '#5b6b7a');
@@ -3335,8 +3333,8 @@ function shelfFabric154(g, x, z, w = 2.8) {
     sph(g, 2.55 + c * .7, 3.42 - r * .72, -2.7, .05, r === 0 && c === 0 ? '#7bf1a8' : '#8a9ba8');
   }
   // pipa vertikal fg kiri + keranjang kain sisa
-  cyl(g, -1.85, 2.6, 1.9, .13, 5.2, '#7d93a8');
-  cyl(g, -1.85, 3.4, 1.9, .19, .22, '#ffb703');
+  cyl(g, -2.35, 2.6, 1.9, .13, 5.2, '#7d93a8');
+  cyl(g, -2.35, 3.4, 1.9, .19, .22, '#ffb703');
   basket(g, -1.35, 1.15, '#7c4a12', ['#74ccec', '#f4e8d0', '#ffffff']);
   sewTable154(g, -.9, -1.35, 3.6, true); // satu meja amber menyala di lorong
   hangLamp(g, 1.2, 4.5, -.5, 1.7);
@@ -3349,7 +3347,7 @@ function shelfFabric154(g, x, z, w = 2.8) {
   backWall(g, '#6b4a38', '#ffb703'); // bata cokelat hangat
   for (let r = 0; r < 4; r++) for (let c = 0; c < 8; c++)
     rbox(g, -5.2 + c * 1.45 + (r % 2) * .7, 1.1 + r * 1.25, -3.2, 1.3, 1.05, .06, shade('#7a5540', .92 + (r + c) % 3 * .07), .03);
-  board(g, 0, 5.65, -3.0, 3.4, .92, 'CEK KERAH', ['LIMA SELESAI'], '#0f766e', '#ffffff', '#ffd23f');
+  board(g, 0, 5.65, -3.0, 3.4, .92, 'CEK KERAH', [], '#0f766e', '#ffffff', '#ffd23f');
   windowAmber154(g, -4.6, 3.9, -3.14, 1.8, 2.2);
   windowAmber154(g, 4.6, 3.9, -3.14, 1.8, 2.2);
   // meja inspeksi kayu panjang
@@ -3366,14 +3364,14 @@ function shelfFabric154(g, x, z, w = 2.8) {
   deskLamp154(g, 2.55, 1.22, -1.45, -1);
   hangLamp(g, -1.6, 4.55, -.4, .5); hangLamp(g, 1.7, 4.55, -.4, 2.4);
   dust154(g, 0, 2.7, -.2, 8);
-  spoolCrate154(g, -1.6, 2.4);
-  fabricRoll154(g, 1.65, .3, 2.45, '#dbeafe', 1.3, -.3);
+  spoolCrate154(g, -1.9, 2.55);
+  fabricRoll154(g, 1.95, .28, 2.6, '#dbeafe', 1.1, -.3);
 }
 { // PINTU MANDOR: ambang pengawasan, papan klip, papan TIM KOMPAK
   const g = locGroup('pintu_mandor');
   floorTiles(g, '#453b33', '#382f29', 7);
   backWall(g, '#46586b', '#ffb703');
-  board(g, -2.2, 5.5, -3.05, 3.4, .9, 'TIM KOMPAK', ['LINI JAHIT 3'], '#7c4a12', '#ffffff', '#ffd23f');
+  board(g, -2.2, 5.5, -3.05, 3.4, .9, 'TIM KOMPAK', [], '#7c4a12', '#ffffff', '#ffd23f');
   // ambang pintu + ruang amber di baliknya
   rbox(g, 2.7, 2.6, -3.25, 2.3, 5.2, .18, '#f2a541', .06).material = glowMat('#e8933a');
   for (const dx of [1.55, 3.85]) rbox(g, dx, 2.6, -3.1, .28, 5.2, .3, '#3d2b1f', .05);
@@ -3401,7 +3399,7 @@ function shelfFabric154(g, x, z, w = 2.8) {
   // fasad pabrik + jendela amber
   rbox(g, -.7, 2.7, -3.35, 7.6, 5.4, .45, '#5d4a3a', .08);
   const roof = rbox(g, -.7, 5.62, -3.15, 8.1, .42, 1.3, '#8a3b2e', .08); roof.rotation.x = .12;
-  board(g, -.7, 6.35, -3.05, 4.9, .95, 'KONVEKSI PANTURA', ['CIREBON'], '#173f67', '#ffffff', '#ffd23f');
+  board(g, -.7, 6.35, -3.05, 4.9, .95, 'KONVEKSI PANTURA', [], '#173f67', '#ffffff', '#ffd23f');
   for (const x of [-3.6, -1.9, .6, 2.2]) windowAmber154(g, x, 3.9, -3.1, 1.25, 1.55);
   // gerbang terbuka + tiang
   for (const dx of [-2.5, 1.1]) rbox(g, dx, 1.9, -2.55, .34, 3.8, .34, '#3d2b1f', .05);
@@ -3413,8 +3411,8 @@ function shelfFabric154(g, x, z, w = 2.8) {
   for (let i = 0; i < 5; i++) cyl(gateR, -.35 - i * .36, 1.55, 0, .045, 3.1, '#7d93a8');
   rbox(gateR, -1.05, 2.95, 0, 2.1, .14, .08, '#5b6b7a', .03);
   rbox(gateR, -1.05, .35, 0, 2.1, .14, .08, '#5b6b7a', .03);
-  board(g, 3.35, 2.2, -2.7, 1.7, .85, 'CIREBON', [], '#0f766e', '#ffffff', '#ffd23f');
-  rbox(g, 3.35, 1.05, -2.78, .16, 1.5, .16, '#3d2b1f', .04);
+  board(g, 2.95, 2.2, -2.7, 1.7, .85, 'CIREBON', [], '#0f766e', '#ffffff', '#ffd23f');
+  rbox(g, 2.95, 1.05, -2.78, .16, 1.5, .16, '#3d2b1f', .04);
   // lampu tiang hangat dua sisi
   for (const x of [-3.4, 2.6]) {
     cyl(g, x, 2.2, -.7, .08, 4.4, '#263238');
@@ -3426,8 +3424,8 @@ function shelfFabric154(g, x, z, w = 2.8) {
   // marka jalan fg
   for (let i = 0; i < 5; i++) box(g, -3.6 + i * 1.85, .03, 2.55, 1.05, .045, .24, '#e8dcc0');
   plantPot(g, -2.9, .75, 1.0); plantPot(g, 2.35, .55, .9);
-  spoolCrate154(g, -1.7, 2.45);
-  basket(g, 1.75, 2.2, '#7c4a12', ['#ffffff', '#dbeafe', '#f4e8d0']);
+  spoolCrate154(g, -2.05, 2.55);
+  basket(g, 2.1, 2.35, '#7c4a12', ['#ffffff', '#dbeafe', '#f4e8d0']);
 }
 // ---- prop sewing 3 state: mesin jahit industri bentuk nyata ----
 function sewingMachine154(state) {
@@ -3492,7 +3490,7 @@ function sewingMachine154(state) {
     const lampBulb = sph(inner, -.42, 1.76, .45, .1, state === 'a' ? '#c9b18a' : '#ffe9a8');
     lampBulb.material = glowMat(state === 'a' ? '#c9b18a' : '#ffe9a8');
     if (state !== 'a') glow154(inner, -.42, 1.76, .48, .36, '#ffd98a', .3);
-    if (state === 'c') collarStack154(inner, .72, .24, .42, 5); // lima kerah rapi di samping
+    if (state === 'c') collarStack154(inner, .88, .24, -.28, 5); // lima kerah rapi di samping
     const tag = state === 'a' ? 'PATAH!' : state === 'b' ? 'GANTI JARUM' : 'SELESAI';
     const tagBg = state === 'a' ? '#d90429' : state === 'b' ? '#b45309' : '#0f766e';
     board(inner, .1, .62, .56, 1.35, .44, tag, [], tagBg, '#ffffff', '#ffd23f');
@@ -3521,7 +3519,7 @@ Object.assign(SHOTS, {
     only([]);
     if (s.variant === 'c') {
       showSewing154('sewing_c', -.1, 1.22, -.85, .88, -.04);
-      camRoll(k, [.85, 3.15, 6.9], [0, 2.05, -.6], [.45, 2.95, 6.1], [0, 2.0, -.6], .035);
+      camRoll(k, [.9, 3.2, 7.7], [0, 2.05, -.6], [.5, 3.0, 6.9], [0, 2.0, -.6], .035);
     } else {
       showSewing154('sewing_a', -.15, 1.22, -.85, .9, .05);
       camRoll(k, [.9, 3.25, 7.1], [-.15, 2.1, -.6], [.5, 3.0, 6.2], [-.15, 2.05, -.6], .052);
@@ -3536,7 +3534,7 @@ Object.assign(SHOTS, {
   ep154_fg_prop(t, k, lt, s) { // sewing_a besar foreground, Vina murung belakang
     const V = cast[1]; only([V]); place(V, 1.5, -.5, -.42); listen(V, t, 1);
     V.headG.rotation.y = -.5; V.headG.rotation.x = .24;
-    showSewing154('sewing_a', -1.05, 0, 1.15, .92, .14); // alas menempel lantai fg
+    showSewing154('sewing_a', -.72, 0, 1.05, .84, .14); // alas menempel lantai fg
     camRoll(k, [1.15, 3.1, 10.4], [-.1, 2.25, 0], [-.75, 2.9, 9.6], [-.3, 2.18, 0], -.04);
   },
   ep154_reaction(t, k, lt, s) { // MCU Vina menahan tangis di meja jarum
@@ -3579,7 +3577,7 @@ Object.assign(SHOTS, {
   },
   ep154_ots(t, k, lt, s) { // OTS bahu Vina ke Murni merogoh saku celemek (baca insert-OTS)
     const M = cast[0], V = cast[1]; only([M, V]);
-    place(V, -1.55, 2.4, Math.PI - .3); listen(V, t, 1); V.headG.rotation.y = -.16;
+    place(V, -1.32, 2.4, Math.PI - .3); listen(V, t, 1); V.headG.rotation.y = -.16;
     place(M, .95, -.35, -.38); listen(M, t, 0); M.headG.rotation.y = -.42; M.headG.rotation.x = .26;
     showSewing154('sewing_a', 2.35, 1.22, -1.1, .72, -.14);
     camRoll(k, [-1.0, 3.5, 9.5], [.45, 2.45, 0], [-.5, 3.28, 8.4], [.42, 2.4, 0], .04);
@@ -3612,18 +3610,18 @@ Object.assign(SHOTS, {
   },
   ep154_reverse(t, k, lt, s) { // reverse reveal wajah Murni+Vina tenang + zoom rebound
     const M = cast[0], V = cast[1], T = cast[2]; only([M, V, T]);
-    place(V, 1.5, -.1, -.42); listen(V, t, 1); V.headG.rotation.y = -.46; V.headG.rotation.x = .16;
-    place(M, -1.55, -.3, .46); listen(M, t, 0); M.headG.rotation.y = .48;
-    place(T, -3.05, -1.0, .3); listen(T, t, 2); T.headG.rotation.y = .42;
+    place(V, 1.38, -.1, -.42); listen(V, t, 1); V.headG.rotation.y = -.46; V.headG.rotation.x = .16;
+    place(M, -1.38, -.3, .46); listen(M, t, 0); M.headG.rotation.y = .48;
+    place(T, -2.75, -1.15, .3); listen(T, t, 2); T.headG.rotation.y = .42;
     showSewing154('sewing_b', .05, 1.22, -1.05, .8, .04);
-    camRoll(k, [.4, 3.05, 9.2], [.1, 2.5, -.3], [.15, 3.3, 11.4], [0, 2.44, -.45], .04);
+    camRoll(k, [.4, 3.05, 10.6], [.1, 2.5, -.3], [.15, 3.35, 13.2], [0, 2.44, -.45], .04);
   },
   ep154_two3(t, k, lt, s) { // meja inspeksi: Taufik mengangguk, lima kerah di meja
     const M = cast[0], V = cast[1], T = cast[2]; only([M, V, T]);
     place(T, 1.75, -.15, -.42); listen(T, t, 2); T.headG.rotation.y = -.44; T.headG.rotation.x = .2;
     place(M, -1.85, -.3, .46); listen(M, t, 0); M.headG.rotation.y = .48;
-    place(V, -.15, -.85, .08); listen(V, t, 1); V.headG.rotation.y = .3;
-    showSewing154('sewing_c', 2.6, 1.22, -1.15, .7, -.16);
+    place(V, -.15, .18, .08); listen(V, t, 1); V.headG.rotation.y = .3;
+    showSewing154('sewing_c', 2.25, 1.22, -1.2, .64, -.16);
     cam(k, [-1.15, 3.5, 12.2], [.05, 2.45, -.4], [.8, 3.26, 11.4], [.2, 2.4, -.4]);
   },
   ep154_group(t, k, lt, s) { // bertiga tapal kuda meja inspeksi amber
@@ -3636,16 +3634,15 @@ Object.assign(SHOTS, {
   },
   ep154_ots2(t, k, lt, s) { // OTS bahu Murni ke Vina tersenyum percaya diri
     const M = cast[0], V = cast[1]; only([M, V]);
-    place(M, -1.55, 2.4, Math.PI - .32); listen(M, t, 0); M.headG.rotation.y = -.16;
+    place(M, -1.3, 2.4, Math.PI - .32); listen(M, t, 0); M.headG.rotation.y = -.16;
     place(V, .95, -.3, -.38); listen(V, t, 1); V.headG.rotation.y = -.44; V.headG.rotation.x = .12;
     showSewing154('sewing_c', 2.4, 1.22, -1.15, .7, -.14);
     camRoll(k, [-1.0, 3.5, 9.6], [.45, 2.48, 0], [-.45, 3.3, 8.6], [.42, 2.44, 0], .04);
   },
   ep154_payoff(t, k, lt, s) { // beat sunyi: spotlight wake-sleep berpusat sewing_c + dua sahabat
-    const M = cast[0], V = cast[1], T = cast[2]; only([M, V, T]);
-    place(M, -1.8, -.2, .44); idle(M, t, 0); M.headG.rotation.y = .46;
-    place(V, 1.55, -.1, -.4); idle(V, t, 1); V.headG.rotation.y = -.44;
-    place(T, -.25, -.95, .12); idle(T, t, 2); T.headG.rotation.y = .3;
+    const M = cast[0], V = cast[1]; only([M, V]);
+    place(M, -1.75, -.15, .44); idle(M, t, 0); M.headG.rotation.y = .46;
+    place(V, 1.6, -.05, -.4); idle(V, t, 1); V.headG.rotation.y = -.44;
     showSewing154('sewing_c', .35, 1.22, -1.0, .86, .02);
     cam(k, [0, 3.3, 11.0], [0, 2.45, -.4], [.3, 4.2, 14.6], [0, 2.52, -.6]);
   },
@@ -3656,7 +3653,7 @@ Object.assign(SHOTS, {
     if (a < 1) walkPose(M, t, 0, .9); else listen(M, t, 0);
     place(V, lerp(.55, .95, a), lerp(-.85, .2, a), lerp(-.2, -.34, a));
     if (a < 1) walkPose(V, t, 1, .9); else listen(V, t, 1);
-    place(T, -2.35, -1.15, .42); listen(T, t, 2); T.headG.rotation.y = .46;
+    place(T, -2.0, -1.2, .42); listen(T, t, 2); T.headG.rotation.y = .46;
     camRoll(k, [.85, 1.7, 10.2], [-.3, 2.6, -.4], [.35, 2.15, 9.4], [-.25, 2.62, -.4], .035);
   },
   ep154_closing(t, k, lt, s) { // exit+hold: pulang berdampingan, pull-back fasad amber -> end card
