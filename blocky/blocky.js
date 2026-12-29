@@ -3110,13 +3110,13 @@ Object.assign(SHOTS, {
 // amber vs aula biru-slate, kamera medium-close push-in + roll kecil.
 function glow154(g, x, y, z, r, col, op = .18) {
   const h = sph(g, x, y, z, r, col, 1, 1, .45);
-  h.material = new THREE.MeshBasicMaterial({ color: col, transparent: true, opacity: op });
+  h.material = new THREE.MeshBasicMaterial({ color: col, transparent: true, opacity: op, depthWrite: false });
   envAnim(t => { const s = 1 + Math.sin(t * 2.6 + x) * .07; h.scale.set(s, s, .45); });
   return h;
 }
 function beam154(g, x, y, z, sweep = 0) {
   const beam = new THREE.Mesh(new THREE.ConeGeometry(1.35, 3.1, 26, 1, true),
-    new THREE.MeshBasicMaterial({ color: '#ffe9a8', transparent: true, opacity: .055, side: THREE.DoubleSide }));
+    new THREE.MeshBasicMaterial({ color: '#ffe9a8', transparent: true, opacity: .055, side: THREE.DoubleSide, depthWrite: false }));
   beam.position.set(x, y, z); g.add(beam);
   // spotlight-sweep wake-sleep: berkas menyapu pelan lalu berpusat (shotcraft effects/)
   envAnim(t => { beam.rotation.z = Math.sin(t * .9 + sweep) * .16; beam.material.opacity = .05 + Math.sin(t * 1.7 + sweep) * .018; });
@@ -3125,7 +3125,7 @@ function beam154(g, x, y, z, sweep = 0) {
 function dust154(g, x, y, z, n = 9) { // serat/debu benang berkilau di berkas amber (primitif three.js)
   for (let i = 0; i < n; i++) {
     const s = sph(g, x, y, z, .02 + (i % 3) * .008, '#ffe9a8');
-    s.material = new THREE.MeshBasicMaterial({ color: '#ffe9a8', transparent: true, opacity: .75 });
+    s.material = new THREE.MeshBasicMaterial({ color: '#ffe9a8', transparent: true, opacity: .75, depthWrite: false });
     envAnim(t => {
       s.position.set(x + Math.sin(t * .7 + i * 2.1) * .85,
         y + Math.sin(t * .55 + i * 1.7) * .55, z + Math.cos(t * .6 + i) * .3);
