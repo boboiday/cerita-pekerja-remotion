@@ -3301,7 +3301,7 @@ function shelfFabric154(g, x, z, w = 2.8) {
   for (let i = 0; i < 6; i++) box(g, 2.68 + i * .028, .45 + i * .3, .73, .09, .03, .02, '#263238');
   hangLamp(g, -1.8, 4.5, -.3, .8); hangLamp(g, 1.9, 4.5, -.3, 2.9);
   spoolCrate154(g, -1.6, 2.4);
-  basket(g, 1.7, 2.15, '#4361ee', ['#ffffff', '#dbeafe', '#f4e8d0']);
+  basket(g, 2.85, 2.7, '#4361ee', ['#ffffff', '#dbeafe', '#f4e8d0']);
 }
 { // MEJA SEBELAH: meja Murni, jam 20:50, papan MEJA REKAN
   const g = locGroup('meja_sebelah');
@@ -3418,8 +3418,8 @@ function shelfFabric154(g, x, z, w = 2.8) {
   for (let i = 0; i < 5; i++) cyl(gateR, -.35 - i * .36, 1.55, 0, .045, 3.1, '#7d93a8');
   rbox(gateR, -1.05, 2.95, 0, 2.1, .14, .08, '#5b6b7a', .03);
   rbox(gateR, -1.05, .35, 0, 2.1, .14, .08, '#5b6b7a', .03);
-  board(g, 1.95, 2.2, -2.45, 1.45, .78, 'CIREBON', [], '#0f766e', '#ffffff', '#ffd23f');
-  rbox(g, 1.95, 1.05, -2.53, .16, 1.5, .16, '#3d2b1f', .04);
+  board(g, -3.15, 2.2, -2.45, 1.45, .78, 'CIREBON', [], '#0f766e', '#ffffff', '#ffd23f');
+  rbox(g, -3.15, 1.05, -2.53, .16, 1.5, .16, '#3d2b1f', .04);
   // lampu tiang hangat dua sisi
   for (const x of [-3.4, 2.6]) {
     cyl(g, x, 2.2, -.7, .08, 4.4, '#263238');
@@ -3563,15 +3563,15 @@ Object.assign(SHOTS, {
     camRoll(k, [-1.25, 3.3, 8.2], [-.5, 2.62, 0], [-.9, 3.05, 7.1], [-.5, 2.58, 0], -.045);
   },
   ep154_depth(t, k, lt, s) { // lorong lampu: Vina sendirian, sakelar fg, meja amber mg
-    const V = cast[1]; only([V]); place(V, -.55, .15, .38); listen(V, t, 1);
+    const V = cast[1]; only([V]); place(V, -.95, .15, .38); listen(V, t, 1);
     V.headG.rotation.x = .34; V.headG.rotation.y = .44; V.body.rotation.x = .12;
-    showSewing154('sewing_a', -1.15, 1.22, -1.25, .76, .1);
-    camRoll(k, [1.5, 3.35, 11.0], [-.35, 2.25, -.4], [.55, 3.1, 9.9], [-.4, 2.2, -.4], .04);
+    showSewing154('sewing_a', -1.7, 1.22, -1.25, .72, .1);
+    camRoll(k, [1.6, 3.35, 11.2], [.15, 2.25, -.4], [.7, 3.1, 10.2], [.05, 2.2, -.4], .04); // sudut: sakelar+meja amber
   },
   ep154_meja_murni(t, k, lt, s) { // Murni di meja sebelah, lampu kembali menyala
-    const M = cast[0]; only([M]); place(M, .15, -.2, -.4); listen(M, t, 0);
+    const M = cast[0]; only([M]); place(M, -.55, -.2, -.4); listen(M, t, 0);
     M.headG.rotation.y = -.44; M.headG.rotation.x = .18;
-    camRoll(k, [-1.2, 3.4, 10.0], [.1, 2.4, -.3], [-.45, 3.15, 9.0], [.05, 2.36, -.3], -.04); // medium toon
+    camRoll(k, [-.9, 3.4, 10.2], [.35, 2.4, -.3], [-.2, 3.15, 9.4], [.3, 2.36, -.3], -.04); // medium toon, lampu amber kanan
   },
   ep154_depth2(t, k, lt, s) { // whip-pan transition/: lorong -> meja sebelah Murni
     const M = cast[0], V = cast[1]; only([M, V]);
@@ -3625,7 +3625,7 @@ Object.assign(SHOTS, {
     const M = cast[0], V = cast[1], T = cast[2]; only([M, V, T]);
     place(V, 1.25, -.05, -.42); listen(V, t, 1); V.headG.rotation.y = -.46; V.headG.rotation.x = .16;
     place(M, -1.25, -.25, .46); listen(M, t, 0); M.headG.rotation.y = .48;
-    place(T, 2.55, -1.15, -.5); listen(T, t, 2); T.headG.rotation.y = -.5;
+    place(T, 2.2, -1.35, -.5); listen(T, t, 2); T.headG.rotation.y = -.5;
     T.headG.rotation.x = .22 + Math.sin(t * 2.2) * .1; // anggukan haru
     showSewing154('sewing_b', -.15, 1.22, -1.05, .8, .04);
     camRoll(k, [.4, 3.05, 11.0], [.15, 2.5, -.3], [.15, 3.35, 13.4], [.1, 2.44, -.45], .04);
@@ -3634,8 +3634,8 @@ Object.assign(SHOTS, {
     const M = cast[0], V = cast[1], T = cast[2]; only([M, V, T]);
     place(T, 1.95, -.15, -.42); listen(T, t, 2); T.headG.rotation.y = -.44;
     T.headG.rotation.x = .2 + Math.sin(t * 2.2) * .08; // mengangguk haru
-    place(M, -2.05, -.3, .46); listen(M, t, 0); M.headG.rotation.y = .48;
-    place(V, -1.15, .3, .12); listen(V, t, 1); V.headG.rotation.y = .34;
+    place(M, -1.8, -.35, .46); listen(M, t, 0); M.headG.rotation.y = .48;
+    place(V, -.85, .35, .12); listen(V, t, 1); V.headG.rotation.y = .34;
     showSewing154('sewing_c', 2.25, 1.22, -1.2, .64, -.16);
     cam(k, [-1.15, 3.5, 12.2], [.05, 2.45, -.4], [.8, 3.26, 11.4], [.2, 2.4, -.4]);
   },
