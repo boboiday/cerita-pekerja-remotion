@@ -3301,7 +3301,7 @@ function shelfFabric154(g, x, z, w = 2.8) {
   for (let i = 0; i < 6; i++) box(g, 2.68 + i * .028, .45 + i * .3, .73, .09, .03, .02, '#263238');
   hangLamp(g, -1.8, 4.5, -.3, .8); hangLamp(g, 1.9, 4.5, -.3, 2.9);
   spoolCrate154(g, -1.6, 2.4);
-  basket(g, 2.85, 2.7, '#4361ee', ['#ffffff', '#dbeafe', '#f4e8d0']);
+  basket(g, -3.1, 2.9, '#4361ee', ['#ffffff', '#dbeafe', '#f4e8d0']);
 }
 { // MEJA SEBELAH: meja Murni, jam 20:50, papan MEJA REKAN
   const g = locGroup('meja_sebelah');
@@ -3317,6 +3317,7 @@ function shelfFabric154(g, x, z, w = 2.8) {
   cyl(g, 1.85, 1.42, -.5, .26, .4, '#4361ee');
   for (let i = 0; i < 5; i++) sph(g, 1.72 + (i % 3) * .14, 1.65, -.58 + Math.floor(i / 3) * .16, .055, ['#ffd23f', '#ffffff', '#d90429', '#2a9d8f', '#f15bb5'][i]);
   collarStack154(g, -2.6, 1.22, -.65, 4);
+  deskLamp154(g, -2.15, 1.22, -.55, 1); // lampu meja amber terlihat beat cahaya amber
   hangLamp(g, .4, 4.55, -.4, .2);
   beam154(g, -.9, 3.05, -.5, 2.6);
   dust154(g, -.6, 2.55, -.1, 7);
@@ -3625,7 +3626,7 @@ Object.assign(SHOTS, {
     const M = cast[0], V = cast[1], T = cast[2]; only([M, V, T]);
     place(V, 1.25, -.05, -.42); listen(V, t, 1); V.headG.rotation.y = -.46; V.headG.rotation.x = .16;
     place(M, -1.25, -.25, .46); listen(M, t, 0); M.headG.rotation.y = .48;
-    place(T, 2.2, -1.35, -.5); listen(T, t, 2); T.headG.rotation.y = -.5;
+    place(T, 1.95, -1.55, -.5); listen(T, t, 2); T.headG.rotation.y = -.5;
     T.headG.rotation.x = .22 + Math.sin(t * 2.2) * .1; // anggukan haru
     showSewing154('sewing_b', -.15, 1.22, -1.05, .8, .04);
     camRoll(k, [.4, 3.05, 11.0], [.15, 2.5, -.3], [.15, 3.35, 13.4], [.1, 2.44, -.45], .04);
@@ -3634,7 +3635,7 @@ Object.assign(SHOTS, {
     const M = cast[0], V = cast[1], T = cast[2]; only([M, V, T]);
     place(T, 1.95, -.15, -.42); listen(T, t, 2); T.headG.rotation.y = -.44;
     T.headG.rotation.x = .2 + Math.sin(t * 2.2) * .08; // mengangguk haru
-    place(M, -1.8, -.35, .46); listen(M, t, 0); M.headG.rotation.y = .48;
+    place(M, -1.62, -.4, .46); listen(M, t, 0); M.headG.rotation.y = .48;
     place(V, -.85, .35, .12); listen(V, t, 1); V.headG.rotation.y = .34;
     showSewing154('sewing_c', 2.25, 1.22, -1.2, .64, -.16);
     cam(k, [-1.15, 3.5, 12.2], [.05, 2.45, -.4], [.8, 3.26, 11.4], [.2, 2.4, -.4]);
